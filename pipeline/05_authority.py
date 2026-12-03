@@ -311,6 +311,20 @@ def fix_v_as_y(sm):
                   lambda m: m.group(0).replace("Y", "V"), sm)
 
 
+def fix_shelf_ocr(sm):
+    """Display-only OCR repairs of a shelfmark, besides V-as-Y:
+    'Voss. lat. 0. 79' -> 'Voss. lat. O. 79' (zero for the octavo O),
+    'Vat. Iat 3869' -> 'Vat. lat 3869' (capital I for l after a fonds name),
+    'Vat. lat 3 864' -> 'Vat. lat 3864' (a call-number split by a stray space)."""
+    if not sm:
+        return sm
+    sm = fix_v_as_y(sm)
+    sm = re.sub(r"\b(Voss\.\s*lat\.\s*)0\.", r"\1O.", sm)
+    sm = re.sub(r"\b(Vat|Reg|Ottob|Pal|Urb|Barb|Ross|Chig)\.\s*Iat\b", r"\1. lat", sm)
+    sm = re.sub(r"\b(lat\.?\s*)(\d) (\d{3})\b", r"\1\2\3", sm)
+    return sm
+
+
 def main():
     notices = json.load(open(os.path.join(RAW, "notices_parsed.json"), encoding="utf-8"))
     place_over, lib_over = load_overrides()
@@ -398,6 +412,17 @@ def main():
     # ---- normalised shelfmark key for grouping ----
     for n in notices:
         n["shelf_key"] = normalise_shelf_key(n["city"], n["shelfmark"])
+    # A notice may add the old number in parentheses ('Valenciennes 406 (388)').
+    # Group it with the bare number when another notice in the city uses that.
+    keys = {n["shelf_key"] for n in notices}
+    n_old = 0
+    for n in notices:
+        m = re.match(r"^(.*\S)\s*\(\d+\)\s*$", n["shelfmark"] or "")
+        if m:
+            bare = normalise_shelf_key(n["city"], m.group(1))
+            if bare != n["shelf_key"] and bare in keys:
+                n["shelf_key"], n_old = bare, n_old + 1
+    print(f"notices citing an old number grouped with the bare shelfmark: {n_old}")
     merge_ocr_variants(notices)
 
     # ---- fragments without a shelfmark number ('Fragm. s. c.', 's. c.') ----
@@ -455,12 +480,14 @@ def main():
     # ---- display shelfmark: the OCR reads V as Y ('Yoss. lat.' = Voss. lat.,
     # 'IY' = IV). Corrected after grouping, so keys and manuscript ids are
     # unchanged; the printed page (linked from each notice) is the authority.
+    # Further display repairs in fix_shelf_ocr (0/O, I/l, split numbers).
     n_vy = 0
     for n in notices:
-        fixed = fix_v_as_y(n["shelfmark"])
+        fixed = fix_shelf_ocr(n["shelfmark"])
         if fixed != n["shelfmark"]:
+            print(f"  shelfmark display fix: {n['shelfmark']!r} -> {fixed!r}") if fix_v_as_y(n["shelfmark"]) != fixed else None
             n["shelfmark"], n_vy = fixed, n_vy + 1
-    print(f"shelfmarks with V read as Y corrected for display: {n_vy}")
+    print(f"shelfmarks OCR-corrected for display: {n_vy}")
 
     json.dump(notices, open(os.path.join(RAW, "notices_auth.json"), "w",
               encoding="utf-8"), ensure_ascii=False, indent=1)

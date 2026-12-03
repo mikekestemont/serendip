@@ -56,7 +56,7 @@ avranches-239,AVRANCHES,Bibliothèque municipale,239,Sen.,12,12,s. XII,France,,1
 baltimore-w20,BALTIMORE,Walters Art Gallery,W. 20,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 7
 baltimore-w21,BALTIMORE,Walters Art Gallery,W. 21,Sol.,12,12,s. XII,France?,,1,Sol. C. 3
 baltimore-w73,BALTIMORE,Walters Art Gallery,W. 73,Plin.,12,13,s. XII–s. XIII,Angleterre (Bober),,1,Plin. C. 1
-baltimore-w734561,BALTIMORE,Walters Art Gallery,W. 734 (561),Cic.; Germ.; Hyg.,12,12,s. XII,'Nord de lTtalie’ (Fitzgerald),,4,Cic. C. 18 Cic. C. 600 Germ. C. 2 Hyg. C. 2
+baltimore-w734,BALTIMORE,Walters Art Gallery,W. 734 (561),Cic.; Germ.; Hyg.,12,12,s. XII,'Nord de lTtalie’ (Fitzgerald),,4,Cic. C. 18 Cic. C. 600 Germ. C. 2 Hyg. C. 2
 bamberg-class1miv16,BAMBERG,Staatliche Bibliothek,Class. 1 (M.IV.16),Apul.; Sen.,12,12,s. XII,Allemagne,,2,Apul. C. 11 Sen. C. 12
 bamberg-class13mivl,BAMBERG,Staatliche Bibliothek,Class. 13 (M.IV.l),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 19
 bamberg-class14mv13,BAMBERG,Staatliche Bibliothek,Class. 14 (M.V.13),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 20
@@ -981,12 +981,6 @@ leiden-tosslatq44,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 44,Cic.
 leiden-tosslatq56,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 56,Sol.,12,12,s. XII,France,,1,Sol. C. 32
 leiden-tosslatq73,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 73,Ov.,12,12,s. XII,"France? ('Prov. : incerta’, De Meyïer)",,1,Ov. C. 57
 leiden-tosslatq83,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 83,Plaut.,10,10,s. X,France : 'Est de la France’ (De Meyïer),,1,Plaut. B. 6
-leiden-vosslat026,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 26,Cic.; Quint.,11,12,s. XI–s. XII,’France?’ (De Meyïer) ou Allemagne?,,2,Cic. C. 222 Quint. C. 18
-leiden-vosslat056,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 56,Mart.,11,12,s. XI–s. XII,Allemagne,,1,Mart. C. 15
-leiden-yosslat073,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 73,Sall.,11,12,s. XI–s. XII,'France?’ (De Meyïer),,1,Sall. C. 48
-leiden-vosslat079,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 79,Cens.; Cic.,9,9,s. IX,France : 'région de Reims?’ (De Meyïer),,2,Cens. B. 4 Cic. B. 224
-leiden-vosslat080,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 80,Verg.,9,9,s. IX,France : 'occidentalis : regio Ligerensis’ (De Meyïer),,1,Verg. Bc. 37
-leiden-yosslat089,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. 0. 89,Cato Min.; Homer.,11,12,s. XI–s. XII,'Nord de la France5 (,,2,Cato Min. C. 19 Homer. C. 9
 leiden-yosslatf1,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 1,Plin.,12,12,s. XII,France,,1,Plin. C. 23
 leiden-vosslatf104,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 104,Cic.,12,12,s. XII,France : 'Aquitania?’ (De Meyïer),,1,Cic. C. 212
 leiden-yosslatf107,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 107,Vitr.,10,10,s. X,Ouest de l’Allemagne ou Belgique (De Meyïer),,1,Vitr. B. 8
@@ -1013,6 +1007,7 @@ leiden-vosslatf88,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 88,Vitr
 leiden-yosslato14,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 14,Flor.; Liv.,10,11,s. X–s. XI,'France?’ (De Meyïer),,2,Flor. B. 7 Liv. B. 45
 leiden-vosslat015,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 15,Cato Min.; Hyg.; Pers.; Verg.,10,11,s. X–s. XI,"France : Limoges, St-Martial ( ; France : Limoges, St-Martial ; le ms. a été copié en grande partie par Adémar de Chabannes ; France : Limoges, St-Martial ; le ms. est copié en grande partie par Adémar de Chabannes",,5,Cato Min. C. 18 Hyg. C. 14 Pers. Cc. 5 Pers. Bc. 6 Verg. C. 86
 leiden-yosslato2,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 2,Cic.,10,10,s. X,France,,1,Cic. B. 220
+leiden-vosslat026,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 26,Cic.; Quint.,11,12,s. XI–s. XII,’France?’ (De Meyïer) ou Allemagne?,,2,Cic. C. 222 Quint. C. 18
 leiden-yosslato27,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 27,Ov.,12,12,s. XII,"Italie (‘France?’, De Meyïer)",,1,Ov. C. 58
 leiden-vosslato30,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 30,Lucan.,12,12,s. XII,"Type méridional? (*Prov. : incerta’, De Meyïer)",,1,Lucan. C. 66
 leiden-yosslato31,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 31,Ter.,12,12,s. XII,France : 'Gallia meridiana » (De Meyïer),,1,Ter. C. 41
@@ -1020,11 +1015,16 @@ leiden-vosslato37,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 37,Flor
 leiden-vosslato45,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 45,Sen.,12,12,s. XII,France,,1,Sen. C. 90
 leiden-yosslato5,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 5,Flor.; Liv.,12,12,s. XII,France?,,2,Flor. C. 6 Liv. C. 44
 leiden-vosslato51,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 51,Ov.,12,12,s. XII,France,,1,Ov. C. 59
+leiden-vosslat056,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 56,Mart.,11,12,s. XI–s. XII,Allemagne,,1,Mart. C. 15
 leiden-vosslato64,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 64,Cic.,12,12,s. XII,France : 'Midi de la France?’ (De Meyïer),,1,Cic. C. 223
 leiden-yosslato70a,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 70 A,Flor.,12,12,s. XII,'France?5 (De Meyïer),,1,Flor. C. 8
+leiden-yosslat073,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 73,Sall.,11,12,s. XI–s. XII,'France?’ (De Meyïer),,1,Sall. C. 48
 leiden-yosslato77,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 77,Flor.; Liv.,12,12,s. XII,France,,2,Flor. C. 9 Liv. C. 46
+leiden-vosslat079,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 79,Cens.; Cic.,9,9,s. IX,France : 'région de Reims?’ (De Meyïer),,2,Cens. B. 4 Cic. B. 224
+leiden-vosslat080,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 80,Verg.,9,9,s. IX,France : 'occidentalis : regio Ligerensis’ (De Meyïer),,1,Verg. Bc. 37
 leiden-yosslato84,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 84,Hyg.,10,10,s. X,France,,1,Hyg. B. 15
 leiden-vosslato88,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 88,Cic.; Verg.,9,10,s. IX–s. X,France : 'Fleury’ (De Meyïer) ; France?,,2,Cic. Bc. 14 Verg. B. 88
+leiden-yosslat089,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 89,Cato Min.; Homer.,11,12,s. XI–s. XII,'Nord de la France5 (,,2,Cato Min. C. 19 Homer. C. 9
 leiden-yosslato92,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 92,Apul.; Plin.,10,10,s. X,'France (?)’ (De Meyïer),,2,Apul. B. 103 Plin. B. 27
 leiden-vosslatq10,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 10,Apul.; Cic.,11,11,s. XI,'France?’ (De Meyïer),,2,Apul. C. 24 Cic. C. 213
 leiden-yosslatq101,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 101,Iustin.,10,10,s. X,"Probablement France (Bischoff) ('Italie, d’après les graphies’ : Rühl)",,1,Iustin. B. 18
@@ -2394,8 +2394,7 @@ stuttgart-oct68,STUTTGART,"Württembergische Landesbibliothek, Theol. et philos"
 selestat-10,SÉLESTAT,Bibliothèque municipale,10,Hor.,10,10,s. X,Allemagne,,1,Hor. B. 184
 selestat-171153bis,SÉLESTAT,Bibliothèque municipale,17 (1153 bis),Vitr.,10,10,s. X,Suisse : 'St-GalF (Bischoff),,1,Vitr. B. 16
 selestat-443,SÉLESTAT,Bibliothèque municipale,443,Cic.,10,10,s. X,,,1,Cic. Bc. 33
-selestat-7,SÉLESTAT,Bibliothèque municipale,7,Hor.; Ov.,12,12,s. XII,,,2,Hor. C. 183 Ov. C. 149
-selestat-7100,SÉLESTAT,Bibliothèque municipale,7 (100),Lucan.,12,12,s. XII,Allemagne,,1,Lucan. Cc. 24
+selestat-7,SÉLESTAT,Bibliothèque municipale,7 (100),Hor.; Lucan.; Ov.,12,12,s. XII,Allemagne,,3,Hor. C. 183 Lucan. Cc. 24 Ov. C. 149
 selestat-93,SÉLESTAT,Bibliothèque municipale,93,Cic.; Sall.,12,12,s. XII,Allemagne,,2,Cic. C. 480.5 Sall. C. 127.7
 selestat-99,SÉLESTAT,Bibliothèque municipale,99,Iustin.,12,12,s. XII,France / Allemagne,,1,Iustin. C. 36
 tarazona-64,TARAZONA,Biblioteca Catedral,64,Sen.,10,12,s. X–s. XII,Espagne?,,1,Sen. C. 215.5
@@ -2471,17 +2470,16 @@ uppsala-c934,UPPSALA,Uniyersitetsbibliotek,C.934,Sall.,12,12,s. XII,Nord de l’
 urbana-mca10,URBANA,University of Illinois Library,MCA 10,Sall.,10,10,s. X,Italie,,1,Sall. C. 132
 urbana-mca11,URBANA,"University ol Illinois, World Heritage Museum",MCA. 11,Verg.,11,11,s. XI,Italie : 'etwa Rom5 (Bischoff),,1,Verg. C. 229
 utrecht-811,UTRECHT,Bibliotheek der Universiteit,811,Cic.,12,13,s. XII–s. XIII,,,1,Cic. C. 494
-valenciennes-174166,VALENCIENNES,Bibliothèque municipale,174 (166),Cic.; Gell.,9,9,s. IX,Nord de la France (Bischoff),,2,Cic. B. 652 Gell. B. 22
+valenciennes-174,VALENCIENNES,Bibliothèque municipale,174 (166),Cic.; Gell.,9,9,s. IX,Nord de la France (Bischoff),,2,Cic. B. 652 Gell. B. 22
 valenciennes-178,VALENCIENNES,Bibliothèque municipale,178,Verg.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Verg. B. 230
-valenciennes-181173,VALENCIENNES,Bibliothèque municipale,181 (173),Floril.; Sen.,12,12,s. XII,France ; Nord de la France,,3,Sen. C. 221 Sen. C. 221.5 Floril. C. 61.5
+valenciennes-181,VALENCIENNES,Bibliothèque municipale,181 (173),Floril.; Sen.,12,12,s. XII,France ; Nord de la France,,3,Sen. C. 221 Sen. C. 221.5 Floril. C. 61.5
 valenciennes-220,VALENCIENNES,Bibliothèque municipale,220,Verg.,12,12,s. XII,Ouest de l’Allemagne?,,1,Verg. C. 230.5
 valenciennes-337,VALENCIENNES,Bibliothèque municipale,337,Hyg.,10,10,s. X,Nord de la France,,1,Hyg. B. 32
 valenciennes-394377u,VALENCIENNES,Bibliothèque municipale,394 (377) -U,Stat.,9,9,s. IX,Nord-est de la France,,1,Stat. Bc. 13
 valenciennes-394377lii,VALENCIENNES,Bibliothèque municipale,394 (377)-lII,Verg.,9,9,s. IX,Nord-est de la France (Bischoff),,1,Verg. Bc. 80
 valenciennes-395,VALENCIENNES,Bibliothèque municipale,395,Hor.,9,9,s. IX,France : 'St-Amand’ (Bischoff),,1,Hor. Bc. 24
 valenciennes-405387,VALENCIENNES,Bibliothèque municipale,405 (387),Mart.,9,9,s. IX,'Allemagne?’ (Bischofî),,1,Mart. B. 36
-valenciennes-406,VALENCIENNES,Bibliothèque municipale,406,Apul.; Cic.,10,11,s. X–s. XI,France,,2,Apul. B. 73 Cic. B. 495
-valenciennes-406388,VALENCIENNES,Bibliothèque municipale,406 (388),Iuv.,10,11,s. X–s. XI,France ou Allemagne,,1,Iuv. B. 118
+valenciennes-406,VALENCIENNES,Bibliothèque municipale,406,Apul.; Cic.; Iuv.,10,11,s. X–s. XI,France ; France ou Allemagne,,3,Apul. B. 73 Cic. B. 495 Iuv. B. 118
 valenciennes-407389,VALENCIENNES,Bibliothèque municipale,407 (389),Verg.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Verg. B. 231
 valenciennes-408,VALENCIENNES,Bibliothèque municipale,408,Hor.,11,11,s. XI,Nord de la France,,1,Hor. C. 191
 valenciennes-409,VALENCIENNES,Bibliothèque municipale,409,Hor.,12,12,s. XII,Nord de la France,,1,Hor. C. 192
@@ -2688,7 +2686,6 @@ vatican-urbinatelat290,VATICAN,Biblioteca Apostolica Vaticana,Urbinate lat 290,C
 vatican-urbinatelat342,VATICAN,Biblioteca Apostolica Vaticana,Urbinate lat 342,Iuv.; Ov.,10,11,s. X–s. XI,Allemagne? (du moins pour la main du f. 1 v°) ; France : 'Fleury-sur-Loire’ (,,2,Iuv. B. 129 Ov. C. 169
 vatican-urbinatelat661,VATICAN,Biblioteca Apostolica Vaticana,Urbinate lat 661,Iuv.,11,11,s. XI,Allemagne,,2,Iuv. Cc. 11 Iuv. C. 130
 vatican-urbinatelat1146,VATICAN,Biblioteca Apostolica Vaticana,Urbinate lat. 1146,Apic.,9,9,s. IX,France : Tours,,1,Apic. B. 2
-vatican-vatiat3869,VATICAN,Biblioteca Apostolica Vaticana,Vat. Iat 3869,Ter.,12,12,s. XII,France,,1,Ter. C. 106
 vatican-vatgr2324,VATICAN,Biblioteca Apostolica Vaticana,Vat. gr 2324,Verg.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine),,1,Verg. C. 255
 vatican-vatlat10696,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 10696,Liv.,,,,'Written presumably in Italy’ (Lowe),,1,Liv. A. 4
 vatican-vatlat10816,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 10816,Ser. Samm.,9,9,s. IX,France : 'ouest’ (Bischoff),,1,Ser. Samm. B. 32
@@ -2742,7 +2739,6 @@ vatican-vatlat2803,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 2803,Lucan.,1
 vatican-vatlat2810,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 2810,Iuv.,10,10,s. X,,,1,Iuv. B. 133
 vatican-vatlat2912,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 2912,Cic.; Hor.; Ter.,12,12,s. XII,,,3,Cic. Cc. 37 Hor. Cc. 25 Ter. Cc. 20
 vatican-vatlat2955,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 2955,Sall.,12,12,s. XII,France?,,1,Sall. C. 151
-vatican-vatlat3864,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3 864,Caes.; Plin. Min.; Sall.,9,9,s. IX,"France : Corbie ( ; France : Corbie (Bischoff) ; France : Corbie, St-Pierre (",,3,Caes. B. 29 Plin. Min. B. 13 Sall. B. 157
 vatican-vatlat3192,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3192,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 134
 vatican-vatlat3225,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3225,Verg.,,,,'Presumably Italy’ (Lowe),,1,Verg. A. 7
 vatican-vatlat3226,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3226,Ter.,,,,'Written probably in Italy’ (Lowe),,1,Ter. A. 1
@@ -2792,9 +2788,11 @@ vatican-vatlat3606,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3606,Verg.,12
 vatican-vatlat366,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 366,Sen.,12,13,s. XII–s. XIII,France?,,1,Sen. C. 248
 vatican-vatlat3861,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3861,Plin.,8,9,s. VIII–s. IX,Nord de la France : probablement région de Corbie,,1,Plin. A. 5
 vatican-vatlat3862,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3862,Cic.,9,9,s. IX,Nord-est de la France (Bischoff),,1,Cic. Bc. 38
+vatican-vatlat3864,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3864,Caes.; Plin. Min.; Sall.,9,9,s. IX,"France : Corbie ( ; France : Corbie (Bischoff) ; France : Corbie, St-Pierre (",,3,Caes. B. 29 Plin. Min. B. 13 Sall. B. 157
 vatican-vatlat3866,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3866,Hor.,11,11,s. XI,Allemagne?,,1,Hor. C. 229
 vatican-vatlat3867,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3867,Verg.,,,,"'Origin uncertain’ (Lowe). LOG. [Paris, St-Denis",,1,Verg. A. 9
 vatican-vatlat3868,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3868,Ter.,,,,Lotharingie (,,1,Ter. B. 105
+vatican-vatiat3869,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3869,Ter.,12,12,s. XII,France,,1,Ter. C. 106
 vatican-vatlat3870,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3870,Plaut.,9,9,s. IX,Allemagne,,1,Plaut. B. 16
 vatican-vatlat3872,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3872,Sen.,9,9,s. IX,"France : 'Corbie, St-Pierre’",,1,Sen. B. 250
 vatican-vatlat3874,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 3874,Cic.,12,12,s. XII,France,,1,Cic. C. 546

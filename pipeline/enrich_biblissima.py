@@ -6,9 +6,11 @@ manifest for confident matches.
 
 Precision over recall. The reconciliation service's own match=True flag is NOT
 trusted — it yields cross-shelfmark false positives (Leiden "B.P.L. 137" -> "VLF
-74", Firenze "Plut. 16.5" -> "Plut.5.16"). We accept a candidate only when BOTH
+74", Firenze "Plut. 16.5" -> "Plut.5.16"). We accept a candidate only when ALL
 hold:
   * its holding city equals ours (via a source->English city map), and
+  * where we have several libraries in that city, its institution shares a
+    distinctive word with ours (inst_ok), and
   * its shelfmark, normalised, equals ours.
 
 Output: data/authorities/biblissima_manuscripts.csv (committed, reviewable).
@@ -61,7 +63,57 @@ CITY = {
     "CESENA": "Cesena", "MODENA": "Modena", "BOLOGNA": "Bologna", "PADOVA": "Padua",
     "VERONA": "Verona", "MONTECASSINO": "Montecassino", "PISA": "Pisa",
     "LUCCA": "Lucca", "VERCELLI": "Vercelli", "IVREA": "Ivrea", "NOVARA": "Novara",
+    "ESCORIAL": "El Escorial", "MONTE CASSINO": "Montecassino",
+    "FRANKFURT AM MAIN": "Frankfurt", "GENÈVE-COLOGNY": "Cologny", "WROCLAW": "Wrocław",
+    "’s-GRAVENHAGE": "The Hague", "STRASBOURG": "Strasbourg", "WÜRZBURG": "Würzburg",
+    "GÖTTINGEN": "Göttingen",
 }
+# Further spellings Biblissima uses for a city (checked as alternatives).
+CITY_ALT = {
+    "ESCORIAL": ["San Lorenzo de El Escorial", "Escorial"],
+    "MONTE CASSINO": ["Monte Cassino", "Cassino"],
+    "FRANKFURT AM MAIN": ["Frankfurt am Main"], "GENÈVE-COLOGNY": ["Geneva", "Cologny-Geneva"],
+    "WROCLAW": ["Wroclaw"], "SANKT FLORIAN": ["St. Florian"], "SANKT PAUL IM LAVANTTAL": ["St. Paul im Lavanttal"],
+    "LENINGRAD": ["Saint Petersburg"], "SANKT PETERSBURG": ["Saint Petersburg"],
+    "SANKT GALLEN": ["Sankt Gallen", "Saint Gall", "Saint-Gall"], "VATICAN": ["Vatican City", "Città del Vaticano"],
+    # French-language labels Biblissima uses for some holdings
+    "BERN": ["Berne"], "LONDON": ["Londres"], "EDINBURGH": ["Édimbourg"],
+    "CHARLEVILLE": ["Charleville-Mézières"], "VENDÖME": ["Vendôme"], "VENDÔME": ["Vendôme"],
+    "CHERBOURG": ["Cherbourg-en-Cotentin"], "CHÂLONS-SUR-MARNE": ["Châlons-en-Champagne"],
+}
+
+# ---- holding institution guard (cities where we have several libraries) -----
+# A distinctive word of our library name must share a run of >= 6 letters with
+# the candidate's institution ('Rijksuniversiteit' ~ 'Universiteitsbibliotheek',
+# 'Laurenziana' ~ 'Medicea Laurenziana'). Generic words never count, so
+# 'Trinity College' cannot pass as 'Corpus Christi College'.
+_GENERIC = {"bibliotheque", "biblioteca", "bibliothek", "bibliotheca", "library", "libraries",
+            "bibliotheek", "college", "collection", "collezione", "sammlung", "archives",
+            "archiv", "archivio", "municipale", "comunale", "stadtbibliothek", "landesbibliothek"}
+
+
+def _fold(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def _toks(s):
+    return [t for t in re.split(r"[^a-z]+", _fold(s)) if len(t) >= 4 and t not in _GENERIC]
+
+
+def inst_ok(ours, cand_inst):
+    from difflib import SequenceMatcher
+    mine = _toks(ours)
+    if not mine:
+        return True
+    theirs = _toks(cand_inst)
+    for a in mine:
+        for b in theirs:
+            m = SequenceMatcher(None, a, b).find_longest_match(0, len(a), 0, len(b))
+            if m.size >= min(6, len(a), len(b)):
+                return True
+    return False
 
 # tokens Biblissima prepends to a shelfmark that our side omits
 _PREFIX = re.compile(
@@ -72,6 +124,14 @@ def city_en(src):
     return CITY.get(src.strip(), None)
 
 
+def city_names(src):
+    src = src.strip()
+    out = [CITY.get(src) or src.title()] + CITY_ALT.get(src, [])
+    if src.title() not in out:
+        out.append(src.title())
+    return out
+
+
 def norm_shelf(s):
     """Aggressive fold for an EXACT shelfmark comparison, so that the same
     manuscript written two ways compares equal while different shelfmarks do not.
@@ -80,6 +140,7 @@ def norm_shelf(s):
     (the last often an infix, as in the British Library's 'Harley MS 2724').
     'Clm' is a real part of the Munich shelfmark, so it is never stripped."""
     s = s.strip().lower()
+    s = re.sub(r"\s*\(\d+\)\s*$", "", s)      # 'Valenciennes 174 (166)': old number
     s = s.replace("latin", "lat")
     s = re.sub(r"voss\.?\s*lat\.?\s*([qfo])\b", r"vl\1", s)      # Leiden Vossiani
     # container words anywhere (prefix or infix), but never 'clm'
@@ -170,6 +231,11 @@ def cand_shelf(name):
     return name.rsplit(",", 1)[-1].strip() if "," in name else ""
 
 
+def cand_inst(name, ce):
+    head = name.rsplit(",", 1)[0] if "," in name else name
+    return head[len(ce):].lstrip(" .,") if head.lower().startswith(ce.lower()) else head
+
+
 def main():
     MSS = json.load(open(os.path.join(DATA, "manuscripts.json"), encoding="utf-8"))
     todo = [m for m in MSS
@@ -179,6 +245,10 @@ def main():
 
     # phase 1: reconcile (batched), keep candidates that pass city+shelfmark guard
     accepted = {}        # ms_id -> (qid, candidate_name)
+    near_city, rej_inst = [], []
+    libs_in_city = {}
+    for m in MSS:
+        libs_in_city.setdefault(m["city"], set()).add(_fold(m["library"]))
     BATCH = 25
     for i in range(0, len(todo), BATCH):
         chunk = todo[i:i + BATCH]
@@ -186,20 +256,31 @@ def main():
         r = reconcile_batch(qs)
         for j, m in enumerate(chunk):
             res = r.get(f"q{j}", {}).get("result", [])
-            ce = city_en(m["city"]) or m["city"].title()
+            names = city_names(m["city"])
             ours = norm_shelf(m["shelfmark"])
+            multi = len(libs_in_city.get(m["city"], ())) > 1
             for h in res[:5]:                      # scan a few, not just top-1
                 nm = h.get("name", "")
-                if not city_ok(nm, ce):
-                    continue
                 if norm_shelf(cand_shelf(nm)) != ours:
+                    continue
+                ce = next((c for c in names if city_ok(nm, c)), None)
+                if ce is None:
+                    near_city.append({"ms_id": m["id"], "city": m["city"], "cand": nm})
+                    continue
+                if multi and not inst_ok(m["library"], cand_inst(nm, ce)):
+                    rej_inst.append({"ms_id": m["id"], "library": m["library"], "cand": nm})
                     continue
                 accepted[m["id"]] = (h["id"], nm)
                 break
         if (i // BATCH) % 5 == 0:
             print(f"  reconciled {min(i+BATCH,len(todo))}/{len(todo)}; accepted {len(accepted)}")
 
-    print(f"accepted {len(accepted)} / {len(todo)} on city+exact-shelfmark")
+    print(f"accepted {len(accepted)} / {len(todo)} on city+institution+exact-shelfmark")
+    print(f"review: {len(near_city)} shelfmark matches in another city spelling, "
+          f"{len(rej_inst)} rejected on institution")
+    json.dump({"near_city": near_city, "rejected_institution": rej_inst},
+              open(os.path.join(CACHE, "review.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
 
     # phase 2: fetch claims for accepted entities; keep those with an id
     ent = entities({qid for qid, _ in accepted.values()})
