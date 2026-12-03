@@ -377,6 +377,13 @@ NAV = [("", "Home", "index.html"), ("search", "Search", "search.html"),
        ("about", "About", "about.html"),
        ("glossary", "Glossary", "glossary.html")]
 
+# Keep the site out of search engines until the IRHT has answered about reuse.
+# A robots.txt would not help: GitHub Pages serves this project under /serendip/,
+# and crawlers read robots.txt only at the domain root. Set SERENDIP_INDEX=1 to allow.
+NOINDEX = os.environ.get("SERENDIP_INDEX") != "1"
+ROBOTS = '<meta name="robots" content="noindex, nofollow">\n' if NOINDEX else ""
+
+
 def page(title, body, depth=0, active="", desc="", narrow=False):
     pre = "../" * depth
     def navlink(key, lab, href):
@@ -390,7 +397,7 @@ def page(title, body, depth=0, active="", desc="", narrow=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} · Serendip</title>
 <meta name="description" content="{e(desc)}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128220;</text></svg>">
+{ROBOTS}<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128220;</text></svg>">
 <link rel="stylesheet" href="{pre}assets/styles.css">
 </head>
 <body>

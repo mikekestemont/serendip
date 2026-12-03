@@ -125,6 +125,10 @@ The site is pre-built into `site/` with relative links only, so it works under
 publishes `site/`. Enable **Settings → Pages → Build and deployment → GitHub
 Actions** once.
 
+For now every page carries `<meta name="robots" content="noindex, nofollow">`,
+which keeps the site out of search engines. Build with `SERENDIP_INDEX=1` to
+leave the tag out.
+
 ## Licence and rights
 
 - **Data** (`site/data/`, `data/authorities/`, `exports/`):
