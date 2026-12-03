@@ -21,18 +21,29 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---------------------------------------------------------------------------
-NOTE ON THE SOURCE DATA (not covered by the MIT licence above):
+NOTE ON THE DATA (not covered by the MIT licence above):
 
-This licence applies to the Serendip PIPELINE CODE and the SITE TEMPLATES only.
+The MIT licence applies to the Serendip PIPELINE CODE and the SITE TEMPLATES only.
 
-The catalogue data are derived from, and the records quote, the descriptive
-notices of:
+Serendip's DATA (site/data/, data/authorities/, exports/) are offered under
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0),
+https://creativecommons.org/licenses/by-nc/4.0/
+
+They are derived from:
 
     Birger Munk Olsen, L'étude des auteurs classiques latins aux XIe et XIIe
-    siècles, Tome I. Paris: Éditions du CNRS, 1982.  © CNRS.
+    siècles, Tomes I-II and III.2. Paris: CNRS / Institut de Recherche et
+    d'Histoire des Textes, 1982-1989.
 
-digitised by Persée (https://www.persee.fr). That text is the property of its
-author and rights-holders and is quoted here for scholarly reference under the
-usual norms of academic citation. It is NOT relicensed by this project. The
-source PDF is not distributed in this repository. Anyone reusing or publishing
-the derived data must respect the rights of the author, the CNRS and Persée.
+as digitised by Persée (https://www.persee.fr), which distributes the volumes
+under CC BY-NC-ND. The catalogue text remains the property of its author and
+rights-holders and is NOT relicensed here: Serendip publishes facts about each
+manuscript with a page reference and a link to Persée, not the catalogue's text.
+The source PDFs are not distributed in this repository.
+
+Identifiers drawn from other projects keep their own terms: Earlier Latin
+Manuscripts (CC BY-NC), Fragmentarium (CC BY), Wikidata and the
+Handschriftenportal (CC0), Biblissima (open data).
+
+The data are EXPERIMENTAL: extracted automatically and not manually validated
+by human experts. Use at your own risk.

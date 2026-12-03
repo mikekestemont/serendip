@@ -48,7 +48,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,171 manuscripts; 1,041 with a IIIF manifest).
+  Biblissima QIDs (1,171 manuscripts; 1,114 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
@@ -63,7 +63,21 @@ our matches, not TM's.
   `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
   when Biblissima has none.
 
+## Licence and credit
+
+Serendip's data, including this export, are offered under **CC BY-NC 4.0**
+(https://creativecommons.org/licenses/by-nc/4.0/). Credit: *Serendip, derived from
+B. Munk Olsen, L'étude des auteurs classiques latins aux XIe et XIIe siècles
+(IRHT / CNRS, 1982–1989), digitised by Persée*. The source volumes are distributed
+by Persée under CC BY-NC-ND; this export holds facts about manuscripts with page
+references and links, not the catalogue's text. Identifiers from other projects
+keep their own terms (ELMSS: CC BY-NC; Fragmentarium: CC BY; Wikidata and the
+Handschriftenportal: CC0).
+
 ## Caveats
+
+- **Experimental**: extracted automatically and not manually validated by human
+  experts. Use at your own risk.
 
 - Derived by an automatic pipeline from the OCR of the printed catalogue; residual
   OCR noise in shelfmarks and library names is possible. The printed page is the

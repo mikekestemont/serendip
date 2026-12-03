@@ -19,6 +19,10 @@ humanize_date = notice_body.humanize_date
 SITE = os.path.join(HERE, "..", "site")
 DATA = os.path.join(SITE, "data")
 BUILD_DATE = datetime.date.today().isoformat()
+# Licence of Serendip's own data (records, authority tables, exports). The source
+# volumes carry CC BY-NC-ND on their Persée cover sheets, hence non-commercial.
+DATA_LICENCE = "CC BY-NC 4.0"
+DATA_LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
 
 def L(x): return json.load(open(os.path.join(DATA, x), encoding="utf-8"))
 MSS = L("manuscripts.json")
@@ -291,9 +295,9 @@ def page(title, body, depth=0, active="", desc="", narrow=False):
 {body}
 </main>
 <footer class="foot"><div class="in">
-<p class="caveat"><b>Experimental.</b> Serendip was extracted from the printed catalogue automatically and has <b>not been manually validated by human experts</b>. Records may be incomplete or wrong: use at your own risk, and check every record against Munk&nbsp;Olsen's printed page.</p>
+<p class="caveat"><b>Experimental.</b> Serendip was extracted from the printed catalogue automatically and has <b>not been manually validated by human experts</b>. Records may be incomplete or wrong: use at your own risk, and check every record against Munk&nbsp;Olsen's printed page. Serendip's identifiers and page addresses are <b>not yet frozen</b> and may still change.</p>
 <span>Data derived from B. Munk&nbsp;Olsen, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>, {SCOPE} (CNRS, {YEARS}), digitised by Persée ({PERSEE_LINKS}).</span>
-<span>Serendip · research tool · built {BUILD_DATE} · <a href="{pre}methodology.html">methodology</a></span>
+<span>Serendip · research tool · built {BUILD_DATE} · data <a href="{DATA_LICENCE_URL}">{DATA_LICENCE}</a>, code MIT · <a href="{pre}about.html#rights">rights</a> · <a href="{pre}methodology.html">methodology</a></span>
 </div></footer>
 </body></html>"""
 
@@ -1066,8 +1070,10 @@ def build_about(error_report=None):
 <h2>How to cite</h2>
 <p>Cite the <b>manuscript and the catalogue</b>, not Serendip: e.g. “Paris, BnF, lat. 18104 (Munk&nbsp;Olsen, <i>Catalogue</i>, I, 1982, Cic. C.&nbsp;453).” You may credit the tool as “consulted via Serendip, {BUILD_DATE}”.</p>
 
-<h2>Rights</h2>
-<p>The catalogue is © CNRS {YEARS}; the digitisation is served by Persée under its own terms. Serendip redistributes <b>structured factual data</b> (shelfmarks, dates, attributions) and quotes Munk&nbsp;Olsen's descriptive notices for scholarly reference. The source PDF is <b>not</b> included in this repository. Whether to publish this site publicly — and in what form — is a decision for its maintainer and should respect the rights of the author, the CNRS and Persée. The pipeline code is offered for reuse; the quoted catalogue text is not the author's to relicense.</p>
+<h2 id="rights">Rights</h2>
+<p><b>The source.</b> Munk&nbsp;Olsen's catalogue ({YEARS}, Institut de Recherche et d'Histoire des Textes / CNRS) is in copyright. Persée distributes its digitisation under the <a href="https://creativecommons.org/share-your-work/cclicenses/">Creative Commons</a> licence shown on each cover sheet, <b>CC BY-NC-ND</b> (attribution, non-commercial, no derivatives). Serendip does <b>not</b> republish the catalogue's text: it records <b>facts</b> about each manuscript (shelfmark, date, origin, contents, folios, short incipits, sigla), each with Munk&nbsp;Olsen's volume and page and a link to that page on Persée, where the notice itself is to be read. The source PDFs are not part of the repository.</p>
+<p><b>Serendip's data</b> — the structured records, the authority tables and the Trismegistos export — are offered under <a href="{DATA_LICENCE_URL}">{DATA_LICENCE}</a>, non-commercially as the source is, with credit to Munk&nbsp;Olsen and Persée. Third-party identifiers keep their own terms: Biblissima (open data), Wikidata and the Handschriftenportal (CC0), Fragmentarium (CC BY), the Earlier Latin Manuscripts database (CC BY-NC). <b>The pipeline code</b> is MIT-licensed.</p>
+<p><b>Status.</b> This is experimental work, extracted automatically and <b>not manually validated by human experts</b>; use it at your own risk. Its identifiers and page addresses are not yet frozen.</p>
 
 <h2>Acknowledgements</h2>
 <p>To Birger Munk&nbsp;Olsen, whose decades of autopsy underlie every line here, and to the IRHT / CNRS and Persée for the catalogue and its digitisation.</p>

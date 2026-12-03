@@ -28,8 +28,9 @@ DATA = os.path.join(HERE, "..", "site", "data")
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1
                       else os.path.join(HERE, "..", "exports", "trismegistos"))
 
-# Base URL of the published site; until it is public, rows carry the relative path.
-SITE = os.environ.get("SERENDIP_SITE_URL", "").rstrip("/")
+# Base URL of the published site (GitHub Pages); override with SERENDIP_SITE_URL,
+# or set it to "" for relative paths.
+SITE = os.environ.get("SERENDIP_SITE_URL", "https://mikekestemont.github.io/serendip").rstrip("/")
 TM_AUTHOR = "https://www.trismegistos.org/author/{}"
 TM_AUTHORWORK = "https://www.trismegistos.org/authorwork/{}"
 BIBLISSIMA = "https://data.biblissima.fr/entity/{}"
@@ -316,7 +317,21 @@ our matches, not TM's.
   `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
   when Biblissima has none.
 
+## Licence and credit
+
+Serendip's data, including this export, are offered under **CC BY-NC 4.0**
+(https://creativecommons.org/licenses/by-nc/4.0/). Credit: *Serendip, derived from
+B. Munk Olsen, L'étude des auteurs classiques latins aux XIe et XIIe siècles
+(IRHT / CNRS, 1982–1989), digitised by Persée*. The source volumes are distributed
+by Persée under CC BY-NC-ND; this export holds facts about manuscripts with page
+references and links, not the catalogue's text. Identifiers from other projects
+keep their own terms (ELMSS: CC BY-NC; Fragmentarium: CC BY; Wikidata and the
+Handschriftenportal: CC0).
+
 ## Caveats
+
+- **Experimental**: extracted automatically and not manually validated by human
+  experts. Use at your own risk.
 
 - Derived by an automatic pipeline from the OCR of the printed catalogue; residual
   OCR noise in shelfmarks and library names is possible. The printed page is the
