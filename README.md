@@ -19,11 +19,15 @@ principal and secondary notices, it shows the company a text kept in the same
 volume.
 
 **Scope:** Tome I (1982, Apicius–Juvenal), Tome II (1985, Livy–Vitruvius and the
-florilegia) and the *Addenda et corrigenda* of Tome III.2 (1989); and from
+florilegia), the *Addenda et corrigenda* of Tome III.2 (1989), and Munk
+Olsen's five *Chroniques des manuscrits classiques latins* in the *Revue
+d'histoire des textes* (1991–2002), which add 152 manuscripts and 1,096 updates
+to known notices (among them books that moved to a new shelfmark); and from
 Tome III.1 (1987, *Les classiques dans les bibliothèques médiévales*) chapter
 iii, the medieval libraries of churches and religious houses. Not yet included:
-the *Essais de plume* (Tome II, ch. lix), and chapters iv–v and part 2 of Tome
-III.1 (undetermined houses, individuals, destroyed and lost manuscripts).
+the *Essais de plume* (Tome II, ch. lix), chapters iv–v and part 2 of Tome
+III.1 (undetermined houses, individuals, destroyed and lost manuscripts), and
+Tome V (2020), which is not online.
 
 **Two kinds of evidence, kept apart.** For each medieval library Serendip shows
 (a) the **surviving manuscripts** Munk Olsen traces there, joined to Serendip's
@@ -36,12 +40,12 @@ never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,005** |
-| Catalogue notices | **4,280** |
-| Composite codices (more than one author) | **481** |
+| Manuscripts (reconstructed) | **3,156** |
+| Catalogue notices | **4,482** |
+| Composite codices (more than one author) | **502** |
 | Chapters (57 authors + florilegia) | **58** |
-| Holding cities | **247** |
-| Destroyed / lost | **36** |
+| Holding cities | **257** |
+| Destroyed / lost | **38** |
 
 ## What Serendip publishes
 
@@ -82,8 +86,10 @@ serendip/
 The source PDFs are **not** included. Download the volumes from Persée and save
 them in `pipeline/_raw/` under the names listed in `pipeline/volumes.py`
 (`munk-olsen-tome1.pdf`, `munk-olsen-tome2.pdf`,
-`munk-olsen-tome3-2-addenda.pdf`), and Tome III.1 as
-`pipeline/_raw/munk-olsen-tome3-1-bibliotheques.pdf`. Then, with Python 3.9+:
+`munk-olsen-tome3-2-addenda.pdf`), Tome III.1 as
+`pipeline/_raw/munk-olsen-tome3-1-bibliotheques.pdf`, and the five chronicles
+from the *Revue d'histoire des textes* as `munk-olsen-chronique-1.pdf` …
+`munk-olsen-chronique-5.pdf` (Persée links in `pipeline/volumes.py`). Then, with Python 3.9+:
 
 ```bash
 pip install -r requirements.txt
@@ -92,7 +98,9 @@ pipeline/run_all.sh
 
 This rebuilds `site/` and the Trismegistos export. Stages: extract the text
 layer page by page; segment it into notices; read the chapter openings; attach
-the Addenda; parse each notice; authority control for places and libraries
+the Addenda; sort the chronicles' entries into new notices and updates to
+known ones (`03c_chroniques.py`, with a review file in `pipeline/_raw/chroniques/`);
+parse each notice; authority control for places and libraries
 (curated `*_overrides.csv` are read back each run); assemble manuscripts; read
 the medieval libraries of Tome III.1 (`06b_libraries.py`, which writes an audit
 of unresolved sigla to `pipeline/_raw/t3/`); render the site; write the export.
@@ -123,10 +131,12 @@ Actions** once.
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit
   Serendip, Munk Olsen and Persée.
 - **Code**: MIT (see `LICENSE`).
-- **The source**: Munk Olsen's catalogue is in copyright (IRHT / CNRS); Persée
-  distributes the digitisation under CC BY-NC-ND. Serendip publishes facts with
-  page references and links, not the catalogue's text, and does not include the
-  PDFs.
+- **The source**: Munk Olsen's catalogue (IRHT / CNRS) and his chronicles in
+  the *Revue d'histoire des textes* are in copyright; Persée distributes the
+  digitisation under CC BY-NC-ND. Serendip publishes facts with page references
+  and links, not the catalogue's text, and does not include the PDFs. From Tome
+  III.1 it gives the classical entries of medieval book lists in their own
+  Latin, cut to at most 90 characters, not Munk Olsen's commentary.
 - Identifiers from other projects keep their own terms (ELMSS CC BY-NC,
   Fragmentarium CC BY, Wikidata and Handschriftenportal CC0).
 

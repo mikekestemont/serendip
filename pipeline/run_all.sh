@@ -13,6 +13,7 @@ for V in ${VOLS//,/ }; do
 done
 # Tome III.2 Addenda et corrigenda (needs every volume's stage-2 sigla)
 echo "3b addenda";  python3 -I "$DIR/03b_addenda.py"
+echo "3c chroniques"; python3 -I "$DIR/03c_chroniques.py"
 echo "4/7 parse";     python3 -I "$DIR/04_parse.py"
 echo "5/7 authority"; python3 -I "$DIR/05_authority.py"
 echo "6/7 assemble";  python3 -I "$DIR/06_assemble.py"

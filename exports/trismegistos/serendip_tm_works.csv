@@ -1,13 +1,13 @@
 serendip_work_id,author_mo,author,tm_author_id,work_mo,work_title,tm_authorwork_id,tm_title,tm_authorwork_url,wikidata_qid,phi_work_id,dll_work_id,n_manuscripts,n_commentary_only_manuscripts
 apic-de-re-coquin,Apic.,Apicius,4860,de re coquin.,De re coquinaria,5977,De re coquinaria,https://www.trismegistos.org/authorwork/5977,,,,2,0
 apic-exc-vin,Apic.,Apicius,,exc. Vin.,Excerpta a Vinidario,,,,,,,1,0
-apul-herm,Apul.,Apuleius,,herm.,Peri hermeneias,,,,Q42188571,,,24,0
-apul-ascl,Apul.,Apuleius,,Ascl.,Asclepius (Ps.-Apuleius),,,,,,,20,1
-apul-socr,Apul.,Apuleius,97,Socr.,De deo Socratis,5511,De deo Socratico,https://www.trismegistos.org/authorwork/5511,Q105612232,1212/4,,20,0
-apul-plat,Apul.,Apuleius,97,Plat.,De Platone et eius dogmate,5512,De dogmate Platonis,https://www.trismegistos.org/authorwork/5512,Q105353752,1212/9,,16,0
-apul-mund,Apul.,Apuleius,97,mund.,De mundo,11290,De mundo,https://www.trismegistos.org/authorwork/11290,Q106145493,1212/8,,16,0
+apul-herm,Apul.,Apuleius,,herm.,Peri hermeneias,,,,Q42188571,,,27,0
+apul-ascl,Apul.,Apuleius,,Ascl.,Asclepius (Ps.-Apuleius),,,,,,,24,1
+apul-socr,Apul.,Apuleius,97,Socr.,De deo Socratis,5511,De deo Socratico,https://www.trismegistos.org/authorwork/5511,Q105612232,1212/4,,22,0
+apul-plat,Apul.,Apuleius,97,Plat.,De Platone et eius dogmate,5512,De dogmate Platonis,https://www.trismegistos.org/authorwork/5512,Q105353752,1212/9,,17,0
+apul-mund,Apul.,Apuleius,97,mund.,De mundo,11290,De mundo,https://www.trismegistos.org/authorwork/11290,Q106145493,1212/8,,17,0
 apul-herb,Apul.,Apuleius,,herb.,Herbarius (De herbarum medicaminibus),,,,,,,14,0
-apul-sphaer,Apul.,Apuleius,,sphaer.,Ratio sphaerae,,,,,,,6,0
+apul-sphaer,Apul.,Apuleius,,sphaer.,Ratio sphaerae,,,,,,,7,0
 apul-apol,Apul.,Apuleius,97,apol.,Apologia,5509,Apologia,https://www.trismegistos.org/authorwork/5509,Q3620725,1212/1,,3,0
 apul-de-fato,Apul.,Apuleius,,de fato,De fato,,,,,,,2,0
 apul-flor,Apul.,Apuleius,97,flor.,Florida,5513,Florida,https://www.trismegistos.org/authorwork/5513,Q16272319,1212/3,,2,0
@@ -26,7 +26,7 @@ calp-sic-nemes-ecl,Calp. Sic.,Calpurnius Siculus,,Nemes. ecl.,Eclogae (attrib. N
 cato-sentent,Cato,Cato the Elder,,sentent.,Sententiae (Dicta Catonis),,,,,,,3,0
 cato-agr,Cato,Cato the Elder,4908,agr.,De agricultura,5860,De agricultura,https://www.trismegistos.org/authorwork/5860,Q1180565,22/1,,1,0
 cato-orig,Cato,Cato the Elder,4908,orig.,Origines,5566,Origines,https://www.trismegistos.org/authorwork/5566,Q204058,22/11,,1,0
-cato-min-dist,Cato Min.,Disticha Catonis,174,dist.,Disticha Catonis,2486,Distycha,https://www.trismegistos.org/authorwork/2486,Q1229481,,,61,5
+cato-min-dist,Cato Min.,Disticha Catonis,174,dist.,Disticha Catonis,2486,Distycha,https://www.trismegistos.org/authorwork/2486,Q1229481,,,63,6
 cato-min-prol,Cato Min.,Disticha Catonis,174,prol.,Prologus (Epistula),2486,Distycha,https://www.trismegistos.org/authorwork/2486,,,,35,0
 cato-min-breu-sent,Cato Min.,Disticha Catonis,174,breu. sent.,Breues sententiae,2486,Distycha,https://www.trismegistos.org/authorwork/2486,,,,31,0
 cato-min-monost,Cato Min.,Disticha Catonis,,monost.,Monosticha,,,,,,,18,0
@@ -36,26 +36,26 @@ cels-epist-calist,Cels.,Celsus,,epist. Calist.,Epistula ad C. Iulium Callistum,,
 cels-prohoem,Cels.,Celsus,,prohoem.,Prohoemium,,,,,,,2,0
 cens-de-die-natali,Cens.,Censorinus,176,de die natali,De die natali,95,De die natali,https://www.trismegistos.org/authorwork/95,Q19166591,,,10,0
 cens-fragmenta,Cens.,Censorinus,,Fragmenta,Fragmenta (De accentibus),,,,,,,6,0
-cic-inu,Cic.,Cicero,187,inu.,De inuentione,5577,De inventione,https://www.trismegistos.org/authorwork/5577,Q324590,474/36,,205,19
-cic-rhet-her,Cic.,Cicero,7379,rhet. Her.,Rhetorica ad Herennium,5986,Rhetorica ad Herennium,https://www.trismegistos.org/authorwork/5986,,,,166,8
+cic-inu,Cic.,Cicero,187,inu.,De inuentione,5577,De inventione,https://www.trismegistos.org/authorwork/5577,Q324590,474/36,,210,21
+cic-rhet-her,Cic.,Cicero,7379,rhet. Her.,Rhetorica ad Herennium,5986,Rhetorica ad Herennium,https://www.trismegistos.org/authorwork/5986,,,,173,8
 cic-somn,Cic.,Cicero,187,somn.,Somnium Scipionis,5597,Somnium Scipionis,https://www.trismegistos.org/authorwork/5597,Q1242501,,,124,0
 cic-macr-somn,Cic.,Cicero,540,Macr. somn.,Commentarii in Somnium Scipionis (Macrobius),506,Somnium Scipionis,https://www.trismegistos.org/authorwork/506,Q1242501,,,113,0
-cic-lael,Cic.,Cicero,187,Lael.,Laelius de amicitia,5568,De amicitia,https://www.trismegistos.org/authorwork/5568,Q675210,474/52,,73,6
-cic-off,Cic.,Cicero,187,off.,De officiis,109,De officiis,https://www.trismegistos.org/authorwork/109,Q1180721,474/55,,61,1
-cic-cato,Cic.,Cicero,187,Cato,Cato maior de senectute,5595,De senectute,https://www.trismegistos.org/authorwork/5595,Q1051232,474/51,,53,5
-cic-arat,Cic.,Cicero,187,Arat.,Aratea,6061,Aratea,https://www.trismegistos.org/authorwork/6061,Q15783826,,,50,0
+cic-lael,Cic.,Cicero,187,Lael.,Laelius de amicitia,5568,De amicitia,https://www.trismegistos.org/authorwork/5568,Q675210,474/52,,74,6
+cic-off,Cic.,Cicero,187,off.,De officiis,109,De officiis,https://www.trismegistos.org/authorwork/109,Q1180721,474/55,,64,1
+cic-cato,Cic.,Cicero,187,Cato,Cato maior de senectute,5595,De senectute,https://www.trismegistos.org/authorwork/5595,Q1051232,474/51,,55,5
+cic-arat,Cic.,Cicero,187,Arat.,Aratea,6061,Aratea,https://www.trismegistos.org/authorwork/6061,Q15783826,,,51,0
 cic-top,Cic.,Cicero,187,top.,Topica,5600,Topica,https://www.trismegistos.org/authorwork/5600,Q1340108,474/42,,47,0
-cic-synon,Cic.,Cicero,,synon.,Synonyma (Ps.-Cicero),,,,,,,40,0
+cic-synon,Cic.,Cicero,,synon.,Synonyma (Ps.-Cicero),,,,,,,41,0
 cic-catil,Cic.,Cicero,187,Catil.,In L. Catilinam orationes,668,In Catilinam,https://www.trismegistos.org/authorwork/668,Q1055008,474/13,,38,1
 cic-parad,Cic.,Cicero,187,parad.,Paradoxa Stoicorum,6063,Paradoxa stoicorum,https://www.trismegistos.org/authorwork/6063,Q15839516,474/47,,29,1
 cic-in-sall,Cic.,Cicero,187,in Sall.,In Sallustium inuectiua,19416,Invectiva in Sallustium,https://www.trismegistos.org/authorwork/19416,,,,27,0
 cic-tusc,Cic.,Cicero,187,Tusc.,Tusculanae disputationes,442,Tusculanae disputationes,https://www.trismegistos.org/authorwork/442,Q1233156,474/49,,26,0
-cic-phil,Cic.,Cicero,187,Phil.,In M. Antonium orationes Philippicae,110,Philippicae,https://www.trismegistos.org/authorwork/110,Q604091,474/35,,24,0
-cic-lig,Cic.,Cicero,187,Lig.,Pro Q. Ligario,5581,Pro Ligario,https://www.trismegistos.org/authorwork/5581,Q3406185,474/33,,19,1
-cic-marcell,Cic.,Cicero,187,Marcell.,Pro M. Marcello,5582,Pro Marcello,https://www.trismegistos.org/authorwork/5582,Q3406173,474/32,,18,1
+cic-phil,Cic.,Cicero,187,Phil.,In M. Antonium orationes Philippicae,110,Philippicae,https://www.trismegistos.org/authorwork/110,Q604091,474/35,,25,0
+cic-lig,Cic.,Cicero,187,Lig.,Pro Q. Ligario,5581,Pro Ligario,https://www.trismegistos.org/authorwork/5581,Q3406185,474/33,,21,1
+cic-marcell,Cic.,Cicero,187,Marcell.,Pro M. Marcello,5582,Pro Marcello,https://www.trismegistos.org/authorwork/5582,Q3406173,474/32,,20,1
 cic-nat-deor,Cic.,Cicero,187,nat. deor.,De natura deorum,5585,De natura deorum,https://www.trismegistos.org/authorwork/5585,Q370414,474/50,,16,0
+cic-deiot,Cic.,Cicero,187,Deiot.,Pro rege Deiotaro,5571,Pro rege Deiotaro,https://www.trismegistos.org/authorwork/5571,Q3406195,474/34,,16,1
 cic-diu,Cic.,Cicero,187,diu.,De diuinatione,5573,De divinatione,https://www.trismegistos.org/authorwork/5573,Q2416205,474/53,,14,0
-cic-deiot,Cic.,Cicero,187,Deiot.,Pro rege Deiotaro,5571,Pro rege Deiotaro,https://www.trismegistos.org/authorwork/5571,Q3406195,474/34,,14,1
 cic-de-orat,Cic.,Cicero,187,de orat.,De oratore,5572,De oratore,https://www.trismegistos.org/authorwork/5572,Q246289,474/37,,11,0
 cic-fat,Cic.,Cicero,187,fat.,De fato,5574,De fato,https://www.trismegistos.org/authorwork/5574,Q1180623,474/54,,10,0
 cic-exil,Cic.,Cicero,,exil.,Oratio pridie quam in exilium iret (spuria),,,,,,,10,0
@@ -77,8 +77,8 @@ cic-leg,Cic.,Cicero,187,leg.,De legibus,5578,De legibus,https://www.trismegistos
 cic-fin,Cic.,Cicero,187,fin.,De finibus bonorum et malorum,5575,De finibus,https://www.trismegistos.org/authorwork/5575,Q1180629,474/48,,5,0
 cic-manil,Cic.,Cicero,187,Manil.,Pro lege Manilia (De imperio Cn. Pompei),1429,De imperio Gnaei Pompei,https://www.trismegistos.org/authorwork/1429,Q665568,474/9,,5,1
 cic-opt-gen,Cic.,Cicero,187,opt. gen.,De optimo genere oratorum,6062,De optimo genere oratorum,https://www.trismegistos.org/authorwork/6062,Q3704137,474/41,,4,0
+cic-diff,Cic.,Cicero,,diff.,Differentiae (Ps.-Cicero),,,,,,,4,0
 cic-mil,Cic.,Cicero,187,Mil.,Pro T. Annio Milone,5583,Pro Milone,https://www.trismegistos.org/authorwork/5583,Q656577,474/31,,4,1
-cic-diff,Cic.,Cicero,,diff.,Differentiae (Ps.-Cicero),,,,,,,3,0
 cic-arch,Cic.,Cicero,187,Arch.,Pro A. Licinio Archia,111,Pro Archia poeta,https://www.trismegistos.org/authorwork/111,Q3922215,474/16,,3,0
 cic-diu-in-caec,Cic.,Cicero,187,diu. in Caec.,Diuinatio in Q. Caecilium,670,Divinatio in Quintum Caecilium,https://www.trismegistos.org/authorwork/670,,,,2,1
 cic-epist-ad-oct,Cic.,Cicero,,epist. ad Oct.,Epistula ad Octauianum (spuria),,,,Q106453980,474/75,,2,0
@@ -94,7 +94,7 @@ cic-leg-agr,Cic.,Cicero,187,leg. agr.,De lege agraria,5579,De lege agraria,https
 cic-orat,Cic.,Cicero,187,orat.,Orator,5586,Orator,https://www.trismegistos.org/authorwork/5586,Q2028309,474/40,,1,0
 colum-de-re-rust,Colum.,Columella,199,de re rust.,De re rustica,471,De re rustica,https://www.trismegistos.org/authorwork/471,Q749987,845/2,,8,0
 curt-hist-alex,Curt.,Curtius Rufus,209,hist. Alex.,Historiae Alexandri Magni,124,Historiae Alexandri Magni,https://www.trismegistos.org/authorwork/124,Q12900294,,,19,0
-dares-exc-troiae,Dares,Dares Phrygius,216,exc. Troiae,De excidio Troiae historia,2737,De excidio Troiae historia (Latin),https://www.trismegistos.org/authorwork/2737,Q3702518,,,47,0
+dares-exc-troiae,Dares,Dares Phrygius,216,exc. Troiae,De excidio Troiae historia,2737,De excidio Troiae historia (Latin),https://www.trismegistos.org/authorwork/2737,Q3702518,,,48,0
 dares-epist,Dares,Dares Phrygius,,epist.,Epistula (Ps.-Cornelius Nepos),,,,,,,40,0
 dict-ephem,Dict.,Dictys Cretensis,231,ephem.,Ephemeris belli Troiani,5281,Ephemeris belli Troiani,https://www.trismegistos.org/authorwork/5281,Q3589112,,,10,0
 dict-prol,Dict.,Dictys Cretensis,,prol.,Prologus / Epistula,,,,,,,4,0
@@ -103,52 +103,52 @@ flor-verg,Flor.,Florus,319,Verg.,Vergilius orator an poeta,5997,Vergilius orator
 frontin-strat,Frontin.,Frontinus,322,strat.,Strategemata,160,Strategemata,https://www.trismegistos.org/authorwork/160,Q7621752,1245/1,,10,0
 frontin-aq,Frontin.,Frontinus,322,aq.,De aquae ductu urbis Romae,5618,De aquae ductu urbis Romae,https://www.trismegistos.org/authorwork/5618,Q5244884,1245/2,,1,0
 gell-noct-att,Gell.,Gellius,139,noct. Att.,Noctes Atticae,484,Noctes Atticae,https://www.trismegistos.org/authorwork/484,Q660519,1254/1,,23,0
-germ-phaen,Germ.,Germanicus,2425,phaen.,Aratea (Phaenomena),5622,Aratea,https://www.trismegistos.org/authorwork/5622,Q15783827,881/1,,16,0
+germ-phaen,Germ.,Germanicus,2425,phaen.,Aratea (Phaenomena),5622,Aratea,https://www.trismegistos.org/authorwork/5622,Q15783827,881/1,,17,0
 germ-fragm,Germ.,Germanicus,,fragm.,Fragmenta,,,,,,,8,0
 gratt-cyneg,Gratt.,Grattius,339,cyneg.,Cynegetica,2668,Cynegetica,https://www.trismegistos.org/authorwork/2668,Q105830809,887/1,,2,0
 homer-ilias,Homer.,Homerus Latinus,7377,Ilias,Ilias Latina,5982,Ilias Latina,https://www.trismegistos.org/authorwork/5982,,,,29,3
-hor-epist,Hor.,Horace,395,epist.,Epistulae,5639,Epistulae,https://www.trismegistos.org/authorwork/5639,Q1226213,893/5,,204,17
-hor-sat,Hor.,Horace,395,sat.,Sermones (Satirae),5641,Satirae,https://www.trismegistos.org/authorwork/5641,Q1226154,893/4,,194,14
-hor-ars,Hor.,Horace,395,ars,Ars poetica (Epistula ad Pisones),5636,Ars poetica,https://www.trismegistos.org/authorwork/5636,Q677997,893/6,,193,21
-hor-carm,Hor.,Horace,395,carm.,Carmina,5637,Carmina,https://www.trismegistos.org/authorwork/5637,Q943884,893/1,,169,9
-hor-epod,Hor.,Horace,395,epod.,Epodon liber,5640,Epodi,https://www.trismegistos.org/authorwork/5640,Q3730710,893/3,,146,8
-hor-carm-saec,Hor.,Horace,395,carm. saec.,Carmen saeculare,5638,Carmen saeculare,https://www.trismegistos.org/authorwork/5638,Q1246446,893/2,,119,5
-hyg-astr,Hyg.,Hyginus,399,astr.,De astronomia,582,De astronomica,https://www.trismegistos.org/authorwork/582,Q3393179,899/1,,42,0
-iustin-epit,Iustin.,Justin,1060,epit.,Epitoma Historiarum Philippicarum,218,Historiae Philippicae,https://www.trismegistos.org/authorwork/218,,,,38,0
+hor-epist,Hor.,Horace,395,epist.,Epistulae,5639,Epistulae,https://www.trismegistos.org/authorwork/5639,Q1226213,893/5,,215,19
+hor-sat,Hor.,Horace,395,sat.,Sermones (Satirae),5641,Satirae,https://www.trismegistos.org/authorwork/5641,Q1226154,893/4,,208,16
+hor-ars,Hor.,Horace,395,ars,Ars poetica (Epistula ad Pisones),5636,Ars poetica,https://www.trismegistos.org/authorwork/5636,Q677997,893/6,,204,21
+hor-carm,Hor.,Horace,395,carm.,Carmina,5637,Carmina,https://www.trismegistos.org/authorwork/5637,Q943884,893/1,,174,9
+hor-epod,Hor.,Horace,395,epod.,Epodon liber,5640,Epodi,https://www.trismegistos.org/authorwork/5640,Q3730710,893/3,,153,8
+hor-carm-saec,Hor.,Horace,395,carm. saec.,Carmen saeculare,5638,Carmen saeculare,https://www.trismegistos.org/authorwork/5638,Q1246446,893/2,,122,5
+hyg-astr,Hyg.,Hyginus,399,astr.,De astronomia,582,De astronomica,https://www.trismegistos.org/authorwork/582,Q3393179,899/1,,43,0
+iustin-epit,Iustin.,Justin,1060,epit.,Epitoma Historiarum Philippicarum,218,Historiae Philippicae,https://www.trismegistos.org/authorwork/218,,,,41,0
 iustin-praef,Iustin.,Justin,,praef.,Praefatio,,,,,,,22,0
 iustin-pomp-trog-prol,Iustin.,Justin,,Pomp. Trog. prol.,Prologi (Pompeius Trogus),,,,,,,18,0
-iuv-sat,Iuv.,Juvenal,469,sat.,Saturae,524,Saturae,https://www.trismegistos.org/authorwork/524,,,,161,9
-liv-hist,Liv.,Livy,521,hist.,Ab urbe condita,236,Ab urbe condita,https://www.trismegistos.org/authorwork/236,Q1155892,914/1,,38,0
+iuv-sat,Iuv.,Juvenal,469,sat.,Saturae,524,Saturae,https://www.trismegistos.org/authorwork/524,,,,169,10
+liv-hist,Liv.,Livy,521,hist.,Ab urbe condita,236,Ab urbe condita,https://www.trismegistos.org/authorwork/236,Q1155892,914/1,,39,0
 liv-perioch,Liv.,Livy,6955,perioch.,Periochae,12385,Periochae of Livius,https://www.trismegistos.org/authorwork/12385,,,,10,0
-lucan-phars,Lucan.,Lucan,525,Phars.,Pharsalia (De bello ciuili),242,Pharsalia,https://www.trismegistos.org/authorwork/242,Q678375,917/1,,233,23
+lucan-phars,Lucan.,Lucan,525,Phars.,Pharsalia (De bello ciuili),242,Pharsalia,https://www.trismegistos.org/authorwork/242,Q678375,917/1,,243,25
 lucan-carm-einsidl,Lucan.,Lucan,4886,carm. Einsidl.,Carmina Einsidlensia,12183,Bucolica Einsidlensia,https://www.trismegistos.org/authorwork/12183,,,,1,0
 lucan-laus-pis,Lucan.,Lucan,4976,laus Pis.,De laude Pisonis,9960,Laus Pisonis,https://www.trismegistos.org/authorwork/9960,,,,1,0
-lucr-rer-nat,Lucr.,Lucretius,529,rer. nat.,De rerum natura,838,De rerum natura,https://www.trismegistos.org/authorwork/838,Q861986,550/1,,16,0
+lucr-rer-nat,Lucr.,Lucretius,529,rer. nat.,De rerum natura,838,De rerum natura,https://www.trismegistos.org/authorwork/838,Q861986,550/1,,18,0
 manil-astr,Manil.,Manilius,4989,astr.,Astronomica,6027,Astronomica,https://www.trismegistos.org/authorwork/6027,Q25302864,926/1,,3,0
-mart-epigr,Mart.,Martial,559,epigr.,Epigrammata,2793,Epigrammata,https://www.trismegistos.org/authorwork/2793,Q16604285,1294/2,,42,0
-mart-apoph,Mart.,Martial,,apoph.,Apophoreta,,,,,,,22,0
-mart-xen,Mart.,Martial,,xen.,Xenia,,,,,,,22,0
+mart-epigr,Mart.,Martial,559,epigr.,Epigrammata,2793,Epigrammata,https://www.trismegistos.org/authorwork/2793,Q16604285,1294/2,,44,0
+mart-apoph,Mart.,Martial,,apoph.,Apophoreta,,,,,,,24,0
+mart-xen,Mart.,Martial,,xen.,Xenia,,,,,,,24,0
 mart-lib-spect,Mart.,Martial,559,lib. spect.,Liber spectaculorum,5691,Spectacula,https://www.trismegistos.org/authorwork/5691,Q20552117,1294/1,,5,0
 mela-chorogr,Mela,Pomponius Mela,706,chorogr.,Chorographia (De situ orbis),311,De chorographia,https://www.trismegistos.org/authorwork/311,Q12899568,929/1,,3,0
 nemes-cyn,Nemes.,Nemesianus,4818,cyn.,Cynegetica,5694,Cynegetica,https://www.trismegistos.org/authorwork/5694,Q28457401,,,2,0
 nemes-ecl,Nemes.,Nemesianus,4818,ecl.,Eclogae,5695,Eclogae,https://www.trismegistos.org/authorwork/5695,Q25338519,,,1,0
 nep-excell-duc,Nep.,Cornelius Nepos,204,excell. duc.,Liber de excellentibus ducibus exterarum gentium,122,De viris illustribus,https://www.trismegistos.org/authorwork/122,Q3024065,588/1,,1,0
 nep-att,Nep.,Cornelius Nepos,204,Att.,Vita Attici,122,De viris illustribus,https://www.trismegistos.org/authorwork/122,,,,1,0
-ov-met,Ov.,Ovid,614,met.,Metamorphoses,3564,Metamorphoses,https://www.trismegistos.org/authorwork/3564,Q184742,959/6,,106,12
-ov-ars,Ov.,Ovid,614,ars,Ars amatoria,5701,Ars amatoria,https://www.trismegistos.org/authorwork/5701,Q704019,959/4,,50,6
-ov-pont,Ov.,Ovid,614,Pont.,Epistulae ex Ponto,1273,Ex Ponto,https://www.trismegistos.org/authorwork/1273,Q3730671,959/9,,48,7
-ov-fast,Ov.,Ovid,614,fast.,Fasti,5703,Fasti,https://www.trismegistos.org/authorwork/5703,Q1236235,959/7,,45,3
-ov-trist,Ov.,Ovid,614,trist.,Tristia,470,Tristia,https://www.trismegistos.org/authorwork/470,Q287323,959/8,,41,3
-ov-am,Ov.,Ovid,614,am.,Amores,5700,Amores,https://www.trismegistos.org/authorwork/5700,Q474088,959/1,,39,5
-ov-epist,Ov.,Ovid,614,epist.,Heroides (Epistulae),5704,Heroides,https://www.trismegistos.org/authorwork/5704,Q1236672,959/2,,35,7
-ov-rem,Ov.,Ovid,614,rem.,Remedia amoris,5706,Remedia amoris,https://www.trismegistos.org/authorwork/5706,Q1236392,959/5,,32,5
+ov-met,Ov.,Ovid,614,met.,Metamorphoses,3564,Metamorphoses,https://www.trismegistos.org/authorwork/3564,Q184742,959/6,,112,14
+ov-ars,Ov.,Ovid,614,ars,Ars amatoria,5701,Ars amatoria,https://www.trismegistos.org/authorwork/5701,Q704019,959/4,,51,6
+ov-fast,Ov.,Ovid,614,fast.,Fasti,5703,Fasti,https://www.trismegistos.org/authorwork/5703,Q1236235,959/7,,50,3
+ov-pont,Ov.,Ovid,614,Pont.,Epistulae ex Ponto,1273,Ex Ponto,https://www.trismegistos.org/authorwork/1273,Q3730671,959/9,,49,7
+ov-trist,Ov.,Ovid,614,trist.,Tristia,470,Tristia,https://www.trismegistos.org/authorwork/470,Q287323,959/8,,42,3
+ov-am,Ov.,Ovid,614,am.,Amores,5700,Amores,https://www.trismegistos.org/authorwork/5700,Q474088,959/1,,40,5
+ov-epist,Ov.,Ovid,614,epist.,Heroides (Epistulae),5704,Heroides,https://www.trismegistos.org/authorwork/5704,Q1236672,959/2,,37,8
+ov-rem,Ov.,Ovid,614,rem.,Remedia amoris,5706,Remedia amoris,https://www.trismegistos.org/authorwork/5706,Q1236392,959/5,,34,5
 ov-nux,Ov.,Ovid,614,nux,Nux,11332,Nux,https://www.trismegistos.org/authorwork/11332,,,,7,0
 ov-ib,Ov.,Ovid,614,Ib.,Ibis,481,Ibis,https://www.trismegistos.org/authorwork/481,Q3791552,959/10,,5,1
 ov-mir-mund,Ov.,Ovid,,mir. mund.,De mirabilibus mundi (Ps.-Ovid),,,,,,,1,0
 ov-pulex,Ov.,Ovid,,pulex,De pulice (Ps.-Ovid),,,,,,,1,0
 ov-hal,Ov.,Ovid,614,hal.,Halieutica,2526,Halieutica,https://www.trismegistos.org/authorwork/2526,Q3782570,959/14,,1,0
 ov-medic,Ov.,Ovid,614,medic.,Medicamina faciei femineae,5705,Medicamina faciei,https://www.trismegistos.org/authorwork/5705,Q1216225,959/3,,1,0
-pers-sat,Pers.,Persius,646,sat.,Saturae,2144,Saturae,https://www.trismegistos.org/authorwork/2144,Q87143921,969/1,,107,7
+pers-sat,Pers.,Persius,646,sat.,Saturae,2144,Saturae,https://www.trismegistos.org/authorwork/2144,Q87143921,969/1,,109,8
 pers-chol,Pers.,Persius,,chol.,Choliambi,,,,Q106020106,,,66,1
 pers-ps-cornvt-comm-sat,Pers.,Persius,,Ps. Cornvt. comm. sat.,Commentum Cornuti in Persium,,,,,,,19,6
 pers-prob-uita-pers,Pers.,Persius,718,Prob. uita Pers.,Vita Persii (Probus),24275,Vita Persii,https://www.trismegistos.org/authorwork/24275,,,,17,3
@@ -175,33 +175,33 @@ plaut-rud,Plaut.,Plautus,695,Rud.,Rudens,5733,Rudens,https://www.trismegistos.or
 plaut-stich,Plaut.,Plautus,695,Stich.,Stichus,5734,Stichus,https://www.trismegistos.org/authorwork/5734,Q1219666,119/18,,4,0
 plaut-trin,Plaut.,Plautus,695,Trin.,Trinummus,5735,Trinummus,https://www.trismegistos.org/authorwork/5735,Q1219682,119/19,,4,0
 plaut-truc,Plaut.,Plautus,695,Truc.,Truculentus,6059,Truculentus,https://www.trismegistos.org/authorwork/6059,Q652185,119/20,,4,0
-plin-hist-nat,Plin.,Pliny the Elder,697,hist. nat.,Naturalis historia,286,Naturalis historia,https://www.trismegistos.org/authorwork/286,Q442,978/1,,45,0
-plin-exc-ebor,Plin.,Pliny the Elder,,exc. Ebor.,Excerpta Eboracensia,,,,,,,34,0
+plin-hist-nat,Plin.,Pliny the Elder,697,hist. nat.,Naturalis historia,286,Naturalis historia,https://www.trismegistos.org/authorwork/286,Q442,978/1,,46,0
+plin-exc-ebor,Plin.,Pliny the Elder,,exc. Ebor.,Excerpta Eboracensia,,,,,,,35,0
 plin-epist,Plin.,Pliny the Elder,,epist.,Epistula ad Vespasianum (praefatio),,,,,,,16,0
 plin-med,Plin.,Pliny the Elder,9630,med.,Medicina Plinii,21165,Medicina Plinii,https://www.trismegistos.org/authorwork/21165,,,,7,0
 plin-min-epist,Plin. Min.,Pliny the Younger,696,epist.,Epistulae,1314,Epistulae,https://www.trismegistos.org/authorwork/1314,,,,14,0
 prop-eleg,Prop.,Propertius,4807,eleg.,Elegiae,15674,Elegiae,https://www.trismegistos.org/authorwork/15674,Q3721321,620/1,,5,0
 publil-sent,Publil.,Publilius Syrus,3525,sent.,Sententiae,6125,Sententiae,https://www.trismegistos.org/authorwork/6125,Q106087392,622/1,,20,0
-quint-declam,Quint.,Quintilian,804,declam.,Declamationes maiores (Ps.-Quintilian),22288,Declamationes maiores,https://www.trismegistos.org/authorwork/22288,,,,22,0
+quint-declam,Quint.,Quintilian,804,declam.,Declamationes maiores (Ps.-Quintilian),22288,Declamationes maiores,https://www.trismegistos.org/authorwork/22288,,,,23,0
 quint-inst-orat,Quint.,Quintilian,804,inst. orat.,Institutio oratoria,462,Institutio oratoria,https://www.trismegistos.org/authorwork/462,Q3010439,1002/1,,22,0
 quint-declam-min,Quint.,Quintilian,804,declam. min.,Declamationes minores,6081,Declamationes minores,https://www.trismegistos.org/authorwork/6081,Q105077224,1002/2,,1,0
-sall-iug,Sall.,Sallust,825,Iug.,Bellum Iugurthinum,990,Bellum Iugurthinum,https://www.trismegistos.org/authorwork/990,Q669196,631/2,,153,3
-sall-catil,Sall.,Sallust,825,Catil.,De coniuratione Catilinae,991,Bellum Catilinarium,https://www.trismegistos.org/authorwork/991,Q776615,631/1,,143,8
+sall-iug,Sall.,Sallust,825,Iug.,Bellum Iugurthinum,990,Bellum Iugurthinum,https://www.trismegistos.org/authorwork/990,Q669196,631/2,,156,3
+sall-catil,Sall.,Sallust,825,Catil.,De coniuratione Catilinae,991,Bellum Catilinarium,https://www.trismegistos.org/authorwork/991,Q776615,631/1,,145,8
 sall-in-cic,Sall.,Sallust,10428,in Cic.,Inuectiua in Ciceronem (Ps.-Sallust),6034,In Marcum Tullium invectiva,https://www.trismegistos.org/authorwork/6034,,,,27,0
 sall-epist-ad-caes,Sall.,Sallust,10428,epist. ad Caes.,Epistulae ad Caesarem senem (Ps.-Sallust),5805,Epistulae ad Caesarem senem,https://www.trismegistos.org/authorwork/5805,,,,1,0
 sall-hist,Sall.,Sallust,825,hist.,Historiae,1104,Historiae,https://www.trismegistos.org/authorwork/1104,Q1620781,631/3,,1,0
 sen-epist-luc,Sen.,Seneca,1102,epist. Luc.,Epistulae ad Lucilium,4509,Epistulae morales,https://www.trismegistos.org/authorwork/4509,,,,128,0
-sen-epist-paul,Sen.,Seneca,8540,epist. Paul.,Epistulae Senecae ad Paulum et Pauli ad Senecam (Ps.-Seneca),19288,Correspondence between Paulus and Seneca,https://www.trismegistos.org/authorwork/19288,,,,102,0
-sen-benef,Sen.,Seneca,1102,benef.,De beneficiis,5812,De beneficiis,https://www.trismegistos.org/authorwork/5812,Q5244244,1017/13,,67,0
-sen-clem,Sen.,Seneca,1102,clem.,De clementia,5813,De clementia,https://www.trismegistos.org/authorwork/5813,Q5244316,1017/14,,62,0
+sen-epist-paul,Sen.,Seneca,8540,epist. Paul.,Epistulae Senecae ad Paulum et Pauli ad Senecam (Ps.-Seneca),19288,Correspondence between Paulus and Seneca,https://www.trismegistos.org/authorwork/19288,,,,103,0
+sen-benef,Sen.,Seneca,1102,benef.,De beneficiis,5812,De beneficiis,https://www.trismegistos.org/authorwork/5812,Q5244244,1017/13,,69,0
+sen-clem,Sen.,Seneca,1102,clem.,De clementia,5813,De clementia,https://www.trismegistos.org/authorwork/5813,Q5244316,1017/14,,64,0
 sen-prou,Sen.,Seneca,,prou.,Prouerbia (Ps.-Seneca),,,,,,,47,0
-sen-rem-fort,Sen.,Seneca,791,rem. fort.,De remediis fortuitorum (Ps.-Seneca),19289,De remediis fortuitorum,https://www.trismegistos.org/authorwork/19289,Q133860881,,,40,0
-sen-mor,Sen.,Seneca,791,mor.,De moribus (Ps.-Seneca),2773,De moribus,https://www.trismegistos.org/authorwork/2773,,,,38,0
-sen-contr-exc,Sen.,Seneca,835,contr. exc.,Controuersiarum excerpta (Seneca rhetor),5808,Controversiarum excerpta,https://www.trismegistos.org/authorwork/5808,,,,32,0
+sen-rem-fort,Sen.,Seneca,791,rem. fort.,De remediis fortuitorum (Ps.-Seneca),19289,De remediis fortuitorum,https://www.trismegistos.org/authorwork/19289,Q133860881,,,43,0
+sen-mor,Sen.,Seneca,791,mor.,De moribus (Ps.-Seneca),2773,De moribus,https://www.trismegistos.org/authorwork/2773,,,,39,0
+sen-contr-exc,Sen.,Seneca,835,contr. exc.,Controuersiarum excerpta (Seneca rhetor),5808,Controversiarum excerpta,https://www.trismegistos.org/authorwork/5808,,,,34,0
 sen-quat-uirt,Sen.,Seneca,7972,quat. uirt.,De quattuor uirtutibus (Formula uitae honestae),19290,Formula vitae honestae,https://www.trismegistos.org/authorwork/19290,,,,27,0
-sen-nat,Sen.,Seneca,1102,nat.,Naturales quaestiones,456,Naturales quaestiones,https://www.trismegistos.org/authorwork/456,Q6378083,1017/16,,15,0
-sen-paup,Sen.,Seneca,,paup.,De paupertate (excerpts from the Epistulae),,,,,,,13,0
-sen-dial,Sen.,Seneca,1102,dial.,Dialogi,5815,Dialogi,https://www.trismegistos.org/authorwork/5815,Q3706673,1017/12,,8,0
+sen-nat,Sen.,Seneca,1102,nat.,Naturales quaestiones,456,Naturales quaestiones,https://www.trismegistos.org/authorwork/456,Q6378083,1017/16,,16,0
+sen-paup,Sen.,Seneca,,paup.,De paupertate (excerpts from the Epistulae),,,,,,,14,0
+sen-dial,Sen.,Seneca,1102,dial.,Dialogi,5815,Dialogi,https://www.trismegistos.org/authorwork/5815,Q3706673,1017/12,,9,0
 sen-copia,Sen.,Seneca,7972,copia,De copia uerborum (Ps.-Seneca),31109,Copia verborum,https://www.trismegistos.org/authorwork/31109,,,,7,0
 sen-apocol,Sen.,Seneca,1102,apocol.,Apocolocyntosis,5811,Apocolocyntosis,https://www.trismegistos.org/authorwork/5811,Q242030,1017/11,,5,0
 sen-contr,Sen.,Seneca,835,contr.,Controuersiae (Seneca rhetor),5809,Controversiae,https://www.trismegistos.org/authorwork/5809,,,,4,0
@@ -226,16 +226,16 @@ sen-herc-f,Sen.,Seneca,1102,Herc. f.,Hercules furens,6083,Hercules furens,https:
 sen-phaedr,Sen.,Seneca,1102,Phaedr.,Phaedra,6085,Phaedra,https://www.trismegistos.org/authorwork/6085,Q777435,1017/5,,1,0
 sen-phoen,Sen.,Seneca,1102,Phoen.,Phoenissae,6086,Phoenissae,https://www.trismegistos.org/authorwork/6086,Q15427808,1017/3,,1,0
 sen-thy,Sen.,Seneca,1102,Thy.,Thyestes,6087,Thyestes,https://www.trismegistos.org/authorwork/6087,Q3990982,1017/8,,1,0
-ser-samm-med,Ser. Samm.,Serenus Sammonicus,4825,med.,Liber medicinalis,19623,Liber medicinalis,https://www.trismegistos.org/authorwork/19623,,,,36,0
+ser-samm-med,Ser. Samm.,Serenus Sammonicus,4825,med.,Liber medicinalis,19623,Liber medicinalis,https://www.trismegistos.org/authorwork/19623,,,,37,0
 ser-samm-orat,Ser. Samm.,Serenus Sammonicus,,orat.,Oratio auctoris libelli,,,,,,,17,0
 ser-samm-prol,Ser. Samm.,Serenus Sammonicus,,prol.,Prologus,,,,,,,11,0
-sol-collect,Sol.,Solinus,863,collect.,Collectanea rerum memorabilium,361,Collectanea,https://www.trismegistos.org/authorwork/361,Q3395604,,,101,0
-sol-prol,Sol.,Solinus,,prol.,Prologus,,,,,,,65,2
-sol-praef,Sol.,Solinus,,praef.,Praefatio,,,,,,,30,0
+sol-collect,Sol.,Solinus,863,collect.,Collectanea rerum memorabilium,361,Collectanea,https://www.trismegistos.org/authorwork/361,Q3395604,,,103,0
+sol-prol,Sol.,Solinus,,prol.,Prologus,,,,,,,66,2
+sol-praef,Sol.,Solinus,,praef.,Praefatio,,,,,,,31,0
 sol-pont,Sol.,Solinus,,Pont.,Pontica,,,,,,,6,0
 sol-norweg,Sol.,Solinus,,Norweg.,Norwegiana,,,,,,,2,0
-stat-theb,Stat.,Statius,4842,Theb.,Thebais,5826,Thebais,https://www.trismegistos.org/authorwork/5826,Q2708117,1020/1,,128,6
-stat-ach,Stat.,Statius,4842,Ach.,Achilleis,5824,Achilleis,https://www.trismegistos.org/authorwork/5824,Q302029,1020/3,,32,3
+stat-theb,Stat.,Statius,4842,Theb.,Thebais,5826,Thebais,https://www.trismegistos.org/authorwork/5826,Q2708117,1020/1,,135,6
+stat-ach,Stat.,Statius,4842,Ach.,Achilleis,5824,Achilleis,https://www.trismegistos.org/authorwork/5824,Q302029,1020/3,,33,4
 stat-silu,Stat.,Statius,4842,Silu.,Siluae,5825,Silvae,https://www.trismegistos.org/authorwork/5825,Q3960593,1020/2,,1,0
 suet-uit-caes,Suet.,Suetonius,889,uit. Caes.,De uita Caesarum,373,De vita Caesarum,https://www.trismegistos.org/authorwork/373,Q1229963,1348/1,,24,0
 suet-diff,Suet.,Suetonius,,diff.,Differentiae sermonum,,,,,,,1,0
@@ -243,12 +243,12 @@ suet-de-uentis,Suet.,Suetonius,,de uentis,Versus de XII uentis,,,,,,,1,0
 tac-ann,Tac.,Tacitus,899,ann.,Annales,381,Annales,https://www.trismegistos.org/authorwork/381,Q564358,1351/5,,2,0
 tac-agr,Tac.,Tacitus,899,Agr.,De uita Iulii Agricolae,4409,Agricola,https://www.trismegistos.org/authorwork/4409,Q1244446,1351/1,,1,0
 tac-hist,Tac.,Tacitus,899,hist.,Historiae,494,Historiae,https://www.trismegistos.org/authorwork/494,Q1247073,1351/4,,1,0
-ter-andr,Ter.,Terence,906,Andr.,Andria,1022,Andria,https://www.trismegistos.org/authorwork/1022,Q1233645,134/1,,92,6
-ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,92,4
-ter-haut,Ter.,Terence,906,Haut.,Heauton timorumenos,1218,Heauton timoroumenos,https://www.trismegistos.org/authorwork/1218,Q678909,134/2,,84,2
-ter-ad,Ter.,Terence,906,Ad.,Adelphoe,5834,Adelphoe,https://www.trismegistos.org/authorwork/5834,Q355342,134/6,,78,3
-ter-hec,Ter.,Terence,906,Hec.,Hecyra,5836,Hecyra,https://www.trismegistos.org/authorwork/5836,Q545258,134/5,,76,2
-ter-phorm,Ter.,Terence,906,Phorm.,Phormio,5837,Phormio,https://www.trismegistos.org/authorwork/5837,Q1217045,134/4,,75,1
+ter-andr,Ter.,Terence,906,Andr.,Andria,1022,Andria,https://www.trismegistos.org/authorwork/1022,Q1233645,134/1,,94,7
+ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,93,5
+ter-haut,Ter.,Terence,906,Haut.,Heauton timorumenos,1218,Heauton timoroumenos,https://www.trismegistos.org/authorwork/1218,Q678909,134/2,,85,3
+ter-ad,Ter.,Terence,906,Ad.,Adelphoe,5834,Adelphoe,https://www.trismegistos.org/authorwork/5834,Q355342,134/6,,79,4
+ter-hec,Ter.,Terence,906,Hec.,Hecyra,5836,Hecyra,https://www.trismegistos.org/authorwork/5836,Q545258,134/5,,77,3
+ter-phorm,Ter.,Terence,906,Phorm.,Phormio,5837,Phormio,https://www.trismegistos.org/authorwork/5837,Q1217045,134/4,,76,2
 ter-evgr-comm,Ter.,Terence,5962,Evgr. comm.,Commentum in Terentium (Eugraphius),31142,Commentarius in Terentium,https://www.trismegistos.org/authorwork/31142,,,,7,3
 ter-don-comm,Ter.,Terence,261,Don. comm.,Commentum Terenti (Donatus),6649,Commentum Terentii,https://www.trismegistos.org/authorwork/6649,,,,2,1
 tib-eleg,Tib.,Tibullus,1275,eleg.,Elegiae,4497,Elegiae,https://www.trismegistos.org/authorwork/4497,Q3694159,660/1,,4,0
@@ -257,20 +257,20 @@ val-max-facta-et-dicta,Val. Max.,Valerius Maximus,951,facta et dicta,Facta et di
 varro-ling,Varro,Varro,953,ling.,De lingua Latina,486,De lingua Latina,https://www.trismegistos.org/authorwork/486,Q3704127,684/1,,2,0
 varro-prou,Varro,Varro,,prou.,Prouerbia (Ps.-Varro),,,,,,,2,0
 varro-rust,Varro,Varro,953,rust.,Res rusticae,5336,Res rusticae,https://www.trismegistos.org/authorwork/5336,,,,1,0
-verg-aen,Verg.,Virgil,958,Aen.,Aeneis,1078,Aeneis,https://www.trismegistos.org/authorwork/1078,Q60220,690/3,,255,18
-verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,174,13
-verg-ecl,Verg.,Virgil,958,ecl.,Eclogae (Bucolica),1042,Bucolica,https://www.trismegistos.org/authorwork/1042,Q546203,690/1,,157,15
+verg-aen,Verg.,Virgil,958,Aen.,Aeneis,1078,Aeneis,https://www.trismegistos.org/authorwork/1078,Q60220,690/3,,270,21
+verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,184,13
+verg-ecl,Verg.,Virgil,958,ecl.,Eclogae (Bucolica),1042,Bucolica,https://www.trismegistos.org/authorwork/1042,Q546203,690/1,,161,15
+verg-moret,Verg.,Virgil,5098,moret.,Moretum,5965,Moretum,https://www.trismegistos.org/authorwork/5965,,,,25,0
 verg-culex,Verg.,Virgil,5098,culex,Culex,5962,Culex,https://www.trismegistos.org/authorwork/5962,,,,22,0
-verg-moret,Verg.,Virgil,5098,moret.,Moretum,5965,Moretum,https://www.trismegistos.org/authorwork/5965,,,,22,0
+verg-copa,Verg.,Virgil,5098,copa,Copa,5964,Copa,https://www.trismegistos.org/authorwork/5964,,,,19,0
 verg-uita-bern,Verg.,Virgil,,uita Bern.,Vita Vergilii Bernensis,,,,,,,18,3
-verg-copa,Verg.,Virgil,5098,copa,Copa,5964,Copa,https://www.trismegistos.org/authorwork/5964,,,,17,0
 verg-dirae,Verg.,Virgil,5098,dirae,Dirae,5966,Dirae,https://www.trismegistos.org/authorwork/5966,,,,12,0
 verg-lydia,Verg.,Virgil,5098,Lydia,Lydia,5967,Lydia,https://www.trismegistos.org/authorwork/5967,,,,11,0
 verg-don-uita-verg,Verg.,Virgil,261,Don. uita Verg.,Vita Vergilii Donatiana,5612,Vita Vergilii,https://www.trismegistos.org/authorwork/5612,,,,11,3
 verg-ros-nasc,Verg.,Virgil,,ros. nasc.,De rosis nascentibus,,,,,,,9,0
 verg-est-et-non,Verg.,Virgil,,est et non,De est et non,,,,,,,8,0
+verg-priapeum,Verg.,Virgil,,Priapeum,Priapeum 'Quid hoc noui est',,,,,,,7,0
 verg-uir-bon,Verg.,Virgil,,uir bon.,De institutione uiri boni,,,,,,,6,0
-verg-priapeum,Verg.,Virgil,,Priapeum,Priapeum 'Quid hoc noui est',,,,,,,6,0
 verg-aetna,Verg.,Virgil,10129,Aetna,Aetna,5961,Aetna,https://www.trismegistos.org/authorwork/5961,,,,3,0
 verg-ciris,Verg.,Virgil,5098,ciris,Ciris,5963,Ciris,https://www.trismegistos.org/authorwork/5963,,,,3,0
 verg-prisc-part,Verg.,Virgil,715,Prisc. part.,Partitiones XII uersuum Aeneidos (Priscian),19559,Partitiones xii. versuum Aeneidos principalium,https://www.trismegistos.org/authorwork/19559,,,,3,0

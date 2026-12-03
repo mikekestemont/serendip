@@ -144,6 +144,26 @@ ADDENDA = {
 }
 
 
+# Munk Olsen's "Chronique des manuscrits classiques latins (IXe-XIIe siècles)",
+# I-V, in the Revue d'histoire des textes (1991-2002): new manuscripts found
+# after Tome III.2, and updates to known ones (new locations, descriptions).
+# Like III.2, a chronicle is recorded as the SOURCE of the notices it adds.
+CHRONIQUES = [
+    {"id": f"Chron. {r}", "n": k + 1, "year": y, "rht": t,
+     "label": f"Chronique {r}", "pdf": os.path.join(RAW, f"munk-olsen-chronique-{k + 1}.pdf"),
+     "persee": f"https://www.persee.fr/doc/{doc}",
+     # Persée anchors a journal page by issue, not article: <issue>_T<n>_<page:04d>_0000
+     "anchor": f"{doc.rsplit('_', 1)[0]}_T{tn}",
+     "journal": f"Revue d'histoire des textes {t} ({y})",
+     "title": f"Chronique des manuscrits classiques latins (IXe-XIIe siècles), {r}"}
+    for k, (r, y, t, doc, tn) in enumerate([
+        ("I", 1991, 21, "rht_0373-6075_1991_num_21_1991_1353", 2),
+        ("II", 1994, 24, "rht_0373-6075_1994_num_24_1994_1406", 2),
+        ("III", 1997, 27, "rht_0373-6075_1997_num_27_1997_1452", 1),
+        ("IV", 2000, 30, "rht_0373-6075_2001_num_30_2000_1492", 1),
+        ("V", 2002, 32, "rht_0373-6075_2003_num_32_2002_1526", 1)])]
+
+
 # volumes ingested, in catalogue order (SERENDIP_VOLUMES=I limits a test run)
 ORDER = [v for v in os.environ.get("SERENDIP_VOLUMES", "I,II").split(",") if v]
 

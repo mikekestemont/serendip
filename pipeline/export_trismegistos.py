@@ -67,15 +67,18 @@ def main():
     WRK = load("works.json")
     STATS = load("stats.json")
 
-    # Persée base URL per source volume (I, II, III.2)
+    # Persée base URL per source volume (I, II, III.2, Chron. I-V)
     src = {v["id"]: v for v in STATS["volumes"]}
     if STATS.get("addenda"):
         src["III.2"] = {"label": STATS["addenda"]["label"], "persee": STATS["addenda"]["persee"]}
+    # Munk Olsen's RHT chronicles (1991-2002)
+    for c in STATS.get("chroniques") or []:
+        src[c["id"]] = {"label": f'{c["label"]} (RHT {c["year"]})', "persee": c["persee"], "anchor": c["anchor"]}
 
     def persee(vol, page):
         url = src[vol]["persee"]
         if str(page).isdigit():
-            url += f"#{url.rsplit('/', 1)[1]}_T1_{int(page):04d}_0000"
+            url += f"#{src[vol].get('anchor') or url.rsplit('/', 1)[1] + '_T1'}_{int(page):04d}_0000"
         return url
 
     def page_cite(n):
@@ -155,7 +158,7 @@ def main():
             "mo_notice": " ; ".join(n["ref"] for n in ns),
             "mo_printed_page": " ; ".join(c[0] for c in cites),
             "mo_persee_url": cites[0][1],
-            "mo_addenda": "yes" if any(n.get("source_volume") == "III.2" for n in ns) else "",
+            "mo_addenda": "yes" if any(n.get("source_volume") not in (None, "I", "II") for n in ns) else "",
         })
     wit_rows.sort(key=lambda r: (r["author_mo"], r["work_title"], r["city"], r["shelfmark"]))
 
@@ -256,7 +259,9 @@ README = """# Serendip → Trismegistos export
 
 Generated {date} from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
-Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header row.
+Tome III.2 *Addenda et corrigenda*, 1989, and the five *Chroniques des manuscrits
+classiques latins* in the *Revue d'histoire des textes*, 1991–2002). UTF-8,
+comma-separated, one header row.
 
 ## Files
 

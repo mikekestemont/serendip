@@ -238,7 +238,7 @@ RE_SUPP_REF = re.compile(
     r"([ABC]c?)\s*\.\s*(\d+(?:\.\d+)?)")
 
 
-def parse_supplement(s):
+def parse_supplement(s, author=None):
     """Structured reading of one III.2 supplement to an existing notice:
     a revised date ('S. xii ex.' at line start — element-prefixed lines such
     as 'III. S. xii ex.' are left alone), a revised origin ('OR. …'), the
@@ -276,6 +276,14 @@ def parse_supplement(s):
             if _in:
                 out["relocated_to"] = f"{canon} {m.group(2)}. {m.group(3)}"
                 break
+        else:
+            # 'Voir maintenant Roma, …, Vitt. Em. 1630 [C. 459.5].' / 'Voir maintenant Bc. 10.' -- same author
+            m = re.search(r"(?:\[|\s)([ABC]c?)\s*\.\s*(\d+(?:\.\d+)?)\s*\]?\.?\s*$", " ".join(lines[:2]).strip())
+            if m and author:
+                out["relocated_to"] = f"{author} {m.group(1)}. {m.group(2)}"
+    for k in ("now_at", "resiglum"):
+        if s.get(k):
+            out[k] = s[k]
     return out
 
 
@@ -298,11 +306,26 @@ def main():
         notices += json.load(open(os.path.join(add_dir, "notices.json"), encoding="utf-8"))
         supplements = json.load(open(os.path.join(add_dir, "supplements.json"),
                                      encoding="utf-8"))
+    # Munk Olsen's five Chroniques (RHT 1991-2002, stage 3c): the same model
+    chr_dir = os.path.join(RAW, "chroniques")
+    if os.path.exists(os.path.join(chr_dir, "notices.json")):
+        notices += json.load(open(os.path.join(chr_dir, "notices.json"), encoding="utf-8"))
+        for ref, sl in json.load(open(os.path.join(chr_dir, "supplements.json"), encoding="utf-8")).items():
+            supplements.setdefault(ref, []).extend(sl)
 
     for n in notices:
         text = n["text"]
         first_line = text.splitlines()[0] if text else ""
         city, lib, shelf, elem, full, shelf_state = parse_shelfmark(first_line)
+        if n["source_volume"].startswith("Chron.") and shelf:
+            # a chronicle heading ends in its back-references, '(I 172-173,' when
+            # the line wraps: not part of the shelfmark
+            cut = lambda x: re.sub(r"\s*[({]\s?(?:[IVX1l]{1,3}P?\s?\d|III2|IIP|Chron).*$", "", x).rstrip(" ,")
+            shelf, full = cut(shelf), cut(full)
+            # Munich's 'Clm' read as 'Chn' / 'CIm'
+            if city and city.upper().startswith(("MÜNCHEN", "MUNCHEN")):
+                fx = lambda x: re.sub(r"\b(?:Chn|CIm|Clin)\b", "Clm", x)
+                shelf, full = fx(shelf), fx(full)
         n["shelf_city_raw"] = city
         n["shelf_library_raw"] = lib
         n["shelf_shelfmark_raw"] = shelf
@@ -372,11 +395,21 @@ def main():
     by_ref = {n["ref"]: n for n in notices}
     for ref, sl in supplements.items():
         if ref in by_ref:
-            by_ref[ref]["addenda"] = [parse_supplement(s) for s in sl]
             n = by_ref[ref]
+            n["addenda"] = [parse_supplement(s, n["author_abbr"]) for s in sl]
             for a in n["addenda"]:
-                if a.get("relocated_to"):
+                if a.get("relocated_to") and a["relocated_to"] in by_ref:
                     n["relocated_to"] = a["relocated_to"]
+                if a.get("now_at"):
+                    # the book has a new shelfmark (sold, deposited, renumbered): Munk Olsen's
+                    # latest statement wins; the old one stays searchable as a former shelfmark
+                    sig = f"[{n['siglum']}] "
+                    city, lib, shelf, elem, full, st = parse_shelfmark(sig + a["now_at"] + ".")
+                    if city and shelf:
+                        n.setdefault("shelfmark_former_full", n["shelfmark_full"])
+                        n.update(shelf_city_raw=city, shelf_library_raw=lib, shelf_shelfmark_raw=shelf,
+                                 shelf_element=elem, shelfmark_full=full)
+                        a["applied_now_at"] = True
                 # Munk Olsen's revised dating / origin supersedes the original
                 # in the facets; the original is kept beside it. A reading
                 # spanning more than two centuries is an OCR slip: ignored.

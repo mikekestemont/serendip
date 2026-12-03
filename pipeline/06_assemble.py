@@ -196,6 +196,31 @@ def roman_val(r):
     return tot
 
 
+# sources later than Tomes I-II, in date order
+LATER_ORDER = ["III.2"] + [c["id"] for c in vols.CHRONIQUES]
+LATER = set(LATER_ORDER)
+
+
+def chronicle_stats(notices, manuscripts):
+    """Counts per RHT chronicle (None if not ingested)."""
+    qa_path = os.path.join(RAW, "chroniques", "qa.json")
+    if not os.path.exists(qa_path):
+        return None
+    out = []
+    for c in vols.CHRONIQUES:
+        sup = [a for n in notices for a in n.get("addenda", []) if a.get("source_volume") == c["id"]]
+        out.append({"id": c["id"], "label": c["label"], "year": c["year"], "title": c["title"],
+                    "persee": c["persee"], "anchor": c["anchor"], "journal": c["journal"],
+                    "n_new_notices": sum(1 for n in notices if n["source_volume"] == c["id"]),
+                    "n_new_manuscripts": sum(1 for m in manuscripts if m.get("new_in") == c["id"]),
+                    "n_updates": len(sup),
+                    "n_moved": sum(1 for n in notices
+                                   if any(a.get("source_volume") == c["id"] and (a.get("applied_now_at") or
+                                          (a.get("relocated_to") and n.get("shelf_key_former")))
+                                          for a in n.get("addenda", [])))})
+    return out
+
+
 def addenda_stats(notices, manuscripts):
     """Counts for the Tome III.2 Addenda et corrigenda (None if not ingested)."""
     qa_path = os.path.join(RAW, "addenda", "qa.json")
@@ -206,11 +231,17 @@ def addenda_stats(notices, manuscripts):
         "label": cfg["label"], "year": cfg["year"], "title": cfg["title"],
         "persee": cfg["persee"],
         "n_new_notices": sum(1 for n in notices if n["source_volume"] == "III.2"),
-        "n_supplemented": sum(1 for n in notices if n.get("addenda")),
-        "n_redated": sum(1 for n in notices if n.get("date_original") is not None
-                         or any(a.get("applied_date") for a in n.get("addenda", []))),
-        "n_new_manuscripts": sum(1 for m in manuscripts if m["addenda"] == "new"),
-        "n_relocated": sum(1 for n in notices if n.get("shelf_key_former")),
+        "n_supplemented": sum(1 for n in notices
+                              if any(a.get("source_volume", "III.2") == "III.2" for a in n.get("addenda", []))),
+        "n_redated": sum(1 for n in notices
+                         if any(a.get("applied_date") and a.get("source_volume", "III.2") == "III.2"
+                                for a in n.get("addenda", []))
+                         or (n.get("date_original") is not None
+                             and not any(a.get("applied_date") for a in n.get("addenda", [])))),
+        "n_new_manuscripts": sum(1 for m in manuscripts if m.get("new_in") == "III.2"),
+        "n_relocated": sum(1 for n in notices if n.get("shelf_key_former")
+                           and any(a.get("relocated_to") and a.get("source_volume", "III.2") == "III.2"
+                                   for a in n.get("addenda", []))),
         "qa": json.load(open(qa_path, encoding="utf-8")),
     }
 
@@ -290,12 +321,16 @@ def main():
             "state": state,
             "folios": folios,
             "volumes": sorted({n["volume"] for n in nn}, key=vols.ORDER.index),
-            # III.2 (1989) addenda: 'new' = every notice of the book is new there
-            "addenda": ("new" if all(n["source_volume"] == "III.2" for n in nn) else
-                        "revised" if any(n["source_volume"] == "III.2" or n.get("addenda")
+            # III.2 (1989) addenda and the RHT chronicles (1991-2002): 'new' =
+            # every notice of the book first appears there; 'new_in' says where
+            "addenda": ("new" if all(n["source_volume"] in LATER for n in nn) else
+                        "revised" if any(n["source_volume"] in LATER or n.get("addenda")
                                          for n in nn) else None),
-            "former": [{"ref": n["ref"], "shelfmark_full": n["shelfmark_full"]}
-                       for n in nn if n.get("shelf_key_former")],
+            "new_in": (min((n["source_volume"] for n in nn), key=LATER_ORDER.index)
+                       if all(n["source_volume"] in LATER for n in nn) else None),
+            # earlier shelfmarks: a III.2 relocation, or a chronicle's 'now at'
+            "former": [{"ref": n["ref"], "shelfmark_full": n.get("shelfmark_former_full") or n["shelfmark_full"]}
+                       for n in nn if n.get("shelf_key_former") or n.get("shelfmark_former_full")],
             # Lowe's CLA number(s) of the book itself: only its A-class notices
             # (before the IXth c.) describe it as a CLA book; a B/C notice may
             # cite CLA for a related book ('cf. Plin. A. 5'), so those stay on
@@ -494,6 +529,12 @@ def main():
                                           encoding="utf-8"))}
                     for v in vols.ORDER],
         "addenda": addenda_stats(notices, manuscripts),
+        "chroniques": chronicle_stats(notices, manuscripts),
+        # books a chronicle moves to a new shelfmark, each counted once
+        "chroniques_moved": sum(1 for n in notices
+                                if any(str(a.get("source_volume", "")).startswith("Chron.")
+                                       and (a.get("applied_now_at") or (a.get("relocated_to") and n.get("shelf_key_former")))
+                                       for a in n.get("addenda", []))),
     }
 
     # ---- search docs ----

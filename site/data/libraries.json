@@ -16565,7 +16565,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Firenze, Biblioteea del Conte Baldeschi-Balleani, [7]",
+"shelfmark": "Roma, Biblioteca Nazionale, Vitt. Em. 1631",
 "sigla": [
 "Dict. B. 4",
 "Tac. B. 1"
@@ -16576,8 +16576,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"firenze-7",
-"firenzeiesi-7"
+"roma-vittem1631"
 ]
 }
 ],
@@ -28191,7 +28190,7 @@
 "cf": false,
 "ms_ids": [
 "karlsruhe-fraug111",
-"sanktpaulimlavanttal-25231b"
+"sanktpaulimlavanttal-86b1"
 ]
 },
 {
