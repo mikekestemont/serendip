@@ -19,9 +19,20 @@ principal and secondary notices, it shows the company a text kept in the same
 volume.
 
 **Scope:** Tome I (1982, Apicius–Juvenal), Tome II (1985, Livy–Vitruvius and the
-florilegia) and the *Addenda et corrigenda* of Tome III.2 (1989). Not yet
-included: the *Essais de plume* (Tome II, ch. lix) and Tome III.1 (medieval
-library catalogues).
+florilegia) and the *Addenda et corrigenda* of Tome III.2 (1989); and from
+Tome III.1 (1987, *Les classiques dans les bibliothèques médiévales*) chapter
+iii, the medieval libraries of churches and religious houses. Not yet included:
+the *Essais de plume* (Tome II, ch. lix), and chapters iv–v and part 2 of Tome
+III.1 (undetermined houses, individuals, destroyed and lost manuscripts).
+
+**Two kinds of evidence, kept apart.** For each medieval library Serendip shows
+(a) the **surviving manuscripts** Munk Olsen traces there, joined to Serendip's
+records through his sigla, with the kind of evidence (ex-libris, copied there,
+later provenance…), and (b) the classical **entries in its medieval
+inventories**: a line in a medieval book list, quoted briefly in the list's
+own Latin, which records that the library owned such a book but is not a
+manuscript. Inventory entries are shown as distinct "slips" everywhere, are
+never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
@@ -57,9 +68,9 @@ manuscripts, works, authors) keyed on TM ids, with its own README.
 ```
 serendip/
 ├── site/                 the static website (GitHub Pages serves this folder)
-│   ├── *.html, author/ place/ manuscript/ browse/   pre-rendered pages
+│   ├── *.html, author/ place/ manuscript/ library/ browse/   pre-rendered pages
 │   ├── assets/           styles.css, search.js
-│   └── data/             manuscripts.json, notices.json, works.json, … (reusable)
+│   └── data/             manuscripts.json, notices.json, works.json, libraries.json, … (reusable)
 ├── exports/trismegistos/ CSV export for Trismegistos
 ├── data/authorities/     reviewable authority and identifier tables (CSV)
 ├── pipeline/             the extraction pipeline
@@ -71,7 +82,8 @@ serendip/
 The source PDFs are **not** included. Download the volumes from Persée and save
 them in `pipeline/_raw/` under the names listed in `pipeline/volumes.py`
 (`munk-olsen-tome1.pdf`, `munk-olsen-tome2.pdf`,
-`munk-olsen-tome3-2-addenda.pdf`). Then, with Python 3.9+:
+`munk-olsen-tome3-2-addenda.pdf`), and Tome III.1 as
+`pipeline/_raw/munk-olsen-tome3-1-bibliotheques.pdf`. Then, with Python 3.9+:
 
 ```bash
 pip install -r requirements.txt
@@ -81,8 +93,9 @@ pipeline/run_all.sh
 This rebuilds `site/` and the Trismegistos export. Stages: extract the text
 layer page by page; segment it into notices; read the chapter openings; attach
 the Addenda; parse each notice; authority control for places and libraries
-(curated `*_overrides.csv` are read back each run); assemble manuscripts; render
-the site; write the export.
+(curated `*_overrides.csv` are read back each run); assemble manuscripts; read
+the medieval libraries of Tome III.1 (`06b_libraries.py`, which writes an audit
+of unresolved sigla to `pipeline/_raw/t3/`); render the site; write the export.
 
 The identifier matchers (`pipeline/enrich_*.py`) need network access and are
 run by hand; their results are cached in `pipeline/_raw/` and written to

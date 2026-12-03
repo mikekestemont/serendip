@@ -55,6 +55,28 @@ SRC = dict(VOLS)
 if ADD:
     SRC["III.2"] = {"id": "III.2", "label": ADD["label"], "year": ADD["year"],
                     "persee": ADD["persee"], "title": ADD["title"]}
+# Tome III.1 (1987): medieval libraries -- surviving manuscripts traced to them (holdings) and the
+# classical items in their medieval inventories (mentions). Kept apart from the notices.
+_LP = os.path.join(DATA, "libraries.json")
+LIBDATA = L("libraries.json") if os.path.exists(_LP) else {"libraries": []}
+if LIBDATA.get("source"):
+    SRC["III.1"] = {"id": "III.1", "label": "Tome III.1", "year": LIBDATA["source"]["year"],
+                    "persee": LIBDATA["source"]["persee"],
+                    "title": "Les classiques dans les bibliothèques médiévales"}
+LIBS = [l for l in LIBDATA["libraries"] if l["inventories"] or l["holdings"]]
+PROV_BY_MS = defaultdict(list)      # ms_id -> [(lib, holding)]
+INV_BY_MS = defaultdict(list)       # ms_id -> [(lib, inventory, mention)]
+MENTIONS_BY_AUTHOR = defaultdict(list)
+for _l in LIBS:
+    for _h in _l["holdings"]:
+        for _m in _h["ms_ids"]:
+            PROV_BY_MS[_m].append((_l, _h))
+    for _i in _l["inventories"]:
+        for _mt in _i["mentions"]:
+            MENTIONS_BY_AUTHOR[_mt["abbr"]].append((_l, _i, _mt))
+            for _m in _mt["ms_ids"]:
+                INV_BY_MS[_m].append((_l, _i, _mt))
+N_MENTIONS = sum(len(v) for v in MENTIONS_BY_AUTHOR.values())
 PERSEE_LINKS = " · ".join(f'<a href="{SRC[v]["persee"]}">{SRC[v]["label"].replace(" ", "&nbsp;")}</a>'
                           for v in SRC)
 
@@ -267,6 +289,7 @@ NAV = [("", "Home", "index.html"), ("search", "Search", "search.html"),
        ("places", "Places", "browse/places.html"),
        ("dates", "Dates", "browse/dates.html"),
        ("composite", "Composite codices", "browse/composite.html"),
+       ("libraries", "Medieval libraries", "browse/libraries.html"),
        ("about", "About", "about.html"),
        ("glossary", "Glossary", "glossary.html")]
 
@@ -618,12 +641,14 @@ def build_authors():
   <span class="chip">chapter {roman_num(a["roman"])} · {e(VOLS[a["volume"]]["label"])}</span>
   <span class="chip">{a["n_manuscripts"]} manuscripts</span>
   <span class="chip">{a["n_notices"]} notices</span>
+  {f'<span class="chip inv">{len(MENTIONS_BY_AUTHOR[ab])} inventory entries</span>' if MENTIONS_BY_AUTHOR.get(ab) else ''}
   <a class="chip" href="../search.html?author={e(ab)}">search this author ›</a>
 </div>
 {tm_html}
 {worktbl}{subtbl}
 <h2>Manuscripts &amp; notices <span class="muted small">({len(nn)})</span></h2>
-<ul class="reclist">{rows}</ul>"""
+<ul class="reclist">{rows}</ul>
+{author_inventory_html(ab)}"""
         write(f"author/{AUTHOR_SLUG[ab]}.html", page(a["name"], body, 1, "authors",
               f'Classical Latin manuscripts of {a["name"]} in Munk Olsen, {VOLS[a["volume"]]["label"]}.'))
 
@@ -651,6 +676,170 @@ def build_places():
 <ul class="reclist">{rows}</ul>"""
         write(f"place/{p['slug']}.html", page(p["city"], body, 1, "places",
               f'Classical Latin manuscripts held at {p["city"]}.'))
+
+
+# ------------------------------------------------- MEDIEVAL LIBRARIES (III.1) ----
+# Two kinds of evidence, kept visibly apart everywhere:
+#   surviving manuscript  -> the usual record row (.rec), a book you can consult today
+#   inventory entry       -> .invm: a dashed "slip" with a small-caps INVENTORY ENTRY label and the
+#                            medieval list's own words; it is a mention, not a manuscript
+LIB_BY_ID = {l["id"]: l for l in LIBS}
+EV_LATER = ("later ex-libris (after s. xii)", "later provenance (after s. xii)")
+INV_TITLE = ("Medieval libraries: what survives, and what their book lists record")
+
+
+def roman_inv(n):
+    return roman_num(n) if isinstance(n, int) else str(n)
+
+
+def lib_link(l, depth):
+    return f'<a href="{"../" * depth}library/{l["id"]}.html">{e(l["name"])}</a>'
+
+
+def ev_chips(ev):
+    return "".join(f'<span class="ev{" later" if x in EV_LATER else ""}">{e(x)}</span>' for x in ev)
+
+
+def holding_row(l, h, depth):
+    pre = "../" * depth
+    sig = " ".join(f'<span class="sig">{e(r)}</span>' for r in h["sigla"])
+    cf = ' <span class="muted small">(cf.)</span>' if h.get("cf") else ""
+    if h["ms_ids"]:
+        m = MS_BY_ID[h["ms_ids"][0]]
+        au = " · ".join(author_name_short(a) for a in m["authors"])
+        return (f'<li><a class="rec" href="{pre}manuscript/{m["id"]}.html">'
+                f'<span class="sm">{e(m["city"])}, {e(m["library"])}, {e(m["shelfmark"])}</span>'
+                f'<span class="right">{e(humanize_date(m["date_label"]) or "—")}</span>'
+                f'<span class="meta">{sig}{cf} · {e(au)} · {ev_chips(h["evidence"])}</span></a></li>')
+    return (f'<li><div class="rec"><span class="sm">{e(h["shelfmark"])}</span>'
+            f'<span class="meta">{sig}{cf} · not found in Serendip · {ev_chips(h["evidence"])}</span></div></li>')
+
+
+def mention_row(l, inv, mt, depth, show_lib=True):
+    pre = "../" * depth
+    a = mt["abbr"]
+    who = (f'<a href="{pre}author/{AUTHOR_SLUG[a]}.html">{e(author_name_short(a))}</a>'
+           if a in AUTHOR_SLUG else e(a))
+    q = (f'<span class="invm-q">« {e(mt["quote"])} »</span>' if mt.get("quote") else
+         '<span class="invm-q none">named in the text of the source</span>')
+    where = [lib_link(l, depth), f'inventory {roman_inv(inv["n"])}, {e(inv["date"])}'] if show_lib else []
+    if mt.get("locus"):
+        where.append(e(mt["locus"]))
+    if show_lib:
+        where.append(f'<a href="{persee("III.1", inv["pdf_index"] - LIBDATA["source"]["page_offset"])}" '
+                 f'target="_blank" rel="noopener">III.1, p.&nbsp;{inv["pdf_index"] - LIBDATA["source"]["page_offset"]}&nbsp;↗</a>')
+    if mt["ms_ids"]:
+        ident = "identified by Munk&nbsp;Olsen with " + ", ".join(
+            f'<a href="{pre}manuscript/{x}.html">{e(MS_BY_ID[x]["city"].title())}, {e(MS_BY_ID[x]["shelfmark"])}</a>'
+            for x in mt["ms_ids"])
+    elif mt.get("identified_as"):
+        ident = f'identified by Munk&nbsp;Olsen with {e(mt["identified_as"])} (not in Serendip)'
+    else:
+        ident = "no surviving manuscript identified"
+    com = ' <span class="muted small">(commentary)</span>' if mt.get("commentary") else ""
+    return (f'<li class="invm"><span class="invm-tag">Inventory entry</span>'
+            f'<span class="invm-au">{who}{com}</span>{q}' +
+            (f'<span class="invm-meta">{" · ".join(where)}</span>' if where else "") +
+            f'<span class="invm-id">{ident}</span></li>')
+
+
+EVIDENCE_KEY = """<p class="small muted legend">
+<b>Surviving manuscripts</b> (plain rows) are books that still exist and are described in the catalogue;
+the labels give Munk&nbsp;Olsen's grounds for placing them in this library. Evidence later than the
+XII<sup>th</sup> century, which he prints in square brackets, is marked <span class="ev later">later</span>.
+<b>Inventory entries</b> (dashed slips) are items in a medieval book list: a record that the library owned
+such a book, not a manuscript. Most cannot be matched to a surviving copy.</p>"""
+
+
+def build_libraries():
+    if not LIBS:
+        return
+    for l in LIBS:
+        hold = "".join(holding_row(l, h, 1) for h in l["holdings"])
+        n_m = sum(len(i["mentions"]) for i in l["inventories"])
+        invs = ""
+        for inv in l["inventories"]:
+            pg = inv["pdf_index"] - LIBDATA["source"]["page_offset"]
+            src_ = f' · in {e(inv["source"])}' if inv.get("source") else ""
+            if inv["mentions"]:
+                body_ = '<ul class="invlist">' + "".join(mention_row(l, inv, mt, 1, False) for mt in inv["mentions"]) + "</ul>"
+            elif inv["no_classics"]:
+                body_ = '<p class="small muted">No classical texts in this list.</p>'
+            else:
+                body_ = '<p class="small muted">Classical items not read automatically; see the printed page.</p>'
+            invs += (f'<div class="invsrc"><div class="invsrc-hd"><b>Inventory {roman_inv(inv["n"])}</b> · {e(inv["date"])} · '
+                     f'{e(inv["kind"])}{src_} · <a href="{persee("III.1", pg)}" target="_blank" rel="noopener">'
+                     f'III.1, p.&nbsp;{pg}&nbsp;↗</a></div>{body_}</div>')
+        facts = [x for x in (l["order"], f'founded {l["founded"]}' if l["founded"] else "",
+                             f'diocese of {l["diocese"]}' if l["diocese"] else "", l["region"]) if x]
+        chips = "".join(f'<span class="chip">{e(x)}</span>' for x in facts)
+        pg = l["printed_page"]
+        body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/libraries.html">Medieval libraries</a> › {e(l["name"])}</div>
+<h1>{e(l["name"])}</h1>
+<div class="chips" style="margin:.2rem 0 1rem">{chips}
+  <span class="chip">{len(l["holdings"])} surviving manuscripts</span>
+  <span class="chip inv">{n_m} inventory entries in {len(l["inventories"])} sources</span>
+</div>
+<p class="printed small">Munk&nbsp;Olsen, Tome&nbsp;III.1 (1987), p.&nbsp;{pg} — <a href="{persee("III.1", pg)}" target="_blank" rel="noopener">read the entry on Persée&nbsp;↗</a>, with his bibliography and his account of each source.</p>
+{EVIDENCE_KEY}
+<h2>Surviving manuscripts <span class="muted small">({len(l["holdings"])})</span></h2>
+{'<ul class="reclist">' + hold + '</ul>' if hold else '<p class="small muted">None traced.</p>'}
+<h2>Medieval inventories <span class="muted small">({len(l["inventories"])} sources, {n_m} classical entries)</span></h2>
+{invs or '<p class="small muted">No inventory survives.</p>'}"""
+        write(f"library/{l['id']}.html", page(l["name"], body, 1, "libraries",
+              f'{l["name"]}: classical manuscripts and medieval book lists, after Munk Olsen, Tome III.1.'))
+    # index
+    rows = ""
+    for l in LIBS:
+        n_m = sum(len(i["mentions"]) for i in l["inventories"])
+        rows += (f'<tr><td><a href="../library/{l["id"]}.html">{e(l["name"])}</a></td>'
+                 f'<td class="muted small">{e(l["order"])}</td>'
+                 f'<td class="cno-c">{len(l["holdings"]) or ""}</td>'
+                 f'<td class="cno-c inv">{n_m or ""}</td></tr>')
+    n_h = sum(len(l["holdings"]) for l in LIBS)
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Medieval libraries</div>
+<h1>Medieval libraries</h1>
+<p>Munk&nbsp;Olsen's Tome&nbsp;III.1 (1987) takes the catalogue's evidence library by library: for {len(LIBS)} medieval
+libraries of churches and religious houses it lists the <b>surviving manuscripts</b> that can be traced there
+({n_h} in all) and the classical items recorded in their <b>medieval inventories</b> ({N_MENTIONS} entries).
+The two are different kinds of evidence, and Serendip keeps them apart.</p>
+{EVIDENCE_KEY}
+<p class="small muted">Not yet included: libraries of individuals (ch.&nbsp;v) and of undetermined houses (ch.&nbsp;iv).
+Cross-references to them in the printed volume ("voir …") are not followed.</p>
+<table class="tbl"><tr><th>Library</th><th>Order</th><th title="surviving manuscripts">Surviving mss</th><th title="classical entries in medieval inventories">Inventory entries</th></tr>
+{rows}</table>"""
+    write("browse/libraries.html", page("Medieval libraries", body, 1, "libraries",
+          "Medieval libraries and their classical books, after Munk Olsen, Tome III.1."))
+
+
+def provenance_html(m):
+    prov, inv = PROV_BY_MS.get(m["id"]), INV_BY_MS.get(m["id"])
+    if not (prov or inv):
+        return ""
+    out = '<h2>Medieval libraries <span class="muted small">(Munk&nbsp;Olsen, Tome&nbsp;III.1)</span></h2>'
+    if prov:
+        out += '<ul class="provlist">' + "".join(
+            f'<li>{lib_link(l, 1)} {ev_chips(h["evidence"])} '
+            f'<a class="small" href="{persee("III.1", l["printed_page"])}" target="_blank" rel="noopener">III.1, p.&nbsp;{l["printed_page"]}&nbsp;↗</a></li>'
+            for l, h in prov) + "</ul>"
+    if inv:
+        out += ('<p class="small muted">Munk&nbsp;Olsen identifies this manuscript with an entry in a medieval inventory:</p>'
+                '<ul class="invlist">' + "".join(mention_row(l, i, mt, 1) for l, i, mt in inv) + "</ul>")
+    return out
+
+
+def author_inventory_html(ab):
+    ms_ = MENTIONS_BY_AUTHOR.get(ab)
+    if not ms_:
+        return ""
+    ms_ = sorted(ms_, key=lambda x: (x[0]["name"], x[1]["n"]))
+    n_lib = len({l["id"] for l, _, _ in ms_})
+    return (f'<h2>In medieval inventories <span class="muted small">({len(ms_)} entries in {n_lib} libraries · '
+            f'not manuscripts)</span></h2>'
+            '<p class="small muted legend">Entries in medieval book lists that name this author, after Munk&nbsp;Olsen, '
+            'Tome&nbsp;III.1. Each records that a library owned such a book; it is not a surviving manuscript, and '
+            'it is not counted among the manuscripts above.</p>'
+            '<ul class="invlist">' + "".join(mention_row(l, i, mt, 1) for l, i, mt in ms_) + "</ul>")
 
 # ---------------------------------------------------- MANUSCRIPT pages ----
 def xref_html(x, depth):
@@ -893,6 +1082,7 @@ def build_manuscripts():
 <div class="msmeta">{fieldhtml}</div>
 {bib_html}
 {comp_note}
+{provenance_html(m)}
 <h2>Notices in the catalogue <span class="muted small">({len(notices)})</span></h2>
 {nblocks}
 <hr>
@@ -1084,13 +1274,13 @@ def build_about(error_report=None):
 def build_all(error_report=None):
     # Remove generated per-record pages so stale pages from earlier runs (e.g.
     # an older, larger manuscript grouping) never linger and deploy.
-    for sub in ("manuscript", "place", "author"):
+    for sub in ("manuscript", "place", "author", "library"):
         d = os.path.join(SITE, sub)
         if os.path.isdir(d):
             shutil.rmtree(d)
     build_index(); build_search()
     build_browse_authors(); build_browse_works(); build_browse_places(); build_browse_dates(); build_browse_composite()
-    build_authors(); build_places(); build_manuscripts()
+    build_authors(); build_places(); build_manuscripts(); build_libraries()
     build_glossary(); build_methodology(); build_about(error_report)
     # count
     import subprocess
