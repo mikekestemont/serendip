@@ -70,8 +70,7 @@ bamberg-class27mv2,BAMBERG,Staatliche Bibliothek,Class. 27 (M.V.2),Cic.,11,11,s.
 bamberg-class28mv5,BAMBERG,Staatliche Bibliothek,Class. 28 (M.V.5),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 26
 bamberg-class29mv3,BAMBERG,Staatliche Bibliothek,Class. 29 (M.V.3),Cic.; Sen.,10,10,s. X,Allemagne,,2,Cic. B. 27 Sen. B. 13
 bamberg-class30mv18,BAMBERG,Staatliche Bibliothek,Class. 30 (M.V.18),Ov.,9,9,s. IX,France : 'Reims’ (Bischofï),,1,Ov. C. 1
-bamberg-class31ehi22,BAMBERG,Staatliche Bibliothek,Class. 31 (E.HI.22),Flor.,10,10,s. X,Italie du Nord (Bischofï),,1,Flor. B. 1
-bamberg-class31em22,BAMBERG,Staatliche Bibliothek,Class. 31 (E.m.22),Dares,10,10,s. X,Italie?,,1,Dares B. 4
+bamberg-class31ehi22,BAMBERG,Staatliche Bibliothek,Class. 31 (E.HI.22),Dares; Flor.,10,10,s. X,Italie du Nord (Bischofï) ; Italie?,,2,Dares B. 4 Flor. B. 1
 bamberg-class32miv7,BAMBERG,Staatliche Bibliothek,Class. 32 (M.IV.7),Hor.,11,11,s. XI,'France : Corbie’ (Keller & Holder)?,,1,Hor. C. 4
 bamberg-class34m1v8,BAMBERG,Staatliche Bibliothek,Class. 34 (M.1V.8),Liv.,9,9,s. IX,Italie,,1,Liv. B. 1
 bamberg-class35miv9,BAMBERG,Staatliche Bibliothek,Class. 35 (M.IV.9),Liv.,11,11,s. XI,Allemagne ; France,,2,Liv. C. 22 Liv. C. 31
@@ -487,8 +486,7 @@ einsiedeln-348msc315,EINSIEDELN,Stiftsbibliothek,348 (Msc. 315),Liv.,10,10,s. X,
 einsiedeln-361ms695,EINSIEDELN,Stiftsbibliothek,361 (Ms. 695),Hor.,10,10,s. X,,,1,Hor. B. 44
 einsiedeln-362msc440,EINSIEDELN,Stiftsbibliothek,362 (Msc. 440),Ter.,10,10,s. X,Allemagne ou Suisse,,2,Ter. B. 17 Ter. B. 18
 einsiedeln-365,EINSIEDELN,Stiftsbibliothek,365,Curt.; Iuv.; Liv.; Verg.,10,12,s. X–s. XII,Allemagne ou Suisse ; France? ; Suisse-Italie,,4,Curt. B. 4 Iuv. Cc. 3 Liv. C. 3 Verg. Bc. 16
-einsiedeln-365ms220,EINSIEDELN,Stiftsbibliothek,365 (Ms. 220),Pers.,11,11,s. XI,,,1,Pers. C. 20
-einsiedeln-365msc220,EINSIEDELN,Stiftsbibliothek,365 (Msc. 220),Verg.,9,9,s. IX,France (Bischofï),,1,Verg. B. 47
+einsiedeln-365ms220,EINSIEDELN,Stiftsbibliothek,365 (Ms. 220),Pers.; Verg.,9,11,s. IX–s. XI,France (Bischofï),,2,Pers. C. 20 Verg. B. 47
 einsiedeln-385msc220,EINSIEDELN,Stiftsbibliothek,385 (Msc. 220),Verg.,9,9,s. IX,Allemagne?,,1,Verg. B. 46
 einsiedeln-fragmsc,EINSIEDELN,Stiftsbibliothek,Fragm. s. c,Cic.,9,9,s. IX,Ouest de la France (Bischoff),,1,Cic. B. 111.5
 engelberg-154,ENGELBERG,Stiftsbibliothek,154,Cic.,12,12,s. XII,Suisse : 'Engelberg’ (Bruckner),,1,Cic. C. 112

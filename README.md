@@ -25,9 +25,9 @@ library catalogues).
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,007** |
+| Manuscripts (reconstructed) | **3,005** |
 | Catalogue notices | **4,280** |
-| Composite codices (more than one author) | **479** |
+| Composite codices (more than one author) | **481** |
 | Chapters (57 authors + florilegia) | **58** |
 | Holding cities | **247** |
 | Destroyed / lost | **36** |

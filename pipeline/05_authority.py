@@ -423,6 +423,24 @@ def main():
             if bare != n["shelf_key"] and bare in keys:
                 n["shelf_key"], n_old = bare, n_old + 1
     print(f"notices citing an old number grouped with the bare shelfmark: {n_old}")
+    # An old signature in brackets ('Bamberg Class. 31 (E.III.22)') that the
+    # OCR read two ways would split one manuscript in two: group notices whose
+    # current shelfmark agrees when only that bracket differs. Part numbers
+    # ('85 (vol. III)', 'Clm 29208 (7') are not old signatures and stay apart.
+    RE_OLDSIG = re.compile(r"^(.*\S)\s*\((?!vol|pars|t\.)[A-Za-z]{1,3}\s*\.[^)]*\)\s*$", re.I)
+    by_bare = defaultdict(set)
+    for n in notices:
+        m = RE_OLDSIG.match(n["shelfmark"] or "")
+        if m:
+            by_bare[(n["city"], n["library"], normalise_shelf_key(n["city"], m.group(1)))].add(n["shelf_key"])
+    n_sig = 0
+    for n in notices:
+        m = RE_OLDSIG.match(n["shelfmark"] or "")
+        if m:
+            keys_ = by_bare[(n["city"], n["library"], normalise_shelf_key(n["city"], m.group(1)))]
+            if len(keys_) > 1:
+                n["shelf_key"], n_sig = min(keys_), n_sig + 1
+    print(f"notices grouped across OCR variants of a bracketed old signature: {n_sig}")
     merge_ocr_variants(notices)
 
     # ---- fragments without a shelfmark number ('Fragm. s. c.', 's. c.') ----

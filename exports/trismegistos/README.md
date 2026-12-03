@@ -9,13 +9,13 @@ Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header ro
 | File | Rows | One row per |
 |---|---|---|
 | `serendip_tm_witnesses.csv` | 7,669 | manuscript × author × work (× commentary) |
-| `serendip_tm_manuscripts.csv` | 3,007 | manuscript |
+| `serendip_tm_manuscripts.csv` | 3,005 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
 none), 225 / 283 works, 6,623 / 7,669 witness rows carry a
-`tm_authorwork_id`, and 2,757 / 3,007 manuscripts carry at least one.
+`tm_authorwork_id`, and 2,755 / 3,005 manuscripts carry at least one.
 
 The two crosswalks also carry Wikidata links: 57 authors (through
 Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
@@ -48,7 +48,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,171 manuscripts; 1,114 with a IIIF manifest).
+  Biblissima QIDs (1,171 manuscripts; 1,172 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
@@ -88,5 +88,5 @@ Handschriftenportal: CC0).
 
 ## Changes since the previous export
 
-- manuscript ids no longer present: 0
+- manuscript ids no longer present: 2 (bamberg-class31em22, einsiedeln-365msc220)
 - new manuscript ids: 0

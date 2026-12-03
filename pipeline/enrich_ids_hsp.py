@@ -36,6 +36,10 @@ GERMAN = {
     "WOLFENBÜTTEL", "WÜRZBURG", "ZEITZ", "ZWICKAU", "AACHEN", "BRAUNSCHWEIG", "HALLE AN DER SAALE",
     "DETMOLD", "OLDENBURG", "PADERBORN",
 }
+# Matches that pass the rules but cannot be confirmed: Munk Olsen's Berlin
+# 'Fragm. 14' belongs to the library of the DDR Supreme Court (kept at the
+# Deutsche Staatsbibliothek); HSP's 'Fragm. 14' record gives no contents.
+EXCLUDE = {"berlin-fragm14"}
 CITY_HSP = {"KUES": "Bernkastel-Kues", "FRANKFURT": "Frankfurt am Main", "HALLE": "Halle (Saale)",
             "FREIBURG IM BREISGAU": "Freiburg im Breisgau"}
 
@@ -60,22 +64,33 @@ def norm(s):
     return re.sub(r"^msc", "", eb.norm_shelf(bare(s)))
 
 
-def lib_of(m):
-    # 'Staatliche Bibliothek' is the older name of the 'Staatsbibliothek' (Bamberg)
-    return re.sub(r"Staatliche Bibliothek", "Staatsbibliothek", m["library"])
+def lib_and_shelf(m):
+    """Our library and full shelfmark. A fonds the OCR left in the library field
+    ('Universitätsbibliothek, Rep. I' + '12') goes back into the shelfmark, so
+    that Leipzig 'Rep. I 12' cannot match 'Ms 12'. 'Staatliche Bibliothek' is
+    the older name of the Bamberg 'Staatsbibliothek'."""
+    lib, sm = m["library"], m["shelfmark"]
+    head, _, fonds = lib.rpartition(",")
+    fonds = fonds.strip()
+    if head and len(fonds) <= 20 and not re.search(r"(?i)bibl|stadt|archiv", fonds):
+        lib, sm = head, f"{re.sub(r'^Palat$', 'Pal.', fonds)} {sm}"   # Heidelberg 'Cod. Pal. lat.'
+
+    return re.sub(r"Staatliche Bibliothek", "Staatsbibliothek", lib), sm
 
 
 def main():
     os.makedirs(CACHE, exist_ok=True)
     MSS = json.load(open(os.path.join(DATA, "manuscripts.json"), encoding="utf-8"))
-    todo = [m for m in MSS if m["city"] in GERMAN and re.search(r"\d", m["shelfmark"])]
+    todo = [m for m in MSS if m["city"] in GERMAN and re.search(r"\d", m["shelfmark"])
+            and m["id"] not in EXCLUDE]
     print(f"{len(todo)} manuscripts in German libraries")
     rows = []
     for i, m in enumerate(todo):
-        ours = norm(m["shelfmark"])
+        lib, full = lib_and_shelf(m)
+        ours = norm(full)
         cities = {eb._fold(c) for c in eb.city_names(m["city"]) + [CITY_HSP.get(m["city"], m["city"])]}
         found = None
-        sm = bare(m["shelfmark"])
+        sm = bare(full)
         qs = [f'"{sm}"', f'{sm} {m["city"].title()}']
         if m["city"] == "BAMBERG":                  # HSP's own form, 'Msc.Class.25'
             qs.append("Msc." + re.sub(r"\s+", "", sm))
@@ -86,7 +101,7 @@ def main():
                     continue
                 if norm(o.get("idno-display", "")) != ours:
                     continue
-                if not eb.inst_ok(lib_of(m), o.get("repository-display", "")):
+                if not eb.inst_ok(lib, o.get("repository-display", "")):
                     continue
                 found = o, hit
                 break
