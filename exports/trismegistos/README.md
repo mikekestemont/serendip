@@ -17,6 +17,13 @@ Coverage of TM identifiers: 57 / 58 authors (the florilegia have
 none), 225 / 283 works, 6,623 / 7,669 witness rows carry a
 `tm_authorwork_id`, and 2,757 / 3,007 manuscripts carry at least one.
 
+The two crosswalks also carry Wikidata links: 57 authors (through
+Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
+and BnF ids taken from the Wikidata item) and 181 works (matched by
+title among the Wikidata works of the same author; unique matches only, with
+PHI and DLL work ids). Wikidata has no TM authorwork property, so these are
+our matches, not TM's.
+
 ## Witness rows
 
 - `relation`: `text` (7,001), `commentary` (473: a manuscript of
@@ -41,13 +48,20 @@ none), 225 / 283 works, 6,623 / 7,669 witness rows carry a
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,171 manuscripts; 1,029 with a IIIF manifest).
+  Biblissima QIDs (1,171 manuscripts; 1,041 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
   (any one notice in `mo_notices` identifies the manuscript) or the Biblissima QID.
-- 43 manuscripts carry an A-class notice (before the IXth c.). These are the
-  books most likely to exist already in TM's LDAB; they are not yet matched.
+- `tm_ldab_id`: the **TM number of the LDAB book**, for 41 of the 43
+  manuscripts with an A-class notice (before the IXth c.). Joined via the CLA
+  number Munk Olsen cites (`cla`) and the Earlier Latin Manuscripts database
+  (`elmss_id`, CC BY-NC), and confirmed by the holding city. LDAB covers books to
+  c. 800, so later manuscripts have no TM book number.
+- Other persistent ids (with URLs), each matched on city, institution and exact
+  shelfmark: `digivatlib`, `handschriftenportal`, `oxford_mmol`, `ecodices`,
+  `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
+  when Biblissima has none.
 
 ## Caveats
 

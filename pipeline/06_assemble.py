@@ -29,6 +29,15 @@ work_match = SourceFileLoader("work_match",
 vols = SourceFileLoader("volumes", os.path.join(HERE, "volumes.py")).load_module()
 
 
+def load_wikidata(name, key):
+    """Wikidata authority links (enrich_wikidata.py): key -> row (empty cells dropped)."""
+    path = os.path.join(AUTH, name)
+    if not os.path.exists(path):
+        return {}
+    return {r[key]: {k: v for k, v in r.items() if v and k != key}
+            for r in csv.DictReader(open(path, encoding="utf-8"))}
+
+
 def load_tm_authors():
     """Curated map of author abbr -> Trismegistos Author id (reviewable CSV)."""
     path = os.path.join(AUTH, "tm_authors.csv")
@@ -39,6 +48,47 @@ def load_tm_authors():
                 tm[row["abbr"].strip()] = {"id": row["tm_id"].strip(),
                                            "name": (row.get("tm_name") or "").strip()}
     return tm
+
+
+# External manuscript identifiers, one reviewable table per source written by
+# the enrich_ids_*.py scripts: data/authorities/ids_<scheme>.csv with columns
+# ms_id, id, url, label, method. Order here is the display order.
+ID_SCHEMES = {
+    "ldab": "Trismegistos / LDAB",
+    "elmss": "Earlier Latin Manuscripts (e-CLA)",
+    "fragmentarium": "Fragmentarium",
+    "gallica": "Gallica (BnF)",
+    "digivatlib": "DigiVatLib",
+    "ecodices": "e-codices",
+    "bodleian": "Medieval Manuscripts in Oxford Libraries",
+    "hsp": "Handschriftenportal",
+}
+
+
+# IIIF manifest of a record, where the scheme makes it derivable from the id
+MANIFEST_OF = {
+    "digivatlib": "https://digi.vatlib.it/iiif/{}/manifest.json",
+    "ecodices": "https://www.e-codices.unifr.ch/metadata/iiif/{}/manifest.json",
+    "fragmentarium": "https://fragmentarium.ms/metadata/iiif/{}/manifest.json",
+}
+
+
+def load_ids():
+    out = defaultdict(list)
+    for scheme in ID_SCHEMES:
+        path = os.path.join(AUTH, f"ids_{scheme}.csv")
+        if not os.path.exists(path):
+            continue
+        for row in csv.DictReader(open(path, encoding="utf-8")):
+            mid, ident = (row.get("ms_id") or "").strip(), (row.get("id") or "").strip()
+            if mid and ident:
+                man = (row.get("manifest") or "").strip() or (
+                    MANIFEST_OF[scheme].format(ident) if scheme in MANIFEST_OF else "")
+                out[mid].append({"scheme": scheme, "id": ident,
+                                 "url": (row.get("url") or "").strip(),
+                                 "label": (row.get("label") or "").strip(),
+                                 "manifest": man})
+    return out
 
 
 def load_biblissima():
@@ -184,6 +234,7 @@ def main():
 
     manuscripts = []
     biblissima = load_biblissima()
+    ext_ids = load_ids()
     for ms_id, nn in groups.items():
         # choose a representative notice for the shelfmark display:
         # prefer a principal (non-secondary) notice, then the longest text.
@@ -245,6 +296,12 @@ def main():
                                          for n in nn) else None),
             "former": [{"ref": n["ref"], "shelfmark_full": n["shelfmark_full"]}
                        for n in nn if n.get("shelf_key_former")],
+            # Lowe's CLA number(s) of the book itself: only its A-class notices
+            # (before the IXth c.) describe it as a CLA book; a B/C notice may
+            # cite CLA for a related book ('cf. Plin. A. 5'), so those stay on
+            # the notice only.
+            "cla": list(dict.fromkeys(c for n in nn if n["letter"] == "A"
+                                      for c in notice_body.cla_refs(n["text"]))),
             "n_notices": len(nn),
             "notices": [n["ref"] for n in sorted(nn, key=lambda x: (x["author_idx"], float(x["number"])))],
             "composite": composite,
@@ -256,6 +313,7 @@ def main():
                 (biblissima[a] for a in sorted({slug(n["shelf_key_raw"].replace("|", "-"))
                                                 for n in nn if n.get("shelf_key_raw")})
                  if a in biblissima), None),
+            "ids": ext_ids.get(ms_id, []),
         })
     manuscripts.sort(key=lambda m: (m["city"], m["shelfmark"]))
 
@@ -308,7 +366,7 @@ def main():
             "origin": notice_body.origin_fact(n["origin_raw"]), "folios": n["folios_raw"],
             "source_symbol": n["source_symbol"], "state": n["state"],
             "workgroup": n["workgroup"], "work_tags": n["work_tags"],
-            "xrefs": xrefs, "text": n["text"],
+            "xrefs": xrefs, "text": n["text"], "cla": notice_body.cla_refs(n["text"]),
             "parsed": notice_body.parse_body(n["text"]),
         })
 
@@ -318,6 +376,8 @@ def main():
     for n in notices:
         by_auth_ms[n["author_abbr"]].add(n["ms_id"])
     tm_authors = load_tm_authors()
+    wd_authors = load_wikidata("wikidata_authors.csv", "author_mo")
+    wd_works = load_wikidata("wikidata_works.csv", "serendip_work_id")
     authors = []
     for ab, m in meta.items():
         tm = tm_authors.get(ab)
@@ -329,6 +389,7 @@ def main():
             "n_manuscripts": len(by_auth_ms.get(ab, set())),
             "tm_id": tm["id"] if tm else None,
             "tm_name": tm["name"] if tm else None,
+            "wikidata": wd_authors.get(m["abbr"]) or None,
             "works": m["works"], "subsections": m["subsections"],
         })
     authors.sort(key=lambda a: a["roman"])
@@ -371,7 +432,8 @@ def main():
             # many carry it only as a commentary is reported separately.
             n_comm = len(com_ms.get(k, set()) - wit_ms.get(k, set()))
             rec = {**w, "author_common": common_by_ab.get(ab, ab),
-                   "n_ms": len(allms), "n_comm": n_comm}
+                   "n_ms": len(allms), "n_comm": n_comm,
+                   "wikidata": wd_works.get(slug(f"{ab}-{w['key']}")) or None}
             works.append(rec)
             for mid in allms:
                 ms_works[mid].add(w["id"])

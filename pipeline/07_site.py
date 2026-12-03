@@ -182,6 +182,37 @@ def tm_work_url(w):
     return None
 
 
+# Wikidata and the reference works it links (enrich_wikidata.py); URL patterns
+# are the properties' own formatter URLs (P1630).
+WD_AUTHOR_LINKS = [
+    ("qid", "Wikidata", "https://www.wikidata.org/wiki/{}"),
+    ("viaf_url", "VIAF", "{}"),
+    ("phi", "PHI Latin Texts", "https://latin.packhum.org/author/{}"),
+    ("perseus", "Perseus", "https://catalog.perseus.org/catalog/urn:cite:perseus:author.{}"),
+    ("dll", "DLL", "https://catalog.digitallatin.org/dll-author/{}"),
+    ("ciris", "CIRIS", "https://ciris.huma-num.fr/noticeauteur.php?id={}"),
+    ("gnd", "GND", "https://d-nb.info/gnd/{}"),
+    ("bnf", "BnF", "https://catalogue.bnf.fr/ark:/12148/cb{}"),
+    ("enwiki", "Wikipedia", "{}"),
+]
+WD_WORK_LINKS = [
+    ("qid", "Wikidata", "https://www.wikidata.org/wiki/{}"),
+    ("phi_work", "PHI", "https://latin.packhum.org/loc/{}/0"),
+    ("dll_work", "DLL", "https://catalog.digitallatin.org/dll-work/{}"),
+    ("enwiki", "Wikipedia", "{}"),
+]
+
+
+def wd_links(d, spec, cls=""):
+    """Outbound links from a Wikidata row, in a fixed order (empty list when none)."""
+    if not d:
+        return []
+    c = f' class="{cls}"' if cls else ""
+    return [f'<a{c} href="{e(url.format(d[k]))}" target="_blank" rel="noopener" '
+            f'title="{e(name)}{": " + e(d[k]) if not d[k].startswith("http") else ""}">{e(name)}</a>'
+            for k, name, url in spec if d.get(k)]
+
+
 def _yr(y):
     return f"{-y} BC" if y < 0 else (f"AD {y}" if y > 0 else "0")
 
@@ -412,6 +443,7 @@ def work_row(w):
     tm = (f' <a class="tmw" href="{turl}" target="_blank" rel="noopener" '
           f'title="Trismegistos authorwork {e(w["tm_work_id"])}: {e(w["tm_title"])}">TM&nbsp;↗</a>'
           if turl else "")
+    tm += "".join(" " + x for x in wd_links(w.get("wikidata"), WD_WORK_LINKS[:2], "tmw"))
     dt = work_date(w)
     meta = " · ".join(filter(None, [
         f'<span class="sig">{e(w["key"])}</span>',
@@ -540,6 +572,7 @@ def build_authors():
                 nm = w["n_ms"]
                 cnt = (f'<a href="../search.html?work={e(w["id"])}">{nm}</a>'
                        + (f' <span class="muted small" title="of which {w["n_comm"]} carry it only in a commentary">({w["n_comm"]}c)</span>' if w.get("n_comm") else ""))
+                tcell += "".join(" " + x for x in wd_links(w.get("wikidata"), WD_WORK_LINKS, "tmw"))
                 wrows += (f'<tr><td class="sig">{e(w["key"])}</td><td>{tcell}</td>'
                           f'<td class="muted">{e(dt)}</td><td class="cno-c">{cnt}</td></tr>')
             worktbl = ('<h2>Works</h2><table class="tbl worktbl"><tr><th>Abbr.</th>'
@@ -569,6 +602,10 @@ def build_authors():
                        f'<a href="{turl}" target="_blank" rel="noopener">Trismegistos TM&nbsp;{e(a["tm_id"])}{nm} '
                        f'<span class="ext">↗</span></a> '
                        f'<span class="muted small">— a stable identifier linking onward to Wikidata, VIAF and the standard reference works</span></p>')
+        wl_html = wd_links(a.get("wikidata"), WD_AUTHOR_LINKS)
+        if wl_html:
+            tm_html += (f'<p class="authority"><span class="k">See also</span> '
+                        + ' <span class="muted">·</span> '.join(wl_html) + '</p>')
         body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/authors.html">Authors</a> › {e(a["name"])}</div>
 <h1>{e(a["name"])}</h1>
 <div class="chips" style="margin:.2rem 0 1rem">
@@ -658,6 +695,11 @@ APPARATUS_SHORT = {
     "NOT": "notabilia", "RENS": "further information", "FDG": "flyleaf",
     "REL": "fragment in a binding", "DECOR": "decoration",
 }
+
+
+ID_NAMES = {"ldab": "TM", "elmss": "ELMSS", "fragmentarium": "Fragmentarium", "gallica": "Gallica",
+            "digivatlib": "DigiVatLib", "ecodices": "e-codices",
+            "bodleian": "Oxford MMOL", "hsp": "Handschriftenportal"}
 
 
 def render_parsed(p, author_abbr, origin=None):
@@ -782,6 +824,23 @@ def build_manuscripts():
             if bib.get("manifest"):
                 links.append(f'<a href="{e(bib["manifest"])}" title="IIIF Presentation manifest — '
                              f'open in any IIIF viewer (Mirador, UV)">IIIF manifest</a>')
+        else:
+            links = []
+        # further persistent identifiers (data/authorities/ids_*.csv) and CLA
+        for x in m.get("ids") or []:
+            if x["scheme"] == "gallica":
+                continue   # already linked above as the digitised copy; kept in the data
+            name = ID_NAMES.get(x["scheme"], x["scheme"])
+            links.append(f'<a href="{e(x["url"])}" title="{e(x["label"] or name)}">{e(name)} {e(x["id"])}</a>'
+                         if x.get("url") else f'{e(name)} {e(x["id"])}')
+        if not (bib or {}).get("manifest"):
+            man = next((x["manifest"] for x in m.get("ids") or [] if x.get("manifest")), "")
+            if man:
+                links.append(f'<a href="{e(man)}" title="IIIF Presentation manifest — '
+                             f'open in any IIIF viewer (Mirador, UV)">IIIF manifest</a>')
+        for c in m.get("cla") or []:
+            links.append(f'<span title="E. A. Lowe, Codices Latini Antiquiores">{e(c)}</span>')
+        if links:
             bib_html = ('<p class="authority"><span class="tag">Linked data</span> '
                         + " · ".join(links) + '</p>')
         # notices
@@ -967,9 +1026,16 @@ def build_about(error_report=None):
     err = error_report or audit_html()
     n_tm_linked = sum(1 for a in AUTHORS if a.get("tm_id"))
     n_bib = sum(1 for m in MSS if m.get("biblissima"))
-    n_iiif = sum(1 for m in MSS if (m.get("biblissima") or {}).get("manifest"))
+    n_iiif_bib = sum(1 for m in MSS if (m.get("biblissima") or {}).get("manifest"))
+    n_iiif = sum(1 for m in MSS if (m.get("biblissima") or {}).get("manifest")
+                 or any(x.get("manifest") for x in m.get("ids") or []))
+    id_n = {k: sum(1 for m in MSS if any(x["scheme"] == k for x in m.get("ids") or []))
+            for k in ID_NAMES}
+    n_cla = sum(1 for m in MSS if m.get("cla"))
     n_works = len(WORKS)
     n_works_tm = sum(1 for w in WORKS if w.get("tm_work_id"))
+    n_wd_a = sum(1 for a in AUTHORS if a.get("wikidata"))
+    n_wd_w = sum(1 for w in WORKS if w.get("wikidata"))
     body = f"""<div class="breadcrumb"><a href="index.html">Home</a> › About</div>
 <h1>About Serendip</h1>
 <p class="lead">Serendip is a searchable, navigable finding aid for the <b>classical Latin manuscripts</b> copied between the IX<sup>th</sup> and XII<sup>th</sup> centuries, in the spirit of <a href="https://pinakes.irht.cnrs.fr/">Pinakes</a> for Greek manuscripts. It is derived from the standard printed repertory and is meant to send you <i>to</i> that repertory, faster and from more angles.</p>
@@ -986,9 +1052,15 @@ def build_about(error_report=None):
 
 <h2>Linked data</h2>
 <p>Author pages carry their <a href="https://www.trismegistos.org/authors/">Trismegistos</a> Author id — a stable identifier that itself links onward to Wikidata, VIAF and the standard reference works. <b>{n_tm_linked} of the {STATS['n_authors']} chapters are linked</b> — every author chapter of Tomes&nbsp;I and II; the chapter of florilegia has no single author — each id verified against the work Trismegistos records for it. The mapping lives in a reviewable table, <code>data/authorities/tm_authors.csv</code>.</p>
+<p>From the Trismegistos id Serendip also reaches <a href="https://www.wikidata.org/">Wikidata</a>, through Wikidata's own Trismegistos author property (P11252). <b>{n_wd_a} authors</b> link this way (two, Apicius and Manilius, whose Wikidata items lack the property, were set by hand) and from Wikidata onward to VIAF, PHI Latin Texts, the Perseus Catalog, the Digital Latin Library, CIRIS, the GND, the BnF and Wikipedia. <b>{n_wd_w} works</b> carry a Wikidata link as well: Wikidata has no Trismegistos work property, so a work was matched by title among the works Wikidata attributes to the same author, and only a unique match was kept (where editions and translations share the title, the item PHI catalogues was preferred). Both tables are reviewable: <code>data/authorities/wikidata_authors.csv</code> and <code>wikidata_works.csv</code>.</p>
 <p>The individual <a href="browse/works.html">works</a> go a level deeper. The work crosswalk covers every author chapter of Tomes&nbsp;I and II. Each Munk&nbsp;Olsen work was matched by hand to a <b>Trismegistos authorwork</b> record, from which Serendip draws the composition date-range and genre shown on the <a href="browse/works.html">Works</a> page; <b>{n_works_tm} of the {n_works} works</b> carry a verified work-level link. Matches were accepted only on a confident Latin-title match <i>within the author's own Trismegistos works</i> — never the closest string — with two deliberate extensions: the prologue and <i>Breues sententiae</i> that Munk&nbsp;Olsen lists separately point to the <i>Disticha Catonis</i> record they belong to, and Nepos's <i>Liber de excellentibus ducibus</i> and <i>Atticus</i> — the surviving parts of his <i>De uiris illustribus</i> — point to that record. Accordingly pseudepigrapha and continuations with no genuine counterpart (the <i>Bellum Alexandrinum</i>, the pseudo-Ciceronian <i>Synonyma</i>) are left unlinked rather than mis-attributed, and works transmitted under a classical author but written by another (the <i>Rhetorica ad Herennium</i>; Macrobius's commentary on the <i>Somnium Scipionis</i>; the elder Seneca's <i>Controuersiae</i>; the <i>Appendix Vergiliana</i>; Donatus on Terence) point to their <i>own</i> Trismegistos author. Commentaries are tagged only where Munk&nbsp;Olsen gives them a work siglum of their own (Macrobius on the <i>Somnium</i>; Donatus and Eugraphius on Terence); Servius, Lactantius Placidus and the other commentaries that run alongside a text are left untagged. The crosswalk is a reviewable table, <code>data/authorities/works.csv</code>.</p>
-<p>Manuscripts are linked to <a href="https://data.biblissima.fr/">Biblissima</a>, the authority hub for medieval Western manuscripts. <b>{n_bib} of the {STATS['n_manuscripts']} manuscripts</b> carry a Biblissima record, and <b>{n_iiif}</b> of those resolve to a <a href="https://iiif.io/">IIIF</a> manifest — so you can open the digitised codex in any IIIF viewer. Matches were made by Biblissima's reconciliation service but accepted only on an <b>exact shelfmark within the same holding institution</b>; the service's own fuzzy verdict was not trusted, because it produces cross-shelfmark false positives. The mapping is a reviewable table, <code>data/authorities/biblissima_manuscripts.csv</code>. Coverage is partial: Biblissima has catalogued some holdings far more fully than others, and many smaller libraries are absent.</p>
-<p class="muted small"><b>Manuscripts are not linked to Trismegistos.</b> Trismegistos catalogues <i>ancient</i> texts and their carriers — papyri and antique codices — not the medieval copies catalogued here (IX<sup>th</sup>–XII<sup>th</sup> c.); there is no shelfmark-level join between the two. The manuscript authority here remains the shelfmark together with Munk&nbsp;Olsen's printed notice.</p>
+<p>Manuscripts are linked to <a href="https://data.biblissima.fr/">Biblissima</a>, the authority hub for medieval Western manuscripts. <b>{n_bib} of the {STATS['n_manuscripts']} manuscripts</b> carry a Biblissima record, and <b>{n_iiif_bib}</b> of those resolve to a <a href="https://iiif.io/">IIIF</a> manifest — so you can open the digitised codex in any IIIF viewer. Matches were made by Biblissima's reconciliation service but accepted only on an <b>exact shelfmark within the same holding institution</b>; the service's own fuzzy verdict was not trusted, because it produces cross-shelfmark false positives. The mapping is a reviewable table, <code>data/authorities/biblissima_manuscripts.csv</code>. Coverage is partial: Biblissima has catalogued some holdings far more fully than others, and many smaller libraries are absent.</p>
+<p>Further persistent identifiers, each from a reviewable table <code>data/authorities/ids_&lt;source&gt;.csv</code> and accepted on the same rule (city, holding institution and exact shelfmark):</p>
+<ul class="small">
+<li><b>Trismegistos</b> — {id_n["ldab"]} books. Trismegistos (through its Leuven Database of Ancient Books) covers books written before c. 800, so only Munk&nbsp;Olsen's A-class manuscripts can be linked. {n_cla} of them cite Lowe's <i>Codices Latini Antiquiores</i>; the CLA number is joined to its TM number through the <a href="https://elmss.universityofgalway.ie/">Earlier Latin Manuscripts</a> database ({id_n["elmss"]} records linked) and every match is confirmed by the holding city. The IX<sup>th</sup>–XII<sup>th</sup>-century copies have no Trismegistos record.</li>
+<li><b>DigiVatLib</b> (Vatican) — {id_n["digivatlib"]}; <b>Handschriftenportal</b> (German libraries) — {id_n["hsp"]}; <b>Medieval Manuscripts in Oxford Libraries</b> — {id_n["bodleian"]}; <b>e-codices</b> (Swiss libraries and others) — {id_n["ecodices"]}; <b>Gallica</b> (BnF digitisations, via Biblissima) — {id_n["gallica"]}; <b>Fragmentarium</b> — {id_n["fragmentarium"]}.</li>
+<li>With these, <b>{n_iiif}</b> manuscripts open in a IIIF viewer.</li>
+</ul>
 
 <h2>How to cite</h2>
 <p>Cite the <b>manuscript and the catalogue</b>, not Serendip: e.g. “Paris, BnF, lat. 18104 (Munk&nbsp;Olsen, <i>Catalogue</i>, I, 1982, Cic. C.&nbsp;453).” You may credit the tool as “consulted via Serendip, {BUILD_DATE}”.</p>

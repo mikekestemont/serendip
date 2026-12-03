@@ -99,7 +99,16 @@ def _fold(s):
 
 
 def _toks(s):
-    return [t for t in re.split(r"[^a-z]+", _fold(s)) if len(t) >= 4 and t not in _GENERIC]
+    # German compounds: compare the distinctive stem, not the shared '-bibliothek'
+    # (else 'Staatsbibliothek' ~ 'Universitätsbibliothek' through 'sbibliothek')
+    out = []
+    for t in re.split(r"[^a-z]+", _fold(s)):
+        if t in _GENERIC:
+            continue
+        t = re.sub(r"(?<=.)(?:bibliothek|bibliotheek|archiv)$", "", t)
+        if len(t) >= 4 and t not in _GENERIC and t not in {"stadt", "landes"}:
+            out.append(t)
+    return out
 
 
 def inst_ok(ours, cand_inst):

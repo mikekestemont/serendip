@@ -293,6 +293,54 @@ def parse_body(text):
 
 
 # ---------------------------------------------------------------------------
+# CLA references (Lowe, Codices Latini Antiquiores). CLA numbers run on across
+# the volumes, so the number alone identifies the book (or the pre-800 leaves
+# within a later one). Three citation forms occur in the OCR:
+#   'CLA 5 (1950), n° 593'   'CLA 5.570'   'CLA II, nos 90 et 138'
+_ROM = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII", 8: "VIII",
+        9: "IX", 10: "X", 11: "XI", 12: "Suppl."}
+_ROM_INV = {v: k for k, v in _ROM.items()}
+RE_CLA_1 = re.compile(r"\bCLA\s*,?\s*(Suppl(?:ement|\.)?|[IVXL]+|\d{1,2})\s*(?:\(\d{4}\))?\s*,"
+                      r"\s*n\s*[°o]\s*(\d{1,4})(?:\s*([a-e])(\s*-\s*[a-e])?\b)?")
+RE_CLA_2 = re.compile(r"\bCLA\s*(\d{1,2})\.(\d{1,4})(?:\s*-\s*(\d{1,4}))?")
+RE_CLA_3 = re.compile(r"\bCLA\s*([IVXL]+|\d{1,2})\s*,\s*nos?\s*(\d{1,4})(?:\s*et\s*(\d{1,4}))?")
+
+
+def _vol(v):
+    if v.lower().startswith("suppl"):
+        return "Suppl."
+    if v.isdigit():
+        return _ROM.get(int(v), v)
+    return v
+
+
+def cla_refs(text):
+    """['CLA V 593', 'CLA X 1580', …] in order of first mention."""
+    out = []
+    def add(vol, no, part=""):
+        ref = f"CLA {_vol(vol)} {int(no)}{part}"
+        if ref not in out:
+            out.append(ref)
+    for m in RE_CLA_1.finditer(text or ""):
+        # a single part letter is its own CLA item ('303e'); a range 'a-b' is the whole
+        add(m.group(1), m.group(2), m.group(3) if m.group(3) and not m.group(4) else "")
+    for m in RE_CLA_2.finditer(text or ""):
+        lo, hi = int(m.group(2)), int(m.group(3) or m.group(2))
+        for no in range(lo, min(hi, lo + 5) + 1):
+            add(m.group(1), no)
+    for m in RE_CLA_3.finditer(text or ""):
+        add(m.group(1), m.group(2))
+        if m.group(3):
+            add(m.group(1), m.group(3))
+    return out
+
+
+def cla_number(ref):
+    """'CLA III 303e' -> '303e' (the volume-independent key)."""
+    return ref.rsplit(" ", 1)[1]
+
+
+# ---------------------------------------------------------------------------
 # Publishing: facts only. Munk Olsen's catalogue is in copyright, so the site
 # publishes the facts a notice records, not his prose: codicology, the contents
 # rows (folios, work, catalogue number, a short incipit of the medieval text),

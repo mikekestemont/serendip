@@ -44,6 +44,21 @@ def roman(c):
     return {8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV"}.get(c, "")
 
 
+# external identifier schemes (data/authorities/ids_<scheme>.csv), as columns
+ID_COLS = [("ldab", "tm_ldab"), ("elmss", "elmss"), ("fragmentarium", "fragmentarium"), ("gallica", "gallica_ark"),
+           ("digivatlib", "digivatlib"), ("ecodices", "ecodices"),
+           ("bodleian", "oxford_mmol"), ("hsp", "handschriftenportal")]
+
+
+def ext_cols(m):
+    out = {}
+    for scheme, col in ID_COLS:
+        xs = [x for x in (m.get("ids") or []) if x["scheme"] == scheme]
+        out[f"{col}_id"] = " ; ".join(x["id"] for x in xs)
+        out[f"{col}_url"] = " ; ".join(x["url"] for x in xs if x.get("url"))
+    return out
+
+
 def main():
     MSS = load("manuscripts.json")
     NOT = load("notices.json")
@@ -91,8 +106,11 @@ def main():
             "state": m.get("state") or "",
             "biblissima_qid": b.get("qid", ""),
             "biblissima_url": BIBLISSIMA.format(b["qid"]) if b.get("qid") else "",
-            "iiif_manifest": b.get("manifest", ""),
+            "iiif_manifest": b.get("manifest", "") or next(
+                (x["manifest"] for x in m.get("ids") or [] if x.get("manifest")), ""),
             "digitised": b.get("digitized", ""),
+            "cla": " ; ".join(m.get("cla") or []),
+            **ext_cols(m),
         }
 
     # ---- witnesses: manuscript x author x work (x commentary) ----
@@ -170,13 +188,19 @@ def main():
         "tm_author_id": w["tm_author_id"], "work_mo": w["key"], "work_title": w["title"],
         "tm_authorwork_id": w["tm_work_id"], "tm_title": w["tm_title"],
         "tm_authorwork_url": TM_AUTHORWORK.format(w["tm_work_id"]) if w["tm_work_id"] else "",
+        **{("wikidata_qid" if k == "qid" else f"{k}_id"): (w.get("wikidata") or {}).get(k, "")
+           for k in ("qid", "phi_work", "dll_work")},
         "n_manuscripts": w["n_ms"], "n_commentary_only_manuscripts": w["n_comm"],
     } for w in WRK]
     author_rows = [{
         "author_mo": a["abbr"], "author": a["common"], "mo_chapter": a["roman"],
         "mo_volume": a["volume"], "tm_author_id": a.get("tm_id") or "",
         "tm_author_url": TM_AUTHOR.format(a["tm_id"]) if a.get("tm_id") else "",
-        "tm_name": a.get("tm_name") or "", "n_manuscripts": a["n_manuscripts"],
+        "tm_name": a.get("tm_name") or "",
+        **{("wikidata_qid" if k == "qid" else k if k == "viaf_url" else f"{k}_id"):
+           (a.get("wikidata") or {}).get(k, "")
+           for k in ("qid", "viaf_url", "phi", "perseus", "dll", "ciris", "gnd", "bnf")},
+        "n_manuscripts": a["n_manuscripts"],
         "n_notices": a["n_notices"],
     } for a in AUT]
 
@@ -213,12 +237,15 @@ def main():
         n_wit=len(wit_rows), n_wit_tm=n_wit_tm, n_ms=len(ms_rows), n_ms_tm=n_ms_tm,
         n_works=len(work_rows), n_works_tm=sum(1 for r in work_rows if r["tm_authorwork_id"]),
         n_auth=len(author_rows), n_auth_tm=sum(1 for r in author_rows if r["tm_author_id"]),
+        n_auth_wd=sum(1 for r in author_rows if r["wikidata_qid"]),
+        n_works_wd=sum(1 for r in work_rows if r["wikidata_qid"]),
         n_text=rel.get("text", 0), n_comm=rel.get("commentary", 0),
         n_unid=rel.get("text (work not identified)", 0),
         n_exc_yes=exc.get("yes", 0), n_exc_no=exc.get("no", 0), n_exc_unk=exc.get("unknown", 0),
         n_bib=sum(1 for r in ms_rows if r["biblissima_qid"]),
         n_iiif=sum(1 for r in ms_rows if r["iiif_manifest"]),
         n_A=sum(1 for m in MSS if any(n["letter"] == "A" for n in notices_by_ms[m["id"]])),
+        n_ldab=sum(1 for r in ms_rows if r["tm_ldab_id"]),
     ) + changes
     open(os.path.join(OUT, "README.md"), "w", encoding="utf-8").write(readme)
     print(f"wrote README.md -> {OUT}")
@@ -242,6 +269,13 @@ Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header ro
 Coverage of TM identifiers: {n_auth_tm} / {n_auth} authors (the florilegia have
 none), {n_works_tm} / {n_works} works, {n_wit_tm:,} / {n_wit:,} witness rows carry a
 `tm_authorwork_id`, and {n_ms_tm:,} / {n_ms:,} manuscripts carry at least one.
+
+The two crosswalks also carry Wikidata links: {n_auth_wd} authors (through
+Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
+and BnF ids taken from the Wikidata item) and {n_works_wd} works (matched by
+title among the Wikidata works of the same author; unique matches only, with
+PHI and DLL work ids). Wikidata has no TM authorwork property, so these are
+our matches, not TM's.
 
 ## Witness rows
 
@@ -272,8 +306,15 @@ none), {n_works_tm} / {n_works} works, {n_wit_tm:,} / {n_wit:,} witness rows car
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
   (any one notice in `mo_notices` identifies the manuscript) or the Biblissima QID.
-- {n_A} manuscripts carry an A-class notice (before the IXth c.). These are the
-  books most likely to exist already in TM's LDAB; they are not yet matched.
+- `tm_ldab_id`: the **TM number of the LDAB book**, for {n_ldab} of the {n_A}
+  manuscripts with an A-class notice (before the IXth c.). Joined via the CLA
+  number Munk Olsen cites (`cla`) and the Earlier Latin Manuscripts database
+  (`elmss_id`, CC BY-NC), and confirmed by the holding city. LDAB covers books to
+  c. 800, so later manuscripts have no TM book number.
+- Other persistent ids (with URLs), each matched on city, institution and exact
+  shelfmark: `digivatlib`, `handschriftenportal`, `oxford_mmol`, `ecodices`,
+  `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
+  when Biblissima has none.
 
 ## Caveats
 
