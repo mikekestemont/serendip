@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Serendip</title>
+<meta name="description" content="Faceted search across the classical Latin manuscripts of Munk Olsen, Tomes I–II.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128220;</text></svg>">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="index.html"><span class="mark">&#10070;</span> Serendip <small>Classical Latin Manuscripts</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="search.html" aria-current="page">Search</a><a href="browse/authors.html">Authors</a><a href="browse/works.html">Works</a><a href="browse/places.html">Places</a><a href="browse/dates.html">Dates</a><a href="browse/composite.html">Composite codices</a><a href="about.html">About</a><a href="glossary.html">Glossary</a></nav>
+</div></header>
+<main class="">
+
+<h1>Search the catalogue</h1>
+<div class="searchwrap"><div class="searchbox">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+  <input id="q" type="search" placeholder="shelfmark, library, author, origin…">
+</div></div>
+<div class="layout">
+  <aside class="facets" id="facets">
+    <div class="resulthead" style="justify-content:space-between">
+      <span><span id="hits">0</span> manuscripts</span>
+      <a href="#" id="clear" class="chip">clear all</a>
+    </div>
+    <div class="grp"><label><input type="checkbox" id="composite" data-kind="composite"> <span>Composite codices only</span></label></div>
+    <div class="grp"><h4>Author</h4><div id="f-author"></div></div>
+    <div class="grp" id="grp-work"><h4>Work</h4><div id="f-work"><p class="muted small">Select an author to filter by work.</p></div></div>
+    <div class="grp"><h4>Century</h4><div id="f-century"></div></div>
+    <div class="grp"><h4>Date class (Munk Olsen)</h4>
+      <label><input type="checkbox" data-kind="cls" value="B"><span>B — s. IX–X</span></label>
+      <label><input type="checkbox" data-kind="cls" value="C"><span>C — s. XI–XII</span></label>
+      <label><input type="checkbox" data-kind="cls" value="A"><span>A — before IX (memory)</span></label>
+    </div>
+    <div class="grp"><h4>Place</h4><div id="f-place"></div></div>
+  </aside>
+  <section><div id="results"><p class="spin">Loading the catalogue…</p></div></section>
+</div>
+<script src="assets/search.js"></script>
+
+</main>
+<footer class="foot"><div class="in">
+<span>Data derived from B. Munk&nbsp;Olsen, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>, Tomes&nbsp;I–II (CNRS, 1982–1985), digitised by Persée (<a href="https://www.persee.fr/doc/dirht_0073-8212_1982_cat_26_1">Tome&nbsp;I</a> · <a href="https://www.persee.fr/doc/dirht_0073-8212_1985_cat_26_2">Tome&nbsp;II</a> · <a href="https://www.persee.fr/doc/dirht_0073-8212_1989_cat_26_32">Tome&nbsp;III.2</a>).</span>
+<span>Serendip · research tool · built 2026-12-03 · <a href="methodology.html">methodology</a></span>
+</div></footer>
+</body></html>

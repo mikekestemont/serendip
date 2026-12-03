@@ -1,0 +1,503 @@
+#!/usr/bin/env python3
+"""
+Stage 4 — Authority control for places and libraries, plus a normalised
+shelfmark and a grouping key for reconstructing manuscripts.
+
+Design notes
+------------
+* Munk Olsen's signalling is  CITY, [LIBRARY,] fonds cote .
+  For the Vatican the holding library (Biblioteca Apostolica Vaticana) is
+  omitted, so the comma split in stage 3b put the fonds+cote in the library
+  field. We repair that here.
+* City names follow Kristeller (upper case). We fix a small, explicit set of
+  OCR-damaged spellings and fold diacritic OCR noise, but keep the raw.
+* Library spellings that differ only by OCR diacritic noise are merged to the
+  most frequent spelling *within the same city* (so 'Biblîoteca Laurenziana'
+  collapses into 'Biblioteca Laurenziana').
+* Everything is written to reviewable CSVs under data/authorities/ so a
+  specialist can correct them; the build reads those CSVs back if present.
+
+Writes: pipeline/_raw/notices_auth.json
+        data/authorities/places.csv   (raw -> canonical, editable)
+        data/authorities/libraries.csv
+"""
+import os, re, json, csv, unicodedata
+from collections import Counter, defaultdict
+from importlib.machinery import SourceFileLoader
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RAW = os.path.join(HERE, "_raw")
+AUTH = os.path.join(HERE, "..", "data", "authorities")
+elements = SourceFileLoader("elements", os.path.join(HERE, "elements.py")).load_module()
+vols = SourceFileLoader("volumes", os.path.join(HERE, "volumes.py")).load_module()
+
+# ---- explicit city corrections (raw -> canonical) --------------------------
+CITY_FIX = {
+    "ENGELBERGr": "ENGELBERG",
+    "SANKT Gr ALLEN": "SANKT GALLEN",
+    "SANKT G ALLEN": "SANKT GALLEN",
+    "MLLANO": "MILANO",
+    "ÂLBI": "ALBI",
+    "EUES": "KUES",                 # OCR dropped the initial K (Bernkastel-Kues)
+    "K0BENHAVN": "KØBENHAVN",
+    "KÔLN": "KÖLN",
+    "ANTWERPEN Museum Plantin-Moretus": "ANTWERPEN",
+    "FIRENZE. Biblioteca Riccardiana": "FIRENZE",
+    "Y ATI CAN": "VATICAN", "YATICAN": "VATICAN", "VATIC4N": "VATICAN",
+    # Tome II OCR (checked against the notices' libraries)
+    "A UT UN": "AUTUN", "AYRAXCHES": "AVRANCHES", "CHARLETOLE": "CHARLEVILLE",
+    "EINSJEDELN": "EINSIEDELN", "EINSIEDEIN": "EINSIEDELN", "ESCORTAI": "ESCORIAL",
+    "K0BEHNAVN": "KØBENHAVN", "K0BENHÀVN": "KØBENHAVN", "LED) EN": "LEIDEN",
+    "LEEDEN": "LEIDEN", "LEEUWABDEN": "LEEUWARDEN", "LE MAX S": "LE MANS",
+    "LYRE UX": "ÉVREUX", "ËYREUX": "ÉVREUX", "MAD RED": "MADRID",
+    "MELANO": "MILANO", "NEW HAVEN (Con.)": "NEW HAVEN", "NEW HAVEN (Conn.)": "NEW HAVEN",
+    "SALZBURO": "SALZBURG", "SANKT O ALLEN": "SANKT GALLEN",
+    "VGRAVENHAGE": "’s-GRAVENHAGE", "’s-GRAYENHAGE": "’s-GRAVENHAGE",
+    "VI CH": "VIC", "WÜJRZBURG": "WÜRZBURG", "ËPINAL": "ÉPINAL",
+    "PËRIGUEUX": "PÉRIGUEUX", "SËLESTAT": "SÉLESTAT", "S ËL ESTAT": "SÉLESTAT",
+    "SËL ESTAT": "SÉLESTAT", "VENDÖME": "VENDÔME", "CAVA": "CAVA DEI TIRRENI",
+}
+
+def levenshtein(a, b):
+    if a == b:
+        return 0
+    if abs(len(a) - len(b)) > 2:
+        return 3
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j-1] + 1, prev[j-1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+def load_overrides():
+    """Read curated correction tables if present, so hand-edits propagate."""
+    place, lib = {}, {}
+    pf = os.path.join(AUTH, "place_overrides.csv")
+    lf = os.path.join(AUTH, "library_overrides.csv")
+    if os.path.exists(pf):
+        for row in csv.DictReader(open(pf, encoding="utf-8")):
+            if row.get("raw_city") and row.get("canonical_city"):
+                place[row["raw_city"]] = row["canonical_city"]
+    if os.path.exists(lf):
+        for row in csv.DictReader(open(lf, encoding="utf-8")):
+            if row.get("city") and row.get("raw_library") and row.get("canonical_library"):
+                lib[(row["city"], row["raw_library"])] = row["canonical_library"]
+    return place, lib
+# libraries that these merged-in cities actually name (so we don't lose them)
+CITY_ABSORBED_LIB = {
+    "ANTWERPEN Museum Plantin-Moretus": "Museum Plantin-Moretus",
+    "FIRENZE. Biblioteca Riccardiana": "Biblioteca Riccardiana",
+}
+
+VATICAN_FONDS = ("Vat. lat", "Reg. lat", "Pal. lat", "Palat. lat", "Palat",
+                 "Barb. lat", "Ottoboni lat", "Ott. lat", "Urbinate lat",
+                 "Urb. lat", "Chigi", "Borghese", "Borgia lat", "Rossi",
+                 "Archivio di San Pietro", "Vat. gr")
+
+def strip_diacritic_noise(s):
+    """Fold the OCR circumflex/umlaut noise used as a key for clustering."""
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def city_cluster_key(c):
+    """Cluster key for OCR variants of one city name: diacritics folded, the
+    OCR's split words rejoined ('S ËL ESTAT', 'W OLFENB ÜTTEL', 'TORTO SA') and
+    Y/V, 0/O, 1/I confusions folded ('PADOYA', 'YENEZ1A', 'K0BENHAVN')."""
+    k = strip_diacritic_noise(c.replace("Ø", "O").replace("ø", "o"))
+    k = re.sub(r"[^a-z0-9()]", "", k)
+    return k.translate(str.maketrans({"y": "v", "0": "o", "1": "i"}))
+
+
+def fix_vatican_shelfmark(rest):
+    """rest = everything after 'VATICAN,'. Repair fonds spelling & stray comma."""
+    s = rest.strip().rstrip(".")
+    s = s.replace("Palat, lat.", "Palat. lat.").replace("Palat,lat.", "Palat. lat.")
+    s = re.sub(r"\bYat\. lat", "Vat. lat", s)
+    s = re.sub(r"\bBeg\. lat", "Reg. lat", s)
+    s = re.sub(r",\s*lat\.", ". lat.", s)   # any 'Fonds, lat.' -> 'Fonds. lat.'
+    return s.strip()
+
+
+def normalise_shelf_key(city, shelfmark):
+    """Grouping key for a manuscript: city + cote, diacritic/space-insensitive,
+    element and membra suffixes removed."""
+    sm = elements.strip_for_key(shelfmark or "")   # drops element/part/membrum
+    sm = strip_diacritic_noise(sm)
+    sm = re.sub(r"[^a-z0-9+]", "", sm)   # alphanumeric (+ membra joiner) only
+    citykey = re.sub(r"[^a-z0-9]", "", strip_diacritic_noise(city))
+    return f"{citykey}|{sm}"
+
+
+# Letters the OCR confuses with each other or with digits in shelfmarks
+# ('Voss. lat. O. 79' / 'Yoss. lat. 0. 79', 'Clm' / 'Cim', 'Rheinau' / 'Rheinan',
+# 'Sankt Gallen' / 'Sankt Galien'). Folding them is used ONLY to decide that two
+# keys name the same book; digit-for-digit differences ('Chartres 497' / '498',
+# two genuine volumes) are never folded.
+_CONFUSABLE = str.maketrans({"o": "0", "y": "v", "i": "1", "l": "1", "n": "u"})
+
+
+def _fold(key):
+    return key.translate(_CONFUSABLE)
+
+
+# Fonds abbreviations written several ways ('Ottob. lat.' / 'Ottoboni lat.',
+# 'Urbin. lat.' / 'Urbinate lat.', 'n. a. lat.' / 'nouv. acq. lat.',
+# 'Z. L. 497 (coll. 1811)' / 'Z. L. 497 (1811)'): applied to the folded key.
+_FONDS = [(re.compile(r"0tt0b(0u1)?1at"), "0tt0b1at"),
+          (re.compile(r"urb1u(ate)?1at"), "urb1u1at"),
+          (re.compile(r"(u0uvacq|ua1?)1at(?=\d)|ua1(?=\d)"), "ua1"),
+          (re.compile(r"(?<=z1\d)c011|(?<=z1\d\d)c011|(?<=z1\d\d\d)c011"), ""),
+          (re.compile(r"b0d1(ev)?(?=\d)"), "b0d1")]
+
+
+def _fkey(key):
+    k = key.translate(_CONFUSABLE)
+    for rx, rep in _FONDS:
+        k = rx.sub(rep, k)
+    return k
+
+
+def _digits(s):
+    return re.sub(r"\D", "", s)
+
+
+# an OCR-garbled element numeral left on the end of a key ('598vih' for
+# '598-VIII', '864fdgi' for '864 FDG(i)', '1625m' for '1625-III')
+_GARBLE = re.compile(r"^[1vxhmjfdgpe0-9]{1,6}$")
+
+
+def _tail_split(raw):
+    """'reglat598vih' -> ('reglat598', 'vih'): text up to the last digit, and a
+    trailing letters-only remainder (a garbled element numeral)."""
+    m = re.match(r"^(.*\d)([a-z]{0,5})$", raw)
+    return (m.group(1), m.group(2)) if m else (raw, "")
+
+
+def _same_book(sa, sb, ra="", rb=""):
+    """Shelf parts (folded) of two keys that Munk Olsen's 'Vid.' says are one
+    book: equal; one extends the other by an old number in parentheses or a
+    garbled element; or the same digits with a small spelling difference
+    (never a digit-for-digit difference such as 'Chartres 497' / '498')."""
+    if sa == sb:
+        return True
+    short, long_ = sorted((sa, sb), key=len)
+    if len(short) >= 3 and long_.startswith(short):
+        ext = long_[len(short):]
+        if (ext.isdigit() and len(ext) >= 2) or _GARBLE.match(ext):
+            return True
+    # digits from the UNFOLDED shelfmarks (folding turns 'l' into '1')
+    if _digits(ra) and _digits(ra) == _digits(rb):
+        if levenshtein(sa, sb) <= 3 or long_.endswith(short):
+            return True
+    # both carry a garbled element after the same text: '598vih' / '598yiii'
+    (ha, ta), (hb, tb) = _tail_split(ra), _tail_split(rb)
+    if ha and ha == hb and (ta or tb) and levenshtein(ta, tb) <= 3:
+        return True
+    return False
+
+
+def merge_ocr_variants(notices):
+    """Unite manuscripts whose keys differ only by OCR noise.
+
+    1. City spellings that Munk Olsen's own 'Vid.' cross-reference (secondary
+       notice -> principal notice of the same book) shows to be OCR variants
+       ('HEUIGENKREUZ' -> 'HEILIGENKREUZ') are corrected everywhere.
+    2. Keys identical after confusable folding are united.
+    3. Keys joined by a 'Vid.' are united when the shelfmarks agree up to OCR
+       noise (see _same_book).
+    Each group takes its most frequent spelling (ties: the principal notice)."""
+    by_ref = {n["ref"]: n for n in notices}
+    city_n = Counter(n["city"] for n in notices)
+
+    def vid_pairs():
+        for n in notices:
+            for x in n.get("xrefs", []):
+                t = by_ref.get(x.get("target_ref") or "")
+                if x.get("kind") == "Vid" and t and t is not n:
+                    yield n, t
+
+    # 1. Vid.-evidenced city corrections
+    city_fix = {}
+    for n, t in vid_pairs():
+        if n["city"] == t["city"] or not n["city"] or not t["city"]:
+            continue
+        (ca, sa), (cb, sb) = (_fkey(n["shelf_key"]).split("|", 1),
+                              _fkey(t["shelf_key"]).split("|", 1))
+        ra, rb = n["shelf_key"].split("|", 1)[1], t["shelf_key"].split("|", 1)[1]
+        if levenshtein(ca, cb) <= 2 and _same_book(sa, sb, ra, rb):
+            bad, good = sorted((n["city"], t["city"]), key=lambda c: (city_n[c], c))
+            city_fix.setdefault(bad, good)
+    for c in list(city_fix):            # resolve chains A -> B -> C
+        seen = {c}
+        while city_fix[c] in city_fix and city_fix[c] not in seen:
+            seen.add(city_fix[c])
+            city_fix[c] = city_fix[city_fix[c]]
+    for n in notices:
+        if n["city"] in city_fix:
+            n["city"] = city_fix[n["city"]]
+            n["shelf_key"] = normalise_shelf_key(n["city"], n["shelfmark"])
+
+    parent = {}
+
+    def find(k):
+        parent.setdefault(k, k)
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+
+    def union(a, b):
+        parent[find(a)] = find(b)
+
+    # 2. confusable-folded identity
+    by_fold = defaultdict(list)
+    for n in notices:
+        find(n["shelf_key"])
+        by_fold[_fkey(n["shelf_key"])].append(n["shelf_key"])
+    for keys in by_fold.values():
+        for k in keys[1:]:
+            union(keys[0], k)
+
+    # 3. Vid.-confirmed joins
+    n_vid = 0
+    for n, t in vid_pairs():
+        if find(n["shelf_key"]) == find(t["shelf_key"]):
+            continue
+        (ca, sa), (cb, sb) = (_fkey(n["shelf_key"]).split("|", 1),
+                              _fkey(t["shelf_key"]).split("|", 1))
+        ra, rb = n["shelf_key"].split("|", 1)[1], t["shelf_key"].split("|", 1)[1]
+        if ca == cb and _same_book(sa, sb, ra, rb):
+            union(n["shelf_key"], t["shelf_key"])
+            n_vid += 1
+
+    groups = defaultdict(list)
+    for n in notices:
+        groups[find(n["shelf_key"])].append(n)
+    n_merged = 0
+    for nn in groups.values():
+        cnt = Counter(n["shelf_key"] for n in nn)
+        if len(cnt) == 1:
+            continue
+        principal = {n["shelf_key"] for n in nn if not n.get("is_secondary")}
+        # ties: the spelling with fewer OCR tell-tales ('Yoss.', 'qi3', 'ady')
+        def noise(k):
+            return len(re.findall(r"y|(?<=[a-z])i(?=\d)|(?<=\d)[ilo]", k))
+        rep = max(cnt, key=lambda k: (cnt[k], k in principal, -noise(k), len(k), k))
+        for n in nn:
+            if n["shelf_key"] != rep:
+                n["shelf_key_raw"] = n["shelf_key"]
+                n["shelf_key"] = rep
+                n_merged += 1
+    print(f"OCR-variant merge: {len(city_fix)} city spellings corrected "
+          f"{sorted(city_fix.items())}; {n_merged} notices re-keyed "
+          f"({n_vid} joins confirmed by 'Vid.')")
+
+
+_V_WORDS = {"Yoss": "Voss", "Yindob": "Vindob", "Yesp": "Vesp", "Yerein": "Verein",
+            "Yat": "Vat", "Yitt": "Vitt"}
+
+
+def fix_v_as_y(sm):
+    """'Yoss. lat. Q. 79' -> 'Voss. lat. Q. 79'; roman 'IY' / 'XXIY' / 'YIII'
+    -> 'IV' / 'XXIV' / 'VIII' (a token of roman letters only, with a Y)."""
+    if not sm or "Y" not in sm:
+        return sm
+    sm = re.sub(r"\b(" + "|".join(_V_WORDS) + r")\b", lambda m: _V_WORDS[m.group(1)], sm)
+    return re.sub(r"\b(?=[IVXLCY]*[IVXL])(?=[IVXLC]*Y)[IVXLCY]{2,}\b",
+                  lambda m: m.group(0).replace("Y", "V"), sm)
+
+
+def main():
+    notices = json.load(open(os.path.join(RAW, "notices_parsed.json"), encoding="utf-8"))
+    place_over, lib_over = load_overrides()
+
+    # ---- repair Vatican-style shelfmarks & absorbed-library cities ----
+    for n in notices:
+        raw_city = n["shelf_city_raw"]
+        if raw_city in CITY_ABSORBED_LIB and not n["shelf_library_raw"].strip():
+            n["shelf_library_raw"] = CITY_ABSORBED_LIB[raw_city]
+        city = place_over.get(raw_city) or CITY_FIX.get(raw_city, raw_city)
+        city = re.sub(r"^SANKT\s+G\w*\s+ALLEN$", "SANKT GALLEN", city)
+        # fold diacritic OCR noise for the canonical display (keep Kristeller caps)
+        city = city.replace("Ô", "Ö").replace("ô", "ö")
+        n["city"] = city
+
+        if city.upper().startswith("VATICAN"):
+            # reassemble fonds+cote from library+shelfmark fields
+            rest = n["shelf_library_raw"]
+            if n["shelf_shelfmark_raw"]:
+                rest = (rest + ", " + n["shelf_shelfmark_raw"]).strip(", ")
+            rest = fix_vatican_shelfmark(rest)
+            rest = re.sub(r"\s*,\s*", " ", rest).strip()   # drop stray fonds comma
+            n["library"] = "Biblioteca Apostolica Vaticana"
+            n["shelfmark"] = rest
+        else:
+            n["library"] = n["shelf_library_raw"]
+            n["shelfmark"] = n["shelf_shelfmark_raw"]
+
+        # finalise element: prefer one found in stage 4; else strip it here
+        # (Vatican fonds carry the element inside the reassembled shelfmark)
+        bare, _eraw, ecanon, part = elements.split_element(n["shelfmark"])
+        n["element"] = n.get("shelf_element") or ecanon or part
+        n["shelfmark"] = bare
+
+    # ---- city canonicalisation: merge diacritic-OCR variants of one city ----
+    # Manuscript grouping already folds diacritics, but the place facet and the
+    # per-place page slug key on the exact city string, so unmerged variants
+    # (ZÜRICH / ZURICH) would double-count a city and collide at the same slug,
+    # one page silently overwriting the other. Cluster by diacritic-folded form
+    # and remap to a single representative; explicit place_overrides (applied
+    # above) fix which spelling is canonical where frequency alone is wrong.
+    city_count = Counter(n["city"] for n in notices)
+    city_groups = defaultdict(list)
+    for c in city_count:
+        city_groups[city_cluster_key(c)].append(c)
+    city_canon = {}
+    for folded, variants in city_groups.items():
+        # prefer a spelling without OCR tell-tales (a Y for V, a digit, a word
+        # split by stray spaces) over a merely more frequent one
+        def clean(c):
+            return not re.search(r"\d|(?<=[AEIOU])Y|Y(?=[AEIOU])|\b\w{1,2} \w", c)
+        rep = max(variants, key=lambda c: (clean(c), city_count[c], len(c), c))
+        for c in variants:
+            city_canon[c] = rep
+    merged = {c: r for c, r in city_canon.items() if c != r}
+    for n in notices:
+        n["city"] = city_canon[n["city"]]
+
+    # ---- library canonicalisation within a city ----
+    # 1) explicit overrides, 2) cluster remaining spellings by edit distance <=2
+    #    (merges OCR letter-swaps like Rijksuni[v/y]ersiteit, Sti[f/î]tsbibliothek)
+    by_city_lib = defaultdict(Counter)
+    for n in notices:
+        by_city_lib[n["city"]][n["library"]] += 1
+    lib_canon = {}
+    for city, counter in by_city_lib.items():
+        libs = sorted(counter, key=lambda l: (-counter[l], len(l)))  # frequent first
+        reps = []            # chosen canonical representatives
+        for lib in libs:
+            folded = strip_diacritic_noise(lib)
+            match = None
+            for rep in reps:
+                if folded == strip_diacritic_noise(rep) or \
+                   levenshtein(folded, strip_diacritic_noise(rep)) <= 2:
+                    match = rep
+                    break
+            if match is None:
+                reps.append(lib)
+                match = lib
+            lib_canon[(city, lib)] = match
+    for n in notices:
+        key = (n["city"], n["library"])
+        n["library"] = lib_over.get(key) or lib_canon.get(key, n["library"])
+
+    # ---- normalised shelfmark key for grouping ----
+    for n in notices:
+        n["shelf_key"] = normalise_shelf_key(n["city"], n["shelfmark"])
+    merge_ocr_variants(notices)
+
+    # ---- fragments without a shelfmark number ('Fragm. s. c.', 's. c.') ----
+    # Sharing 'MELK, Stiftsbibliothek, Fragm. s. c.' says only that two
+    # fragments sit unnumbered in one library (or, with the library ignored by
+    # the key, in two: Clare / Magdalene College, Cambridge). Such notices form
+    # one book only where Munk Olsen links them (Vid. / cf.); otherwise each
+    # stands alone. The component holding the earliest notice keeps the key.
+    by_ref = {n["ref"]: n for n in notices}
+    sc_groups = defaultdict(list)
+    for n in notices:
+        if not re.search(r"\d", n["shelf_key"].split("|", 1)[1]):
+            sc_groups[n["shelf_key"]].append(n)
+    n_split = 0
+    for key, nn in sc_groups.items():
+        if len(nn) < 2:
+            continue
+        parent = {n["ref"]: n["ref"] for n in nn}
+
+        def find(r):
+            while parent[r] != r:
+                parent[r] = parent[parent[r]]
+                r = parent[r]
+            return r
+        for n in nn:
+            for x in n.get("xrefs", []):
+                if x.get("target_ref") in parent:
+                    parent[find(n["ref"])] = find(x["target_ref"])
+        comps = defaultdict(list)
+        for n in nn:
+            comps[find(n["ref"])].append(n)
+        order = lambda n: (vols.ORDER.index(n["source_volume"])
+                           if n["source_volume"] in vols.ORDER else 99,
+                           n["author_idx"], n["is_commentary"], float(n["number"]))
+        ranked = sorted(comps.values(), key=lambda c: min(map(order, c)))
+        for comp in ranked[1:]:
+            first = min(comp, key=order)
+            for n in comp:
+                n["shelf_key_unsplit"] = n["shelf_key"]
+                n["shelf_key"] = f'{key}|{first["ref"]}'
+            n_split += 1
+    print(f"unnumbered-fragment groups split into separate books: {n_split}")
+
+    # ---- III.2 relocations: 'Voir Krakow, … (Apvl. B. 58.5**)' ----
+    # The book of an earlier notice is now described under another notice (a
+    # new location, or a part re-united with its codex): group the earlier
+    # notice with that book, keeping its own shelfmark as a former one.
+    by_ref = {n["ref"]: n for n in notices}
+    for n in notices:
+        t = by_ref.get(n.get("relocated_to"))
+        if t and t["shelf_key"] != n["shelf_key"]:
+            n["shelf_key_former"] = n["shelf_key"]
+            n["shelf_key"] = t["shelf_key"]
+
+    # ---- display shelfmark: the OCR reads V as Y ('Yoss. lat.' = Voss. lat.,
+    # 'IY' = IV). Corrected after grouping, so keys and manuscript ids are
+    # unchanged; the printed page (linked from each notice) is the authority.
+    n_vy = 0
+    for n in notices:
+        fixed = fix_v_as_y(n["shelfmark"])
+        if fixed != n["shelfmark"]:
+            n["shelfmark"], n_vy = fixed, n_vy + 1
+    print(f"shelfmarks with V read as Y corrected for display: {n_vy}")
+
+    json.dump(notices, open(os.path.join(RAW, "notices_auth.json"), "w",
+              encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # ---- emit reviewable authority CSVs ----
+    os.makedirs(AUTH, exist_ok=True)
+    places = Counter((n["shelf_city_raw"], n["city"]) for n in notices)
+    with open(os.path.join(AUTH, "places.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["raw_city", "canonical_city", "count"])
+        for (raw, canon), c in sorted(places.items(), key=lambda x: -x[1]):
+            w.writerow([raw, canon, c])
+    libs = Counter((n["city"], n["shelf_library_raw"], n["library"]) for n in notices)
+    with open(os.path.join(AUTH, "libraries.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["city", "raw_library", "canonical_library", "count"])
+        for (city, raw, canon), c in sorted(libs.items(), key=lambda x: (-x[1])):
+            w.writerow([city, raw, canon, c])
+
+    # ---- report ----
+    ncities = len({n["city"] for n in notices})
+    nlibs = len({(n["city"], n["library"]) for n in notices})
+    nkeys = len({n["shelf_key"] for n in notices})
+    print(f"notices={len(notices)}  distinct cities={ncities}  "
+          f"distinct (city,library)={nlibs}  distinct shelf_keys (manuscripts)={nkeys}")
+    if merged:
+        print("merged city spellings:", {k: v for k, v in sorted(merged.items())})
+    vat = [n for n in notices if n["city"].upper().startswith("VATICAN")]
+    print("\nVatican sample after repair:")
+    for n in vat[:6]:
+        print(f"  {n['ref']:12s} lib={n['library']!r} shelfmark={n['shelfmark']!r} key={n['shelf_key']!r}")
+    print("\nLargest reconstructed manuscripts (most author-notices sharing a shelf_key):")
+    keyc = Counter(n["shelf_key"] for n in notices)
+    for k, c in keyc.most_common(8):
+        refs = [n["ref"] for n in notices if n["shelf_key"] == k]
+        print(f"  {c}x  {k}  -> {refs[:6]}")
+
+
+if __name__ == "__main__":
+    main()

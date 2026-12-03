@@ -1,0 +1,6 @@
+# Never commit the source PDF (copyright: Munk Olsen 1982 / Persée)
+*.pdf
+pipeline/_raw/
+__pycache__/
+.DS_Store
+*.pyc

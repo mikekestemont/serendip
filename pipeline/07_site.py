@@ -1,0 +1,1023 @@
+#!/usr/bin/env python3
+"""
+Stage 6 — Generate the static Serendip site into site/ .
+
+Pre-renders citable pages: index, search, browse (authors/places/dates/
+composite), one page per author, per place, per manuscript, plus about /
+methodology / glossary. Pure static HTML + shared CSS/JS; relative paths so it
+works at any base path (e.g. GitHub Pages /serendip/). Needs .nojekyll (present).
+"""
+import os, re, json, html, unicodedata, datetime, shutil
+from collections import defaultdict
+from importlib.machinery import SourceFileLoader
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+notice_body = SourceFileLoader("notice_body",
+                               os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                            "notice_body.py")).load_module()
+humanize_date = notice_body.humanize_date
+SITE = os.path.join(HERE, "..", "site")
+DATA = os.path.join(SITE, "data")
+BUILD_DATE = datetime.date.today().isoformat()
+
+def L(x): return json.load(open(os.path.join(DATA, x), encoding="utf-8"))
+MSS = L("manuscripts.json")
+NOTICES = {n["ref"]: n for n in L("notices.json")}
+AUTHORS = L("authors.json")
+PLACES = L("places.json")
+STATS = L("stats.json")
+WORKS = L("works.json")
+AUTH_BY_ABBR = {a["abbr"]: a for a in AUTHORS}
+MS_BY_ID = {m["id"]: m for m in MSS}
+WORK_BY_ID = {w["id"]: w for w in WORKS}
+
+# ---- volumes (Tome I 1982, Tome II 1985 …): citations & Persée links ----
+VOLS = {v["id"]: v for v in STATS["volumes"]}
+VOL_IDS = [v["id"] for v in STATS["volumes"]]
+PERSEE = VOLS[VOL_IDS[0]]["persee"]
+SCOPE = ("Tome&nbsp;I" if len(VOL_IDS) == 1 else
+         f"Tomes&nbsp;{VOL_IDS[0]}–{VOL_IDS[-1]}")
+SCOPE_TXT = SCOPE.replace("&nbsp;", " ")
+YEARS = "–".join(str(VOLS[v]["year"]) for v in (VOL_IDS[0], VOL_IDS[-1])) \
+    if len(VOL_IDS) > 1 else str(VOLS[VOL_IDS[0]]["year"])
+# the florilegia are catalogued as a chapter but are not an author
+CLASSICAL = [a for a in AUTHORS if a["abbr"] != "Floril."]
+AUTHOR_SPAN = f'{CLASSICAL[0]["common"]} to {CLASSICAL[-1]["common"]}'
+HAS_FLORIL = len(CLASSICAL) < len(AUTHORS)
+# Tome III.2 (1989), Addenda et corrigenda: the SOURCE volume of the notices
+# it adds (they belong to Tome I/II chapters) and of its supplements
+ADD = STATS.get("addenda")
+SRC = dict(VOLS)
+if ADD:
+    SRC["III.2"] = {"id": "III.2", "label": ADD["label"], "year": ADD["year"],
+                    "persee": ADD["persee"], "title": ADD["title"]}
+PERSEE_LINKS = " · ".join(f'<a href="{SRC[v]["persee"]}">{SRC[v]["label"].replace(" ", "&nbsp;")}</a>'
+                          for v in SRC)
+
+
+def persee(v, page=None):
+    """Persée URL of a volume; with a printed page, deep-link to that page
+    (Persée anchors each page as <doc>_T1_<page:04d>_0000)."""
+    url = SRC.get(v, VOLS[VOL_IDS[0]])["persee"]
+    if page is not None and str(page).isdigit():
+        url += f"#{url.rsplit('/', 1)[1]}_T1_{int(page):04d}_0000"
+    return url
+
+
+def src(n):
+    """The volume a notice is printed in (III.2 for an addenda notice)."""
+    return n.get("source_volume") or n["volume"]
+
+
+ADD_FIELDS = {"CAT": "catalogues", "DESCR": "descriptions", "FACS": "facsimiles",
+              "BIBL": "bibliography", "RENS": "information", "INDIC": "indication",
+              "OR": "origin", "LOC": "provenance", "GL": "glosses",
+              "ACC": "accessories", "CLASS": "classical texts", "CONT": "context",
+              "COMP": "quire structure", "ILL": "illustrations", "NOT": "notabilia"}
+
+
+if ADD:
+    _q = ADD["qa"]
+    ADD_HOME = (f'The <a href="{ADD["persee"]}">Addenda et corrigenda</a> of Tome&nbsp;III.2 (1989) are '
+                f'included: {ADD["n_new_notices"]} notices Munk&nbsp;Olsen added later '
+                f'({ADD["n_new_manuscripts"]} manuscripts or fragments new to the catalogue) and his '
+                f'supplements to {ADD["n_supplemented"]} earlier notices. ')
+    ADD_ABOUT = (f'<b>The Addenda et corrigenda</b> of Tome&nbsp;III.2 (1989) are folded in. They add '
+                 f'{ADD["n_new_notices"]} notices to the chapters of Tomes&nbsp;I–II — '
+                 f'{ADD["n_new_manuscripts"]} manuscripts or fragments new to the catalogue (Munk&nbsp;Olsen '
+                 f'speaks of “près de deux cents”), the rest further texts in books already known — and '
+                 f'supplement {ADD["n_supplemented"]} earlier notices with new descriptions, facsimiles '
+                 f'and bibliography. Each such notice names the kinds of information III.2 adds and links to its page '
+                 f'(contents rows it adds are not yet parsed into the work tags). Where '
+                 f'Munk&nbsp;Olsen revises a date ({ADD["n_redated"]} notices) or states a new origin plainly, '
+                 f'the revision replaces the original in the facets and the original is shown beside it; '
+                 f'where he only discusses the origin, the notice says so and the facet is unchanged. '
+                 f'{ADD["n_relocated"]} books moved or were re-united (Berlin manuscripts now in Kraków; '
+                 f'a London part described with its Munich codex) and are filed under the later '
+                 f'description, the earlier shelfmark kept, and searchable, as an “earlier entry”. The provisional '
+                 f'list of new manuscripts at the front of Tome&nbsp;II (1985) is superseded by III.2 and '
+                 f'not ingested separately. ')
+    ADD_METHOD = (f'<li><b>Addenda.</b> Tome&nbsp;III.2 repeats the chapter heads of Tomes&nbsp;I–II '
+                  f'(“Chapitre vii (t.&nbsp;I, p.&nbsp;61-86)”); each is bound to its chapter by that '
+                  f'printed page range, which survives OCR damage to the roman numeral. Only the '
+                  f'<i>Catalogue</i> blocks are read (bibliography and incipit blocks carry look-alike '
+                  f'tokens). Of {_q["n_entries"]} entries, a siglum absent from Tomes&nbsp;I–II is a '
+                  f'new notice and a known one a supplement; {len(_q["letter_swaps"])} whose B/C letter '
+                  f'differs from the earlier volume but whose number and city agree are bound to the '
+                  f'existing notice (B and C share one number series). Every supplement\'s heading '
+                  f'names the same city as the notice it attaches to, up to OCR spelling. Checked '
+                  f'against Munk&nbsp;Olsen\'s own <i>Index des manuscrits</i>, which stars every '
+                  f'addenda notice (two stars) and every supplemented one (one star); joint headings such as <span class="sig">[C. 114-C. 115]</span> are expanded to each notice. The remaining differences are misreadings of the index itself (a B read as C), 27 single-starred notices for which the catalogue part of III.2 prints no heading under their shelfmark (655 of the 685 single stars are matched; what the other stars refer to is not ingested), and a handful of starred numbers for which III.2 prints no notice — <span class="sig">Cic. C. 265.5</span> (a 1976 Sotheby\'s sale) appears only in its incipit and library lists. Fragments without a shelfmark number (<i>Fragm. s.&nbsp;c.</i>) are taken as one book only where Munk&nbsp;Olsen links them by <i>Vid.</i> or <i>cf.</i>; sharing an unnumbered shelfmark in one library is not evidence enough, and this also separates a few such groupings made earlier in Tomes&nbsp;I–II.</li>')
+else:
+    ADD_HOME = ADD_ABOUT = ADD_METHOD = ""
+
+
+def addenda_html(n, depth=1):
+    """What Munk Olsen's III.2 adds to a notice — structured, with the page."""
+    out = []
+    if n.get("source_volume") == "III.2":
+        out.append(f'<span class="badge ghost">new in {e(SRC["III.2"]["label"])} ({SRC["III.2"]["year"]})</span> '
+                   f'Not in the {e(SRC[n["volume"]]["label"])} catalogue: Munk&nbsp;Olsen added this notice '
+                   f'to chapter {roman_num(n["roman"])} in the Addenda et corrigenda.')
+    for a in n.get("addenda") or []:
+        bits = []
+        if a.get("relocated_to"):
+            t = NOTICES.get(a["relocated_to"])
+            lk = (f'<a href="{"../" * depth}manuscript/{e(t["ms_id"])}.html">{e(a["relocated_to"])}</a>'
+                  if t else e(a["relocated_to"]))
+            bits.append(f'III.2 describes it as part of the book under {lk}')
+        if a.get("applied_date"):
+            was = f' (was {e(humanize_date(n["date_original"]))})' if n.get("date_original") else ""
+            bits.append(f'revised date <b>{e(humanize_date(a["date_label"]))}</b>{was}')
+        if a.get("origin"):
+            was = f' (was {e(n["origin_original"])})' if n.get("origin_original") else ""
+            bits.append(f'origin <b>{e(a["origin"])}</b>{was}')
+        elif a.get("origin_discussed"):
+            bits.append("the origin is discussed afresh")
+        rest = [ADD_FIELDS[f] for f in a.get("fields", []) if f not in ("OR",) and f in ADD_FIELDS]
+        if rest:
+            bits.append("adds " + ", ".join(rest))
+        where = ("Addenda novissima" if a.get("section") == "novissima" else "Addenda et corrigenda")
+        out.append(f'<b>{where}</b>, {e(SRC["III.2"]["label"])}, '
+                   f'<a href="{persee("III.2", a["printed_page"])}" target="_blank" rel="noopener">p.&nbsp;{a["printed_page"]}</a>'
+                   + (": " + "; ".join(bits) if bits else "") + ".")
+    if not out:
+        return ""
+    return ('<div class="addenda small">' + "".join(f"<div>{x}</div>" for x in out) + "</div>")
+
+
+def roman_num(n):
+    """Chapter number in Munk Olsen's lower-case roman style (26 -> 'xxvi')."""
+    out = ""
+    for v, r in ((50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")):
+        while n >= v:
+            out, n = out + r, n - v
+    return out
+
+
+QA = [v["qa"] for v in STATS["volumes"]]
+QA_HEAD_OK = sum(q["head_ranges_ok"] for q in QA)
+QA_HEAD_N = sum(q["head_ranges_checked"] for q in QA)
+QA_SERIES = sum(q["n_series"] for q in QA)
+QA_NONASC = sum(q["n_non_ascending"] for q in QA)
+QA_CHAPTERS = sum(q["n_chapters"] for q in QA)
+_XR = [x for n in NOTICES.values() for x in n["xrefs"] if x.get("target_ref")]
+XR_N = len(_XR)
+XR_OK = sum(1 for x in _XR if x.get("target_ms"))
+XR_LETTER = sum(1 for x in _XR if x.get("matched_ref"))
+XR_ADD = sum(1 for x in _XR if not x.get("target_ms") and re.search(r"\.5$", x["target_ref"]))
+
+
+def mo_page(v, p):
+    """Compact page citation: 'Munk Olsen II, p. 406'."""
+    return f'Munk&nbsp;Olsen {e(v)}, p.&nbsp;{e(p)}' if p else f'Munk&nbsp;Olsen {e(v)}'
+
+
+def tm_work_url(w):
+    """Trismegistos' own stable URI for the authorwork, where a confident match
+    exists (the record names its author, which for pseudepigrapha and
+    commentaries is not the chapter's author)."""
+    if w.get("tm_work_id"):
+        return f'https://www.trismegistos.org/authorwork/{w["tm_work_id"]}'
+    return None
+
+
+def _yr(y):
+    return f"{-y} BC" if y < 0 else (f"AD {y}" if y > 0 else "0")
+
+
+def work_date(w):
+    """Human date-range for a work from its TM composition years (earliest
+    first; spans BC/AD cleanly). A reversed range in the source (y1 > y2) is
+    a data error, not a range to reorder, so it is suppressed."""
+    try:
+        y1, y2 = int(w["work_y1"]), int(w["work_y2"])
+    except (ValueError, KeyError, TypeError):
+        return ""
+    if y1 > y2:
+        return ""
+    lo, hi = y1, y2
+    if lo == hi:
+        return _yr(lo)
+    if hi < 0:
+        return f"{-lo}–{-hi} BC"
+    if lo >= 0:
+        return f"AD {lo}–{hi}"
+    return f"{-lo} BC – AD {hi}"
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower() or "x"
+
+AUTHOR_SLUG = {a["abbr"]: slug(a["abbr"]) for a in AUTHORS}
+e = lambda s: html.escape(str(s if s is not None else ""))
+ROM = {8:"VIII",9:"IX",10:"X",11:"XI",12:"XII",13:"XIII",14:"XIV",15:"XV"}
+
+def badge(letter):
+    cls = letter.rstrip("c") or "A"
+    lab = {"A":"A · before 9th c.","B":"B · 9th–10th c.","C":"C · 11th–12th c."}.get(letter.rstrip("c"), letter)
+    if letter.endswith("c"): lab = "comm."
+    k = "c" if letter.endswith("c") else letter
+    return f'<span class="badge {k}" title="Munk Olsen siglum class">{e(lab)}</span>'
+
+def author_name_short(abbr):
+    a = AUTH_BY_ABBR.get(abbr, {})
+    return a.get("common") or a.get("name") or abbr
+
+# ---------------------------------------------------------------- layout ----
+NAV = [("", "Home", "index.html"), ("search", "Search", "search.html"),
+       ("authors", "Authors", "browse/authors.html"),
+       ("works", "Works", "browse/works.html"),
+       ("places", "Places", "browse/places.html"),
+       ("dates", "Dates", "browse/dates.html"),
+       ("composite", "Composite codices", "browse/composite.html"),
+       ("about", "About", "about.html"),
+       ("glossary", "Glossary", "glossary.html")]
+
+def page(title, body, depth=0, active="", desc="", narrow=False):
+    pre = "../" * depth
+    def navlink(key, lab, href):
+        cur = ' aria-current="page"' if active == key else ''
+        return f'<a href="{pre}{href}"{cur}>{e(lab)}</a>'
+    nav = "".join(navlink(*item) for item in NAV)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)} · Serendip</title>
+<meta name="description" content="{e(desc)}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128220;</text></svg>">
+<link rel="stylesheet" href="{pre}assets/styles.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="{pre}index.html"><span class="mark">&#10070;</span> Serendip <small>Classical Latin Manuscripts</small></a>
+<nav class="main">{nav}</nav>
+</div></header>
+<main class="{'narrow' if narrow else ''}">
+{body}
+</main>
+<footer class="foot"><div class="in">
+<span>Data derived from B. Munk&nbsp;Olsen, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>, {SCOPE} (CNRS, {YEARS}), digitised by Persée ({PERSEE_LINKS}).</span>
+<span>Serendip · research tool · built {BUILD_DATE} · <a href="{pre}methodology.html">methodology</a></span>
+</div></footer>
+</body></html>"""
+
+def write(relpath, content):
+    fp = os.path.join(SITE, relpath)
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, "w", encoding="utf-8").write(content)
+
+# ---------------------------------------------------------- components ----
+def ms_shelf_display(m):
+    tail = m["shelfmark"]
+    return f'{e(m["city"])}, {e(m["library"])}, <span class="sig">{e(tail)}</span>'
+
+def ms_row(m, depth):
+    pre = "../" * depth
+    au = " · ".join(author_name_short(a) for a in m["authors"])
+    comp = ""
+    if m.get("composite_kind") == "together":
+        comp = ' <b>composite</b>'
+    elif m.get("composite_kind") == "factice":
+        comp = ' <b>factice</b>'
+    dead = ' <span class="badge dead">destroyed</span>' if m["state"]=="destroyed" else (
+           ' <span class="badge ghost">lost</span>' if m["state"]=="lost" else "")
+    return (f'<li><a class="rec" href="{pre}manuscript/{m["id"]}.html">'
+            f'<span class="sm">{e(m["city"])}, {e(m["library"])}, {e(m["shelfmark"])}{dead}</span>'
+            f'<span class="right" title="Munk Olsen: {e(m["date_label"] or "")}">{e(humanize_date(m["date_label"]) or "—")}{comp}</span>'
+            f'<span class="meta">{e(au)}</span></a></li>')
+
+# --------------------------------------------------------------- INDEX ----
+def build_index():
+    s = STATS
+    # Feature a codex with POSITIVE evidence of a single unit: all notices share
+    # one explicit element (e.g. Bruxelles 10066-10077, all in element VI),
+    # preferred over those merely lacking element markers; then by author count.
+    # feature a book of several authors, not an anthology of excerpts
+    tog = [m for m in MSS if m.get("composite_kind") == "together"
+           and "Floril." not in m["authors"]]
+    def feat_key(m):
+        return (1 if len(m.get("elements") or []) == 1 else 0,
+                m["n_authors"], m["n_notices"])
+    feat = max(tog, key=feat_key, default=MSS[0])
+    feat_au = ", ".join(author_name_short(a) for a in feat["authors"])
+    feat_el = (feat.get("elements") or [None])[0]
+    feat_unit = (f'all {feat["n_authors"]} sit in the same part of the codex (element {e(feat_el)})'
+                 if feat_el else
+                 'Munk Olsen records them under one shelfmark with no separate parts')
+    tiles = [
+        ("browse/authors.html", "Browse by author", f'{len(CLASSICAL)} classical authors, {e(AUTHOR_SPAN)}' + (' — and the florilegia' if HAS_FLORIL else '')),
+        ("browse/works.html", "Browse by work", f'{len(WORKS)} texts, dated and linked to Trismegistos'),
+        ("browse/places.html", "Browse by place", f'{s["n_cities"]} cities and their libraries'),
+        ("browse/dates.html", "Browse by date", 'manuscripts across the IX<sup>th</sup>–XIII<sup>th</sup> centuries'),
+        ("browse/composite.html", "Composite codices", f'{s["n_composite_together"]} copied together, {s["n_composite_factice"]} bound later (factices)'),
+    ]
+    tilehtml = "".join(f'<a class="tile" href="{h}"><h3>{t}</h3><div class="k">{d}</div></a>' for h,t,d in tiles)
+    stat = lambda n,l: f'<div class="stat"><div class="n">{n:,}</div><div class="l">{l}</div></div>'
+    body = f"""
+<section class="hero">
+  <div class="tag">A Pinakes-style finding aid · after Munk Olsen, {SCOPE}</div>
+  <h1>Serendip</h1>
+  <p class="sub lead">A searchable, navigable catalogue of the <b>classical Latin manuscripts</b> copied from the IX<sup>th</sup> to the XII<sup>th</sup> century — reconstructed from Birger Munk&nbsp;Olsen's standard repertory. Built to reward <i>serendipity</i>: follow an author into the very codices that preserve it, and discover what travelled alongside.</p>
+</section>
+<div class="searchwrap"><form action="search.html" method="get">
+  <div class="searchbox">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input name="q" type="search" placeholder="Search shelfmarks, libraries, authors, origins — e.g. &ldquo;Reg. lat&rdquo;, &ldquo;Chartres&rdquo;, &ldquo;Cicero&rdquo;&hellip;" autofocus>
+    <kbd>Enter</kbd>
+  </div>
+</form></div>
+<div class="stats">
+  {stat(s["n_manuscripts"], "manuscripts")}
+  {stat(s["n_notices"], "catalogue notices")}
+  {stat(s["n_composite"], "composite codices")}
+  {stat(len(CLASSICAL), "classical authors")}
+  {stat(s["n_cities"], "cities")}
+  {stat(s["n_destroyed"], "destroyed / lost")}
+</div>
+<h2>Explore</h2>
+<div class="grid cols-2">{tilehtml}</div>
+
+<h2>A serendipitous codex</h2>
+<div class="callout">
+  <a href="manuscript/{feat['id']}.html"><b>{e(feat['city'])}, {e(feat['library'])}, {e(feat['shelfmark'])}</b></a>
+  ({e(humanize_date(feat['date_label']) or '')}) carries <b>{feat['n_authors']}</b> classical authors — {e(feat_au)} — and
+  {feat_unit}: a genuine medieval gathering, not a later binding of separate parts. This is what Serendip is
+  for: a reader looking up one text meets its companions in the very same book.
+</div>
+
+<h2>What this is</h2>
+<p class="muted">Serendip is a <b>research finding aid</b>, not a replacement for the printed catalogue. Every notice cites Munk&nbsp;Olsen's volume and printed page and links to the Persée digitisation ({PERSEE_LINKS}), where his full text can be read. The structured data was extracted from the OCR text layer by an open, reproducible <a href="methodology.html">pipeline</a>; it carries OCR noise, measured and disclosed on the <a href="about.html">About</a> page. Scope: <b>{SCOPE}</b>, the complete catalogue of manuscripts — {len(CLASSICAL)} classical authors ({e(AUTHOR_SPAN)}){' and the florilegia' if HAS_FLORIL else ''}. {ADD_HOME}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix) and the library histories of Tome&nbsp;III.1.</p>
+"""
+    write("index.html", page("Home", body, 0, "", f"A searchable catalogue of classical Latin manuscripts (IX–XII c.) after Munk Olsen, {SCOPE_TXT}."))
+
+# -------------------------------------------------------------- SEARCH ----
+def build_search():
+    body = """
+<h1>Search the catalogue</h1>
+<div class="searchwrap"><div class="searchbox">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+  <input id="q" type="search" placeholder="shelfmark, library, author, origin…">
+</div></div>
+<div class="layout">
+  <aside class="facets" id="facets">
+    <div class="resulthead" style="justify-content:space-between">
+      <span><span id="hits">0</span> manuscripts</span>
+      <a href="#" id="clear" class="chip">clear all</a>
+    </div>
+    <div class="grp"><label><input type="checkbox" id="composite" data-kind="composite"> <span>Composite codices only</span></label></div>
+    <div class="grp"><h4>Author</h4><div id="f-author"></div></div>
+    <div class="grp" id="grp-work"><h4>Work</h4><div id="f-work"><p class="muted small">Select an author to filter by work.</p></div></div>
+    <div class="grp"><h4>Century</h4><div id="f-century"></div></div>
+    <div class="grp"><h4>Date class (Munk Olsen)</h4>
+      <label><input type="checkbox" data-kind="cls" value="B"><span>B — s. IX–X</span></label>
+      <label><input type="checkbox" data-kind="cls" value="C"><span>C — s. XI–XII</span></label>
+      <label><input type="checkbox" data-kind="cls" value="A"><span>A — before IX (memory)</span></label>
+    </div>
+    <div class="grp"><h4>Place</h4><div id="f-place"></div></div>
+  </aside>
+  <section><div id="results"><p class="spin">Loading the catalogue…</p></div></section>
+</div>
+<script src="assets/search.js"></script>
+"""
+    write("search.html", page("Search", body, 0, "search",
+          f"Faceted search across the classical Latin manuscripts of Munk Olsen, {SCOPE_TXT}."))
+
+# ------------------------------------------------------- BROWSE: authors ---
+def build_browse_authors():
+    rows = ""
+    for a in AUTHORS:
+        tm = f' · <span class="tmtag">TM {e(a["tm_id"])}</span>' if a.get("tm_id") else ""
+        rows += (f'<li><a class="rec" href="../author/{AUTHOR_SLUG[a["abbr"]]}.html">'
+                 f'<span class="sm">{e(a["name"])}</span>'
+                 f'<span class="right">{a["n_manuscripts"]} mss · {a["n_notices"]} notices</span>'
+                 f'<span class="meta"><span class="sig">{e(a["abbr"])}</span> · ch. {roman_num(a["roman"])} · {mo_page(a["volume"], a.get("printed_start"))}{tm}</span></a></li>')
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Authors</div>
+<h1>Classical authors</h1>
+<p class="lead muted">The {len(AUTHORS)} chapters of the catalogue ({SCOPE}), in Munk&nbsp;Olsen's order: {e(AUTHOR_SPAN)}, closing with the florilegia (anthologies of excerpts), which Munk&nbsp;Olsen catalogues as a chapter of their own.</p>
+<ul class="reclist">{rows}</ul>"""
+    write("browse/authors.html", page("Authors", body, 1, "authors",
+          f"The {len(AUTHORS)} chapters (classical authors and florilegia) of Munk Olsen, {SCOPE_TXT}."))
+
+# --------------------------------------------------------- BROWSE: works ---
+def work_row(w):
+    """One work row: title (+TM deep-link), date-range, genre, witness count.
+    A div (not a single anchor) so the Trismegistos link can sit beside the
+    title without illegally nesting anchors."""
+    href = f'../search.html?work={e(w["id"])}'
+    turl = tm_work_url(w)
+    tm = (f' <a class="tmw" href="{turl}" target="_blank" rel="noopener" '
+          f'title="Trismegistos authorwork {e(w["tm_work_id"])}: {e(w["tm_title"])}">TM&nbsp;↗</a>'
+          if turl else "")
+    dt = work_date(w)
+    meta = " · ".join(filter(None, [
+        f'<span class="sig">{e(w["key"])}</span>',
+        f'<span class="wd">{dt}</span>' if dt else "",
+        f'<span class="wg">{e(w["genre"])}</span>' if w.get("genre") else ""]))
+    comm = (f' <span class="muted small">incl. {w["n_comm"]} comm.</span>'
+            if w.get("n_comm") else "")
+    rightn = w["n_ms"]
+    right = f'{rightn} ms{"s" if rightn != 1 else ""}{comm}'
+    return (f'<li><div class="rec wk">'
+            f'<span class="sm"><a class="wt" href="{href}">{e(w["title"])}</a>{tm}</span>'
+            f'<span class="right"><a class="wt" href="{href}">{right}</a></span>'
+            f'<span class="meta">{meta}</span></div></li>')
+
+
+def build_browse_works():
+    by_auth = defaultdict(list)
+    for w in WORKS:
+        by_auth[w["author_abbr"]].append(w)
+    n_linked = sum(1 for w in WORKS if w.get("tm_work_id"))
+    groups = ""
+    for a in AUTHORS:
+        wl = by_auth.get(a["abbr"])
+        if not wl:
+            continue
+        rows = "".join(work_row(w) for w in wl)
+        groups += (f'<section class="wkgrp"><h2><a href="../author/{AUTHOR_SLUG[a["abbr"]]}.html">'
+                   f'{e(a["common"])}</a> <span class="muted small">{len(wl)} '
+                   f'work{"s" if len(wl) != 1 else ""}</span></h2>'
+                   f'<ul class="reclist">{rows}</ul></section>')
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Works</div>
+<h1>Works</h1>
+<p class="lead muted">The individual texts transmitted in these manuscripts, grouped by author and ranked by how many manuscripts carry each. Dates and genre come from <a href="https://www.trismegistos.org/" target="_blank" rel="noopener">Trismegistos</a>; <b>{n_linked} of {len(WORKS)}</b> works deep-link to their Trismegistos authorwork record (<span class="tmw">TM&nbsp;↗</span>). Counts are of distinct manuscripts whose contents rows in Munk&nbsp;Olsen name the work (texts listed under <i>ACC.</i> included); excerpts embedded in florilegia are not counted as witnesses, and the printed notice remains the authority.</p>
+{groups}"""
+    write("browse/works.html", page("Works", body, 1, "works",
+          f"The classical Latin works transmitted in Munk Olsen, {SCOPE_TXT}, linked to Trismegistos."))
+
+# -------------------------------------------------------- BROWSE: places ---
+def build_browse_places():
+    rows = ""
+    for p in PLACES:
+        libs = ", ".join(f'{e(l["name"])} ({l["n"]})' for l in p["libraries"][:4])
+        more = "…" if len(p["libraries"]) > 4 else ""
+        rows += (f'<li><a class="rec" href="../place/{p["slug"]}.html">'
+                 f'<span class="sm">{e(p["city"])}</span>'
+                 f'<span class="right">{p["n_manuscripts"]} mss</span>'
+                 f'<span class="meta">{libs}{more}</span></a></li>')
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Places</div>
+<h1>Holding places</h1>
+<p class="lead muted">{len(PLACES)} cities, ranked by the number of manuscripts they now hold. City forms follow Kristeller, as in Munk&nbsp;Olsen.</p>
+<ul class="reclist">{rows}</ul>"""
+    write("browse/places.html", page("Places", body, 1, "places",
+          "Cities and libraries holding classical Latin manuscripts."))
+
+# --------------------------------------------------------- BROWSE: dates ---
+def build_browse_dates():
+    cents = {int(k): v for k, v in STATS["centuries"].items()}
+    mx = max(cents.values())
+    bars = ""
+    for c in range(8, 15):
+        v = cents.get(c, 0)
+        h = int(100 * v / mx) if mx else 0
+        bars += (f'<a class="bar" href="../search.html?century={c}" title="{v} manuscripts dated s. {ROM[c]} ({c}th c.)">'
+                 f'<span class="v">{v}</span>'
+                 f'<span class="track"><span class="b" style="height:{h}%"></span></span>'
+                 f'<span class="c">{c}th c.</span></a>')
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Dates</div>
+<h1>By century</h1>
+<p class="lead muted">How many manuscripts fall in each century (a manuscript dated across a boundary, e.g. s. XI/XII, is counted in both). Click a bar to search that century.</p>
+<div class="histo">{bars}</div>
+<p class="muted small">Dating follows Munk&nbsp;Olsen's own attributions (<span class="sig">s.&nbsp;ix</span>–<span class="sig">xii</span>, with halves <span class="sig">1</span>/<span class="sig">2</span> and <span class="sig">in./m./ex.</span>); Serendip reduces each to a century span for filtering while preserving the exact wording on every record.</p>"""
+    write("browse/dates.html", page("Dates", body, 1, "dates",
+          "Distribution of classical Latin manuscripts by century."))
+
+# ----------------------------------------------------- BROWSE: composite ---
+def build_browse_composite():
+    def comp_rows(group):
+        out = ""
+        for m in sorted(group, key=lambda m: (-m["n_authors"], m["city"])):
+            au = " · ".join(author_name_short(a) for a in m["authors"])
+            els = (f' <span class="sig">parts {e(", ".join(m["elements"]))}</span>'
+                   if m.get("composite_kind") == "factice" and m.get("elements") else "")
+            out += (f'<li><a class="rec" href="../manuscript/{m["id"]}.html">'
+                    f'<span class="sm">{e(m["city"])}, {e(m["library"])}, {e(m["shelfmark"])}</span>'
+                    f'<span class="right" title="Munk Olsen: {e(m["date_label"] or "")}">{m["n_authors"]} authors · {e(humanize_date(m["date_label"]))}</span>'
+                    f'<span class="meta">{e(au)}{els}</span></a></li>')
+        return out
+    together = [m for m in MSS if m.get("composite_kind") == "together"]
+    factice = [m for m in MSS if m.get("composite_kind") == "factice"]
+    tog_explicit = sum(1 for m in together if len(m.get("elements") or []) == 1)
+    tog_presumed = len(together) - tog_explicit
+    body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Composite codices</div>
+<h1>Composite codices</h1>
+<p class="lead muted">{len(together) + len(factice)} manuscripts in Munk&nbsp;Olsen's catalogue ({SCOPE}) carry <b>more than one</b> of the catalogued classical authors, reconstructed here by uniting Munk&nbsp;Olsen's principal and secondary notices that share a shelfmark. Serendip separates two historically different things — a single book written with several authors, and several books bound together later.</p>
+
+<h2>A single codicological unit <span class="muted small">({len(together)})</span></h2>
+<p class="muted">Several classical authors that Munk&nbsp;Olsen catalogues under one shelfmark <b>without distinguishing separate parts</b> — presented as one book, not a later binding of distinct pieces. For <b>{tog_explicit}</b> of these the notices carry one shared <i>element</i> in the catalogue (positive evidence, as with the featured codex); for the other <b>{tog_presumed}</b> no element is recorded, so the single-unit reading is inferred from its absence — confirm a given case against the printed notices (linked from each record) before leaning on it. These are where serendipity lives.</p>
+<ul class="reclist">{comp_rows(together)}</ul>
+
+<h2>Recueils factices <span class="muted small">({len(factice)})</span></h2>
+<p class="muted">Authors that occupy <b>separate parts</b> (Munk&nbsp;Olsen's <i>elements</i>, cited <span class="sig">-I</span>, <span class="sig">-II</span>…) bound into one volume. The binding may be modern or post-medieval; the parts were not necessarily companions when written. Grouped here because they now share a shelfmark, but flagged so you are not misled.</p>
+<ul class="reclist">{comp_rows(factice)}</ul>"""
+    write("browse/composite.html", page("Composite codices", body, 1, "composite",
+          "Manuscripts carrying several classical authors: textual anthologies vs. recueils factices."))
+
+# -------------------------------------------------------- AUTHOR pages ----
+def build_authors():
+    notices_by_author = defaultdict(list)
+    for ref, n in NOTICES.items():
+        notices_by_author[n["author_abbr"]].append(n)
+    for a in AUTHORS:
+        ab = a["abbr"]
+        nn = sorted(notices_by_author.get(ab, []),
+                    key=lambda n: (0 if not n["is_commentary"] else 1,
+                                   0 if n["letter"]!="A" else -1, float(n["number"])))
+        wl = a.get("works_list") or []
+        worktbl = ""
+        if wl:
+            wrows = ""
+            for w in wl:
+                turl = tm_work_url(w)
+                tcell = (f'<a href="{turl}" target="_blank" rel="noopener" '
+                         f'title="Trismegistos authorwork {e(w["tm_work_id"])}: {e(w["tm_title"])}">'
+                         f'{e(w["title"])} <span class="ext">↗</span></a>' if turl else e(w["title"]))
+                dt = work_date(w)
+                nm = w["n_ms"]
+                cnt = (f'<a href="../search.html?work={e(w["id"])}">{nm}</a>'
+                       + (f' <span class="muted small" title="of which {w["n_comm"]} carry it only in a commentary">({w["n_comm"]}c)</span>' if w.get("n_comm") else ""))
+                wrows += (f'<tr><td class="sig">{e(w["key"])}</td><td>{tcell}</td>'
+                          f'<td class="muted">{e(dt)}</td><td class="cno-c">{cnt}</td></tr>')
+            worktbl = ('<h2>Works</h2><table class="tbl worktbl"><tr><th>Abbr.</th>'
+                       '<th>Work</th><th>Date</th><th title="manuscripts carrying the work">Mss</th></tr>'
+                       f'{wrows}</table>')
+        subtbl = ""
+        if a["subsections"]:
+            subtbl = '<h2>Sections</h2><ul class="muted">'
+            for sx in a["subsections"]:
+                rng = e(sx["ranges_raw"])
+                subtbl += f'<li><b>{e(sx["label"])}.</b> {e(sx["title"].strip("«». "))} <span class="sig">({rng})</span></li>'
+            subtbl += "</ul>"
+        rows = ""
+        for n in nn:
+            m = MS_BY_ID.get(n["ms_id"])
+            sec = ' <span class="badge ghost">sec.</span>' if n["is_secondary"] else ""
+            rows += (f'<li><a class="rec" href="../manuscript/{n["ms_id"]}.html">'
+                     f'<span class="sm"><span class="sig">{e(n["siglum"])}</span> &nbsp; {e(n["shelfmark_full"])}</span>'
+                     f'<span class="right" title="Munk Olsen: {e(n["date_raw"] or n["date_label"] or "")}">{e(humanize_date(n["date_label"] or n["date_raw"]) or "—")}</span>'
+                     f'<span class="meta">{badge(n["letter"]+("c" if n["is_commentary"] else ""))}{sec}'
+                     f'{" · " + e(n["origin"]) if n["origin"] else ""} · {mo_page(src(n), n["printed_page"])}</span></a></li>')
+        tm_html = ""
+        if a.get("tm_id"):
+            turl = f'https://www.trismegistos.org/authors/detail.php?tm={e(a["tm_id"])}'
+            nm = f' · {e(a["tm_name"])}' if a.get("tm_name") else ""
+            tm_html = (f'<p class="authority"><span class="k">Authority file</span> '
+                       f'<a href="{turl}" target="_blank" rel="noopener">Trismegistos TM&nbsp;{e(a["tm_id"])}{nm} '
+                       f'<span class="ext">↗</span></a> '
+                       f'<span class="muted small">— a stable identifier linking onward to Wikidata, VIAF and the standard reference works</span></p>')
+        body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/authors.html">Authors</a> › {e(a["name"])}</div>
+<h1>{e(a["name"])}</h1>
+<div class="chips" style="margin:.2rem 0 1rem">
+  <span class="chip">siglum <span class="sig">{e(ab)}</span></span>
+  <span class="chip">chapter {roman_num(a["roman"])} · {e(VOLS[a["volume"]]["label"])}</span>
+  <span class="chip">{a["n_manuscripts"]} manuscripts</span>
+  <span class="chip">{a["n_notices"]} notices</span>
+  <a class="chip" href="../search.html?author={e(ab)}">search this author ›</a>
+</div>
+{tm_html}
+{worktbl}{subtbl}
+<h2>Manuscripts &amp; notices <span class="muted small">({len(nn)})</span></h2>
+<ul class="reclist">{rows}</ul>"""
+        write(f"author/{AUTHOR_SLUG[ab]}.html", page(a["name"], body, 1, "authors",
+              f'Classical Latin manuscripts of {a["name"]} in Munk Olsen, {VOLS[a["volume"]]["label"]}.'))
+
+# --------------------------------------------------------- PLACE pages ----
+def build_places():
+    ms_by_city = defaultdict(list)
+    for m in MSS:
+        ms_by_city[m["city"]].append(m)
+    for p in PLACES:
+        mss = sorted(ms_by_city.get(p["city"], []), key=lambda m: m["shelfmark"])
+        libtbl = '<table class="tbl"><tr><th>Library</th><th>Notices</th></tr>'
+        for l in p["libraries"]:
+            libtbl += f'<tr><td>{e(l["name"])}</td><td class="muted">{l["n"]}</td></tr>'
+        libtbl += "</table>"
+        rows = "".join(ms_row(m, 1) for m in mss)
+        body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/places.html">Places</a> › {e(p["city"])}</div>
+<h1>{e(p["city"])}</h1>
+<div class="chips" style="margin:.2rem 0 1rem">
+  <span class="chip">{p["n_manuscripts"]} manuscripts</span>
+  <span class="chip">{len(p["libraries"])} libraries</span>
+  <a class="chip" href="../search.html?place={e(p["city"])}">search this place ›</a>
+</div>
+<h2>Libraries</h2>{libtbl}
+<h2>Manuscripts <span class="muted small">({len(mss)})</span></h2>
+<ul class="reclist">{rows}</ul>"""
+        write(f"place/{p['slug']}.html", page(p["city"], body, 1, "places",
+              f'Classical Latin manuscripts held at {p["city"]}.'))
+
+# ---------------------------------------------------- MANUSCRIPT pages ----
+def xref_html(x, depth):
+    pre = "../" * depth
+    if x.get("target_ms") and x.get("matched_ref"):
+        return (f'<a href="{pre}manuscript/{x["target_ms"]}.html" title="the notice is printed as '
+                f'{e(x["matched_ref"])}: B and C share one number series, and one of the two '
+                f'letters is misread">{e(x["target_ref"])} <span class="muted small">(= {e(x["matched_ref"])})</span></a>')
+    if x.get("target_ms"):
+        return f'<a href="{pre}manuscript/{x["target_ms"]}.html">{e(x["target_ref"])}</a>'
+    lab = e(x.get("target_ref") or x["raw"])
+    if x.get("in_tome") is False:
+        return f'<span title="an author outside the volumes ingested here">{lab} <span class="badge ghost">not ingested</span></span>'
+    return f'<span>{lab}</span>'
+
+_RE_EXCERPT = re.compile(r"\s*,?\s*(?:extraits?|extr\.?|exc\.?)\s*$", re.I)
+_RE_BOOKRANGE = re.compile(r"\s+[IVXLC]+\s*[-–]\s*[IVXLC]+\s*$")
+
+
+def resolve_work(works, w):
+    """Map a contents work-siglum to its title. Falls back through an 'extraits'
+    (excerpts) suffix and a trailing book range (' I-IV'), which otherwise defeat
+    the exact-key lookup. Returns (title_or_None, is_excerpt)."""
+    def look(k):
+        return (works.get(k) or works.get(k.rstrip("."))
+                or works.get(k.rstrip(".") + ".") or {}).get("title")
+    t = look(w)
+    if t:
+        return t, False
+    base = _RE_EXCERPT.sub("", w)
+    excerpt = base != w
+    base2 = _RE_BOOKRANGE.sub("", base)
+    for cand in (base, base2):
+        if cand and cand != w:
+            t = look(cand)
+            if t:
+                return t, excerpt
+    return None, False
+
+
+# Apparatus sections of a printed notice, named (their text is not published).
+APPARATUS_SHORT = {
+    "DESCR": "scholarly description", "CAT": "library catalogues", "BIBL": "bibliography",
+    "CONT": "other contents", "COMP": "quire structure", "GL": "glosses",
+    "ILL": "illustration", "ACC": "accompanying texts", "CLASS": "other classical texts",
+    "FACS": "facsimile", "INDIC": "bare mention", "LOC": "medieval owner / provenance",
+    "NOT": "notabilia", "RENS": "further information", "FDG": "flyleaf",
+    "REL": "fragment in a binding", "DECOR": "decoration",
+}
+
+
+def render_parsed(p, author_abbr, origin=None):
+    """Structured view of the published facts of a notice: codicology chips, a
+    contents table, origin, editorial sigla, and which apparatus sections the
+    printed notice carries (their text is on the linked printed page)."""
+    p = p or {}
+    parts = []
+    cod = p.get("codicology")
+    if cod:
+        order = [("folios", "Extent"), ("dimensions", "Size"),
+                 ("layout", "Layout"), ("lines", "Lines")]
+        chips = "".join(f'<span class="cf"><span class="l">{lab}</span>{e(cod[k])}</span>'
+                        for k, lab in order if cod.get(k))
+        if chips:
+            parts.append(f'<div class="cod">{chips}</div>')
+    contents = p.get("contents")
+    if contents:
+        works = AUTH_BY_ABBR.get(author_abbr, {}).get("works", {})
+        rows = ""
+        for c in contents:
+            w = c.get("work", "")
+            # curated crosswalk titles first (clean), raw incipit index as fallback
+            cur = [WORK_BY_ID[i]["title"] for i in c.get("wk", []) if i in WORK_BY_ID]
+            if cur:
+                title = " · ".join(cur)
+                is_exc = bool(_RE_EXCERPT.search(w.split(",")[0]) or "extrait" in w.lower())
+            else:
+                title, is_exc = resolve_work(works, w)
+            if title:
+                exc = ' <span class="muted">(excerpts)</span>' if is_exc else ""
+                tcell = f'{e(title)}{exc} <span class="sig">{e(w)}</span>'
+            elif w:
+                tcell = f'<span class="sig">{e(w)}</span>'
+            else:
+                tcell = '<span class="muted">—</span>'
+            ref = f'<span class="cno">{e(c["ref"])}</span>' if c.get("ref") else ""
+            inc = f'<div class="inc">« {e(c["incipit"])} »</div>' if c.get("incipit") else ""
+            rows += (f'<tr><td class="fol">{e(c.get("folios",""))}</td>'
+                     f'<td>{tcell}{inc}</td><td class="cno-c">{ref}</td></tr>')
+        parts.append('<table class="contents"><thead><tr><th>Folios</th>'
+                     '<th>Text &amp; incipit</th>'
+                     '<th title="Munk Olsen&#x27;s catalogue number for the work / incipit">№</th></tr></thead>'
+                     f'<tbody>{rows}</tbody></table>')
+    if origin:
+        parts.append('<div class="appx"><span class="code" title="Place of production">'
+                     f'Origin</span> <span class="val">{e(origin)}</span></div>')
+    if p.get("sigla"):
+        parts.append('<div class="appx"><span class="code" title="Editorial sigla '
+                     'used by modern editors">Sigla</span> '
+                     f'<span class="val">{e(p["sigla"])}</span></div>')
+    if p.get("apparatus"):
+        labs = ", ".join(APPARATUS_SHORT.get(c, c) for c in p["apparatus"])
+        parts.append('<div class="appx"><span class="code" title="Sections of the printed '
+                     'notice, readable on the linked page">Also recorded</span> '
+                     f'<span class="val muted">{e(labs)} — on the printed page</span></div>')
+    return f'<div class="parsed">{"".join(parts)}</div>' if parts else ""
+
+
+def build_manuscripts():
+    for m in MSS:
+        notices = [NOTICES[r] for r in m["notices"] if r in NOTICES]
+        dead = ""
+        if m["state"] == "destroyed":
+            dead = '<span class="badge dead">destroyed</span>'
+        elif m["state"] == "lost":
+            dead = '<span class="badge ghost">lost / untraced</span>'
+        fields = []
+        _dl = m["date_label"]
+        fields.append(("Date", f'<span title="Munk Olsen: {e(_dl)}">{e(humanize_date(_dl))}</span>'
+                       if _dl else "—"))
+        if m["origins"]: fields.append(("Origin", " ; ".join(m["origins"])))
+        if m["folios"]: fields.append(("Folios (pre-XIII)", m["folios"] + " f."))
+        classes = sorted({n["letter"]+("c" if n["is_commentary"] else "") for n in notices})
+        fields.append(("Munk Olsen class", " ".join(classes)))
+        fields.append(("Classical authors", str(m["n_authors"])))
+        vp = {(src(n), n["printed_page"]) for n in notices if n["printed_page"]}
+        vp |= {("III.2", a["printed_page"]) for n in notices for a in n.get("addenda") or []}
+        cite = []
+        for v in SRC:
+            pp = sorted({p for vv, p in vp if vv == v})
+            if pp:
+                cite.append(f'{e(SRC[v]["label"])}, p.&nbsp;' + ", ".join(
+                    f'<a href="{persee(v, p)}" target="_blank" rel="noopener">{p}</a>' for p in pp))
+        fields.append(("Printed pages", " ; ".join(cite) if cite else "—"))
+        if m.get("former"):
+            fields.append(("Earlier entry", " ; ".join(
+                f'<span class="sig">{e(f["ref"])}</span> {e(f["shelfmark_full"])}' for f in m["former"])
+                + ' <span class="muted">(III.2 describes it with this book)</span>'))
+        fieldhtml = "".join(f'<div class="f"><div class="l">{e(l)}</div><div class="v">{v}</div></div>'
+                            for l, v in fields)
+        auchips = "".join(f'<a class="chip" href="../author/{AUTHOR_SLUG[a]}.html">{e(author_name_short(a))}</a>'
+                          for a in m["authors"])
+        comp_note = ""
+        au_list = e(", ".join(author_name_short(a) for a in m["authors"]))
+        if m.get("composite_kind") == "together":
+            if len(m.get("elements") or []) == 1:
+                ev = (f'All sit in the same part of the codex (element '
+                      f'<span class="sig">{e(m["elements"][0])}</span>) — positive evidence of a '
+                      f'single codicological unit.')
+            else:
+                ev = ('Munk&nbsp;Olsen records no separate parts, so Serendip reads this as a single '
+                      'codicological unit; the inference rests on the absence of element markers, so '
+                      'check the notices below before relying on it.')
+            comp_note = (f'<div class="callout"><b>Several authors, one volume.</b> This shelfmark carries '
+                         f'{m["n_authors"]} of the catalogued classical authors — {au_list}. {ev} '
+                         f'Each is described by Munk&nbsp;Olsen under its own chapter; Serendip unites them here.</div>')
+        elif m.get("composite_kind") == "factice":
+            parts = ", ".join(m["elements"]) if m.get("elements") else "distinct parts"
+            comp_note = (f'<div class="callout"><b>Recueil factice.</b> This shelfmark gathers '
+                         f'{m["n_authors"]} classical authors — {au_list} — but they sit in '
+                         f'<b>separate parts</b> (elements {e(parts)}) bound together later, not a single '
+                         f'book copied as one. Serendip groups them under the shared shelfmark; treat them as '
+                         f'physically distinct codicological units.</div>')
+        # Biblissima authority + IIIF links (present only for confident matches)
+        bib = m.get("biblissima")
+        bib_html = ""
+        if bib and bib.get("qid"):
+            links = [f'<a href="https://data.biblissima.fr/entity/{e(bib["qid"])}">Biblissima record</a>']
+            if bib.get("digitized"):
+                links.append(f'<a href="{e(bib["digitized"])}">digitized copy</a>')
+            if bib.get("manifest"):
+                links.append(f'<a href="{e(bib["manifest"])}" title="IIIF Presentation manifest — '
+                             f'open in any IIIF viewer (Mirador, UV)">IIIF manifest</a>')
+            bib_html = ('<p class="authority"><span class="tag">Linked data</span> '
+                        + " · ".join(links) + '</p>')
+        # notices
+        nblocks = ""
+        for n in sorted(notices, key=lambda n: (n["author_idx"], float(n["number"]))):
+            sec = '<span class="badge ghost">secondary notice</span>' if n["is_secondary"] else '<span class="badge ghost">principal</span>'
+            wg = ""
+            if n.get("workgroup"):
+                wg = f' · <span class="muted">{e(n["workgroup"]["label"])}. {e(n["workgroup"]["title"])}</span>'
+            tags = ""
+            if n.get("works"):
+                chips = ""
+                for wid in n["works"]:
+                    w = WORK_BY_ID.get(wid)
+                    if not w:
+                        continue
+                    chips += (f'<a class="chip" href="../search.html?work={e(wid)}" '
+                              f'title="{e(w["key"])} — browse manuscripts of this work">{e(w["title"])}</a>')
+                if chips:
+                    tags = f'<div class="chips wkchips" style="margin:.4rem 0">{chips}</div>'
+            xr = ""
+            if n.get("xrefs"):
+                xr = '<div class="small muted" style="margin-top:.4rem">Cross-references: ' + \
+                     " ; ".join(xref_html(x, 1) for x in n["xrefs"]) + "</div>"
+            el = f' <span class="muted">element {e(n["element"])}</span>' if n.get("element") else ""
+            structured = render_parsed(n.get("parsed"), n["author_abbr"], n.get("origin"))
+            if not structured:
+                structured = '<p class="small muted">No structured fields could be read from this notice; consult the printed page.</p>'
+            date_disp = humanize_date(n.get("date_raw") or n.get("date_label") or "")
+            nblocks += f"""<div class="notice" id="{e(n['ref'].replace(' ','_').replace('.',''))}">
+  <div class="hd">
+    <span class="sig">{e(n['ref'])}</span> {badge(n['letter']+('c' if n['is_commentary'] else ''))} {sec}
+    <span class="author"><a href="../author/{AUTHOR_SLUG[n['author_abbr']]}.html">{e(n['author_name'])}</a></span>{el}
+    <span class="muted" style="margin-left:auto" title="{e(n['date_raw'] or '')}">{e(date_disp)}{wg}</span>
+  </div>
+  {tags}
+  {structured}
+  {addenda_html(n)}
+  <div class="printed small">Munk&nbsp;Olsen's notice: <b>{e(SRC[src(n)]['label'])}, p.&nbsp;{n['printed_page']}</b> — <a href="{persee(src(n), n['printed_page'])}" target="_blank" rel="noopener">read the page on Persée&nbsp;↗</a></div>
+  {xr}
+</div>"""
+        body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/places.html">Places</a> › <a href="../place/{slug(m['city'])}.html">{e(m['city'])}</a></div>
+<div class="mshead"><h1>{ms_shelf_display(m)}</h1> {dead}</div>
+<div class="chips" style="margin:.2rem 0">{auchips}</div>
+<div class="msmeta">{fieldhtml}</div>
+{bib_html}
+{comp_note}
+<h2>Notices in the catalogue <span class="muted small">({len(notices)})</span></h2>
+{nblocks}
+<hr>
+<p class="small muted">Cite the manuscript from the catalogue, e.g. <span class="sig">{e(notices[0]['ref']) if notices else ''}</span> (Munk&nbsp;Olsen, {e(SRC[src(notices[0])]['label']) if notices else ''}, CNRS {SRC[src(notices[0])]['year'] if notices else ''}, p. {notices[0]['printed_page'] if notices else ''}). Serendip is a derived finding aid; verify against the <a href="{persee(src(notices[0]), notices[0]['printed_page']) if notices else PERSEE}">printed catalogue</a>.</p>"""
+        title = f'{m["city"]}, {m["shelfmark"]}'
+        write(f"manuscript/{m['id']}.html", page(title, body, 1, "",
+              f'{m["shelfmark_full"]} — classical Latin manuscript in Munk Olsen, {SCOPE_TXT}.'))
+
+# --------------------------------------------------- GLOSSARY / ABOUT ----
+ABBR_LETTERS = [
+    ("ACC.", "Accessoires (parerga) — accompanying texts"),
+    ("BIBL.", "Bibliography concerning the classical author"),
+    ("CAT.", "Printed catalogue(s) of the holding library"),
+    ("CLASS.", "Classical texts in the manuscript (→ cross-references to other notices)"),
+    ("COMP.", "Composition — quire structure"),
+    ("CONT.", "Context — the non-classical contents of the codex"),
+    ("DESCR.", "Description of the manuscript (e.g. by the IRHT)"),
+    ("FACS.", "Facsimile"),
+    ("FDG.", "Feuille de garde — flyleaf (FDG(d) at front, FDG(f) at end)"),
+    ("GL.", "Glosses"),
+    ("ILL.", "Illustration(s)"),
+    ("INDIC.", "Indication (a bare mention of the manuscript)"),
+    ("LOC.", "Localisation — medieval owner / Bibliotheksheimat"),
+    ("NOT.", "Notabilia — other useful information"),
+    ("OR.", "Origin — place of production / Schriftheimat"),
+    ("REL.", "Fragment in a binding (REL(i) lower, REL(s) upper pastedown)"),
+    ("RENS.", "Information about a manuscript"),
+    ("a. m. (c.)", "Autre main (contemporaine) — another (contemporary) hand"),
+    ("col. / l. / f.", "Column(s) / line(s) / folio(s)"),
+    ("p. s. / m. p.", "Pointe sèche / mine de plomb — dry-point / lead ruling"),
+    ("pl. p.", "Pleine page — long lines (not columns)"),
+    ("s. t. / s. s.", "Sans titre / sans souscription — without title / without subscription"),
+]
+ABBR_SIGNS = [
+    ("∞ · (∞)", "Manuscript seen · seen rapidly by Munk Olsen"),
+    ("φ · (φ)", "Microfilm/photo consulted · consulted rapidly or partial"),
+    ("□", "Page blank at the end of the XIIth century"),
+    ("#", "Incipit number (in the repertory at the head of each chapter)"),
+    ("/ /", "Text mutilated at the start ( / / …) or end ( … / /)"),
+    ("—", "Start or end illegible"),
+    ("⁋ (If)", "Change of quire, before the folio reference"),
+    ("† · †?", "Manuscript destroyed · lost / untraced (shown here as badges)"),
+    ("( )  around a date", "Date proposed by a catalogue, in single quotes"),
+    ("s. xi / xii", "End of the XIth or beginning of the XIIth century"),
+    ("-I, -II …", "Element (part) number within a composite codex (recueil factice)"),
+    ("(α) (β) …", "Membrum of a reconstructed manuscript (membra disiecta)"),
+]
+
+def build_glossary():
+    lt = "".join(f'<tr><td class="sig">{e(a)}</td><td>{e(d)}</td></tr>' for a,d in ABBR_LETTERS)
+    sg = "".join(f'<tr><td class="sig">{e(a)}</td><td>{e(d)}</td></tr>' for a,d in ABBR_SIGNS)
+    body = f"""<div class="breadcrumb"><a href="index.html">Home</a> › Glossary</div>
+<h1>How to read a notice</h1>
+<p class="lead muted">Munk&nbsp;Olsen records the same series of data, in a fixed order and a dense sigla system, for every manuscript. Serendip keeps his notation intact. This page decodes it.</p>
+
+<h2>The siglum: date classes</h2>
+<p>Every manuscript has a running number within its author-chapter, prefixed by a letter that encodes its date. Numbering is continuous across B and C within a chapter (with gaps for eliminated items and decimals, e.g. <span class="sig">61.5</span>, for insertions).</p>
+<table class="tbl">
+<tr><th>Siglum</th><th>Meaning</th></tr>
+<tr><td>{badge('A')}</td><td><b>Before the IXth century</b> (&lt; <i>Codices Latini Antiquiores</i>). Listed for memory at the head of a section; <b>not</b> fully catalogued.</td></tr>
+<tr><td>{badge('B')}</td><td>Copied in the <b>IXth or Xth</b> century.</td></tr>
+<tr><td>{badge('C')}</td><td>Copied in the <b>XIth or XIIth</b> century.</td></tr>
+<tr><td>{badge('Cc')}</td><td>Lower-case <b>c</b> (Ac/Bc/Cc): a manuscript of <b>accessus or commentaries</b> independent of the text itself.</td></tr>
+</table>
+<p class="muted small">Serendip cites each notice as <b>author&nbsp;+&nbsp;siglum</b>, exactly as the book does — e.g. <span class="sig">Cic. C. 137</span> — because bare sigla repeat across chapters.</p>
+
+<h2>Principal and secondary notices</h2>
+<p>A codex holding several classical authors is described once in full (the <b>principal notice</b>) and briefly elsewhere (<b>secondary notices</b>: date, a cross-reference, and the contents for that author). Serendip re-unites them on a single manuscript page by shared shelfmark — the heart of its “serendipity”.</p>
+
+<h2>Composite codices: together vs. factice</h2>
+<p>When a shelfmark carries more than one classical author, two things must be kept apart. A <b>textual anthology</b> gathers them in one <b>codicological unit</b> — copied as a single book, a genuine medieval companionship. A <b>recueil factice</b> is a volume assembled later from physically distinct parts — Munk&nbsp;Olsen's <b>elements</b>, cited <span class="sig">-I</span>, <span class="sig">-II</span>… after the cote (e.g. <span class="sig">lat. 8069-I</span>). Serendip distinguishes the two automatically from the elements: authors spread across two or more elements are labelled <b>recueil factice</b>; otherwise the codex is presented as a single unit — positively when all notices share one element, by inference when no element is recorded. Each manuscript page says which. The <a href="browse/composite.html">Composite codices</a> page lists the two kinds separately.</p>
+
+<div class="layout" style="grid-template-columns:1fr 1fr">
+<div><h2>Abbreviations by letters</h2><table class="tbl">{lt}</table></div>
+<div><h2>Abbreviations by signs</h2><table class="tbl">{sg}</table></div>
+</div>
+<p class="muted small">Source: Munk&nbsp;Olsen, Tome&nbsp;I, <i>Abréviations par lettres / par signes</i> (pp. xxvii–xxix) and the <i>Méthode employée pour la description</i> (pp. xix–xxvi).</p>"""
+    write("glossary.html", page("Glossary", body, 0, "glossary",
+          "The siglum system and abbreviations of Munk Olsen's catalogue."))
+
+def build_methodology():
+    body = f"""<div class="breadcrumb"><a href="index.html">Home</a> › Methodology</div>
+<h1>How Serendip was built</h1>
+<p class="lead muted">Serendip is generated by an open, reproducible pipeline from the OCR text layer of the Persée digitisation. The structured fields are extracted mechanically; nothing is invented. The only hand-entered values are a short table of chapter start-pages (from the printed table of contents) and the authority-override tables — both visible in the pipeline. Every record cites Munk&nbsp;Olsen's volume and printed page, linked to that page on Persée. Munk&nbsp;Olsen's catalogue is in copyright, so Serendip publishes <b>facts only</b>: shelfmark, date, extent, size and layout, a short origin with its attribution, the contents by folio (work, catalogue number and a short incipit of the medieval text), editorial sigla, cross-references, and the <i>names</i> of the further sections each notice carries (description, bibliography, glosses, provenance…). His descriptions and commentary are not reproduced; read them on the linked printed page.</p>
+
+<h2>Pipeline</h2>
+<ol>
+<li><b>Extract</b> the text layer of each volume page-by-page (PyMuPDF), capturing the printed page number from each running head.</li>
+<li><b>Segment</b> into notices on the bracketed siglum <span class="sig">[B/C/Ac… n]</span>, including its OCR-damaged forms (<span class="sig">[Ce. 11]</span> for Cc., <span class="sig">[G. 21]</span> for C., <span class="sig">fC. 118]</span>), which count only at a line start followed by an upper-case city; assign each to its author-chapter by the nearest preceding <i>Chapitre</i> heading (all {QA_CHAPTERS} detected in order across {SCOPE}). Chapter openings (work lists, bibliographies, incipits) are cut off from the preceding notice.</li>
+{ADD_METHOD}<li><b>Parse</b> each notice: shelfmark (city / library / cote / element), date, origin, folios, source symbol, state, work references and cross-references.</li>
+<li><b>Authority control</b> for places and libraries (Kristeller city forms; diacritic-OCR variants merged by edit distance; Vatican fonds repaired). The pipeline <i>emits</i> every raw→canonical mapping it made to <code>data/authorities/places.csv</code> and <code>libraries.csv</code> for review; hand corrections go into <code>place_overrides.csv</code> / <code>library_overrides.csv</code> in the same folder, which the next run reads back and applies before its own heuristics.</li>
+<li><b>Unite OCR variants of one book.</b> Two shelfmark keys are merged when they differ only by letters the OCR confuses (<i>Voss. lat. O. 79</i> / <i>Yoss. lat. 0. 79</i>, <i>Clm</i> / <i>Cim</i>), or when Munk&nbsp;Olsen's own <i>Vid.</i> cross-reference (secondary notice → principal notice of the same book) joins them and the shelfmarks agree up to such noise; city misreadings evidenced the same way (<i>HEUIGENKREUZ</i>, <i>VOUAU</i>) are corrected everywhere. Differences of digit for digit (<i>Chartres 497 / 498</i>, two genuine volumes) are never merged.</li>
+<li><b>Assemble</b> manuscripts by normalised shelfmark, uniting principal and secondary notices — across volumes — into {STATS['n_manuscripts']:,} codices.</li>
+</ol>
+
+<h2>Validation</h2>
+<ul>
+<li>Notice numbering is <b>strictly monotonic</b> within every author/series ({QA_SERIES} series, {QA_NONASC} reversals) — no segmentation drift.</li>
+<li>The recto running heads carry a siglum range (e.g. “CATALOGUE : IVV. C. 107–C. 116”); <b>{QA_HEAD_OK}/{QA_HEAD_N}</b> parseable ranges overlap the sigla captured on their page.</li>
+<li>Large numbering gaps coincide <b>exactly</b> with the reserved ranges printed between work-subsections (e.g. Cicero C. 592→600→620→681→701), confirming nothing was dropped.</li>
+<li>Dates are validated against a closed grammar (centuries ix–xiii, halves <span class="sig">1/2</span>, <span class="sig">in./m./ex.</span>, boundaries <span class="sig">x/xi</span>); parses that fail are left blank and flagged, never guessed.</li>
+</ul>
+
+<h2>Known limitations</h2>
+<p>The underlying text is OCR of a dense 1982 typescript. Expect residual noise in Roman numerals, diacritics and library spellings; the volume-and-page link on every notice takes you to the original for checking, and the measured error rate is published on the <a href="about.html">About</a> page. Of the {XR_N:,} cross-references between notices, <b>{XR_OK:,}</b> resolve to a manuscript ({XR_LETTER} of them only after ignoring the B/C letter, which shares one number series and is occasionally misread). The {XR_N - XR_OK} that do not name a number absent from the target chapter — an OCR misreading of author or number, or an addenda number Munk&nbsp;Olsen later changed (the provisional list of Tome&nbsp;II gives <span class="sig">Cic. C. 345.7</span>, Tome&nbsp;III.2 prints it as C.&nbsp;345.5) — and are shown unlinked.</p>
+
+<h2>Reproduce it</h2>
+<p>The <code>pipeline/</code> folder holds the seven numbered stages (<code>01_extract</code> → <code>07_site</code>); <code>volumes.py</code> configures each volume (PDF, chapter list, Persée record). Stages 1–3 run once per volume, stages 4–7 over all of them; the full dataset and site regenerate. The source PDF is <b>not</b> redistributed (see About).</p>
+<p class="muted small">Data downloads: <a href="data/serendip_manuscripts.csv">manuscripts (CSV)</a> · <a href="data/manuscripts.json">manuscripts (JSON)</a> · <a href="data/notices.json">notices (JSON)</a>.</p>"""
+    write("methodology.html", page("Methodology", body, 0, "", "How the Serendip dataset was extracted and validated."))
+
+def audit_html():
+    s = STATS
+    pa = f'{100*s.get("date_cov_all",0):.1f}'
+    pb = f'{100*s.get("date_cov_bc",0):.1f}'
+    nd = s.get("n_dated", 0)
+    return f"""
+<p>Two kinds of check underlie Serendip's reliability: one computed over the whole catalogue and exactly reproducible, one a spot-check by eye.</p>
+<h3>Automated structural checks (whole catalogue, reproducible)</h3>
+<ul>
+<li><b>Segmentation.</b> Notice numbers rise <b>strictly monotonically</b> within every one of the {QA_SERIES} author-series ({QA_NONASC} reversals) — no notice is mis-filed. Where numbers jump (e.g. Cicero 592→600→620→681→701), the jumps coincide <b>exactly</b> with the reserved ranges printed between work-subsections, confirming none were dropped.</li>
+<li><b>Coverage.</b> The recto running heads carry a siglum range; <b>{QA_HEAD_OK} of {QA_HEAD_N}</b> parseable ranges overlap the sigla captured on their page.</li>
+<li><b>Dates.</b> A validated grammar parses a century for <b>{pa}%</b> of all {s['n_notices']:,} notices and <b>{pb}%</b> of the {nd:,} dated (B/C) notices; the unparsed remainder are overwhelmingly the pre-IX “A” entries, which carry no date by design. Failures are left blank, never guessed.</li>
+</ul>
+<h3>Manual field audit (spot-check against the page images)</h3>
+<p>A spread of Tome&nbsp;I notices — sampled across chapters, date-classes and cities, and rendered back to the scanned pages — was read field by field. In that sample, author assignment, date-class and century matched the page in every notice checked, and the holding city in all but one. This is a calibrating spot-check, not an exhaustive census. The residual errors it surfaced are of three kinds, each visible by checking the record against the printed page it cites:</p>
+<ul>
+<li><b>OCR glyph dropout</b> in a proper name (e.g. <i>Kues</i> read as “Eues” when the scan lost the initial K) — rare, affecting a handful of singleton places.</li>
+<li><b>Library / shelfmark boundary</b> when a <i>fonds</i> name itself contains a comma (e.g. Florence, “Conventi Soppressi I, IX.39”): the library field over-reaches and the call-number under-reaches. The city remains correct, and the full shelfmark can be read on the printed page.</li>
+<li><b>Minor OCR</b> inside call-numbers and library spellings (<i>1</i>↔<i>l</i>, umlaut noise), which does not affect identification.</li>
+</ul>
+<p class="small muted">Place and library normalisation is driven by curated override tables — <code>place_overrides.csv</code> and <code>library_overrides.csv</code> in <code>data/authorities/</code> — which the pipeline reads back on every run and applies before its own fuzzy merging; alongside them it writes <code>places.csv</code> / <code>libraries.csv</code> listing every mapping it made, for review. Correcting a spelling in an overrides table and re-running propagates it everywhere. Found an error? It is almost certainly in the derived field, not in Munk Olsen — check the printed page linked from the notice and add a row to the override table.</p>
+"""
+
+def build_about(error_report=None):
+    err = error_report or audit_html()
+    n_tm_linked = sum(1 for a in AUTHORS if a.get("tm_id"))
+    n_bib = sum(1 for m in MSS if m.get("biblissima"))
+    n_iiif = sum(1 for m in MSS if (m.get("biblissima") or {}).get("manifest"))
+    n_works = len(WORKS)
+    n_works_tm = sum(1 for w in WORKS if w.get("tm_work_id"))
+    body = f"""<div class="breadcrumb"><a href="index.html">Home</a> › About</div>
+<h1>About Serendip</h1>
+<p class="lead">Serendip is a searchable, navigable finding aid for the <b>classical Latin manuscripts</b> copied between the IX<sup>th</sup> and XII<sup>th</sup> centuries, in the spirit of <a href="https://pinakes.irht.cnrs.fr/">Pinakes</a> for Greek manuscripts. It is derived from the standard printed repertory and is meant to send you <i>to</i> that repertory, faster and from more angles.</p>
+
+<h2>Source &amp; scope</h2>
+<p>All data derive from:</p>
+<div class="callout">Birger <b>Munk&nbsp;Olsen</b>, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>. Paris: Éditions du CNRS.<br>
+{"<br>".join(f'<b>{e(v["label"])}</b> ({v["year"]}): <i>{e(v["title"].split(": ", 1)[-1])}</i> — {v["n_notices"]:,} notices, {v["n_authors"]} chapters; <a href="{v["persee"]}">Persée</a>.' for v in STATS["volumes"])}</div>
+<p><b>The whole catalogue of manuscripts</b> ({SCOPE}): {STATS['n_authors']} chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. {ADD_ABOUT}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II) and Tome&nbsp;III.1 (medieval library catalogues). The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
+
+<h2>Accuracy</h2>
+{err}
+<p>Every notice cites Munk&nbsp;Olsen's <b>volume and printed page</b>, linked to the Persée digitisation: treat the structured fields as a finding aid and the printed notice as the record of authority. Report problems against the printed catalogue, not this page.</p>
+
+<h2>Linked data</h2>
+<p>Author pages carry their <a href="https://www.trismegistos.org/authors/">Trismegistos</a> Author id — a stable identifier that itself links onward to Wikidata, VIAF and the standard reference works. <b>{n_tm_linked} of the {STATS['n_authors']} chapters are linked</b> — every author chapter of Tomes&nbsp;I and II; the chapter of florilegia has no single author — each id verified against the work Trismegistos records for it. The mapping lives in a reviewable table, <code>data/authorities/tm_authors.csv</code>.</p>
+<p>The individual <a href="browse/works.html">works</a> go a level deeper. The work crosswalk covers every author chapter of Tomes&nbsp;I and II. Each Munk&nbsp;Olsen work was matched by hand to a <b>Trismegistos authorwork</b> record, from which Serendip draws the composition date-range and genre shown on the <a href="browse/works.html">Works</a> page; <b>{n_works_tm} of the {n_works} works</b> carry a verified work-level link. Matches were accepted only on a confident Latin-title match <i>within the author's own Trismegistos works</i> — never the closest string — with two deliberate extensions: the prologue and <i>Breues sententiae</i> that Munk&nbsp;Olsen lists separately point to the <i>Disticha Catonis</i> record they belong to, and Nepos's <i>Liber de excellentibus ducibus</i> and <i>Atticus</i> — the surviving parts of his <i>De uiris illustribus</i> — point to that record. Accordingly pseudepigrapha and continuations with no genuine counterpart (the <i>Bellum Alexandrinum</i>, the pseudo-Ciceronian <i>Synonyma</i>) are left unlinked rather than mis-attributed, and works transmitted under a classical author but written by another (the <i>Rhetorica ad Herennium</i>; Macrobius's commentary on the <i>Somnium Scipionis</i>; the elder Seneca's <i>Controuersiae</i>; the <i>Appendix Vergiliana</i>; Donatus on Terence) point to their <i>own</i> Trismegistos author. Commentaries are tagged only where Munk&nbsp;Olsen gives them a work siglum of their own (Macrobius on the <i>Somnium</i>; Donatus and Eugraphius on Terence); Servius, Lactantius Placidus and the other commentaries that run alongside a text are left untagged. The crosswalk is a reviewable table, <code>data/authorities/works.csv</code>.</p>
+<p>Manuscripts are linked to <a href="https://data.biblissima.fr/">Biblissima</a>, the authority hub for medieval Western manuscripts. <b>{n_bib} of the {STATS['n_manuscripts']} manuscripts</b> carry a Biblissima record, and <b>{n_iiif}</b> of those resolve to a <a href="https://iiif.io/">IIIF</a> manifest — so you can open the digitised codex in any IIIF viewer. Matches were made by Biblissima's reconciliation service but accepted only on an <b>exact shelfmark within the same holding institution</b>; the service's own fuzzy verdict was not trusted, because it produces cross-shelfmark false positives. The mapping is a reviewable table, <code>data/authorities/biblissima_manuscripts.csv</code>. Coverage is partial: Biblissima has catalogued some holdings far more fully than others, and many smaller libraries are absent.</p>
+<p class="muted small"><b>Manuscripts are not linked to Trismegistos.</b> Trismegistos catalogues <i>ancient</i> texts and their carriers — papyri and antique codices — not the medieval copies catalogued here (IX<sup>th</sup>–XII<sup>th</sup> c.); there is no shelfmark-level join between the two. The manuscript authority here remains the shelfmark together with Munk&nbsp;Olsen's printed notice.</p>
+
+<h2>How to cite</h2>
+<p>Cite the <b>manuscript and the catalogue</b>, not Serendip: e.g. “Paris, BnF, lat. 18104 (Munk&nbsp;Olsen, <i>Catalogue</i>, I, 1982, Cic. C.&nbsp;453).” You may credit the tool as “consulted via Serendip, {BUILD_DATE}”.</p>
+
+<h2>Rights</h2>
+<p>The catalogue is © CNRS {YEARS}; the digitisation is served by Persée under its own terms. Serendip redistributes <b>structured factual data</b> (shelfmarks, dates, attributions) and quotes Munk&nbsp;Olsen's descriptive notices for scholarly reference. The source PDF is <b>not</b> included in this repository. Whether to publish this site publicly — and in what form — is a decision for its maintainer and should respect the rights of the author, the CNRS and Persée. The pipeline code is offered for reuse; the quoted catalogue text is not the author's to relicense.</p>
+
+<h2>Acknowledgements</h2>
+<p>To Birger Munk&nbsp;Olsen, whose decades of autopsy underlie every line here, and to the IRHT / CNRS and Persée for the catalogue and its digitisation.</p>
+<p class="muted small">Built {BUILD_DATE}. Pipeline &amp; data: see <a href="methodology.html">Methodology</a>.</p>"""
+    write("about.html", page("About", body, 0, "about",
+          "Source, scope, accuracy and rights of the Serendip catalogue."))
+
+def build_all(error_report=None):
+    # Remove generated per-record pages so stale pages from earlier runs (e.g.
+    # an older, larger manuscript grouping) never linger and deploy.
+    for sub in ("manuscript", "place", "author"):
+        d = os.path.join(SITE, sub)
+        if os.path.isdir(d):
+            shutil.rmtree(d)
+    build_index(); build_search()
+    build_browse_authors(); build_browse_works(); build_browse_places(); build_browse_dates(); build_browse_composite()
+    build_authors(); build_places(); build_manuscripts()
+    build_glossary(); build_methodology(); build_about(error_report)
+    # count
+    import subprocess
+    n = sum(len(files) for _,_,files in os.walk(SITE) for _ in [0])
+    total = sum(1 for root,_,files in os.walk(SITE) for f in files if f.endswith(".html"))
+    print(f"generated {total} HTML pages into {SITE}")
+
+if __name__ == "__main__":
+    build_all()

@@ -1,0 +1,2 @@
+# Serendip pipeline dependencies
+pymupdf>=1.24

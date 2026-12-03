@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Serendip</title>
+<meta name="description" content="Source, scope, accuracy and rights of the Serendip catalogue.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128220;</text></svg>">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="index.html"><span class="mark">&#10070;</span> Serendip <small>Classical Latin Manuscripts</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="search.html">Search</a><a href="browse/authors.html">Authors</a><a href="browse/works.html">Works</a><a href="browse/places.html">Places</a><a href="browse/dates.html">Dates</a><a href="browse/composite.html">Composite codices</a><a href="about.html" aria-current="page">About</a><a href="glossary.html">Glossary</a></nav>
+</div></header>
+<main class="">
+<div class="breadcrumb"><a href="index.html">Home</a> › About</div>
+<h1>About Serendip</h1>
+<p class="lead">Serendip is a searchable, navigable finding aid for the <b>classical Latin manuscripts</b> copied between the IX<sup>th</sup> and XII<sup>th</sup> centuries, in the spirit of <a href="https://pinakes.irht.cnrs.fr/">Pinakes</a> for Greek manuscripts. It is derived from the standard printed repertory and is meant to send you <i>to</i> that repertory, faster and from more angles.</p>
+
+<h2>Source &amp; scope</h2>
+<p>All data derive from:</p>
+<div class="callout">Birger <b>Munk&nbsp;Olsen</b>, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>. Paris: Éditions du CNRS.<br>
+<b>Tome I</b> (1982): <i>Catalogue des manuscrits classiques latins copiés du IXe au XIIe siècle. Apicius–Juvenal</i> — 1,654 notices, 25 chapters; <a href="https://www.persee.fr/doc/dirht_0073-8212_1982_cat_26_1">Persée</a>.<br><b>Tome II</b> (1985): <i>Catalogue des manuscrits classiques latins copiés du IXe au XIIe siècle. Livius–Vitruvius, Florilèges, Essais de plume</i> — 2,379 notices, 33 chapters; <a href="https://www.persee.fr/doc/dirht_0073-8212_1985_cat_26_2">Persée</a>.</div>
+<p><b>The whole catalogue of manuscripts</b> (Tomes&nbsp;I–II): 58 chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. <b>The Addenda et corrigenda</b> of Tome&nbsp;III.2 (1989) are folded in. They add 247 notices to the chapters of Tomes&nbsp;I–II — 185 manuscripts or fragments new to the catalogue (Munk&nbsp;Olsen speaks of “près de deux cents”), the rest further texts in books already known — and supplement 694 earlier notices with new descriptions, facsimiles and bibliography. Each such notice names the kinds of information III.2 adds and links to its page (contents rows it adds are not yet parsed into the work tags). Where Munk&nbsp;Olsen revises a date (74 notices) or states a new origin plainly, the revision replaces the original in the facets and the original is shown beside it; where he only discusses the origin, the notice says so and the facet is unchanged. 4 books moved or were re-united (Berlin manuscripts now in Kraków; a London part described with its Munich codex) and are filed under the later description, the earlier shelfmark kept, and searchable, as an “earlier entry”. The provisional list of new manuscripts at the front of Tome&nbsp;II (1985) is superseded by III.2 and not ingested separately. Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II) and Tome&nbsp;III.1 (medieval library catalogues). The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
+
+<h2>Accuracy</h2>
+
+<p>Two kinds of check underlie Serendip's reliability: one computed over the whole catalogue and exactly reproducible, one a spot-check by eye.</p>
+<h3>Automated structural checks (whole catalogue, reproducible)</h3>
+<ul>
+<li><b>Segmentation.</b> Notice numbers rise <b>strictly monotonically</b> within every one of the 97 author-series (0 reversals) — no notice is mis-filed. Where numbers jump (e.g. Cicero 592→600→620→681→701), the jumps coincide <b>exactly</b> with the reserved ranges printed between work-subsections, confirming none were dropped.</li>
+<li><b>Coverage.</b> The recto running heads carry a siglum range; <b>373 of 373</b> parseable ranges overlap the sigla captured on their page.</li>
+<li><b>Dates.</b> A validated grammar parses a century for <b>98.4%</b> of all 4,280 notices and <b>99.3%</b> of the 4,226 dated (B/C) notices; the unparsed remainder are overwhelmingly the pre-IX “A” entries, which carry no date by design. Failures are left blank, never guessed.</li>
+</ul>
+<h3>Manual field audit (spot-check against the page images)</h3>
+<p>A spread of Tome&nbsp;I notices — sampled across chapters, date-classes and cities, and rendered back to the scanned pages — was read field by field. In that sample, author assignment, date-class and century matched the page in every notice checked, and the holding city in all but one. This is a calibrating spot-check, not an exhaustive census. The residual errors it surfaced are of three kinds, each visible by checking the record against the printed page it cites:</p>
+<ul>
+<li><b>OCR glyph dropout</b> in a proper name (e.g. <i>Kues</i> read as “Eues” when the scan lost the initial K) — rare, affecting a handful of singleton places.</li>
+<li><b>Library / shelfmark boundary</b> when a <i>fonds</i> name itself contains a comma (e.g. Florence, “Conventi Soppressi I, IX.39”): the library field over-reaches and the call-number under-reaches. The city remains correct, and the full shelfmark can be read on the printed page.</li>
+<li><b>Minor OCR</b> inside call-numbers and library spellings (<i>1</i>↔<i>l</i>, umlaut noise), which does not affect identification.</li>
+</ul>
+<p class="small muted">Place and library normalisation is driven by curated override tables — <code>place_overrides.csv</code> and <code>library_overrides.csv</code> in <code>data/authorities/</code> — which the pipeline reads back on every run and applies before its own fuzzy merging; alongside them it writes <code>places.csv</code> / <code>libraries.csv</code> listing every mapping it made, for review. Correcting a spelling in an overrides table and re-running propagates it everywhere. Found an error? It is almost certainly in the derived field, not in Munk Olsen — check the printed page linked from the notice and add a row to the override table.</p>
+
+<p>Every notice cites Munk&nbsp;Olsen's <b>volume and printed page</b>, linked to the Persée digitisation: treat the structured fields as a finding aid and the printed notice as the record of authority. Report problems against the printed catalogue, not this page.</p>
+
+<h2>Linked data</h2>
+<p>Author pages carry their <a href="https://www.trismegistos.org/authors/">Trismegistos</a> Author id — a stable identifier that itself links onward to Wikidata, VIAF and the standard reference works. <b>57 of the 58 chapters are linked</b> — every author chapter of Tomes&nbsp;I and II; the chapter of florilegia has no single author — each id verified against the work Trismegistos records for it. The mapping lives in a reviewable table, <code>data/authorities/tm_authors.csv</code>.</p>
+<p>The individual <a href="browse/works.html">works</a> go a level deeper. The work crosswalk covers every author chapter of Tomes&nbsp;I and II. Each Munk&nbsp;Olsen work was matched by hand to a <b>Trismegistos authorwork</b> record, from which Serendip draws the composition date-range and genre shown on the <a href="browse/works.html">Works</a> page; <b>225 of the 283 works</b> carry a verified work-level link. Matches were accepted only on a confident Latin-title match <i>within the author's own Trismegistos works</i> — never the closest string — with two deliberate extensions: the prologue and <i>Breues sententiae</i> that Munk&nbsp;Olsen lists separately point to the <i>Disticha Catonis</i> record they belong to, and Nepos's <i>Liber de excellentibus ducibus</i> and <i>Atticus</i> — the surviving parts of his <i>De uiris illustribus</i> — point to that record. Accordingly pseudepigrapha and continuations with no genuine counterpart (the <i>Bellum Alexandrinum</i>, the pseudo-Ciceronian <i>Synonyma</i>) are left unlinked rather than mis-attributed, and works transmitted under a classical author but written by another (the <i>Rhetorica ad Herennium</i>; Macrobius's commentary on the <i>Somnium Scipionis</i>; the elder Seneca's <i>Controuersiae</i>; the <i>Appendix Vergiliana</i>; Donatus on Terence) point to their <i>own</i> Trismegistos author. Commentaries are tagged only where Munk&nbsp;Olsen gives them a work siglum of their own (Macrobius on the <i>Somnium</i>; Donatus and Eugraphius on Terence); Servius, Lactantius Placidus and the other commentaries that run alongside a text are left untagged. The crosswalk is a reviewable table, <code>data/authorities/works.csv</code>.</p>
+<p>Manuscripts are linked to <a href="https://data.biblissima.fr/">Biblissima</a>, the authority hub for medieval Western manuscripts. <b>484 of the 3009 manuscripts</b> carry a Biblissima record, and <b>425</b> of those resolve to a <a href="https://iiif.io/">IIIF</a> manifest — so you can open the digitised codex in any IIIF viewer. Matches were made by Biblissima's reconciliation service but accepted only on an <b>exact shelfmark within the same holding institution</b>; the service's own fuzzy verdict was not trusted, because it produces cross-shelfmark false positives. The mapping is a reviewable table, <code>data/authorities/biblissima_manuscripts.csv</code>. Coverage is partial: Biblissima has catalogued some holdings far more fully than others, and many smaller libraries are absent.</p>
+<p class="muted small"><b>Manuscripts are not linked to Trismegistos.</b> Trismegistos catalogues <i>ancient</i> texts and their carriers — papyri and antique codices — not the medieval copies catalogued here (IX<sup>th</sup>–XII<sup>th</sup> c.); there is no shelfmark-level join between the two. The manuscript authority here remains the shelfmark together with Munk&nbsp;Olsen's printed notice.</p>
+
+<h2>How to cite</h2>
+<p>Cite the <b>manuscript and the catalogue</b>, not Serendip: e.g. “Paris, BnF, lat. 18104 (Munk&nbsp;Olsen, <i>Catalogue</i>, I, 1982, Cic. C.&nbsp;453).” You may credit the tool as “consulted via Serendip, 2026-12-03”.</p>
+
+<h2>Rights</h2>
+<p>The catalogue is © CNRS 1982–1985; the digitisation is served by Persée under its own terms. Serendip redistributes <b>structured factual data</b> (shelfmarks, dates, attributions) and quotes Munk&nbsp;Olsen's descriptive notices for scholarly reference. The source PDF is <b>not</b> included in this repository. Whether to publish this site publicly — and in what form — is a decision for its maintainer and should respect the rights of the author, the CNRS and Persée. The pipeline code is offered for reuse; the quoted catalogue text is not the author's to relicense.</p>
+
+<h2>Acknowledgements</h2>
+<p>To Birger Munk&nbsp;Olsen, whose decades of autopsy underlie every line here, and to the IRHT / CNRS and Persée for the catalogue and its digitisation.</p>
+<p class="muted small">Built 2026-12-03. Pipeline &amp; data: see <a href="methodology.html">Methodology</a>.</p>
+</main>
+<footer class="foot"><div class="in">
+<span>Data derived from B. Munk&nbsp;Olsen, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>, Tomes&nbsp;I–II (CNRS, 1982–1985), digitised by Persée (<a href="https://www.persee.fr/doc/dirht_0073-8212_1982_cat_26_1">Tome&nbsp;I</a> · <a href="https://www.persee.fr/doc/dirht_0073-8212_1985_cat_26_2">Tome&nbsp;II</a> · <a href="https://www.persee.fr/doc/dirht_0073-8212_1989_cat_26_32">Tome&nbsp;III.2</a>).</span>
+<span>Serendip · research tool · built 2026-12-03 · <a href="methodology.html">methodology</a></span>
+</div></footer>
+</body></html>
