@@ -1,0 +1,64 @@
+# Serendip → Trismegistos export
+
+Generated 2026-12-03 from the Serendip build (Munk Olsen, *L'étude des auteurs
+classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
+Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header row.
+
+## Files
+
+| File | Rows | One row per |
+|---|---|---|
+| `serendip_tm_witnesses.csv` | 7,669 | manuscript × author × work (× commentary) |
+| `serendip_tm_manuscripts.csv` | 3,007 | manuscript |
+| `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
+| `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
+
+Coverage of TM identifiers: 57 / 58 authors (the florilegia have
+none), 225 / 283 works, 6,623 / 7,669 witness rows carry a
+`tm_authorwork_id`, and 2,757 / 3,007 manuscripts carry at least one.
+
+## Witness rows
+
+- `relation`: `text` (7,001), `commentary` (473: a manuscript of
+  accessus or commentary on the work, Munk Olsen's Ac/Bc/Cc), or
+  `text (work not identified)` (195: the author is certain, the work was
+  not resolved; `tm_author_id` is still given).
+- `excerpts`: `yes` when every contents row for the work is marked as excerpts,
+  `no` when at least one is not, empty when the notice has no parsed contents
+  row for it (1,056 yes, 4,119 no, 1,826 unknown).
+- A manuscript with both the text and a commentary on it has two rows.
+  `serendip_tm_works.csv` counts distinct manuscripts carrying the work in any
+  form (`n_manuscripts`) and those carrying only a commentary on it.
+- Excerpts embedded in florilegia are not counted as witnesses of the works
+  excerpted (the florilegia appear under author `Floril.`).
+- `century_from` / `century_to`: centuries as integers (11 = XIth c.);
+  `date_label` keeps Munk Olsen's dating in short form (e.g. `s. XII 1/2`).
+- `mo_class`: A = before the IXth c. (listed for memory, cf. *CLA*),
+  B = IXth–Xth c., C = XIth–XIIth c.; a trailing `c` marks commentary.
+- `mo_notice` / `mo_printed_page` / `mo_persee_url`: Munk Olsen's printed
+  siglum (e.g. `Cic. C. 137`), volume and page, and a link to that page on Persée.
+
+## Identifiers: what is stable
+
+- **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
+  Biblissima QIDs (1,171 manuscripts; 1,029 with a IIIF manifest).
+- **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
+  normalised shelfmark and can change when an OCR correction regroups notices.
+  Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
+  (any one notice in `mo_notices` identifies the manuscript) or the Biblissima QID.
+- 43 manuscripts carry an A-class notice (before the IXth c.). These are the
+  books most likely to exist already in TM's LDAB; they are not yet matched.
+
+## Caveats
+
+- Derived by an automatic pipeline from the OCR of the printed catalogue; residual
+  OCR noise in shelfmarks and library names is possible. The printed page is the
+  authority; every row links to it.
+- Facts only. Munk Olsen's catalogue is in copyright (CNRS / IRHT); this export
+  carries no descriptions, incipits or commentary from it.
+- Not yet included: the *Essais de plume* (Tome II, ch. lix) and later supplements.
+
+## Changes since the previous export
+
+- manuscript ids no longer present: 0
+- new manuscript ids: 0
