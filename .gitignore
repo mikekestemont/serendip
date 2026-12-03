@@ -4,3 +4,6 @@ pipeline/_raw/
 __pycache__/
 .DS_Store
 *.pyc
+
+# Generated exports (regenerate with pipeline/export_trismegistos.py)
+exports/
