@@ -291,6 +291,7 @@ def page(title, body, depth=0, active="", desc="", narrow=False):
 {body}
 </main>
 <footer class="foot"><div class="in">
+<p class="caveat"><b>Experimental.</b> Serendip was extracted from the printed catalogue automatically and has <b>not been manually validated by human experts</b>. Records may be incomplete or wrong: use at your own risk, and check every record against Munk&nbsp;Olsen's printed page.</p>
 <span>Data derived from B. Munk&nbsp;Olsen, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>, {SCOPE} (CNRS, {YEARS}), digitised by Persée ({PERSEE_LINKS}).</span>
 <span>Serendip · research tool · built {BUILD_DATE} · <a href="{pre}methodology.html">methodology</a></span>
 </div></footer>

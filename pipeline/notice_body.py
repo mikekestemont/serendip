@@ -368,7 +368,11 @@ def origin_fact(s):
     if m and m.start() > 3:
         s = s[:m.start()]
     s = s.strip().rstrip(" ,;:")
-    return _trim(s, ORIGIN_MAX) or None
+    s = re.sub(r"\s*[({\[][\s,;:]*$", "", s)          # a cut left a bare '(' ('{' is OCR)
+    s = _trim(s, ORIGIN_MAX)
+    if s.count("(") + s.count("{") > s.count(")") + s.count("}"):
+        s = s.rstrip("…").rstrip(" ,;:") + "…)"      # close a bracket the cut left open
+    return s or None
 
 
 # a sigla segment that has run on into bibliography or commentary

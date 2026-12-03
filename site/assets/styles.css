@@ -265,6 +265,9 @@ footer.foot { border-top: 1px solid var(--line); margin-top: 3rem; }
 footer.foot .in { max-width: 1120px; margin: 0 auto; padding: 1.4rem 1.1rem 3rem;
   font-family: var(--sans); font-size: .82rem; color: var(--ink-soft); display: flex;
   flex-wrap: wrap; gap: .4rem 2rem; justify-content: space-between; }
+footer.foot .caveat { flex-basis: 100%; margin: 0 0 .4rem; padding: .55rem .8rem;
+  border: 1px solid var(--line); border-left: 3px solid var(--accent-2); border-radius: 4px;
+  color: var(--ink); background: var(--paper-2); }
 table.tbl { border-collapse: collapse; width: 100%; font-size: .92rem; margin: 1rem 0; }
 table.tbl th, table.tbl td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 table.tbl th { font-family: var(--sans); font-size: .74rem; text-transform: uppercase; letter-spacing:.05em; color: var(--ink-soft); }
