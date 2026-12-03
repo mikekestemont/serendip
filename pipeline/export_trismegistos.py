@@ -266,6 +266,7 @@ Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header ro
 | `serendip_tm_manuscripts.csv` | {n_ms:,} | manuscript |
 | `serendip_tm_works.csv` | {n_works:,} | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | {n_auth:,} | Munk Olsen author chapter (crosswalk to TM author) |
+| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
 
 Coverage of TM identifiers: {n_auth_tm} / {n_auth} authors (the florilegia have
 none), {n_works_tm} / {n_works} works, {n_wit_tm:,} / {n_wit:,} witness rows carry a

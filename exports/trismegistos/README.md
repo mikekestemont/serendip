@@ -12,6 +12,7 @@ Tome III.2 *Addenda et corrigenda*, 1989). UTF-8, comma-separated, one header ro
 | `serendip_tm_manuscripts.csv` | 3,005 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
+| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
 none), 225 / 283 works, 6,623 / 7,669 witness rows carry a
@@ -88,5 +89,5 @@ Handschriftenportal: CC0).
 
 ## Changes since the previous export
 
-- manuscript ids no longer present: 2 (bamberg-class31em22, einsiedeln-365msc220)
+- manuscript ids no longer present: 0
 - new manuscript ids: 0
