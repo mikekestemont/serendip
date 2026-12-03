@@ -107,7 +107,7 @@ Actions** once.
 ## Licence and rights
 
 - **Data** (`site/data/`, `data/authorities/`, `exports/`):
-  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit
   Serendip, Munk Olsen and Persée.
 - **Code**: MIT (see `LICENSE`).
 - **The source**: Munk Olsen's catalogue is in copyright (IRHT / CNRS); Persée

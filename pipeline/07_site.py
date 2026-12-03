@@ -20,9 +20,9 @@ SITE = os.path.join(HERE, "..", "site")
 DATA = os.path.join(SITE, "data")
 BUILD_DATE = datetime.date.today().isoformat()
 # Licence of Serendip's own data (records, authority tables, exports). The source
-# volumes carry CC BY-NC-ND on their Persée cover sheets, hence non-commercial.
-DATA_LICENCE = "CC BY-NC 4.0"
-DATA_LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+# volumes carry CC BY-NC-ND on their Persée cover sheets; that text is not republished.
+DATA_LICENCE = "CC BY 4.0"
+DATA_LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
 
 def L(x): return json.load(open(os.path.join(DATA, x), encoding="utf-8"))
 MSS = L("manuscripts.json")
@@ -1072,7 +1072,7 @@ def build_about(error_report=None):
 
 <h2 id="rights">Rights</h2>
 <p><b>The source.</b> Munk&nbsp;Olsen's catalogue ({YEARS}, Institut de Recherche et d'Histoire des Textes / CNRS) is in copyright. Persée distributes its digitisation under the <a href="https://creativecommons.org/share-your-work/cclicenses/">Creative Commons</a> licence shown on each cover sheet, <b>CC BY-NC-ND</b> (attribution, non-commercial, no derivatives). Serendip does <b>not</b> republish the catalogue's text: it records <b>facts</b> about each manuscript (shelfmark, date, origin, contents, folios, short incipits, sigla), each with Munk&nbsp;Olsen's volume and page and a link to that page on Persée, where the notice itself is to be read. The source PDFs are not part of the repository.</p>
-<p><b>Serendip's data</b> — the structured records, the authority tables and the Trismegistos export — are offered under <a href="{DATA_LICENCE_URL}">{DATA_LICENCE}</a>, non-commercially as the source is, with credit to Munk&nbsp;Olsen and Persée. Third-party identifiers keep their own terms: Biblissima (open data), Wikidata and the Handschriftenportal (CC0), Fragmentarium (CC BY), the Earlier Latin Manuscripts database (CC BY-NC). <b>The pipeline code</b> is MIT-licensed.</p>
+<p><b>Serendip's data</b> — the structured records, the authority tables and the Trismegistos export — are offered under <a href="{DATA_LICENCE_URL}">{DATA_LICENCE}</a>, with credit to Serendip, Munk&nbsp;Olsen and Persée. The licence covers Serendip's own work; it does not relicense Munk&nbsp;Olsen's text, which stays under its own terms. Third-party identifiers keep their own terms: Biblissima (open data), Wikidata and the Handschriftenportal (CC0), Fragmentarium (CC BY), the Earlier Latin Manuscripts database (CC BY-NC). <b>The pipeline code</b> is MIT-licensed.</p>
 <p><b>Status.</b> This is experimental work, extracted automatically and <b>not manually validated by human experts</b>; use it at your own risk. Its identifiers and page addresses are not yet frozen.</p>
 
 <h2>Acknowledgements</h2>
