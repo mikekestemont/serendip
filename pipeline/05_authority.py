@@ -406,6 +406,12 @@ def fix_shelf_ocr(sm):
     sm = re.sub(r"(?<=\s)([248])\s?(?:[»«]|<>)", r"\1°", sm)                  # 4° / 8° format
     sm = re.sub(r"(?<=-)VH\b", "VII", sm)                                     # Amplon. 2° 9 a-VII
     sm = re.sub(r"\(co(?:il|li)\.", "(coll.", sm)                              # Marciana (coll. ...)
+    # Leiden shelfmarks confirmed in the Leiden catalogue (2026-12-04)
+    sm = re.sub(r"^Toss\. lat\.", "Voss. lat.", sm)
+    sm = re.sub(r"\b(Voss\.\s*lat\.\s*)0\.", r"\1O.", sm)
+    sm = re.sub(r"^Gronoy\.", "Gronov.", sm)
+    sm = re.sub(r"^Ruknken\b", "Ruhnken", sm)
+    sm = re.sub(r"^B\. P\. L\. 21 7$", "B. P. L. 217", sm)
     return sm
 
 

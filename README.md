@@ -66,9 +66,9 @@ Manuscripts are linked to [Biblissima](https://data.biblissima.fr/), with a IIIF
 manifest where one exists, and to Trismegistos/LDAB, DigiVatLib, the
 Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
 Fragmentarium, KBR, the IRHT's [Arca](https://arca.irht.cnrs.fr/) (some Arca
-reproductions cover only selected pages, and are marked so) and, for a few
-manuscripts, the holding library's own catalogue: 1,319 manuscripts have a
-IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
+reproductions cover only selected pages, and are marked so) and the holding
+library's own catalogue (Leiden, Antwerp, Siena, Deventer): 1,382 manuscripts
+have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
 **Hand corrections.** Reviewable tables in `data/authorities/`:

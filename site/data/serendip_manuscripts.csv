@@ -1015,7 +1015,7 @@ leiden-bpl189,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 189,Cic.; Ter.,1
 leiden-bpl1925,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 1925,Homer.; Pers.,12,13,s. XII–s. XIII,Allemagne?,,2,Homer. C. 8 Pers. C. 35
 leiden-bpl195,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 195,Cic.,12,12,s. XII,France?,,1,Cic. C. 202
 leiden-bpl2001,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 2001,Plin.,12,13,s. XII–s. XIII,France,,1,Plin. C. 21
-leiden-bpl217,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 21 7,Ter.,11,11,s. XI,,,1,Ter. C. 36
+leiden-bpl217,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 217,Ter.,11,11,s. XI,,,1,Ter. C. 36
 leiden-bpl225,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 225,Hyg.,12,12,s. XII,France,,1,Hyg. C. 11
 leiden-bpl2356,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 2356,Verg.,12,12,s. XII,Allemagne,,1,Verg. Cc. 35
 leiden-bpl25,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 25,Apul.,10,10,s. X,,,1,Apul. B. 59
@@ -1048,12 +1048,12 @@ leiden-gronov108,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 108,Apul.,12,1
 leiden-gronov143,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 143,Stat.,12,13,s. XII–s. XIII,Allemagne,,1,Stat. Cc. 6.5
 leiden-gronov15,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 15,Hor.,11,12,s. XI–s. XII,Italie,,1,Hor. C. 80
 leiden-gronov21,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 21,Cic.; Gell.; Hyg.,12,12,s. XII,France,,3,Cic. C. 203 Gell. C. 10 Hyg. C. 12
+leiden-gronoy22,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 22,Cic.,12,12,s. XII,,,1,Cic. C. 204
 leiden-gronov36,LEIDEN,Bibliotheek des Ryksnniversiteit,Gronov. 36,Cic.,12,13,s. XII–s. XIII,France ou Allemagne,,1,Cic. C. 204.5
 leiden-gronov67,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 67,Stat.,12,12,s. XII,Allemagne,,1,Stat. C. 43.8
+leiden-gronoy70,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 70,Stat.,11,11,s. XI,Allemagne,,1,Stat. C. 44
 leiden-gronov79,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 79,Stat.,12,13,s. XII–s. XIII,Nord de la France ou Belgique. [Prov. : Affligem],,1,Stat. C. 44.5
 leiden-gronov80,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 80,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 46
-leiden-gronoy22,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronoy. 22,Cic.,12,12,s. XII,,,1,Cic. C. 204
-leiden-gronoy70,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronoy. 70,Stat.,11,11,s. XI,Allemagne,,1,Stat. C. 44
 leiden-lips26,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 26,Ter.,11,11,s. XI,"Belgique : 'Gand, St-Pierre, copié probablement sous l’abbé Wichard, 1 1058’ (Verhulst)",,1,Ter. C. 37
 leiden-lips29,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 29,Sen.,12,12,s. XII,Est de la France?,,1,Sen. C. 85
 leiden-lips30,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 30,Cic.,12,12,s. XII,France?,,1,Cic. C. 205
@@ -1067,13 +1067,7 @@ leiden-lips49,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 49,Sen.,12,12,s. XI
 leiden-lips7,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 7,Plin.,9,9,s. IX,"France? (‘unter Mitarbeit eines Schreibers aus Luxeuil’, Bischofï)",,1,Plin. B. 22
 leiden-periz04a,LEIDEN,Bibliotheek der Rijksuniversiteit,Periz. 0. 4 a,Quint.,12,12,s. XII,France,,1,Quint. C. 13
 leiden-perizq3,LEIDEN,Bibliotheek der Rijksuniversiteit,Periz. Q. 3,Iuv.,12,12,s. XII,France,,1,Iuv. C. 47
-leiden-ruknken13,LEIDEN,Bibliotheek der Rijksuniversiteit,Ruknken 13,Apul.,12,12,s. XII,France,,1,Apul. C. 23.6
-leiden-tosslat02,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. 0. 2,Cic.,10,10,s. X,France,,1,Cic. B. 221
-leiden-tosslatq130,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 130,Cic.,9,9,s. IX,"France : Tours (Bischoff, cit. De Meyïer)",,1,Cic. Bc. 13
-leiden-tosslatq44,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 44,Cic.,12,12,s. XII,France,,1,Cic. C. 216
-leiden-tosslatq56,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 56,Sol.,12,12,s. XII,France,,1,Sol. C. 32
-leiden-tosslatq73,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 73,Ov.,12,12,s. XII,"France? ('Prov. : incerta’, De Meyïer)",,1,Ov. C. 57
-leiden-tosslatq83,LEIDEN,Bibliotheek der Rijksuniversiteit,Toss. lat. Q. 83,Plaut.,10,10,s. X,France : 'Est de la France’ (De Meyïer),,1,Plaut. B. 6
+leiden-ruknken13,LEIDEN,Bibliotheek der Rijksuniversiteit,Ruhnken 13,Apul.,12,12,s. XII,France,,1,Apul. C. 23.6
 leiden-yosslatf1,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 1,Plin.,12,12,s. XII,France,,1,Plin. C. 23
 leiden-vosslatf104,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 104,Cic.,12,12,s. XII,France : 'Aquitania?’ (De Meyïer),,1,Cic. C. 212
 leiden-yosslatf107,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 107,Vitr.,10,10,s. X,Ouest de l’Allemagne ou Belgique (De Meyïer),,1,Vitr. B. 8
@@ -1100,6 +1094,7 @@ leiden-vosslatf88,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 88,Vitr
 leiden-yosslato14,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 14,Flor.; Liv.,10,11,s. X–s. XI,'France?’ (De Meyïer),,2,Flor. B. 7 Liv. B. 45
 leiden-vosslat015,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 15,Cato Min.; Hyg.; Pers.; Verg.,10,11,s. X–s. XI,"France : Limoges, St-Martial ; France : Limoges, St-Martial ; le ms. a été copié en grande partie par Adémar de Chabannes ; France : Limoges, St-Martial ; le ms. est copié en grande partie par Adémar de Chabannes",,5,Cato Min. C. 18 Hyg. C. 14 Pers. Cc. 5 Pers. Bc. 6 Verg. C. 86
 leiden-yosslato2,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 2,Cic.,10,10,s. X,France,,1,Cic. B. 220
+leiden-tosslat02,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 2,Cic.,10,10,s. X,France,,1,Cic. B. 221
 leiden-vosslat026,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 26,Cic.; Quint.,11,12,s. XI–s. XII,’France?’ (De Meyïer) ou Allemagne?,,2,Cic. C. 222 Quint. C. 18
 leiden-yosslato27,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 27,Ov.,12,12,s. XII,"Italie (‘France?’, De Meyïer)",,1,Ov. C. 58
 leiden-vosslato30,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. O. 30,Lucan.,12,12,s. XII,"Type méridional? (*Prov. : incerta’, De Meyïer)",,1,Lucan. C. 66
@@ -1128,6 +1123,7 @@ leiden-vosslatq114,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 114,St
 leiden-vosslatq121,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 121,Mart.,12,12,s. XII,France,,1,Mart. C. 12
 leiden-vosslatq127,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 127,Cic.; Mart.,12,12,s. XII,'France’ (De Meyïer),,2,Cic. C. 219 Mart. C. 13
 leiden-vosslatq13,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 13,Apul.; Pers.,11,13,s. XI–s. XIII,France ; France : *ager Parisiensis?’ (De Meyïer),,2,Apul. C. 84 Pers. C. 36
+leiden-tosslatq130,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 130,Cic.,9,9,s. IX,"France : Tours (Bischoff, cit. De Meyïer)",,1,Cic. Bc. 13
 leiden-vosslatq16,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 16,Lucan.,10,10,s. X,France,,1,Lucan. B. 62
 leiden-yosslatq18,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 18,Iuv.; Pers.,10,11,s. X–s. XI,France : 'Auxerre?’ (De Meyïer),,2,Iuv. B. 49 Pers. C. 37
 leiden-yosslatq20,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 20,Curt.; Ov.,9,9,s. IX,"France : Tours, St-Martin",,2,Curt. B. 9 Ov. B. 56
@@ -1141,14 +1137,18 @@ leiden-vosslatq36,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 36,Ter.
 leiden-yosslatq38,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 38,Ter.,10,11,s. X–s. XI,France,,1,Ter. B. 40
 leiden-vosslatq42,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 42,Verg.,12,12,s. XII,France,,1,Verg. C. 85
 leiden-vosslatq43,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 43,Plin.,12,12,s. XII,France,,1,Plin. C. 24
+leiden-tosslatq44,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 44,Cic.,12,12,s. XII,France,,1,Cic. C. 216
 leiden-vosslatq51,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 51,Lucan.,10,10,s. X,Allemagne : 'ouest de l'Allemagne?’ (De Meyïer),,1,Lucan. B. 64
 leiden-yosslatq53,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 53,Caes.,11,11,s. XI,France,,1,Caes. C. 7
+leiden-tosslatq56,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 56,Sol.,12,12,s. XII,France,,1,Sol. C. 32
 leiden-vosslatq69,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 69,Plin.,8,9,s. VIII–s. IX,Suisse : probablement St-Gall,,1,Plin. A. 2
 leiden-vosslatq71,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 71,Cic.,9,9,s. IX,France,,1,Cic. B. 217
+leiden-tosslatq73,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 73,Ov.,12,12,s. XII,"France? ('Prov. : incerta’, De Meyïer)",,1,Ov. C. 57
 leiden-vosslatq77,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 77,Quint.,12,13,s. XII–s. XIII,"France? ; France? ('prov. incerta’, De Meyïer)",,2,Quint. C. 14 Quint. C. 15
 leiden-yosslatq79,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 79,Germ.,9,9,s. IX,France : 'région de la Loire’ (De Meyïer),,1,Germ. B. 10
 leiden-vosslatq81,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 81,Lucan.,12,12,s. XII,"Allemagne? ('Gallia (?)’, De Meyïer)",,1,Lucan. C. 65
 leiden-vosslatq81fdgi,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 81-FDG(f),Sall.,12,12,s. XII,France,,1,Sall. Cc. 2
+leiden-tosslatq83,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 83,Plaut.,10,10,s. X,France : 'Est de la France’ (De Meyïer),,1,Plaut. B. 6
 leiden-vosslatq84,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 84,Plin.; Quint.,12,12,s. XII,"France ('Anglia?’, De Meyïer)",,2,Plin. C. 25 Quint. C. 16
 leiden-vosslatq87,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 87,Sol.,9,9,s. IX,"France : région de la Loire, 'Micy, St-Mesmin’ (De Meyïer)?",,1,Sol. B. 33
 leiden-vosslatq9,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 9,Apul.,,,,"Italie (Ttalia meridiana (?) (vel Gallia meridiana?)’ : De Meyïer, Cod. Foss. lat. II…)",,1,Apul. A. 1

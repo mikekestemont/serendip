@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,243 manuscripts; 1,318 with a IIIF manifest).
+  Biblissima QIDs (1,243 manuscripts; 1,382 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
@@ -93,5 +93,5 @@ Handschriftenportal: CC0).
 
 ## Changes since the previous export
 
-- manuscript ids no longer present: 6 (erfurt-amplon29avh, munchen-clm14420vh, paris-lat5137vh, sanktgallen-1394vh, vatican-reglat1625vh, wolfenbuttel-6112aug43552)
+- manuscript ids no longer present: 0
 - new manuscript ids: 0
