@@ -281,7 +281,10 @@ def parse_supplement(s, author=None):
             m = re.search(r"(?:\[|\s)([ABC]c?)\s*\.\s*(\d+(?:\.\d+)?)\s*\]?\.?\s*$", " ".join(lines[:2]).strip())
             if m and author:
                 out["relocated_to"] = f"{author} {m.group(1)}. {m.group(2)}"
-    for k in ("now_at", "resiglum"):
+    # structured fields set by the stage itself: a move, a re-numbering, and from
+    # Tome V a plate (Table des planches) or a Part 3 statement (lost, found,
+    # moved, on loan …) read from the curated, page-validated table
+    for k in ("now_at", "resiglum", "relocated_to", "plate", "plate_folio", "p3_kind", "p3_label"):
         if s.get(k):
             out[k] = s[k]
     return out
@@ -312,15 +315,31 @@ def main():
         notices += json.load(open(os.path.join(chr_dir, "notices.json"), encoding="utf-8"))
         for ref, sl in json.load(open(os.path.join(chr_dir, "supplements.json"), encoding="utf-8")).items():
             supplements.setdefault(ref, []).extend(sl)
+    # Tome V (2020, stage 3d): the catalogue of "Études et découvertes 1987-2017".
+    # Loaded LAST so its corrected datings/origins win over the earlier sources
+    # (supplements apply in list order; the last valid one is the current fact).
+    t5_dir = os.path.join(RAW, "tome5")
+    if os.path.exists(os.path.join(t5_dir, "notices.json")):
+        notices += json.load(open(os.path.join(t5_dir, "notices.json"), encoding="utf-8"))
+        for ref, sl in json.load(open(os.path.join(t5_dir, "supplements.json"), encoding="utf-8")).items():
+            supplements.setdefault(ref, []).extend(sl)
 
     for n in notices:
         text = n["text"]
         first_line = text.splitlines()[0] if text else ""
+        if n["source_volume"] == "V":
+            # Tome V's back-reference '(I, p. 14, 67)' / '(I, p. 208-209, III2, p. 31)'
+            # holds commas, which the shelfmark parser would split on (giving the
+            # shelfmark '67)'): cut it from the heading BEFORE parsing
+            first_line = re.sub(r"\s*\(\s*(?:I{1,2}|III2|1{1,2})\s*,\s*p\..*$", ".", first_line)
+            # an old signature in parentheses may hold a comma too: 'S 186 (S 476, mm)'
+            first_line = re.sub(r"\([^()]*\)", lambda m: m.group(0).replace(",", ";"), first_line)
         city, lib, shelf, elem, full, shelf_state = parse_shelfmark(first_line)
-        if n["source_volume"].startswith("Chron.") and shelf:
-            # a chronicle heading ends in its back-references, '(I 172-173,' when
-            # the line wraps: not part of the shelfmark
-            cut = lambda x: re.sub(r"\s*[({]\s?(?:[IVX1l]{1,3}P?\s?\d|III2|IIP|Chron).*$", "", x).rstrip(" ,")
+        if (n["source_volume"].startswith("Chron.") or n["source_volume"] == "V") and shelf:
+            # a chronicle / Tome V heading ends in its back-references, which are
+            # not part of the shelfmark: '(I 172-173,' (Chronique) or
+            # '(I, p. 83)' / '(I, p. 91, III2, p. 12)' (Tome V), possibly wrapped
+            cut = lambda x: re.sub(r"\s*[({]\s?(?:[IVX1l]{1,3}\s*,?\s*p|[IVX1l]{1,3}P?\s?\d|III2|IIP|Chron).*$", "", x).rstrip(" ,")
             shelf, full = cut(shelf), cut(full)
             # Munich's 'Clm' read as 'Chn' / 'CIm'
             if city and city.upper().startswith(("MÜNCHEN", "MUNCHEN")):

@@ -74,6 +74,10 @@ def main():
     # Munk Olsen's RHT chronicles (1991-2002)
     for c in STATS.get("chroniques") or []:
         src[c["id"]] = {"label": f'{c["label"]} (RHT {c["year"]})', "persee": c["persee"], "anchor": c["anchor"]}
+    # Tome V (2020)
+    if STATS.get("tome5"):
+        src["V"] = {"label": STATS["tome5"]["label"], "persee": STATS["tome5"]["persee"],
+                    "anchor": STATS["tome5"]["anchor"]}
 
     def persee(vol, page):
         url = src[vol]["persee"]
@@ -259,9 +263,9 @@ README = """# Serendip → Trismegistos export
 
 Generated {date} from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
-Tome III.2 *Addenda et corrigenda*, 1989, and the five *Chroniques des manuscrits
-classiques latins* in the *Revue d'histoire des textes*, 1991–2002). UTF-8,
-comma-separated, one header row.
+Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
+classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
+catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 
 ## Files
 

@@ -196,8 +196,8 @@ def roman_val(r):
     return tot
 
 
-# sources later than Tomes I-II, in date order
-LATER_ORDER = ["III.2"] + [c["id"] for c in vols.CHRONIQUES]
+# sources later than Tomes I-II, in date order (Tome V 2020 is the most recent)
+LATER_ORDER = ["III.2"] + [c["id"] for c in vols.CHRONIQUES] + ["V"]
 LATER = set(LATER_ORDER)
 
 
@@ -242,6 +242,36 @@ def addenda_stats(notices, manuscripts):
         "n_relocated": sum(1 for n in notices if n.get("shelf_key_former")
                            and any(a.get("relocated_to") and a.get("source_volume", "III.2") == "III.2"
                                    for a in n.get("addenda", []))),
+        "qa": json.load(open(qa_path, encoding="utf-8")),
+    }
+
+
+def tome5_stats(notices, manuscripts):
+    """Counts for the catalogue (Part 1) of Tome V (2020) (None if not ingested)."""
+    qa_path = os.path.join(RAW, "tome5", "qa.json")
+    if not os.path.exists(qa_path):
+        return None
+    cfg = vols.TOME5
+    return {
+        "id": cfg["id"], "label": cfg["label"], "year": cfg["year"],
+        "title": cfg["title"], "persee": cfg["persee"], "anchor": cfg["anchor"],
+        "planches": cfg.get("planches"),
+        "n_new_notices": sum(1 for n in notices if n["source_volume"] == "V"),
+        "n_new_manuscripts": sum(1 for m in manuscripts if m.get("new_in") == "V"),
+        # revised by the catalogue proper (plates and Part 3 notes counted apart)
+        "n_supplemented": sum(1 for n in notices
+                              if any(a.get("source_volume") == "V" and a.get("section") == "tome5"
+                                     for a in n.get("addenda", []))),
+        "n_redated": sum(1 for n in notices
+                         if any(a.get("applied_date") and a.get("source_volume") == "V"
+                                for a in n.get("addenda", []))),
+        "n_plates": sum(1 for n in notices for a in n.get("addenda", [])
+                        if a.get("source_volume") == "V" and a.get("plate")),
+        "n_part3": sum(1 for n in notices for a in n.get("addenda", [])
+                       if a.get("source_volume") == "V" and a.get("section") == "part3"),
+        "n_part3_moves": sum(1 for n in notices for a in n.get("addenda", [])
+                             if a.get("source_volume") == "V" and (a.get("applied_now_at")
+                                                                   or a.get("relocated_to"))),
         "qa": json.load(open(qa_path, encoding="utf-8")),
     }
 
@@ -530,6 +560,7 @@ def main():
                     for v in vols.ORDER],
         "addenda": addenda_stats(notices, manuscripts),
         "chroniques": chronicle_stats(notices, manuscripts),
+        "tome5": tome5_stats(notices, manuscripts),
         # books a chronicle moves to a new shelfmark, each counted once
         "chroniques_moved": sum(1 for n in notices
                                 if any(str(a.get("source_volume", "")).startswith("Chron.")

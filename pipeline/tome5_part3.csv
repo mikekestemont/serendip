@@ -1,0 +1,30 @@
+printed_page,printed,kind,other,match,now_at,label
+503,Cic. B. 111.5,missing,,EINSIEDELN,,reported missing (a loss noted after the catalogue)
+503,Verg. B. 122,missing,,MUNCHEN,,reported missing (a loss noted after the catalogue)
+503,Stat. C. 69,missing,,MUNSTER,,one bifolium reported missing
+503,Verg. 255.5,missing,,VATICAN,,reported missing (a loss noted after the catalogue)
+503,Hor. B. 123,membra,Hor. B. 117,SCHAFTLARN,,"same codex as Hor. B. 117 (München, Clm 17320); two further fragments under this shelfmark"
+503,Hor. B. 117,membra,,17320,,"same codex as Hor. B. 123 (München, Hauptstaatsarchiv, Schäftlarn Kl. lit. 18)"
+503,Iustin. A. 1,membra,,WEINHEIM,,"a further fragment of the same codex: London, British Library, Harley 5915-VII"
+503,Hor. C. 189,found,,PRAHA,,reported extant after its loss had been reported
+503,Homer. B. 17,found,,REGENSBURG,,"found again; now Fragm. I, 1, 61"
+504,Floril. C. 22.5,found,,HANNOVER,,"identified as the Florilegium Halberstadiense, lost before 1900"
+504,Val. Fl. C. 0.5,found,,DOUAI,,identified as a leaf of the lost Codex Carrionis of Valerius Flaccus
+504,Cic. C. 126,moved,Cic. C. 459.5,BALDESCHI,,
+504,Dict. B. 4,moved,Dict. B. 8.5,BALDESCHI,,
+504,Tac. B. 1,moved,Tac. B. 4,BALDESCHI,,
+504,Liv. C. 27,moved_part,Liv. C. 27,DONAUESCHINGEN,,"the Donaueschingen part (A.II.16) is now in Stuttgart, Württembergische Landesbibliothek, under the same shelfmark"
+504,Verg. C. 38,moved,Verg. C. 224.5,DONAUESCHINGEN,,
+504,Ter. C. 12,moved,Ter. C. 90.5,DONAUESCHINGEN,,
+504,Lucan. C. 27.5,former_owner,,DURHAM,,formerly Phillipps 6993
+504,Lucan. 106.5,former_owner,,NEWHAVEN,,formerly Phillipps 9805
+504,Ov. Cc. 7.5,former_owner,,CAMBRIDGE,,formerly Phillipps 11068
+504,Stat. B. 98,moved,Stat. B. 57.5,PRIVATA,,
+504,Sen. C. 34.5,deposit,,MAGDALENE,,"on deposit; from the Fitzwilliam library at Wentworth Woodhouse"
+504,Cic. 107.5,returned,,EDINBURGH,,deposit ended; returned to its private owner
+505,Floril. C. 11,restored,Floril. C. 11,GG535,,"the Frankfurt leaf (Fragm. lat. I 56) has been returned to Cambridge and is kept with Gg.5.35"
+505,Stat. C. 69,moved_alias,Stat. C. 21.5,MUNSTER,"DÜSSELDORF, Universitäts- und Landesbibliothek, K2 : F 49","moved from Münster, Universitätsbibliothek, 716, and joined with Düsseldorf's own fragments under K2 : F 49 (now Stat. C. 21.5)"
+505,Stat. C. 129,loan,,ZURICH,,"on long-term loan to the Stiftsbibliothek, St. Gallen (Zürich shelfmark kept)"
+505,Quint. C. 45,loan,,ZURICH,,"on long-term loan to the Stiftsbibliothek, St. Gallen (Zürich shelfmark kept)"
+505,Cato Min. B. 71,loan,,ZURICH,,"on long-term loan to the Stiftsbibliothek, St. Gallen (Zürich shelfmark kept)"
+505,Sen. B. 273,loan,,ZURICH,,"on long-term loan to the Stiftsbibliothek, St. Gallen (Zürich shelfmark kept)"

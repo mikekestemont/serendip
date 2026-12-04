@@ -22,12 +22,16 @@ volume.
 florilegia), the *Addenda et corrigenda* of Tome III.2 (1989), and Munk
 Olsen's five *Chroniques des manuscrits classiques latins* in the *Revue
 d'histoire des textes* (1991–2002), which add 152 manuscripts and 1,096 updates
-to known notices (among them books that moved to a new shelfmark); and from
-Tome III.1 (1987, *Les classiques dans les bibliothèques médiévales*) chapter
-iii, the medieval libraries of churches and religious houses. Not yet included:
-the *Essais de plume* (Tome II, ch. lix), chapters iv–v and part 2 of Tome
-III.1 (undetermined houses, individuals, destroyed and lost manuscripts), and
-Tome V (2020), which is not online.
+to known notices (among them books that moved to a new shelfmark); Tome V
+(2020, *Études et découvertes de 1987 à 2017*), Munk Olsen's thirty-year update:
+its catalogue (part 1), which adds 150 further notices and revises some 2,200
+more, its record of books lost, found again or moved (part 3, pp. 503–505), and
+its plates (linked, not copied); and from Tome III.1 (1987, *Les classiques dans
+les bibliothèques médiévales*) chapter iii, the medieval libraries of churches
+and religious houses, as revisited in Tome V part 2, chapter II. Not yet
+included: the *Essais de plume* (Tome II, ch. lix), chapters iv–v and part 2 of
+Tome III.1 (undetermined houses, individuals, destroyed and lost manuscripts),
+and Tome V part 2 ch. III–IV and part 4 (addenda to Tome IV).
 
 **Two kinds of evidence, kept apart.** For each medieval library Serendip shows
 (a) the **surviving manuscripts** Munk Olsen traces there, joined to Serendip's
@@ -40,12 +44,12 @@ never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,156** |
-| Catalogue notices | **4,482** |
-| Composite codices (more than one author) | **502** |
+| Manuscripts (reconstructed) | **3,256** |
+| Catalogue notices | **4,632** |
+| Composite codices (more than one author) | **521** |
 | Chapters (57 authors + florilegia) | **58** |
-| Holding cities | **257** |
-| Destroyed / lost | **38** |
+| Holding cities | **268** |
+| Destroyed / lost | **39** |
 
 ## What Serendip publishes
 
@@ -89,7 +93,9 @@ them in `pipeline/_raw/` under the names listed in `pipeline/volumes.py`
 `munk-olsen-tome3-2-addenda.pdf`), Tome III.1 as
 `pipeline/_raw/munk-olsen-tome3-1-bibliotheques.pdf`, and the five chronicles
 from the *Revue d'histoire des textes* as `munk-olsen-chronique-1.pdf` …
-`munk-olsen-chronique-5.pdf` (Persée links in `pipeline/volumes.py`). Then, with Python 3.9+:
+`munk-olsen-chronique-5.pdf`, and Tome V (the catalogue volume, not the
+*Planches*) as `munk-olsen-tome5.pdf` (Persée links in `pipeline/volumes.py`).
+Then, with Python 3.9+:
 
 ```bash
 pip install -r requirements.txt
@@ -100,10 +106,15 @@ This rebuilds `site/` and the Trismegistos export. Stages: extract the text
 layer page by page; segment it into notices; read the chapter openings; attach
 the Addenda; sort the chronicles' entries into new notices and updates to
 known ones (`03c_chroniques.py`, with a review file in `pipeline/_raw/chroniques/`);
+do the same for Tome V's catalogue, and apply its lost/found/moved statements from
+the hand-checked table `pipeline/tome5_part3.csv`, which every build verifies
+against the printed page (`03d_tome5.py`, review file in `pipeline/_raw/tome5/`);
 parse each notice; authority control for places and libraries
 (curated `*_overrides.csv` are read back each run); assemble manuscripts; read
 the medieval libraries of Tome III.1 (`06b_libraries.py`, which writes an audit
-of unresolved sigla to `pipeline/_raw/t3/`); render the site; write the export.
+of unresolved sigla to `pipeline/_raw/t3/`) and join Tome V's revisions of them
+(`06c_tome5_libraries.py`, review file `pipeline/_raw/tome5/libraries_qa.json`);
+render the site; write the export.
 
 The identifier matchers (`pipeline/enrich_*.py`) need network access and are
 run by hand; their results are cached in `pipeline/_raw/` and written to

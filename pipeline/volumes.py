@@ -164,6 +164,41 @@ CHRONIQUES = [
         ("V", 2002, 32, "rht_0373-6075_2003_num_32_2002_1526", 1)])]
 
 
+# Tome V (2020): "Études et découvertes de 1987 à 2017" (Documents, études et
+# répertoires de l'IRHT, 90; CNRS Éditions). A 30-year update that incorporates
+# the data of the six Chroniques (1991-2007) and corrects them. Its FIRST PART
+# is a catalogue built exactly like Tomes I-II (58 author sections Apicius-
+# Vitruvius + Florilèges + Essais de plume): 250+ new manuscripts and fragments,
+# plus supplements (new descriptions, datings, origins, moves) to known notices.
+# Like III.2 and the Chroniques, Tome V is recorded as the SOURCE of what it
+# adds. Only Part 1 (catalogue) is ingested here; Parts 2-4 (medieval libraries,
+# lost/found books, addenda to Tomes IV) and the Planches are not.
+#
+# Kept OUT of VOLUMES/ORDER on purpose: stages 01-03 and the toc_start loops run
+# only over the catalogue tomes I-II; Tome V has its own stage (03d_tome5.py).
+TOME5 = {
+    "id": "V",
+    "label": "Tome V",
+    "year": 2020,
+    "pdf": os.path.join(RAW, "munk-olsen-tome5.pdf"),
+    # the readable monograph document (the bare .../cat_90_1 is only the issue's
+    # contents page); the page anchor uses the issue id, verified in the Persée
+    # reader to land on the printed page (e.g. _0047_ -> p. 47, [B. 66] Vatican)
+    "persee": "https://www.persee.fr/doc/dirht_0073-8212_2020_cat_90_1_1266",
+    # Persée anchors each page as <issue>_T1_<page:04d>_0000 (the Chroniques pattern)
+    "anchor": "dirht_0073-8212_2020_cat_90_1_T1",
+    # the plates are a separate, unpaginated Persée document ("Planches hors-texte")
+    "planches": "https://www.persee.fr/doc/dirht_0073-8212_2020_cat_90_1_1267",
+    "title": ("L'étude des auteurs classiques latins aux XIe et XIIe siècles, "
+              "Tome V: Études et découvertes de 1987 à 2017"),
+    # Part 1 = Catalogue: ch. I (general bibliography A, printed 15-26, no
+    # notices) then ch. II (the catalogue, printed 27-345). Part 2 (medieval
+    # libraries) opens printed 347. printed page = pdf_index + 2.
+    "catalogue_pdf": (24, 344),         # generous span; section gating does the rest
+    "part2_head": "LES CLASSIQUES DANS LES BIBLIOTH",   # start of Part 2: stop here
+}
+
+
 # volumes ingested, in catalogue order (SERENDIP_VOLUMES=I limits a test run)
 ORDER = [v for v in os.environ.get("SERENDIP_VOLUMES", "I,II").split(",") if v]
 

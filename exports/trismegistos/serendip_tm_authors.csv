@@ -1,59 +1,59 @@
 author_mo,author,mo_chapter,mo_volume,tm_author_id,tm_author_url,tm_name,wikidata_qid,viaf_url,phi_id,perseus_id,dll_id,ciris_id,gnd_id,bnf_id,n_manuscripts,n_notices
 Apic.,Apicius,1,I,4860,https://www.trismegistos.org/author/4860,Apicius,Q117841,https://viaf.org/viaf/sourceID/WKP%7CQ117841,2003,1745,A4543,187,119024667,11984598d,3,3
-Apul.,Apuleius,2,I,97,https://www.trismegistos.org/author/97,Apuleius,Q170512,https://viaf.org/viaf/sourceID/WKP%7CQ170512,1212,160,A5463,219,11850374X,125686918,87,90
-Caes.,Caesar,3,I,168,https://www.trismegistos.org/author/168,Caesar,Q1048,https://viaf.org/viaf/sourceID/WKP%7CQ1048,448,296,A4644,426,118518275,11894764p,35,35
+Apul.,Apuleius,2,I,97,https://www.trismegistos.org/author/97,Apuleius,Q170512,https://viaf.org/viaf/sourceID/WKP%7CQ170512,1212,160,A5463,219,11850374X,125686918,89,92
+Caes.,Caesar,3,I,168,https://www.trismegistos.org/author/168,Caesar,Q1048,https://viaf.org/viaf/sourceID/WKP%7CQ1048,448,296,A4644,426,118518275,11894764p,36,36
 Calp. Flacc.,Calpurnius Flaccus,4,I,4829,https://www.trismegistos.org/author/4829,Calpurnius Flaccus,Q5023939,https://viaf.org/viaf/sourceID/WKP%7CQ5023939,1100,316,A4652,450,119151286,12428230z,1,1
 Calp. Sic.,Calpurnius Siculus,5,I,4897,https://www.trismegistos.org/author/4897,Titus Calpurnius Siculus,Q559878,https://viaf.org/viaf/sourceID/WKP%7CQ559878,830,317,A910,453,118675370,12020588g,2,2
 Cato,Cato the Elder,6,I,4908,https://www.trismegistos.org/author/4908,Marcus Porcius Cato,Q180081,https://viaf.org/viaf/sourceID/WKP%7CQ180081,22,335,A3475,489,118519697,11885944n,6,6
-Cato Min.,Disticha Catonis,7,I,174,https://www.trismegistos.org/author/174,Dionysius Cato,Q3028750,https://viaf.org/viaf/sourceID/WKP%7CQ3028750,,334,A4479,,11910699X,12111883s,86,90
+Cato Min.,Disticha Catonis,7,I,174,https://www.trismegistos.org/author/174,Dionysius Cato,Q3028750,https://viaf.org/viaf/sourceID/WKP%7CQ3028750,,334,A4479,,11910699X,12111883s,88,93
 Catull.,Catullus,8,I,175,https://www.trismegistos.org/author/175,Catullus,Q163079,https://viaf.org/viaf/sourceID/WKP%7CQ163079,472,337,A5237,491,118519719,118955751,1,1
 Cels.,Celsus,9,I,1938,https://www.trismegistos.org/author/1938,Aulus Cornelius Celsus,Q312420,https://viaf.org/viaf/sourceID/WKP%7CQ312420,836,340,A5349,494,118799673,12030802z,6,6
-Cens.,Censorinus,10,I,176,https://www.trismegistos.org/author/176,Censorinus,Q707449,https://viaf.org/viaf/sourceID/WKP%7CQ707449,,341,A5390,498,118667661,11885953m,16,16
-Cic.,Cicero,11,I,187,https://www.trismegistos.org/author/187,Cicero,Q1541,https://viaf.org/viaf/sourceID/WKP%7CQ1541,474,364,A5129,532,118520814,11885977m,768,817
-Colum.,Columella,12,I,199,https://www.trismegistos.org/author/199,Columella,Q318317,https://viaf.org/viaf/sourceID/WKP%7CQ318317,845,394,A5056,567,118521675,119300323,8,8
+Cens.,Censorinus,10,I,176,https://www.trismegistos.org/author/176,Censorinus,Q707449,https://viaf.org/viaf/sourceID/WKP%7CQ707449,,341,A5390,498,118667661,11885953m,19,19
+Cic.,Cicero,11,I,187,https://www.trismegistos.org/author/187,Cicero,Q1541,https://viaf.org/viaf/sourceID/WKP%7CQ1541,474,364,A5129,532,118520814,11885977m,785,835
+Colum.,Columella,12,I,199,https://www.trismegistos.org/author/199,Columella,Q318317,https://viaf.org/viaf/sourceID/WKP%7CQ318317,845,394,A5056,567,118521675,119300323,9,9
 Curt.,Curtius Rufus,13,I,209,https://www.trismegistos.org/author/209,Curtius Rufus,Q5959,https://viaf.org/viaf/sourceID/WKP%7CQ5959,860,428,A4602,619,118523074,12023228h,19,19
-Dares,Dares Phrygius,14,I,216,https://www.trismegistos.org/author/216,Dares of Phrygia,Q544378,https://viaf.org/viaf/sourceID/WKP%7CQ544378,,443,A5334,644,118678876,12215749g,52,53
+Dares,Dares Phrygius,14,I,216,https://www.trismegistos.org/author/216,Dares of Phrygia,Q544378,https://viaf.org/viaf/sourceID/WKP%7CQ544378,,443,A5334,644,118678876,12215749g,54,55
 Dict.,Dictys Cretensis,15,I,231,https://www.trismegistos.org/author/231,Diktys of Knosos,Q475001,https://viaf.org/viaf/sourceID/WKP%7CQ475001,,474,A5311,678,118858750,12462219t,11,13
 Flor.,Florus,16,I,319,https://www.trismegistos.org/author/319,Florus,Q316483,https://viaf.org/viaf/sourceID/WKP%7CQ316483,1242,633,A5047,895,118691910,11886317b,17,17
 Frontin.,Frontinus,17,I,322,https://www.trismegistos.org/author/322,Frontinus,Q297377,https://viaf.org/viaf/sourceID/WKP%7CQ297377,1245,639,A4597,901,118536443,12174476c,12,12
 Gell.,Gellius,18,I,139,https://www.trismegistos.org/author/139,Aulus Gellius,Q294800,https://viaf.org/viaf/sourceID/WKP%7CQ294800,1254,659,A5356,923,118716735,11886402k,27,28
 Germ.,Germanicus,19,I,2425,https://www.trismegistos.org/author/2425,Germanicus Caesar,Q191039,https://viaf.org/viaf/sourceID/WKP%7CQ191039,881,665,A4612,935,118538748,11904724r,17,17
 Gratt.,Grattius,20,I,339,https://www.trismegistos.org/author/339,Grattius Faliscus,Q1232580,https://viaf.org/viaf/sourceID/WKP%7CQ1232580,887,678,A4624,956,118541633,124950126,2,2
-Homer.,Homerus Latinus,21,I,7377,https://www.trismegistos.org/author/7377,Publius Baebius Italicus,Q718552,https://viaf.org/viaf/sourceID/WKP%7CQ718552,,,A4629,367,102382875,11930040q,30,30
-Hor.,Horace,22,I,395,https://www.trismegistos.org/author/395,Horatius,Q6197,https://viaf.org/viaf/sourceID/WKP%7CQ6197,893,748,A4876,1090,118553569,11886570b,300,318
+Homer.,Homerus Latinus,21,I,7377,https://www.trismegistos.org/author/7377,Publius Baebius Italicus,Q718552,https://viaf.org/viaf/sourceID/WKP%7CQ718552,,,A4629,367,102382875,11930040q,31,31
+Hor.,Horace,22,I,395,https://www.trismegistos.org/author/395,Horatius,Q6197,https://viaf.org/viaf/sourceID/WKP%7CQ6197,893,748,A4876,1090,118553569,11886570b,312,337
 Hyg.,Hyginus,23,I,399,https://www.trismegistos.org/author/399,Hyginus,Q298376,https://viaf.org/viaf/sourceID/WKP%7CQ298376,533,755,A3487,1095,119437627,11886589r,46,46
 Iustin.,Justin,24,I,1060,https://www.trismegistos.org/author/1060,Iustinus,Q210853,https://viaf.org/viaf/sourceID/WKP%7CQ210853,,799,A5179,1199,11871435X,120317576,44,44
-Iuv.,Juvenal,25,I,469,https://www.trismegistos.org/author/469,Iuvenalis,Q193800,https://viaf.org/viaf/sourceID/WKP%7CQ193800,1276,800,A5304,1207,118556126,11909281d,172,180
-Liv.,Livy,26,II,521,https://www.trismegistos.org/author/521,Livius,Q2039,https://viaf.org/viaf/sourceID/WKP%7CQ2039,914,840,A4979,1255,118573624,11886799m,57,59
-Lucan.,Lucan,27,II,525,https://www.trismegistos.org/author/525,Lucanus,Q188646,https://viaf.org/viaf/sourceID/WKP%7CQ188646,917,847,A5075,1265,118574701,11913555f,259,262
+Iuv.,Juvenal,25,I,469,https://www.trismegistos.org/author/469,Iuvenalis,Q193800,https://viaf.org/viaf/sourceID/WKP%7CQ193800,1276,800,A5304,1207,118556126,11909281d,179,187
+Liv.,Livy,26,II,521,https://www.trismegistos.org/author/521,Livius,Q2039,https://viaf.org/viaf/sourceID/WKP%7CQ2039,914,840,A4979,1255,118573624,11886799m,59,61
+Lucan.,Lucan,27,II,525,https://www.trismegistos.org/author/525,Lucanus,Q188646,https://viaf.org/viaf/sourceID/WKP%7CQ188646,917,847,A5075,1265,118574701,11913555f,270,273
 Lucr.,Lucretius,28,II,529,https://www.trismegistos.org/author/529,Lucretius,Q47154,https://viaf.org/viaf/sourceID/WKP%7CQ47154,550,852,A5001,1274,118575236,11913603g,18,18
 Manil.,Manilius,29,II,4989,https://www.trismegistos.org/author/4989,Marcus Manilius,Q352684,https://viaf.org/viaf/sourceID/WKP%7CQ352684,926,887,A5565,1316,118577077,11886875w,3,3
 Mart.,Martial,30,II,559,https://www.trismegistos.org/author/559,Martialis,Q2098,https://viaf.org/viaf/sourceID/WKP%7CQ2098,1294,897,A5133,1343,11857826X,11886893t,51,52
 Mela,Pomponius Mela,31,II,706,https://www.trismegistos.org/author/706,Pomponius Mela,Q297515,https://viaf.org/viaf/sourceID/WKP%7CQ297515,929,909,A4607,1373,118783025,121174358,3,3
 Nemes.,Nemesianus,32,II,4818,https://www.trismegistos.org/author/4818,Nemesianus,Q949309,https://viaf.org/viaf/sourceID/WKP%7CQ949309,,965,A4347,1477,118738437,119175395,3,3
 Nep.,Cornelius Nepos,33,II,204,https://www.trismegistos.org/author/204,Cornelius Nepos,Q109594,https://viaf.org/viaf/sourceID/WKP%7CQ109594,588,968,A5005,1481,118747681,11985468f,2,2
-Ov.,Ovid,34,II,614,https://www.trismegistos.org/author/614,Ovidius,Q7198,https://viaf.org/viaf/sourceID/WKP%7CQ7198,959,1018,A5522,1565,118590995,119183166,246,256
-Pers.,Persius,35,II,646,https://www.trismegistos.org/author/646,Persius,Q332785,https://viaf.org/viaf/sourceID/WKP%7CQ332785,969,1060,A4892,1637,118592815,119849259,119,129
+Ov.,Ovid,34,II,614,https://www.trismegistos.org/author/614,Ovidius,Q7198,https://viaf.org/viaf/sourceID/WKP%7CQ7198,959,1018,A5522,1565,118590995,119183166,260,272
+Pers.,Persius,35,II,646,https://www.trismegistos.org/author/646,Persius,Q332785,https://viaf.org/viaf/sourceID/WKP%7CQ332785,969,1060,A4892,1637,118592815,119849259,120,130
 Petron.,Petronius,36,II,648,https://www.trismegistos.org/author/648,Petronius,Q47180,https://viaf.org/viaf/sourceID/WKP%7CQ47180,972,1063,A4886,1639,118593293,119194470,14,14
 Phaedr.,Phaedrus,37,II,4839,https://www.trismegistos.org/author/4839,Phaedrus,Q52166,https://viaf.org/viaf/sourceID/WKP%7CQ52166,975,1068,A4554,1647,118593730,11985800x,2,2
 Plaut.,Plautus,38,II,695,https://www.trismegistos.org/author/695,Plautus,Q47160,https://viaf.org/viaf/sourceID/WKP%7CQ47160,119,1138,A4895,1734,118594974,11887290c,20,20
-Plin.,Pliny the Elder,39,II,697,https://www.trismegistos.org/author/697,Plinius Maior,Q82778,https://viaf.org/viaf/sourceID/WKP%7CQ82778,978,1141,A5537,1736,118595083,11887294r,94,94
+Plin.,Pliny the Elder,39,II,697,https://www.trismegistos.org/author/697,Plinius Maior,Q82778,https://viaf.org/viaf/sourceID/WKP%7CQ82778,978,1141,A5537,1736,118595083,11887294r,97,97
 Plin. Min.,Pliny the Younger,40,II,696,https://www.trismegistos.org/author/696,Plinius Minor,Q168707,https://viaf.org/viaf/sourceID/WKP%7CQ168707,1318,1142,A4904,1735,118595091,11920050t,14,14
 Prop.,Propertius,41,II,4807,https://www.trismegistos.org/author/4807,Propertius,Q8827,https://viaf.org/viaf/sourceID/WKP%7CQ8827,620,1187,A4889,1822,118596764,11887318x,5,5
 Publil.,Publilius Syrus,42,II,3525,https://www.trismegistos.org/author/3525,Publilius Syrus,Q363375,https://viaf.org/viaf/sourceID/WKP%7CQ363375,622,1202,A4915,1843,118793608,125118259,21,22
 Quint.,Quintilian,43,II,804,https://www.trismegistos.org/author/804,Quintilianus,Q193769,https://viaf.org/viaf/sourceID/WKP%7CQ193769,1002,1209,A5545,1859,118597396,11887333t,45,46
-Sall.,Sallust,44,II,825,https://www.trismegistos.org/author/825,Sallustius,Q7170,https://viaf.org/viaf/sourceID/WKP%7CQ7170,631,1237,A5543,1903,118605097,11887462p,194,201
-Sen.,Seneca,45,II,1102,https://www.trismegistos.org/author/1102,Seneca,Q2054,https://viaf.org/viaf/sourceID/WKP%7CQ2054,1017,1270,A4655,1960,118613200,11887555p,295,309
+Sall.,Sallust,44,II,825,https://www.trismegistos.org/author/825,Sallustius,Q7170,https://viaf.org/viaf/sourceID/WKP%7CQ7170,631,1237,A5543,1903,118605097,11887462p,198,205
+Sen.,Seneca,45,II,1102,https://www.trismegistos.org/author/1102,Seneca,Q2054,https://viaf.org/viaf/sourceID/WKP%7CQ2054,1017,1270,A4655,1960,118613200,11887555p,305,322
 Ser. Samm.,Serenus Sammonicus,46,II,4825,https://www.trismegistos.org/author/4825,Quintus Serenus Sammonicus,Q933792,https://viaf.org/viaf/sourceID/WKP%7CQ933792,1515,1277,A4238,1974,102405794,12384357c,43,43
-Sol.,Solinus,47,II,863,https://www.trismegistos.org/author/863,Solinus,Q520487,https://viaf.org/viaf/sourceID/WKP%7CQ520487,,1302,A4801,2008,118797948,12459920f,108,109
-Stat.,Statius,48,II,4842,https://www.trismegistos.org/author/4842,Statius,Q243203,https://viaf.org/viaf/sourceID/WKP%7CQ243203,1020,1323,A4826,2036,118798502,12031656k,162,165
+Sol.,Solinus,47,II,863,https://www.trismegistos.org/author/863,Solinus,Q520487,https://viaf.org/viaf/sourceID/WKP%7CQ520487,,1302,A4801,2008,118797948,12459920f,112,113
+Stat.,Statius,48,II,4842,https://www.trismegistos.org/author/4842,Statius,Q243203,https://viaf.org/viaf/sourceID/WKP%7CQ243203,1020,1323,A4826,2036,118798502,12031656k,176,180
 Suet.,Suetonius,49,II,889,https://www.trismegistos.org/author/889,Suetonius,Q10133,https://viaf.org/viaf/sourceID/WKP%7CQ10133,1348,1340,A4799,2056,118619918,119257294,26,26
 Tac.,Tacitus,50,II,899,https://www.trismegistos.org/author/899,Tacitus,Q2161,https://viaf.org/viaf/sourceID/WKP%7CQ2161,1351,1357,A4796,2082,118620452,11887667z,3,4
-Ter.,Terence,51,II,906,https://www.trismegistos.org/author/906,Terentius,Q172048,https://viaf.org/viaf/sourceID/WKP%7CQ172048,134,1362,A4793,2095,118621335,118876898,148,151
-Tib.,Tibullus,52,II,1275,https://www.trismegistos.org/author/1275,Tibullus,Q109598,https://viaf.org/viaf/sourceID/WKP%7CQ109598,660,1409,A4791,2166,11862251X,119929538,4,4
+Ter.,Terence,51,II,906,https://www.trismegistos.org/author/906,Terentius,Q172048,https://viaf.org/viaf/sourceID/WKP%7CQ172048,134,1362,A4793,2095,118621335,118876898,149,153
+Tib.,Tibullus,52,II,1275,https://www.trismegistos.org/author/1275,Tibullus,Q109598,https://viaf.org/viaf/sourceID/WKP%7CQ109598,660,1409,A4791,2166,11862251X,119929538,5,5
 Val. Fl.,Valerius Flaccus,53,II,4834,https://www.trismegistos.org/author/4834,Gaius Valerius Flaccus,Q316090,https://viaf.org/viaf/sourceID/WKP%7CQ316090,1035,1447,A4806,2217,118625950,12043060v,3,3
 Val. Max.,Valerius Maximus,54,II,951,https://www.trismegistos.org/author/951,Valerius Maximus,Q379991,https://viaf.org/viaf/sourceID/WKP%7CQ379991,1038,1448,A4545,2218,118625969,12043057z,29,30
 Varro,Varro,55,II,953,https://www.trismegistos.org/author/953,Varro,Q206119,https://viaf.org/viaf/sourceID/WKP%7CQ206119,684,1455,A4504,2223,118626183,119277168,5,5
-Verg.,Virgil,56,II,958,https://www.trismegistos.org/author/958,Vergilius,Q1398,https://viaf.org/viaf/sourceID/WKP%7CQ1398,690,1474,A4830,2230,118626574,11887823w,444,469
+Verg.,Virgil,56,II,958,https://www.trismegistos.org/author/958,Vergilius,Q1398,https://viaf.org/viaf/sourceID/WKP%7CQ1398,690,1474,A4830,2230,118626574,11887823w,459,488
 Vitr.,Vitruvius,57,II,965,https://www.trismegistos.org/author/965,Vitruvius,Q47163,https://viaf.org/viaf/sourceID/WKP%7CQ47163,1056,1476,A4853,2259,118627252,11928567v,23,24
-Floril.,Florilegia,58,II,,,,,,,,,,,,81,81
+Floril.,Florilegia,58,II,,,,,,,,,,,,83,83

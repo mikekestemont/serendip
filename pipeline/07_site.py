@@ -62,6 +62,12 @@ for _c in CHRON:
     SRC[_c["id"]] = {"id": _c["id"], "label": _c["label"], "year": _c["year"],
                      "persee": _c["persee"], "title": _c["title"],
                      "anchor": _c["anchor"], "journal": _c["journal"]}
+# Tome V (2020): the SOURCE of its catalogue's new notices and of its updates
+T5 = STATS.get("tome5")
+if T5:
+    SRC["V"] = {"id": "V", "label": T5["label"], "year": T5["year"],
+                "persee": T5["persee"], "title": T5["title"], "anchor": T5["anchor"],
+                "planches": T5.get("planches")}
 # Tome III.1 (1987): medieval libraries -- surviving manuscripts traced to them (holdings) and the
 # classical items in their medieval inventories (mentions). Kept apart from the notices.
 _LP = os.path.join(DATA, "libraries.json")
@@ -70,12 +76,18 @@ if LIBDATA.get("source"):
     SRC["III.1"] = {"id": "III.1", "label": "Tome III.1", "year": LIBDATA["source"]["year"],
                     "persee": LIBDATA["source"]["persee"],
                     "title": "Les classiques dans les bibliothèques médiévales"}
+# Tome V (2020), Part 2 ch. II, extends it: libraries new to Serendip, holdings it adds or
+# confirms, books it withdraws, and inventories first described there. Each record carries
+# its own volume ('volume': 'V'; absent = III.1) and is cited to that volume's page.
 LIBS = [l for l in LIBDATA["libraries"] if l["inventories"] or l["holdings"]]
+LIB_PG_OFFSET = (LIBDATA.get("source") or {}).get("page_offset", 0)
 PROV_BY_MS = defaultdict(list)      # ms_id -> [(lib, holding)]
 INV_BY_MS = defaultdict(list)       # ms_id -> [(lib, inventory, mention)]
 MENTIONS_BY_AUTHOR = defaultdict(list)
 for _l in LIBS:
     for _h in _l["holdings"]:
+        if _h.get("retracted"):
+            continue                # withdrawn by Munk Olsen in Tome V
         for _m in _h["ms_ids"]:
             PROV_BY_MS[_m].append((_l, _h))
     for _i in _l["inventories"]:
@@ -184,20 +196,91 @@ else:
     CHRON_HOME = CHRON_ABOUT = CHRON_METHOD = ""
 
 
+if T5:
+    _tq = T5["qa"]
+    _t5n = _tq.get("new_bulleted", 0) + _tq.get("new_unbulleted", 0)
+    T5_HOME = (f'And so is the catalogue of <a href="{T5["persee"]}">Tome&nbsp;V</a> (2020), '
+               f'<i>Études et découvertes de 1987 à 2017</i>, Munk&nbsp;Olsen\'s thirty-year update: '
+               f'{T5["n_new_notices"]} notices new to Serendip and {T5["n_supplemented"]:,} earlier notices it revises, '
+               f'with its record of books lost, found again or moved since the catalogue, and its plates. ')
+    T5_ABOUT = (f'<b>Tome&nbsp;V</b> (2020, <i>Études et découvertes de 1987 à 2017</i>), Munk&nbsp;Olsen\'s '
+                f'thirty-year update, which itself incorporates and corrects the Chroniques, is folded in the '
+                f'same way. Its first part is a catalogue built exactly like Tomes&nbsp;I–II; from it Serendip takes '
+                f'{T5["n_new_notices"]} new notices ({T5["n_new_manuscripts"]} manuscripts new to the catalogue; '
+                f'most of the “250+ new manuscripts” Munk&nbsp;Olsen reports there were already in Serendip through the '
+                f'Chroniques, and are matched to them, not doubled) and {T5["n_supplemented"]:,} updates to known '
+                f'notices, each citing Tome&nbsp;V and its page. Where Tome&nbsp;V revises a date ({T5["n_redated"]} '
+                f'notices) or states a new origin plainly, the latest reading replaces the earlier one in the facets, '
+                f'the originals kept beside it; {len(_tq.get("resiglum", []))} notices it re-numbers are matched to '
+                f'their earlier siglum by city and shelfmark. The catalogue itself never moves a book to a new '
+                f'shelfmark: its headings carry too much OCR noise for that. Moves come from Tome&nbsp;V\'s third '
+                f'part (pp.&nbsp;503–505, books lost, found again or moved since the catalogue), from which Serendip '
+                f'records {T5.get("n_part3", 0)} statements on the notices they concern, read from a hand-checked table '
+                f'that every build verifies against the page. A move is applied only where Munk&nbsp;Olsen gives both '
+                f'the old and the new siglum; a loan, a deposit, a loss or a recovery is shown as a note and changes no '
+                f'shelfmark or state. The ten plates are noted on the {T5.get("n_plates", 0)} notices they reproduce, '
+                f'with a link to Persée\'s <i>Planches hors-texte</i>; the images are not copied. Of Tome&nbsp;V\'s second '
+                f'part (medieval libraries), chapter&nbsp;II, on the libraries of religious houses and churches, is '
+                f'read with Tome&nbsp;III.1 (below); its chapters&nbsp;III–IV, which extend parts of III.1 Serendip '
+                f'has not ingested, and its fourth part (addenda to Tome&nbsp;IV, which Serendip does not cover) are '
+                f'not. ')
+    T5_METHOD = (f'<li><b>Tome&nbsp;V.</b> Its catalogue repeats the author order of Tomes&nbsp;I–II; the author is '
+                 f'tracked through that fixed order (never jumping back, so a work sub-head inside Cicero such as '
+                 f'“Cato&nbsp;Maior” cannot reset it) and each section opens with a <i>Bibliographie</i> line. Only the '
+                 f'<i>Catalogue</i> blocks are read, not the bibliography or <i>Incipit et explicit</i> lists, which '
+                 f'carry look-alike tokens. A siglum already known, in the same city with the same shelfmark, updates '
+                 f'that notice — including the {_tq.get("chronique_overlap", 0)} books first reported in a Chronique, '
+                 f'which Tome&nbsp;V re-catalogues and which are matched to the Chronique notice rather than added '
+                 f'again; a bulleted siglum not yet known is a new notice. '
+                 f'{_tq.get("n_supplements_catalogue", _tq.get("n_supplements", 0)):,} supplements '
+                 f'were read from {_tq.get("n_entries", 0):,} catalogue entries; {len(_tq.get("unplaced", [])) + len(_tq.get("collision", []))} '
+                 f'are left unplaced for review.</li>'
+                 f'<li><b>Tome&nbsp;V, lost, found and moved books (pp.&nbsp;503–505).</b> About thirty statements, each '
+                 f'worded differently, are read from a curated table (<code>pipeline/tome5_part3.csv</code>), not parsed '
+                 f'from the prose. Every build checks the table against the page: each siglum printed on those pages must '
+                 f'be in the table and each table siglum on its page, or the build stops. A statement is applied only if '
+                 f'the notice the siglum names has the expected city or shelfmark in its heading; '
+                 f'{len(_tq.get("part3_review", []))} that fail this check are held for review. Sigla are resolved with '
+                 f'Munk&nbsp;Olsen\'s spellings (<i>Lvcan.</i>, <i>Ivst.</i>), a missing class letter, and B/C '
+                 f're-classing taken into account. The same reading, with a city check, links the '
+                 f'{len(_tq.get("plates", []))} sigla of the Table des planches.</li>')
+else:
+    T5_HOME = T5_ABOUT = T5_METHOD = ""
+
+
 # years of every printed source in the build (Tomes, III.1, III.2), for the rights note
 SRC_YEARS = "–".join(str(y) for y in (min(v["year"] for k, v in SRC.items() if not k.startswith("Chron.")),
                                       max(v["year"] for k, v in SRC.items() if not k.startswith("Chron."))))
 
 
+LIB_V = {
+    "new": sum(1 for l in LIBS if l.get("volume") == "V"),
+    "updated": sum(1 for l in LIBS if l.get("tome5_pages")),
+    "holdings": sum(1 for l in LIBS for h in l["holdings"] if h.get("volume") == "V"),
+    "confirmed": sum(1 for l in LIBS for h in l["holdings"] if h.get("tome5")),
+    "withdrawn": sum(1 for l in LIBS for h in l["holdings"] if h.get("retracted")),
+    "inventories": sum(1 for l in LIBS for i in l["inventories"] if i.get("volume") == "V"),
+}
 if LIBS:
-    LIB_HOME = (f'From Tome&nbsp;III.1 (1987), chapter iii: <a href="browse/libraries.html">{len(LIBS)} medieval '
+    _lv = (f' and Tome&nbsp;V (2020), Part&nbsp;2 ch.&nbsp;II' if LIB_V["new"] or LIB_V["updated"] else "")
+    LIB_HOME = (f'From Tome&nbsp;III.1 (1987), chapter iii{_lv}: <a href="browse/libraries.html">{len(LIBS)} medieval '
                 f'libraries</a>, with the surviving manuscripts traced to them and, kept apart, the classical '
                 f'items in their medieval inventories ({N_MENTIONS:,} inventory entries, which are not manuscripts). ')
     LIB_ABOUT = (f'<b>Tome&nbsp;III.1</b> (1987), chapter iii, is included as a separate layer: '
-                 f'{len(LIBS)} medieval libraries, the surviving manuscripts Munk&nbsp;Olsen traces to each '
+                 f'medieval libraries, the surviving manuscripts Munk&nbsp;Olsen traces to each '
                  f'(with the kind of evidence), and the classical items in their medieval inventories. '
                  f'An inventory entry records a book a library once owned; it is never counted as a '
                  f'manuscript, and is shown in a different style. ')
+    if LIB_V["new"] or LIB_V["updated"]:
+        LIB_ABOUT += (f'<b>Tome&nbsp;V</b>, Part&nbsp;2 ch.&nbsp;II (pp.&nbsp;369–486), revisits these libraries thirty '
+                      f'years on. Serendip joins each of its entries to the III.1 library it refers back to (by the '
+                      f'printed back-reference, then place and dedication) and adds {LIB_V["new"]} libraries III.1 did '
+                      f'not describe, {LIB_V["holdings"]} surviving manuscripts newly traced, and {LIB_V["inventories"]} '
+                      f'inventories first described there (Munk&nbsp;Olsen\'s bullet); III.1 inventories that Tome&nbsp;V '
+                      f'describes afresh are not repeated. {LIB_V["confirmed"]} III.1 holdings that Tome&nbsp;V restates '
+                      f'show its page beside III.1\'s, and the {LIB_V["withdrawn"]} it withdraws '
+                      f'(<i>Retractationes</i>) are shown as withdrawn, not as provenance. ')
+    LIB_ABOUT += f'In all: {len(LIBS)} libraries. '
 else:
     LIB_HOME = LIB_ABOUT = ""
 
@@ -215,6 +298,11 @@ def addenda_html(n, depth=1):
                    f'Not in the {e(SRC[n["volume"]]["label"])} catalogue: Munk&nbsp;Olsen reported this '
                    f'manuscript for chapter {roman_num(n["roman"])} in his <i>Chronique des manuscrits '
                    f'classiques latins</i> (Revue d\'histoire des textes).')
+    elif sv == "V" and sv in SRC:
+        out.append(f'<span class="badge ghost">new in {e(SRC["V"]["label"])} ({SRC["V"]["year"]})</span> '
+                   f'Not in the {e(SRC[n["volume"]]["label"])} catalogue: Munk&nbsp;Olsen added this '
+                   f'manuscript to chapter {roman_num(n["roman"])} in the catalogue of Tome&nbsp;V '
+                   f'(<i>Études et découvertes de 1987 à 2017</i>).')
     for a in n.get("addenda") or []:
         bits = []
         asv = a.get("source_volume") or "III.2"
@@ -230,7 +318,20 @@ def addenda_html(n, depth=1):
             t = NOTICES.get(a["relocated_to"])
             lk = (f'<a href="{"../" * depth}manuscript/{e(t["ms_id"])}.html">{e(a["relocated_to"])}</a>'
                   if t else e(a["relocated_to"]))
-            bits.append(f'{"the chronicle" if chron else "III.2"} describes it as part of the book under {lk}')
+            who = "the chronicle" if chron else ("Tome&nbsp;V" if asv == "V" else "III.2")
+            if a.get("p3_kind") == "moved":
+                bits.append(f'moved; {who} records it as the book now described under {lk}')
+            else:
+                bits.append(f'{who} describes it as part of the book under {lk}')
+        if a.get("p3_label"):
+            # Tome V, Part 3 (books lost, found again, moved, lent): a short note
+            # in Serendip's own words, from a table checked against the page
+            bits.append(e(a["p3_label"]))
+        if a.get("plate"):
+            pl = SRC.get("V", {}).get("planches")
+            bits.append(f'reproduced as <b>Planche&nbsp;{e(a["plate"])}</b> ({e(a.get("plate_folio", ""))}), in the '
+                        + (f'<a href="{pl}" target="_blank" rel="noopener">Planches hors-texte</a>' if pl
+                           else "Planches hors-texte"))
         if a.get("applied_date"):
             was = f' (was {e(humanize_date(n["date_original"]))})' if n.get("date_original") else ""
             bits.append(f'revised date <b>{e(humanize_date(a["date_label"]))}</b>{was}')
@@ -242,7 +343,8 @@ def addenda_html(n, depth=1):
         rest = [ADD_FIELDS[f] for f in a.get("fields", []) if f not in ("OR",) and f in ADD_FIELDS]
         if rest:
             bits.append("adds " + ", ".join(rest))
-        if chron and asv in SRC:
+        if asv in SRC and asv != "III.2":
+            # a Chronique or Tome V supplement: its own label, year and Persée doc
             head = f'<b>{e(SRC[asv]["label"])}</b> ({SRC[asv]["year"]})'
         else:
             asv = "III.2"
@@ -500,7 +602,7 @@ def build_index():
 </div>
 
 <h2>What this is</h2>
-<p class="muted">Serendip is a <b>research finding aid</b>, not a replacement for the printed catalogue. Every notice cites Munk&nbsp;Olsen's volume and printed page and links to the Persée digitisation ({PERSEE_LINKS}), where his full text can be read. The structured data was extracted from the OCR text layer by an open, reproducible <a href="methodology.html">pipeline</a>; it carries OCR noise, measured and disclosed on the <a href="about.html">About</a> page. Scope: <b>{SCOPE}</b>, the complete catalogue of manuscripts — {len(CLASSICAL)} classical authors ({e(AUTHOR_SPAN)}){' and the florilegia' if HAS_FLORIL else ''}. {ADD_HOME}{CHRON_HOME}{LIB_HOME}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix), the rest of Tome&nbsp;III.1, and Tome&nbsp;V (2020), which is not online.</p>
+<p class="muted">Serendip is a <b>research finding aid</b>, not a replacement for the printed catalogue. Every notice cites Munk&nbsp;Olsen's volume and printed page and links to the Persée digitisation ({PERSEE_LINKS}), where his full text can be read. The structured data was extracted from the OCR text layer by an open, reproducible <a href="methodology.html">pipeline</a>; it carries OCR noise, measured and disclosed on the <a href="about.html">About</a> page. Scope: <b>{SCOPE}</b>, the complete catalogue of manuscripts — {len(CLASSICAL)} classical authors ({e(AUTHOR_SPAN)}){' and the florilegia' if HAS_FLORIL else ''}. {ADD_HOME}{CHRON_HOME}{T5_HOME}{LIB_HOME}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix), the rest of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020).</p>
 """
     write("index.html", page("Home", body, 0, "", f"A searchable catalogue of classical Latin manuscripts (IX–XII c.) after Munk Olsen, {SCOPE_TXT}."))
 
@@ -783,6 +885,30 @@ def roman_inv(n):
     return roman_num(n) if isinstance(n, int) else str(n)
 
 
+def lib_vol(rec):
+    """The volume a library record (library, holding, inventory) comes from."""
+    return rec.get("volume", "III.1")
+
+
+def lib_page(rec):
+    """Its printed page: III.1 inventories carry only their PDF index."""
+    return rec.get("printed_page") or rec["pdf_index"] - LIB_PG_OFFSET
+
+
+def lib_cite(vol, pg, cls=""):
+    """'III.1, p. 57 ↗' / 'V, p. 382 ↗', linked to that page on Persée."""
+    c = f' class="{cls}"' if cls else ""
+    return (f'<a{c} href="{persee(vol, pg)}" target="_blank" rel="noopener">'
+            f'{vol}, p.&nbsp;{pg}&nbsp;↗</a>')
+
+
+def inv_label(inv):
+    """'inventory iii' / 'inventory' (Tome V may leave a list unnumbered)."""
+    n = inv["n"]
+    n = int(n) if isinstance(n, str) and n.isdigit() else n
+    return "inventory" + (f' {roman_inv(n)}' if n not in ("", None) else "")
+
+
 def lib_link(l, depth):
     return f'<a href="{"../" * depth}library/{l["id"]}.html">{e(l["name"])}</a>'
 
@@ -795,6 +921,10 @@ def holding_row(l, h, depth):
     pre = "../" * depth
     sig = " ".join(f'<span class="sig">{e(r)}</span>' for r in h["sigla"])
     cf = ' <span class="muted small">(cf.)</span>' if h.get("cf") else ""
+    if lib_vol(h) == "V" and lib_vol(l) != "V":
+        cf += f' · <span class="ev t5">added in Tome&nbsp;V, p.&nbsp;{h["printed_page"]}</span>'
+    elif h.get("tome5"):
+        cf += f' · <span class="muted small">also Tome&nbsp;V, p.&nbsp;{h["tome5"]["printed_page"]}</span>'
     if h["ms_ids"]:
         m = MS_BY_ID[h["ms_ids"][0]]
         au = " · ".join(author_name_short(a) for a in m["authors"])
@@ -813,12 +943,11 @@ def mention_row(l, inv, mt, depth, show_lib=True):
            if a in AUTHOR_SLUG else e(a))
     q = (f'<span class="invm-q">« {e(mt["quote"])} »</span>' if mt.get("quote") else
          '<span class="invm-q none">named in the text of the source</span>')
-    where = [lib_link(l, depth), f'inventory {roman_inv(inv["n"])}, {e(inv["date"])}'] if show_lib else []
+    where = [lib_link(l, depth), f'{inv_label(inv)}, {e(inv["date"])}'] if show_lib else []
     if mt.get("locus"):
         where.append(e(mt["locus"]))
     if show_lib:
-        where.append(f'<a href="{persee("III.1", inv["pdf_index"] - LIBDATA["source"]["page_offset"])}" '
-                 f'target="_blank" rel="noopener">III.1, p.&nbsp;{inv["pdf_index"] - LIBDATA["source"]["page_offset"]}&nbsp;↗</a>')
+        where.append(lib_cite(lib_vol(inv), lib_page(inv)))
     if mt["ms_ids"]:
         ident = "identified by Munk&nbsp;Olsen with " + ", ".join(
             f'<a href="{pre}manuscript/{x}.html">{e(MS_BY_ID[x]["city"].title())}, {e(MS_BY_ID[x]["shelfmark"])}</a>'
@@ -846,72 +975,117 @@ def build_libraries():
     if not LIBS:
         return
     for l in LIBS:
-        hold = "".join(holding_row(l, h, 1) for h in l["holdings"])
+        live = [h for h in l["holdings"] if not h.get("retracted")]
+        gone = [h for h in l["holdings"] if h.get("retracted")]
+        hold = "".join(holding_row(l, h, 1) for h in live)
+        if gone:
+            hold += "".join(
+                f'<li><div class="rec withdrawn"><span class="sm">'
+                + (f'<a href="../manuscript/{h["ms_ids"][0]}.html">{e(MS_BY_ID[h["ms_ids"][0]]["city"])}, '
+                   f'{e(MS_BY_ID[h["ms_ids"][0]]["library"])}, {e(MS_BY_ID[h["ms_ids"][0]]["shelfmark"])}</a>'
+                   if h["ms_ids"] else e(h["shelfmark"]))
+                + f'</span><span class="meta">{" ".join(f"<span class=sig>{e(r)}</span>" for r in h["sigla"])} · '
+                f'withdrawn by Munk&nbsp;Olsen (<i>Retractatio</i>), '
+                f'{lib_cite(lib_vol(h["retracted"]), h["retracted"]["printed_page"])}</span></div></li>'
+                for h in gone)
         n_m = sum(len(i["mentions"]) for i in l["inventories"])
         invs = ""
         for inv in l["inventories"]:
-            pg = inv["pdf_index"] - LIBDATA["source"]["page_offset"]
+            pg = lib_page(inv)
             src_ = f' · in {e(inv["source"])}' if inv.get("source") else ""
+            if inv.get("new"):
+                src_ += ' · <span class="ev t5">first described in Tome&nbsp;V</span>'
             if inv["mentions"]:
                 body_ = '<ul class="invlist">' + "".join(mention_row(l, inv, mt, 1, False) for mt in inv["mentions"]) + "</ul>"
             elif inv["no_classics"]:
                 body_ = '<p class="small muted">No classical texts in this list.</p>'
             else:
                 body_ = '<p class="small muted">Classical items not read automatically; see the printed page.</p>'
-            invs += (f'<div class="invsrc"><div class="invsrc-hd"><b>Inventory {roman_inv(inv["n"])}</b> · {e(inv["date"])} · '
-                     f'{e(inv["kind"])}{src_} · <a href="{persee("III.1", pg)}" target="_blank" rel="noopener">'
-                     f'III.1, p.&nbsp;{pg}&nbsp;↗</a></div>{body_}</div>')
+            invs += (f'<div class="invsrc"><div class="invsrc-hd"><b>{inv_label(inv).capitalize()}</b> · {e(inv["date"])} · '
+                     f'{e(inv["kind"])}{src_} · {lib_cite(lib_vol(inv), pg)}</div>{body_}</div>')
         facts = [x for x in (l["order"], f'founded {l["founded"]}' if l["founded"] else "",
                              f'diocese of {l["diocese"]}' if l["diocese"] else "", l["region"]) if x]
         chips = "".join(f'<span class="chip">{e(x)}</span>' for x in facts)
         pg = l["printed_page"]
+        if lib_vol(l) == "V":
+            br = l.get("back_ref") or {}
+            back = (f' Tome&nbsp;V refers back to {lib_cite(br["volume"], br["page"])}'
+                    + (", a part of III.1 (libraries of individuals and of undetermined houses) Serendip has not ingested."
+                       if br.get("volume") == "III.1" else ", the III.2 Addenda.")
+                    if br else " Tome&nbsp;III.1 does not describe it.")
+            printed = (f'Munk&nbsp;Olsen, Tome&nbsp;V (2020), p.&nbsp;{pg} — <a href="{persee("V", pg)}" target="_blank" '
+                       f'rel="noopener">read the entry on Persée&nbsp;↗</a>, with his bibliography and his account of each '
+                       f'source.{back}')
+            vols = "Tome&nbsp;V"
+        else:
+            printed = (f'Munk&nbsp;Olsen, Tome&nbsp;III.1 (1987), p.&nbsp;{pg} — <a href="{persee("III.1", pg)}" '
+                       f'target="_blank" rel="noopener">read the entry on Persée&nbsp;↗</a>, with his bibliography and '
+                       f'his account of each source.')
+            if l.get("tome5_pages"):
+                printed += (" Revisited in Tome&nbsp;V (2020): " +
+                            ", ".join(lib_cite("V", p5) for p5 in sorted(set(l["tome5_pages"]))) + ".")
+            vols = "Tomes&nbsp;III.1 and V" if l.get("tome5_pages") else "Tome&nbsp;III.1"
         body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/libraries.html">Medieval libraries</a> › {e(l["name"])}</div>
 <h1>{e(l["name"])}</h1>
 <div class="chips" style="margin:.2rem 0 1rem">{chips}
-  <span class="chip">{len(l["holdings"])} surviving manuscripts</span>
+  <span class="chip">{len(live)} surviving manuscripts</span>
   <span class="chip inv">{n_m} inventory entries in {len(l["inventories"])} sources</span>
 </div>
-<p class="printed small">Munk&nbsp;Olsen, Tome&nbsp;III.1 (1987), p.&nbsp;{pg} — <a href="{persee("III.1", pg)}" target="_blank" rel="noopener">read the entry on Persée&nbsp;↗</a>, with his bibliography and his account of each source.</p>
+<p class="printed small">{printed}</p>
 {EVIDENCE_KEY}
-<h2>Surviving manuscripts <span class="muted small">({len(l["holdings"])})</span></h2>
+<h2>Surviving manuscripts <span class="muted small">({len(live)})</span></h2>
 {'<ul class="reclist">' + hold + '</ul>' if hold else '<p class="small muted">None traced.</p>'}
 <h2>Medieval inventories <span class="muted small">({len(l["inventories"])} sources, {n_m} classical entries)</span></h2>
 {invs or '<p class="small muted">No inventory survives.</p>'}"""
         write(f"library/{l['id']}.html", page(l["name"], body, 1, "libraries",
-              f'{l["name"]}: classical manuscripts and medieval book lists, after Munk Olsen, Tome III.1.'))
+              f'{l["name"]}: classical manuscripts and medieval book lists, after Munk Olsen, {vols.replace("&nbsp;", " ")}.'))
     # index
     rows = ""
     for l in LIBS:
         n_m = sum(len(i["mentions"]) for i in l["inventories"])
-        rows += (f'<tr><td><a href="../library/{l["id"]}.html">{e(l["name"])}</a></td>'
+        t5 = (' <span class="badge ghost" title="described in Tome V (2020), not in Tome III.1">Tome V</span>'
+              if lib_vol(l) == "V" else "")
+        n_live = sum(1 for h in l["holdings"] if not h.get("retracted"))
+        rows += (f'<tr><td><a href="../library/{l["id"]}.html">{e(l["name"])}</a>{t5}</td>'
                  f'<td class="muted small">{e(l["order"])}</td>'
-                 f'<td class="cno-c">{len(l["holdings"]) or ""}</td>'
+                 f'<td class="cno-c">{n_live or ""}</td>'
                  f'<td class="cno-c inv">{n_m or ""}</td></tr>')
-    n_h = sum(len(l["holdings"]) for l in LIBS)
+    n_h = sum(1 for l in LIBS for h in l["holdings"] if not h.get("retracted"))
     body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › Medieval libraries</div>
 <h1>Medieval libraries</h1>
-<p>Munk&nbsp;Olsen's Tome&nbsp;III.1 (1987) takes the catalogue's evidence library by library: for {len(LIBS)} medieval
+<p>Munk&nbsp;Olsen's Tome&nbsp;III.1 (1987) takes the catalogue's evidence library by library: for the medieval
 libraries of churches and religious houses it lists the <b>surviving manuscripts</b> that can be traced there
-({n_h} in all) and the classical items recorded in their <b>medieval inventories</b> ({N_MENTIONS} entries).
+and the classical items recorded in their <b>medieval inventories</b>. Tome&nbsp;V (2020), Part&nbsp;2 ch.&nbsp;II,
+revisits them: {LIB_V["new"]} libraries (marked <span class="badge ghost">Tome V</span>) are described there for
+the first time, and {LIB_V["holdings"]} manuscripts are newly traced to a library. In all: {len(LIBS)} libraries,
+{n_h} surviving manuscripts and {N_MENTIONS} inventory entries.
 The two are different kinds of evidence, and Serendip keeps them apart.</p>
 {EVIDENCE_KEY}
-<p class="small muted">Not yet included: libraries of individuals (ch.&nbsp;v) and of undetermined houses (ch.&nbsp;iv).
+<p class="small muted">Not yet included: libraries of individuals (III.1 ch.&nbsp;v) and of undetermined houses (ch.&nbsp;iv), and Tome&nbsp;V's additions to them (Part&nbsp;2 ch.&nbsp;III–IV).
 Cross-references to them in the printed volume ("voir …") are not followed.</p>
 <table class="tbl"><tr><th>Library</th><th>Order</th><th title="surviving manuscripts">Surviving mss</th><th title="classical entries in medieval inventories">Inventory entries</th></tr>
 {rows}</table>"""
     write("browse/libraries.html", page("Medieval libraries", body, 1, "libraries",
-          "Medieval libraries and their classical books, after Munk Olsen, Tome III.1."))
+          "Medieval libraries and their classical books, after Munk Olsen, Tomes III.1 and V."))
 
 
 def provenance_html(m):
     prov, inv = PROV_BY_MS.get(m["id"]), INV_BY_MS.get(m["id"])
     if not (prov or inv):
         return ""
-    out = '<h2>Medieval libraries <span class="muted small">(Munk&nbsp;Olsen, Tome&nbsp;III.1)</span></h2>'
+    vols = {lib_vol(h) if lib_vol(h) == "V" else lib_vol(l) for l, h in prov or []} | \
+           {lib_vol(i) for _, i, _ in inv or []} | {"V" for _, h in prov or [] if h.get("tome5")}
+    lab = "Tomes&nbsp;III.1 and V" if len(vols) > 1 else ("Tome&nbsp;V" if vols == {"V"} else "Tome&nbsp;III.1")
+    out = f'<h2>Medieval libraries <span class="muted small">(Munk&nbsp;Olsen, {lab})</span></h2>'
     if prov:
+        def _cites(l, h):
+            c = [lib_cite("V", h["printed_page"], "small") if lib_vol(h) == "V"
+                 else lib_cite(lib_vol(l), l["printed_page"], "small")]
+            if h.get("tome5"):
+                c.append(lib_cite("V", h["tome5"]["printed_page"], "small"))
+            return " ".join(c)
         out += '<ul class="provlist">' + "".join(
-            f'<li>{lib_link(l, 1)} {ev_chips(h["evidence"])} '
-            f'<a class="small" href="{persee("III.1", l["printed_page"])}" target="_blank" rel="noopener">III.1, p.&nbsp;{l["printed_page"]}&nbsp;↗</a></li>'
+            f'<li>{lib_link(l, 1)} {ev_chips(h["evidence"])} {_cites(l, h)}</li>'
             for l, h in prov) + "</ul>"
     if inv:
         out += ('<p class="small muted">Munk&nbsp;Olsen identifies this manuscript with an entry in a medieval inventory:</p>'
@@ -923,12 +1097,12 @@ def author_inventory_html(ab):
     ms_ = MENTIONS_BY_AUTHOR.get(ab)
     if not ms_:
         return ""
-    ms_ = sorted(ms_, key=lambda x: (x[0]["name"], x[1]["n"]))
+    ms_ = sorted(ms_, key=lambda x: (x[0]["name"], lib_vol(x[1]), str(x[1]["n"]).zfill(4)))
     n_lib = len({l["id"] for l, _, _ in ms_})
     return (f'<h2>In medieval inventories <span class="muted small">({len(ms_)} entries in {n_lib} libraries · '
             f'not manuscripts)</span></h2>'
             '<p class="small muted legend">Entries in medieval book lists that name this author, after Munk&nbsp;Olsen, '
-            'Tome&nbsp;III.1. Each records that a library owned such a book; it is not a surviving manuscript, and '
+            'Tomes&nbsp;III.1 and V. Each records that a library owned such a book; it is not a surviving manuscript, and '
             'it is not counted among the manuscripts above.</p>'
             '<ul class="invlist">' + "".join(mention_row(l, i, mt, 1) for l, i, mt in ms_) + "</ul>")
 
@@ -1264,7 +1438,7 @@ def build_methodology():
 <ol>
 <li><b>Extract</b> the text layer of each volume page-by-page (PyMuPDF), capturing the printed page number from each running head.</li>
 <li><b>Segment</b> into notices on the bracketed siglum <span class="sig">[B/C/Ac… n]</span>, including its OCR-damaged forms (<span class="sig">[Ce. 11]</span> for Cc., <span class="sig">[G. 21]</span> for C., <span class="sig">fC. 118]</span>), which count only at a line start followed by an upper-case city; assign each to its author-chapter by the nearest preceding <i>Chapitre</i> heading (all {QA_CHAPTERS} detected in order across {SCOPE}). Chapter openings (work lists, bibliographies, incipits) are cut off from the preceding notice.</li>
-{ADD_METHOD}{CHRON_METHOD}<li><b>Parse</b> each notice: shelfmark (city / library / cote / element), date, origin, folios, source symbol, state, work references and cross-references.</li>
+{ADD_METHOD}{CHRON_METHOD}{T5_METHOD}<li><b>Parse</b> each notice: shelfmark (city / library / cote / element), date, origin, folios, source symbol, state, work references and cross-references.</li>
 <li><b>Authority control</b> for places and libraries (Kristeller city forms; diacritic-OCR variants merged by edit distance; Vatican fonds repaired). The pipeline <i>emits</i> every raw→canonical mapping it made to <code>data/authorities/places.csv</code> and <code>libraries.csv</code> for review; hand corrections go into <code>place_overrides.csv</code> / <code>library_overrides.csv</code> in the same folder, which the next run reads back and applies before its own heuristics.</li>
 <li><b>Unite OCR variants of one book.</b> Two shelfmark keys are merged when they differ only by letters the OCR confuses (<i>Voss. lat. O. 79</i> / <i>Yoss. lat. 0. 79</i>, <i>Clm</i> / <i>Cim</i>), or when Munk&nbsp;Olsen's own <i>Vid.</i> cross-reference (secondary notice → principal notice of the same book) joins them and the shelfmarks agree up to such noise; city misreadings evidenced the same way (<i>HEUIGENKREUZ</i>, <i>VOUAU</i>) are corrected everywhere. Differences of digit for digit (<i>Chartres 497 / 498</i>, two genuine volumes) are never merged.</li>
 <li><b>Assemble</b> manuscripts by normalised shelfmark, uniting principal and secondary notices — across volumes — into {STATS['n_manuscripts']:,} codices.</li>
@@ -1331,7 +1505,7 @@ def build_about(error_report=None):
 <p>All data derive from:</p>
 <div class="callout">Birger <b>Munk&nbsp;Olsen</b>, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>. Paris: Éditions du CNRS.<br>
 {"<br>".join(f'<b>{e(v["label"])}</b> ({v["year"]}): <i>{e(v["title"].split(": ", 1)[-1])}</i> — {v["n_notices"]:,} notices, {v["n_authors"]} chapters; <a href="{v["persee"]}">Persée</a>.' for v in STATS["volumes"])}</div>
-<p><b>The whole catalogue of manuscripts</b> ({SCOPE}): {STATS['n_authors']} chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. {ADD_ABOUT}{CHRON_ABOUT}{LIB_ABOUT}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II), chapters iv–v and the second part of Tome&nbsp;III.1, and Tome&nbsp;V (2020), which is not online. The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
+<p><b>The whole catalogue of manuscripts</b> ({SCOPE}): {STATS['n_authors']} chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. {ADD_ABOUT}{CHRON_ABOUT}{T5_ABOUT}{LIB_ABOUT}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II), chapters iv–v and the second part of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020: libraries of individuals and of undetermined houses; addenda to Tome&nbsp;IV). The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
 
 <h2>Accuracy</h2>
 {err}

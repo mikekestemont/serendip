@@ -81,8 +81,28 @@
 "mentions": []
 }
 ],
-"holdings": [],
-"id": "abingdon-notre-dame"
+"holdings": [
+{
+"shelfmark": "London, British Library, Harley 3826",
+"sigla": [
+"Iuv. Bc. 5.5"
+],
+"date": "s. x ex.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley3826"
+],
+"volume": "V",
+"printed_page": 369
+}
+],
+"id": "abingdon-notre-dame",
+"tome5_pages": [
+369
+]
 },
 {
 "name": "Admont, Saint-Biaise",
@@ -125,9 +145,28 @@
 "ms_ids": [
 "admont-221"
 ]
+},
+{
+"shelfmark": "Vorau, Stiftsbibliothek, 33",
+"sigla": [
+"Floril. C. 73"
+],
+"date": "s. xii ex.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"vorau-33"
+],
+"volume": "V",
+"printed_page": 369
 }
 ],
-"id": "admont-saint-biaise"
+"id": "admont-saint-biaise",
+"tome5_pages": [
+369
+]
 },
 {
 "name": "Ainay, Saint-Martin",
@@ -210,9 +249,28 @@
 "ms_ids": [
 "albi-29"
 ]
+},
+{
+"shelfmark": "Albi, Bibliothèque municipale, 98 (108)",
+"sigla": [
+"Cato Min. B. 0.5"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"albi-98108"
+],
+"volume": "V",
+"printed_page": 370
 }
 ],
-"id": "albi-cathedrale-sainte-cecile"
+"id": "albi-cathedrale-sainte-cecile",
+"tome5_pages": [
+370
+]
 },
 {
 "name": "Aldersbach, Notre-Dame",
@@ -239,7 +297,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2544"
+],
+"tome5": {
+"printed_page": 370,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 2560",
@@ -254,10 +318,35 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2560"
+],
+"tome5": {
+"printed_page": 370,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 2602",
+"sigla": [
+"Sall. C. 66.5"
 ],
-"id": "aldersbach-notre-dame"
+"date": "s. xii2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm2602"
+],
+"volume": "V",
+"printed_page": 370
+}
+],
+"id": "aldersbach-notre-dame",
+"tome5_pages": [
+370
+]
 },
 {
 "name": "Altenbourg, Saint-Lambert",
@@ -281,8 +370,28 @@
 "mentions": []
 }
 ],
-"holdings": [],
-"id": "altenbourg-saint-lambert"
+"holdings": [
+{
+"shelfmark": "Düsseldorf, Universitäts- und Landesbibliothek, B 16",
+"sigla": [
+"Cato Min. C. 13.5"
+],
+"date": "s. xii2",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"dusseldorf-b16"
+],
+"volume": "V",
+"printed_page": 371
+}
+],
+"id": "altenbourg-saint-lambert",
+"tome5_pages": [
+371
+]
 },
 {
 "name": "Altzelle, Notre-Dame",
@@ -307,7 +416,10 @@
 }
 ],
 "holdings": [],
-"id": "altzelle-notre-dame"
+"id": "altzelle-notre-dame",
+"tome5_pages": [
+371
+]
 },
 {
 "name": "Amel, Saint-Pierre",
@@ -450,10 +562,19 @@
 "cf": false,
 "ms_ids": [
 "douai-880"
+],
+"tome5": {
+"printed_page": 371,
+"evidence": [
+"probably copied there"
 ]
 }
+}
 ],
-"id": "anchin-saint-sauveur"
+"id": "anchin-saint-sauveur",
+"tome5_pages": [
+371
+]
 },
 {
 "name": "Angers, diocèse",
@@ -510,9 +631,44 @@
 "ms_ids": [
 "paris-lat2700"
 ]
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 346",
+"sigla": [
+"Cic. C. 724"
+],
+"date": "s. xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat346"
+],
+"volume": "V",
+"printed_page": 372
+},
+{
+"shelfmark": "Oxford, Bodleian Library, Bodl. 633",
+"sigla": [
+"Lucan. C. 109"
+],
+"date": "s. xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"oxford-bodl633"
+],
+"volume": "V",
+"printed_page": 372
 }
 ],
-"id": "angers-ville"
+"id": "angers-ville",
+"tome5_pages": [
+372
+]
 },
 {
 "name": "Angers, cathédrale Saint-Maurice",
@@ -689,9 +845,42 @@
 "ms_ids": [
 "angers-284275"
 ]
+},
+{
+"shelfmark": "Angers, Bibliothèque municipale, 195",
+"sigla": [
+"Cic. C. 700"
+],
+"date": "s. xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"angers-195"
+],
+"volume": "V",
+"printed_page": 372
+},
+{
+"shelfmark": "Angers, Bibliothèque municipale, 159 (151)-II",
+"sigla": [
+"Ov. C. 0"
+],
+"date": "s. xi ex.",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [],
+"volume": "V",
+"printed_page": 372
 }
 ],
-"id": "angers-saint-serge"
+"id": "angers-saint-serge",
+"tome5_pages": [
+372
+]
 },
 {
 "name": "Anghiara, Saint-Barthélémy",
@@ -716,7 +905,10 @@
 }
 ],
 "holdings": [],
-"id": "anghiara-saint-barthelemy"
+"id": "anghiara-saint-barthelemy",
+"tome5_pages": [
+372
+]
 },
 {
 "name": "Angoulême, cathédrale Saint-Pierre",
@@ -760,7 +952,10 @@
 }
 ],
 "holdings": [],
-"id": "angouleme-cathedrale-saint-pierre"
+"id": "angouleme-cathedrale-saint-pierre",
+"tome5_pages": [
+373
+]
 },
 {
 "name": "Angoulême, Saint-Cybard",
@@ -995,8 +1190,28 @@
 ]
 }
 ],
-"holdings": [],
-"id": "arnstein-notre-dame-et-saint-nicolas"
+"holdings": [
+{
+"shelfmark": "Wroclaw, Biblioteka Uniwersytecka, Rehd. 140",
+"sigla": [
+"Hor. Cc. 28"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"wroclaw-rehd140"
+],
+"volume": "V",
+"printed_page": 373
+}
+],
+"id": "arnstein-notre-dame-et-saint-nicolas",
+"tome5_pages": [
+373
+]
 },
 {
 "name": "Arras, Saint-Vaast",
@@ -1120,8 +1335,28 @@
 ]
 }
 ],
-"holdings": [],
-"id": "arras-saint-vaast"
+"holdings": [
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 66 Gud. lat. (4370)",
+"sigla": [
+"Verg. B. 280"
+],
+"date": "s. ix1",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-66gudlat4370"
+],
+"volume": "V",
+"printed_page": 374
+}
+],
+"id": "arras-saint-vaast",
+"tome5_pages": [
+374
+]
 },
 {
 "name": "Auch, Saint-Orens",
@@ -1193,10 +1428,51 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm375"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
 }
+},
+{
+"shelfmark": "Augsburg, Staats-, Kreis-und Stadtbibliothek, Fragm. lat. 7",
+"sigla": [
+"Verg. C. 3"
 ],
-"id": "augsbourg-ville"
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"augsburg-fragmlat7"
+],
+"volume": "V",
+"printed_page": 375
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29204 (7",
+"sigla": [
+"Iuv. C. 74"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292047"
+],
+"volume": "V",
+"printed_page": 375
+}
+],
+"id": "augsbourg-ville",
+"tome5_pages": [
+375
+]
 },
 {
 "name": "Augsbourg, cathédrale Notre-Dame",
@@ -1380,9 +1656,28 @@
 "ms_ids": [
 "wolfenbuttel-335gudlat4642"
 ]
+},
+{
+"shelfmark": "Nürnberg, Melanchton Gymnasium, Ebner. lat. qu. 36",
+"sigla": [
+"Pers. Cc. 14.5"
+],
+"date": "s. xi1",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"nurnberg-ebnerlatqu36"
+],
+"volume": "V",
+"printed_page": 375
 }
 ],
-"id": "augsbourg-saints-ulrich-et-afra"
+"id": "augsbourg-saints-ulrich-et-afra",
+"tome5_pages": [
+375
+]
 },
 {
 "name": "Aurillac, Saint-Pierre et Saint-Géraud",
@@ -1481,7 +1776,10 @@
 ]
 }
 ],
-"id": "autun-cathedrale-saint-nazaire"
+"id": "autun-cathedrale-saint-nazaire",
+"tome5_pages": [
+375
+]
 },
 {
 "name": "Autun, Saint-Martin",
@@ -1627,7 +1925,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat5716"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7926",
@@ -1641,7 +1945,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7926"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7960",
@@ -1655,7 +1965,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7960"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1535",
@@ -1669,7 +1985,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat1535"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Bern, Burgerbibliothek, 347",
@@ -1712,7 +2034,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7230a"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 16025",
@@ -1726,7 +2054,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat16025"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3294",
@@ -1740,7 +2074,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat3294"
+],
+"tome5": {
+"printed_page": 375,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 4929",
@@ -1755,9 +2095,94 @@
 "ms_ids": [
 "vatican-vatlat4929"
 ]
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, B. P. L. 137",
+"sigla": [
+"Curt. B. 8"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-bpl137"
+],
+"volume": "V",
+"printed_page": 375
+},
+{
+"shelfmark": "London, British Library, Harley 2735",
+"sigla": [
+"Floril. B. 29.5"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2735"
+],
+"volume": "V",
+"printed_page": 375
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1260",
+"sigla": [
+"Hyg. B. 36"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat1260"
+],
+"volume": "V",
+"printed_page": 375
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Toss. lat. 0. 2",
+"sigla": [
+"Cic. B. 220",
+"Cic. B. 221"
+],
+"date": "s. x",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"leiden-tosslat02",
+"leiden-yosslato2"
+],
+"volume": "V",
+"printed_page": 375
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 479",
+"sigla": [
+"Cato Min. B. 59"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat479"
+],
+"volume": "V",
+"printed_page": 375
 }
 ],
-"id": "auxerre-saint-germain"
+"id": "auxerre-saint-germain",
+"tome5_pages": [
+375
+]
 },
 {
 "name": "Auxerre, Saint-Marien",
@@ -2838,7 +3263,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class28mv5"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 29 (M.V.3)",
@@ -2852,7 +3283,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class29mv3"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 31 (E.HI.22)",
@@ -2953,7 +3390,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class1miv16"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 14 (M.V.13)",
@@ -3065,7 +3508,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class35miv9"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 35 (M.IV.9)",
@@ -3079,7 +3528,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class35miv9"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 38 (M.Y.15)",
@@ -3121,7 +3576,13 @@
 "cf": false,
 "ms_ids": [
 "bamberg-class13mivl"
+],
+"tome5": {
+"printed_page": 376,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bamberg, Staatliche Bibliothek, Class. 25 (M.V.4)",
@@ -3193,9 +3654,28 @@
 "ms_ids": [
 "erlangen-391"
 ]
+},
+{
+"shelfmark": "Erlangen, Universitâtsbibliothek, 389",
+"sigla": [
+"Lucan. B. 31"
+],
+"date": "s. x",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"erlangen-389"
+],
+"volume": "V",
+"printed_page": 376
 }
 ],
-"id": "bamberg-cathedrale-saint-pierre-saint-paul-et-saint-georges"
+"id": "bamberg-cathedrale-saint-pierre-saint-paul-et-saint-georges",
+"tome5_pages": [
+376
+]
 },
 {
 "name": "Barbeaux, Notre-Dame",
@@ -3225,7 +3705,10 @@
 ]
 }
 ],
-"id": "barbeaux-notre-dame"
+"id": "barbeaux-notre-dame",
+"tome5_pages": [
+378
+]
 },
 {
 "name": "Barcelone, diocèse",
@@ -3399,7 +3882,10 @@
 }
 ],
 "holdings": [],
-"id": "baumgartenberg-notre-dame"
+"id": "baumgartenberg-notre-dame",
+"tome5_pages": [
+378
+]
 },
 {
 "name": "Beaupré, Notre-Dame",
@@ -3427,9 +3913,44 @@
 "ms_ids": [
 "soissons-123"
 ]
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 16699",
+"sigla": [
+"Floril. C. 49"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat16699"
+],
+"volume": "V",
+"printed_page": 378
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 710",
+"sigla": [
+"Floril. C. 4"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"bern-710"
+],
+"volume": "V",
+"printed_page": 378
 }
 ],
-"id": "beaupre-notre-dame"
+"id": "beaupre-notre-dame",
+"tome5_pages": [
+378
+]
 },
 {
 "name": "Beauvais, diocèse",
@@ -3564,7 +4085,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-bpl28"
+],
+"tome5": {
+"printed_page": 378,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34, tom. I",
@@ -3623,7 +4150,10 @@
 ]
 }
 ],
-"id": "beauvais-cathedrale-saint-pierre"
+"id": "beauvais-cathedrale-saint-pierre",
+"tome5_pages": [
+378
+]
 },
 {
 "name": "Le Bec, Notre-Dame",
@@ -4036,7 +4566,10 @@
 ]
 }
 ],
-"id": "le-bec-notre-dame"
+"id": "le-bec-notre-dame",
+"tome5_pages": [
+378
+]
 },
 {
 "name": "Beinwil, Saint-Vincent",
@@ -4219,7 +4752,10 @@
 ]
 }
 ],
-"id": "belval-bois-des-dames-notre-dame"
+"id": "belval-bois-des-dames-notre-dame",
+"tome5_pages": [
+380
+]
 },
 {
 "name": "Benediktbeuern, Saint-Jacques et Saint-Benoît",
@@ -4275,7 +4811,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm4559"
+],
+"tome5": {
+"printed_page": 380,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 4593",
@@ -4289,7 +4831,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm4593"
+],
+"tome5": {
+"printed_page": 380,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 4603-1 Y",
@@ -4348,7 +4896,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm4612"
+],
+"tome5": {
+"printed_page": 380,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29222 (6",
@@ -4362,10 +4916,35 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292226"
+],
+"tome5": {
+"printed_page": 380,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29222 (4",
+"sigla": [
+"Cic. C. 335"
 ],
-"id": "benediktbeuern-saint-jacques-et-saint-benoit"
+"date": "s. xi ex.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292224"
+],
+"volume": "V",
+"printed_page": 380
+}
+],
+"id": "benediktbeuern-saint-jacques-et-saint-benoit",
+"tome5_pages": [
+380
+]
 },
 {
 "name": "Bénévent, cathédrale",
@@ -4420,7 +4999,10 @@
 }
 ],
 "holdings": [],
-"id": "benevent-sainte-sophie"
+"id": "benevent-sainte-sophie",
+"tome5_pages": [
+380
+]
 },
 {
 "name": "Berge, Saint-Jean",
@@ -5237,7 +5819,10 @@
 ]
 }
 ],
-"id": "bobbio-saint-colomban"
+"id": "bobbio-saint-colomban",
+"tome5_pages": [
+381
+]
 },
 {
 "name": "Bonne Espérance, Notre-Dame",
@@ -5478,10 +6063,51 @@
 "cf": false,
 "ms_ids": [
 "wien-131"
+],
+"tome5": {
+"printed_page": 381,
+"evidence": [
+"see the printed page"
 ]
 }
+},
+{
+"shelfmark": "Köln, UniYersifcâts-und Stadtbibliothek, GB IIe 229a",
+"sigla": [
+"Sall. C. 46"
 ],
-"id": "brauweiler-saint-nicolas"
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"koln-gbiie229a"
+],
+"volume": "V",
+"printed_page": 381
+},
+{
+"shelfmark": "Klosterneuburg, Stiftsbibliothek, 742",
+"sigla": [
+"Verg. C. 72"
+],
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"klosterneuburg-742"
+],
+"volume": "V",
+"printed_page": 381
+}
+],
+"id": "brauweiler-saint-nicolas",
+"tome5_pages": [
+381
+]
 },
 {
 "name": "Breisach, ville",
@@ -5596,7 +6222,10 @@
 ]
 }
 ],
-"id": "brescia-saints-faustin-et-jovite"
+"id": "brescia-saints-faustin-et-jovite",
+"tome5_pages": [
+382
+]
 },
 {
 "name": "Brescia, église Saint-Jean de Foris",
@@ -5621,7 +6250,10 @@
 }
 ],
 "holdings": [],
-"id": "brescia-eglise-saint-jean-de-foris"
+"id": "brescia-eglise-saint-jean-de-foris",
+"tome5_pages": [
+382
+]
 },
 {
 "name": "Bridlington, Notre-Dame et Saint-Nicolas",
@@ -5636,7 +6268,10 @@
 "pdf_index": 62,
 "inventories": [],
 "holdings": [],
-"id": "bridlington-notre-dame-et-saint-nicolas"
+"id": "bridlington-notre-dame-et-saint-nicolas",
+"tome5_pages": [
+382
+]
 },
 {
 "name": "Brogne, Saint-Gérard",
@@ -5734,7 +6369,10 @@
 }
 ],
 "holdings": [],
-"id": "brogne-saint-gerard"
+"id": "brogne-saint-gerard",
+"tome5_pages": [
+383
+]
 },
 {
 "name": "Bruges, Saint-André",
@@ -5841,7 +6479,10 @@
 }
 ],
 "holdings": [],
-"id": "bruges-saint-andre"
+"id": "bruges-saint-andre",
+"tome5_pages": [
+383
+]
 },
 {
 "name": "Buildwas, Notre-Dame et Saint-Chad",
@@ -5868,10 +6509,19 @@
 "cf": false,
 "ms_ids": [
 "cambridge-b12927"
+],
+"tome5": {
+"printed_page": 383,
+"evidence": [
+"ex-libris"
 ]
 }
+}
 ],
-"id": "buildwas-notre-dame-et-saint-chad"
+"id": "buildwas-notre-dame-et-saint-chad",
+"tome5_pages": [
+383
+]
 },
 {
 "name": "Burghasungen, Saints-Pierre-et-Paul",
@@ -5941,7 +6591,10 @@
 }
 ],
 "holdings": [],
-"id": "burton-upon-trent-notre-dame-et-sainte-modwenna"
+"id": "burton-upon-trent-notre-dame-et-sainte-modwenna",
+"tome5_pages": [
+384
+]
 },
 {
 "name": "Bury-Saint-Edmunds, Saint-Edmond",
@@ -6168,7 +6821,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-sc"
+],
+"tome5": {
+"printed_page": 384,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Cambridge, Gonville & Caius College, 154/204",
@@ -6266,7 +6925,13 @@
 "cf": false,
 "ms_ids": [
 "london-208"
+],
+"tome5": {
+"printed_page": 384,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "San Marino (Calif.), Huntington Library, HM 45717",
@@ -6281,9 +6946,44 @@
 "ms_ids": [
 "sanmarinocalif-hm45717"
 ]
+},
+{
+"shelfmark": "London, British Library, Royal 8 F. xiv",
+"sigla": [
+"Verg. C. 104"
+],
+"date": "s. xi in.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"london-royal8fxiv"
+],
+"volume": "V",
+"printed_page": 384
+},
+{
+"shelfmark": "Oxford, Corpus Christi College, 57",
+"sigla": [
+"Cic. C. 365"
+],
+"date": "s. xii1",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"oxford-57"
+],
+"volume": "V",
+"printed_page": 384
 }
 ],
-"id": "bury-saint-edmunds-saint-edmond"
+"id": "bury-saint-edmunds-saint-edmond",
+"tome5_pages": [
+384
+]
 },
 {
 "name": "Byland, Notre-Dame",
@@ -6310,10 +7010,19 @@
 "cf": false,
 "ms_ids": [
 "london-royal15axx"
+],
+"tome5": {
+"printed_page": 385,
+"evidence": [
+"see the printed page"
 ]
 }
+}
 ],
-"id": "byland-notre-dame"
+"id": "byland-notre-dame",
+"tome5_pages": [
+385
+]
 },
 {
 "name": "Caabeiro, Saint-Jean",
@@ -6592,7 +7301,10 @@
 ]
 }
 ],
-"id": "cantorbery-ville"
+"id": "cantorbery-ville",
+"tome5_pages": [
+385
+]
 },
 {
 "name": "Cantorbéry, Christ Church",
@@ -7152,7 +7864,13 @@
 "cf": false,
 "ms_ids": [
 "london-cottonyespbxxv"
+],
+"tome5": {
+"printed_page": 385,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Digby 5",
@@ -7208,7 +7926,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-02311135"
+],
+"tome5": {
+"printed_page": 385,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Cambridge, Trinity College, R.3.57 (629)",
@@ -7223,9 +7947,28 @@
 "ms_ids": [
 "cambridge-r357629"
 ]
+},
+{
+"shelfmark": "London, Inner Temple, The Petyt Collection, Ms. 511, Toi. 10",
+"sigla": [
+"Cic. C. 260.5"
+],
+"date": "s. xii in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-toi10"
+],
+"volume": "V",
+"printed_page": 385
 }
 ],
-"id": "cantorbery-christ-church"
+"id": "cantorbery-christ-church",
+"tome5_pages": [
+385
+]
 },
 {
 "name": "Cantorbéry, Saint-Augustin",
@@ -7253,7 +7996,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-gg535"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Ashmole 1431",
@@ -7267,7 +8016,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-ashmole1431"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Auct. F.1.15",
@@ -7282,7 +8037,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-auctf115"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Cambridge, Gonville & Caius College, 144/194",
@@ -7310,7 +8071,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-04101241"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Cambridge, Trinity College, 0.4.11 (1242)",
@@ -7338,7 +8105,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-r1532945"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Cotton Vesp. D. vi",
@@ -7352,7 +8125,13 @@
 "cf": false,
 "ms_ids": [
 "london-cottonvespdvi"
+],
+"tome5": {
+"printed_page": 386,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Cotton Cleopatra D. i",
@@ -7366,7 +8145,11 @@
 "cf": false,
 "ms_ids": [
 "london-cottoncleopatradi"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 386
+}
 },
 {
 "shelfmark": "London, British Library, Harley 647",
@@ -7395,9 +8178,28 @@
 "ms_ids": [
 "london-royal15ayi"
 ]
+},
+{
+"shelfmark": "London, British Library, Harley 5204",
+"sigla": [
+"Cic. C. 252"
+],
+"date": "s. xii m.",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"london-harley5204"
+],
+"volume": "V",
+"printed_page": 386
 }
 ],
-"id": "cantorbery-saint-augustin"
+"id": "cantorbery-saint-augustin",
+"tome5_pages": [
+386
+]
 },
 {
 "name": "Capoue, diocèse",
@@ -7544,9 +8346,28 @@
 "ms_ids": [
 "paris-lat7906"
 ]
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 10631",
+"sigla": [
+"Sen. C. 181"
+],
+"date": "s. xii2",
+"evidence": [
+"matches a medieval inventory or document"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat10631"
+],
+"volume": "V",
+"printed_page": 386
 }
 ],
-"id": "chaalis-notre-dame"
+"id": "chaalis-notre-dame",
+"tome5_pages": [
+386
+]
 },
 {
 "name": "La Chaise-Dieu, Saints -Vital-et-Agricola",
@@ -7574,9 +8395,28 @@
 "ms_ids": [
 "leiden-yosslato77"
 ]
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 9991",
+"sigla": [
+"Cic. C. 551"
+],
+"date": "s. xii1",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat9991"
+],
+"volume": "V",
+"printed_page": 386
 }
 ],
-"id": "la-chaise-dieu-saints-vital-et-agricola"
+"id": "la-chaise-dieu-saints-vital-et-agricola",
+"tome5_pages": [
+386
+]
 },
 {
 "name": "Chalon-sur-Saône, diocèse",
@@ -7723,9 +8563,44 @@
 "ms_ids": [
 "paris-lat5802"
 ]
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Santa Croce 22 sin. 1",
+"sigla": [
+"Verg. Bc. 24"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"firenze-santacroce22sin1"
+],
+"volume": "V",
+"printed_page": 387
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 9",
+"sigla": [
+"Apul. A. 1"
+],
+"date": "s. vi2",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"leiden-vosslatq9"
+],
+"volume": "V",
+"printed_page": 387
 }
 ],
-"id": "chartres-ville"
+"id": "chartres-ville",
+"tome5_pages": [
+387
+]
 },
 {
 "name": "Chartres, cathédrale Notre-Dame",
@@ -7888,7 +8763,10 @@
 ]
 }
 ],
-"id": "chartres-cathedrale-notre-dame"
+"id": "chartres-cathedrale-notre-dame",
+"tome5_pages": [
+387
+]
 },
 {
 "name": "Chartres, Saint-Père",
@@ -8134,7 +9012,10 @@
 }
 ],
 "holdings": [],
-"id": "cheminon-notre-dame"
+"id": "cheminon-notre-dame",
+"tome5_pages": [
+388
+]
 },
 {
 "name": "Chester, diocèse",
@@ -8246,7 +9127,13 @@
 "cf": false,
 "ms_ids": [
 "dijon-572"
+],
+"tome5": {
+"printed_page": 388,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Montpellier, Faculté de médecine, 445",
@@ -8263,7 +9150,10 @@
 ]
 }
 ],
-"id": "citeaux-notre-dame"
+"id": "citeaux-notre-dame",
+"tome5_pages": [
+388
+]
 },
 {
 "name": "Città-di-Castello, cathédrale Saint-Floridus",
@@ -8307,7 +9197,10 @@
 }
 ],
 "holdings": [],
-"id": "citta-di-castello-cathedrale-saint-floridus"
+"id": "citta-di-castello-cathedrale-saint-floridus",
+"tome5_pages": [
+388
+]
 },
 {
 "name": "Civate, Saints-Pierre-et-Paul, Saint-Calocère",
@@ -8332,7 +9225,10 @@
 }
 ],
 "holdings": [],
-"id": "civate-saints-pierre-et-paul-saint-calocere"
+"id": "civate-saints-pierre-et-paul-saint-calocere",
+"tome5_pages": [
+388
+]
 },
 {
 "name": "Clairefontaine, Notre-Dame",
@@ -8423,7 +9319,13 @@
 "cf": false,
 "ms_ids": [
 "saintomer-8"
+],
+"tome5": {
+"printed_page": 389,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Saint-Omer, Bibliothèque municipale, 115",
@@ -8439,10 +9341,19 @@
 "cf": false,
 "ms_ids": [
 "saintomer-115"
+],
+"tome5": {
+"printed_page": 389,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "clairmarais-notre-dame"
+"id": "clairmarais-notre-dame",
+"tome5_pages": [
+389
+]
 },
 {
 "name": "Clairvaux, Notre-Dame",
@@ -8629,7 +9540,10 @@
 ]
 }
 ],
-"id": "clairvaux-notre-dame"
+"id": "clairvaux-notre-dame",
+"tome5_pages": [
+389
+]
 },
 {
 "name": "Clermont, diocèse",
@@ -8679,7 +9593,10 @@
 }
 ],
 "holdings": [],
-"id": "clermont-cathedrale-notre-dame"
+"id": "clermont-cathedrale-notre-dame",
+"tome5_pages": [
+390
+]
 },
 {
 "name": "Clermont, Saint-AUyre",
@@ -8759,7 +9676,10 @@
 }
 ],
 "holdings": [],
-"id": "clermont-saint-auyre"
+"id": "clermont-saint-auyre",
+"tome5_pages": [
+390
+]
 },
 {
 "name": "Cluny, Saint-Pierre",
@@ -9484,7 +10404,10 @@
 ]
 }
 ],
-"id": "cluny-saint-pierre"
+"id": "cluny-saint-pierre",
+"tome5_pages": [
+392
+]
 },
 {
 "name": "La Cogolla, Saint-Ëmilien",
@@ -9628,8 +10551,76 @@
 "printed_page": 81,
 "pdf_index": 86,
 "inventories": [],
-"holdings": [],
-"id": "cologne-ville"
+"holdings": [
+{
+"shelfmark": "Köln, Erzbischôfliche Diôzesan-und Dombibliothek, Dombibl. 191",
+"sigla": [
+"Cic. C. 193"
+],
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"koln-dombibl191"
+],
+"volume": "V",
+"printed_page": 393
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3870",
+"sigla": [
+"Plaut. B. 16"
+],
+"date": "s. x2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat3870"
+],
+"volume": "V",
+"printed_page": 393
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 36 (M.IV.IO)",
+"sigla": [
+"Lucan. C. 4"
+],
+"date": "s. xi 3/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class36mivio"
+],
+"volume": "V",
+"printed_page": 393
+},
+{
+"shelfmark": "Köln, Erzbischôfliche Diôzesan-und Dombibliothek, Dombibl. 103",
+"sigla": [
+"Cato Min. A. 1"
+],
+"date": "s. viii/ix",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"koln-dombibl103"
+],
+"volume": "V",
+"printed_page": 393
+}
+],
+"id": "cologne-ville",
+"tome5_pages": [
+393
+]
 },
 {
 "name": "Cologne, cathédrale Saint-Pierre",
@@ -9856,7 +10847,10 @@
 ]
 }
 ],
-"id": "cologne-cathedrale-saint-pierre"
+"id": "cologne-cathedrale-saint-pierre",
+"tome5_pages": [
+393
+]
 },
 {
 "name": "Cologne, Saint-Pantaléon",
@@ -9884,7 +10878,13 @@
 "cf": false,
 "ms_ids": [
 "kbenhavn-glkgls20284"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 69 Gud. lat. (4373)",
@@ -9899,9 +10899,28 @@
 "ms_ids": [
 "wolfenbuttel-69gudlat4373"
 ]
+},
+{
+"shelfmark": "Köln, Erzbischôfliche Diôzesan- und Dombibliotliek, Dombibl. 11",
+"sigla": [
+"Cato Min. C. 16"
+],
+"date": "vers 1160",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"koln-dombibl11"
+],
+"volume": "V",
+"printed_page": 394
 }
 ],
-"id": "cologne-saint-pantaleon"
+"id": "cologne-saint-pantaleon",
+"tome5_pages": [
+394
+]
 },
 {
 "name": "Cologne, Sainte -Ursule",
@@ -10003,9 +11022,28 @@
 "ms_ids": [
 "zurich-rheinau53"
 ]
+},
+{
+"shelfmark": "Nürnberg, Germanisches Nationalmuseum, Inc. 10205/82 P. 2",
+"sigla": [
+"Verg. Cc. 51.5"
+],
+"date": "s. xi1",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"nurnberg-inc1020582p2"
+],
+"volume": "V",
+"printed_page": 394
 }
 ],
-"id": "constance-cathedrale-notre-dame"
+"id": "constance-cathedrale-notre-dame",
+"tome5_pages": [
+394
+]
 },
 {
 "name": "Corbie, Saint-Pierre",
@@ -10609,7 +11647,13 @@
 "cf": false,
 "ms_ids": [
 "firenze-plut6320"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Firenze, Biblioteca Laurenziana, San Marco 257",
@@ -10625,7 +11669,13 @@
 "cf": false,
 "ms_ids": [
 "firenze-sanmarco257"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "København, Det kongelige Bibliotek, Fragmentsamlingcn, Kapsel 19a-lX (2813-2814)",
@@ -10639,7 +11689,13 @@
 "cf": false,
 "ms_ids": [
 "kbenhavn-kapsel19alx28132814"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, B. P. L. 52",
@@ -10653,7 +11709,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-bpl52"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Leningrad, Publichnaïa Bibliotheka, Class, lat. F.v.I",
@@ -10668,7 +11730,13 @@
 "cf": false,
 "ms_ids": [
 "leningrad-latfvi"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leningrad, Publichnaïa Biblioteka, F. v. class. 8",
@@ -10697,7 +11765,13 @@
 "cf": false,
 "ms_ids": [
 "leningrad-latfvxivn1"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 4950",
@@ -10727,7 +11801,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat6796"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7714",
@@ -10742,7 +11822,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7714"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7761",
@@ -10756,7 +11842,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7761"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7900",
@@ -10770,7 +11862,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7900"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8051",
@@ -10785,7 +11883,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8051"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8067",
@@ -10800,7 +11904,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8067"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8208",
@@ -10814,7 +11924,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8208"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8242",
@@ -10828,7 +11944,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8242"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 10277",
@@ -10842,7 +11964,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat10277"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 12295",
@@ -10885,7 +12013,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat13955"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 13956",
@@ -10899,7 +12033,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat13956"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 454",
@@ -10914,10 +12054,16 @@
 "cf": false,
 "ms_ids": [
 "paris-na1454"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, nouv. acq. lat. 2442-XXVLL",
+"shelfmark": "Bruxelles, Bibliothèque royale, 2170-2177-FDG (d + f)",
 "sigla": [
 "Verg. Bc. 72"
 ],
@@ -10927,8 +12073,14 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-nouvacqlat2442xxyll"
+"bruxelles-21702177fdgd"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1674",
@@ -10942,7 +12094,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat1674"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1762",
@@ -10973,7 +12131,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat3864"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3872",
@@ -10987,7 +12151,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat3872"
+],
+"tome5": {
+"printed_page": 394,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Amiens, Bibliothèque municipale, 435",
@@ -11156,9 +12326,108 @@
 "ms_ids": [
 "vatican-vatlat3861"
 ]
+},
+{
+"shelfmark": "Avranches, Bibliothèque municipale, 238",
+"sigla": [
+"Cic. B. 17"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"avranches-238"
+],
+"volume": "V",
+"printed_page": 394
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 7886",
+"sigla": [
+"Germ. B. 14"
+],
+"date": "s. ix m.-3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat7886"
+],
+"volume": "V",
+"printed_page": 394
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 8319",
+"sigla": [
+"Cato Min. B. 40"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat8319"
+],
+"volume": "V",
+"printed_page": 394
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1587",
+"sigla": [
+"Floril. B. 69"
+],
+"date": "s. ix m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat1587"
+],
+"volume": "V",
+"printed_page": 394
+},
+{
+"shelfmark": "Escorial, Real Biblioteca, L.III.10",
+"sigla": [
+"Sall. C. 29"
+],
+"date": "s. ix m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"escorial-liii10"
+],
+"volume": "V",
+"printed_page": 394
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 6347",
+"sigla": [
+"Cic. B. 384"
+],
+"date": "s. ix m.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat6347"
+],
+"volume": "V",
+"printed_page": 394
 }
 ],
-"id": "corbie-saint-pierre"
+"id": "corbie-saint-pierre",
+"tome5_pages": [
+394
+]
 },
 {
 "name": "Cordoue, cathédrale",
@@ -11224,7 +12493,13 @@
 "cf": false,
 "ms_ids": [
 "wolfenbuttel-132gudlat4436"
+],
+"tome5": {
+"printed_page": 396,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 47.36",
@@ -11253,9 +12528,28 @@
 "ms_ids": [
 "firenze-plut681"
 ]
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 43 Helmst. (48)",
+"sigla": [
+"Liv. C. 21"
+],
+"date": "s. xii 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-43helmst48"
+],
+"volume": "V",
+"printed_page": 396
 }
 ],
-"id": "corvey-saint-vit"
+"id": "corvey-saint-vit",
+"tome5_pages": [
+396
+]
 },
 {
 "name": "Cracovie, cathédrale",
@@ -11385,7 +12679,10 @@
 ]
 }
 ],
-"id": "cremone-cathedrale"
+"id": "cremone-cathedrale",
+"tome5_pages": [
+397
+]
 },
 {
 "name": "Crépy-en-Valois, Saint-Arnoul",
@@ -11410,7 +12707,10 @@
 }
 ],
 "holdings": [],
-"id": "crepy-en-valois-saint-arnoul"
+"id": "crepy-en-valois-saint-arnoul",
+"tome5_pages": [
+397
+]
 },
 {
 "name": "Csanad, diocèse",
@@ -11459,7 +12759,10 @@
 }
 ],
 "holdings": [],
-"id": "cuissy-notre-dame"
+"id": "cuissy-notre-dame",
+"tome5_pages": [
+397
+]
 },
 {
 "name": "Cysoing, Saint-Calixte",
@@ -11555,7 +12858,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292021"
+],
+"tome5": {
+"printed_page": 398,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29204 (4",
@@ -11569,7 +12878,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292044"
+],
+"tome5": {
+"printed_page": 398,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (14",
@@ -11583,10 +12898,51 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2920814"
+],
+"tome5": {
+"printed_page": 398,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29204 (5",
+"sigla": [
+"Iuv. C. 72.5"
 ],
-"id": "diessen-notre-dame"
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292045"
+],
+"volume": "V",
+"printed_page": 398
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29206 (4",
+"sigla": [
+"Lucan. C. 103.5"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292064"
+],
+"volume": "V",
+"printed_page": 398
+}
+],
+"id": "diessen-notre-dame",
+"tome5_pages": [
+398
+]
 },
 {
 "name": "Dijon, Saint-Bénigne",
@@ -12337,7 +13693,13 @@
 "cf": false,
 "ms_ids": [
 "durham-civ7"
+],
+"tome5": {
+"printed_page": 398,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Durham, Cathedral Library, C.IV.29",
@@ -12367,7 +13729,13 @@
 "cf": false,
 "ms_ids": [
 "glasgow-hunterianmnseumt4285"
+],
+"tome5": {
+"printed_page": 398,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Cambridge, Jesus College, Q.G.29 (76)",
@@ -12396,9 +13764,44 @@
 "ms_ids": [
 "london-royal15axiv"
 ]
+},
+{
+"shelfmark": "London, British Library, Harley 2729",
+"sigla": [
+"Frontin. C. 6"
+],
+"date": "s. xi ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2729"
+],
+"volume": "V",
+"printed_page": 398
+},
+{
+"shelfmark": "Cambridge, Corpus Christi College, 66",
+"sigla": [
+"Plin. C. 8"
+],
+"date": "s. xii ex.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"cambridge-66"
+],
+"volume": "V",
+"printed_page": 398
 }
 ],
-"id": "durham-saint-cuthbert"
+"id": "durham-saint-cuthbert",
+"tome5_pages": [
+398
+]
 },
 {
 "name": "Eberbach, Notre-Dame",
@@ -12425,7 +13828,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-laudmise350"
+],
+"tome5": {
+"printed_page": 399,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Laud. lat. 47",
@@ -12439,10 +13848,19 @@
 "cf": false,
 "ms_ids": [
 "oxford-laudlat47"
+],
+"tome5": {
+"printed_page": 399,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "eberbach-notre-dame"
+"id": "eberbach-notre-dame",
+"tome5_pages": [
+399
+]
 },
 {
 "name": "Ebersberg, Notre-Dame et Saint-Sébastien",
@@ -12467,7 +13885,10 @@
 }
 ],
 "holdings": [],
-"id": "ebersberg-notre-dame-et-saint-sebastien"
+"id": "ebersberg-notre-dame-et-saint-sebastien",
+"tome5_pages": [
+399
+]
 },
 {
 "name": "Echternach, Saint-Willibrord",
@@ -12550,7 +13971,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat9345"
+],
+"tome5": {
+"printed_page": 400,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "9346",
@@ -12620,7 +14047,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat10317"
+],
+"tome5": {
+"printed_page": 400,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 10768",
@@ -12649,7 +14082,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat11127"
+],
+"tome5": {
+"printed_page": 400,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Trier, Stadtbibliothek, 1093 (1694)",
@@ -12663,7 +14102,13 @@
 "cf": false,
 "ms_ids": [
 "trier-10931694"
+],
+"tome5": {
+"printed_page": 400,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Gotha, Forschungsbibliothek, Memb. I 146",
@@ -12678,9 +14123,82 @@
 "ms_ids": [
 "gotha-membi146"
 ]
+},
+{
+"shelfmark": "Luxembourg, Bibliothèque nationale, 4«369-IV a",
+"sigla": [
+"Ter. C. 50.5"
+],
+"date": "s. xi/xii",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"luxembourg-4369iya"
+],
+"volume": "V",
+"printed_page": 400
+},
+{
+"shelfmark": "Luxembourg, Bibliothèque nationale, 4«369",
+"sigla": [
+"Ov. C. 74"
+],
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"luxembourg-4369"
+],
+"volume": "V",
+"printed_page": 400
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 9346",
+"sigla": [
+"Lucan. C. 135"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat9346"
+],
+"volume": "V",
+"printed_page": 400,
+"tome5": {
+"printed_page": 400,
+"evidence": [
+"copied there"
+]
+}
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 11123",
+"sigla": [
+"Cic. C. 432"
+],
+"date": "s. xii ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat11123"
+],
+"volume": "V",
+"printed_page": 400
 }
 ],
-"id": "echternach-saint-willibrord"
+"id": "echternach-saint-willibrord",
+"tome5_pages": [
+400
+]
 },
 {
 "name": "Egmond, Saint-Adalbert",
@@ -12732,7 +14250,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-burmannq1"
+],
+"tome5": {
+"printed_page": 401,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Lips. 30",
@@ -12746,7 +14270,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-lips30"
+],
+"tome5": {
+"printed_page": 401,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Holkham Mise. 34",
@@ -12760,10 +14290,35 @@
 "cf": false,
 "ms_ids": [
 "oxford-holkhammise34"
+],
+"tome5": {
+"printed_page": 401,
+"evidence": [
+"see the printed page"
 ]
 }
+},
+{
+"shelfmark": "Bruxelles, Bibliothèque royale, IY.625, fragm. 60",
+"sigla": [
+"Gell. C. 6"
 ],
-"id": "egmond-saint-adalbert"
+"date": "s. xi ?",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"bruxelles-fragm60"
+],
+"volume": "V",
+"printed_page": 401
+}
+],
+"id": "egmond-saint-adalbert",
+"tome5_pages": [
+401
+]
 },
 {
 "name": "Egres, Notre-Dame",
@@ -12778,7 +14333,10 @@
 "pdf_index": 106,
 "inventories": [],
 "holdings": [],
-"id": "egres-notre-dame"
+"id": "egres-notre-dame",
+"tome5_pages": [
+401
+]
 },
 {
 "name": "Eichstätt, diocèse",
@@ -12820,7 +14378,13 @@
 "cf": false,
 "ms_ids": [
 "einsiedeln-34msc407"
+],
+"tome5": {
+"printed_page": 402,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Einsiedeln, Stiftsbibliothek, 303 (Ms. 483)",
@@ -12834,7 +14398,13 @@
 "cf": false,
 "ms_ids": [
 "einsiedeln-303ms483"
+],
+"tome5": {
+"printed_page": 402,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Einsiedeln, Stiftsbibliothek, 262",
@@ -12863,9 +14433,66 @@
 "ms_ids": [
 "einsiedeln-324msc1154"
 ]
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 319",
+"sigla": [
+"Cic. B. 628"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-319"
+],
+"volume": "V",
+"printed_page": 402
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 365",
+"sigla": [
+"Iuv. Cc. 3"
+],
+"date": "s. xi2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-365"
+],
+"volume": "V",
+"printed_page": 402,
+"tome5": {
+"printed_page": 402,
+"evidence": [
+"copied there"
+]
+}
+},
+{
+"shelfmark": "Zürich, Zentralbibliothek, Car. C. 122",
+"sigla": [
+"Plin. B. 85"
+],
+"date": "s. x 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"zurich-carc122"
+],
+"volume": "V",
+"printed_page": 402
 }
 ],
-"id": "einsiedeln-notre-dame"
+"id": "einsiedeln-notre-dame",
+"tome5_pages": [
+402
+]
 },
 {
 "name": "Eller, Saint-Hilaire, église",
@@ -13136,7 +14763,10 @@
 ]
 }
 ],
-"id": "engelberg-notre-dame"
+"id": "engelberg-notre-dame",
+"tome5_pages": [
+402
+]
 },
 {
 "name": "Erfurt, Saints-Pierre-et-Paul",
@@ -13383,9 +15013,28 @@
 "ms_ids": [
 "oxford-auctf37"
 ]
+},
+{
+"shelfmark": "Cambridge, Clare College, NM.9 (Kk.4.5)",
+"sigla": [
+"Iustin. C. 3"
+],
+"date": "s. xi/xii",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"cambridge-nm9kk45"
+],
+"volume": "V",
+"printed_page": 403
 }
 ],
-"id": "exeter-cathedrale-saint-pierre"
+"id": "exeter-cathedrale-saint-pierre",
+"tome5_pages": [
+403
+]
 },
 {
 "name": "Farfa, Notre-Dame",
@@ -13444,7 +15093,10 @@
 ]
 }
 ],
-"id": "farfa-notre-dame"
+"id": "farfa-notre-dame",
+"tome5_pages": [
+404
+]
 },
 {
 "name": "Fécamp, Sainte-Trinité",
@@ -13560,8 +15212,140 @@
 "printed_page": 107,
 "pdf_index": 112,
 "inventories": [],
-"holdings": [],
-"id": "ferrieres-en-gatinais-saints-pierre-et-paul"
+"holdings": [
+{
+"shelfmark": "Bern, Burgerbibliothek, 351",
+"sigla": [
+"Quint. B. 4"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-351"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 366",
+"sigla": [
+"Val. Max. B. 2"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-366"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 451",
+"sigla": [
+"Curt. B. 1"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-451"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "London, British Library, Harley 2736",
+"sigla": [
+"Cic. B. 247"
+],
+"date": "vers 840",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2736"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 597",
+"sigla": [
+"Gell. B. 24"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat597"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 189",
+"sigla": [
+"Cic. B. 563"
+],
+"date": "s. ix m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wien-189"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 391",
+"sigla": [
+"Cic. B. 53"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-391"
+],
+"volume": "V",
+"printed_page": 404
+},
+{
+"shelfmark": "Oxford, Bodleian Library, Laud. lat. 118",
+"sigla": [
+"Plin. B. 51"
+],
+"date": "s. ix m.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"oxford-laudlat118"
+],
+"volume": "V",
+"printed_page": 404
+}
+],
+"id": "ferrieres-en-gatinais-saints-pierre-et-paul",
+"tome5_pages": [
+404
+]
 },
 {
 "name": "Flavigny, Saint-Pierre et Saint-Prix",
@@ -13588,7 +15372,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat1570"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 1904",
@@ -13605,7 +15395,10 @@
 ]
 }
 ],
-"id": "flavigny-saint-pierre-et-saint-prix"
+"id": "flavigny-saint-pierre-et-saint-prix",
+"tome5_pages": [
+405
+]
 },
 {
 "name": "Fleury-sur-Loire, Saint-Benoît",
@@ -13632,7 +15425,13 @@
 "cf": false,
 "ms_ids": [
 "bern-45"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Bern, Burgerbibliothek, AA 90",
@@ -13703,7 +15502,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-yosslatq32"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. O. 37",
@@ -13717,7 +15522,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslato37"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Orléans, Bibliothèque municipale, 295",
@@ -13772,7 +15583,13 @@
 "cf": false,
 "ms_ids": [
 "paris-5763"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6085",
@@ -13919,7 +15736,13 @@
 "cf": false,
 "ms_ids": [
 "amsterdam-xvgl73"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Bern, Burgerbibliothek, A 91",
@@ -13933,7 +15756,11 @@
 "cf": false,
 "ms_ids": [
 "bern-a91"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 405
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70, tom. I",
@@ -14073,7 +15900,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat333"
+],
+"tome5": {
+"printed_page": 405,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1414",
@@ -14132,9 +15965,106 @@
 "ms_ids": [
 "vatican-reglat1669"
 ]
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, B. P. L. 139 B",
+"sigla": [
+"Apul. B. 61"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-bpl139b"
+],
+"volume": "V",
+"printed_page": 405
+},
+{
+"shelfmark": "London, British Library, Harley 2506",
+"sigla": [
+"Cic. B. 610"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2506"
+],
+"volume": "V",
+"printed_page": 405
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, B. P. L. 225",
+"sigla": [
+"Hyg. C. 11"
+],
+"date": "s. xii",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-bpl225"
+],
+"volume": "V",
+"printed_page": 405
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 7926",
+"sigla": [
+"Verg. B. 171"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat7926"
+],
+"volume": "V",
+"printed_page": 405
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 1601",
+"sigla": [
+"Iustin. B. 33"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-na11601"
+],
+"volume": "V",
+"printed_page": 405
+},
+{
+"shelfmark": "Vatican, Reg. lat. 1669-FDG",
+"sigla": [
+"Verg. B. 246.1"
+],
+"date": "s. ix/x",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [],
+"volume": "V",
+"printed_page": 405
 }
 ],
-"id": "fleury-sur-loire-saint-benoit"
+"id": "fleury-sur-loire-saint-benoit",
+"tome5_pages": [
+405
+]
 },
 {
 "name": "Fontaines-les-Blanches, Notre-Dame",
@@ -14164,7 +16094,10 @@
 ]
 }
 ],
-"id": "fontaines-les-blanches-notre-dame"
+"id": "fontaines-les-blanches-notre-dame",
+"tome5_pages": [
+406
+]
 },
 {
 "name": "Fonte Avellana, Sainte-Croix",
@@ -14250,7 +16183,10 @@
 ]
 }
 ],
-"id": "fonte-avellana-sainte-croix"
+"id": "fonte-avellana-sainte-croix",
+"tome5_pages": [
+406
+]
 },
 {
 "name": "Fontenay, Notre-Dame",
@@ -14280,7 +16216,10 @@
 ]
 }
 ],
-"id": "fontenay-notre-dame"
+"id": "fontenay-notre-dame",
+"tome5_pages": [
+407
+]
 },
 {
 "name": "Frankenthal, Sainte-Madeleine",
@@ -14307,7 +16246,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-palatlat242"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Palat. lat. 1689",
@@ -14324,7 +16269,10 @@
 ]
 }
 ],
-"id": "frankenthal-sainte-madeleine"
+"id": "frankenthal-sainte-madeleine",
+"tome5_pages": [
+407
+]
 },
 {
 "name": "Freising, diocèse",
@@ -14500,7 +16448,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6292"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6362",
@@ -14514,7 +16468,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6362"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6364",
@@ -14529,7 +16489,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6364"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6367",
@@ -14572,7 +16538,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6394"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6396",
@@ -14602,7 +16574,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6400"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6403",
@@ -14617,7 +16595,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm6403"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 6405",
@@ -14659,7 +16643,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm13084"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 17320",
@@ -14674,7 +16664,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm17320"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29206 (2",
@@ -14688,7 +16684,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292062"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (1",
@@ -14758,10 +16760,67 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2922614"
+],
+"tome5": {
+"printed_page": 407,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "London, British Library, Harley 2728",
+"sigla": [
+"Lucan. C. 76"
 ],
-"id": "freising-notre-dame-et-saint-corbinien"
+"date": "s. xi m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2728"
+],
+"volume": "V",
+"printed_page": 407
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1701",
+"sigla": [
+"Hor. C. 211"
+],
+"date": "s. xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat1701"
+],
+"volume": "V",
+"printed_page": 407
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29206 (1",
+"sigla": [
+"Lucan. C. 103"
+],
+"date": "s. xi in.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292061"
+],
+"volume": "V",
+"printed_page": 407
+}
+],
+"id": "freising-notre-dame-et-saint-corbinien",
+"tome5_pages": [
+407
+]
 },
 {
 "name": "Fulda, Saint-Sauveur, Saints-Pierre-et-Paul, Saint-Boniface",
@@ -14807,7 +16866,13 @@
 "cf": false,
 "ms_ids": [
 "firenze-plut4736"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 68.1",
@@ -14821,7 +16886,13 @@
 "cf": false,
 "ms_ids": [
 "firenze-plut681"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Gotha, Forschungsbibliothek, Memb. I 101",
@@ -14835,7 +16906,13 @@
 "cf": false,
 "ms_ids": [
 "gotha-membi101"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Kassel, Landesbibliothek, 2° Mss. poet. 6",
@@ -14849,7 +16926,13 @@
 "cf": false,
 "ms_ids": [
 "kassel-2msspoet6"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leeuwarden, Provinciale Bibliotheek, B. A. Fr. 55",
@@ -14863,7 +16946,13 @@
 "cf": false,
 "ms_ids": [
 "leeuwarden-bafr55"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Milano, Biblioteca Ambrosiana, L 85 sup",
@@ -14877,7 +16966,13 @@
 "cf": false,
 "ms_ids": [
 "milano-l85sup"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 14641",
@@ -14891,7 +16986,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm14641"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "New York, Academy of Medecine, 1",
@@ -14905,7 +17006,13 @@
 "cf": false,
 "ms_ids": [
 "newyork-1"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6880",
@@ -14919,7 +17026,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat6880"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3277",
@@ -14933,7 +17046,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat3277"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Würzburg, Universitâtsbibliothek, Fragmentensamml., s. e",
@@ -14947,7 +17066,13 @@
 "cf": false,
 "ms_ids": [
 "wurzburg-se"
+],
+"tome5": {
+"printed_page": 409,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Basel, Ôfîentliche Bibliothek der Universitât, AN IV 18",
@@ -14988,9 +17113,172 @@
 ],
 "cf": false,
 "ms_ids": []
+},
+{
+"shelfmark": "Dessau, Stadtbibliothek, Fragm. s. c",
+"sigla": [
+"Stat. C. 19"
+],
+"date": "s. x 3/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"dessau-fragmsc"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Kassel, Landesbibliothek, 4° philol. 3",
+"sigla": [
+"Cic. C. 181"
+],
+"date": "s. xi2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"kassel-4philol3"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Kassel, Hessisches Staatsarchiv, Hr. 6, Fase. 10",
+"sigla": [
+"Ter. B. 53"
+],
+"date": "s. xi 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"kassel-fase10"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Marburg, Hessisches Staatsarchiv, Fragm. s. c",
+"sigla": [
+"Liv. C. 11"
+],
+"date": "vers 1030",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"marburg-fragmsc"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29224 (1",
+"sigla": [
+"Liv. C. 26"
+],
+"date": "s. xi 2/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292241"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 411",
+"sigla": [
+"Cic. B. 655.5"
+],
+"date": "s. ix 1/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat411"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Würzburg, Staatsarchiv, Manuskriptensammlung 176-",
+"sigla": [
+"Verg. Bc. 98"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wurzburg-manuskriptensammlung176"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 326",
+"sigla": [
+"Mart. B. 9"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-326"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Mïjnster, Nordrhein-Westfâlisches Staatsarchiv, Msc. VII 2 b Nr. 37",
+"sigla": [
+"Sen. B. 127.5"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"mijnster-mscvii2bnr37"
+],
+"volume": "V",
+"printed_page": 409
+},
+{
+"shelfmark": "Rostock, Universitâtsbibliothek, Ms. philol. 27",
+"sigla": [
+"Sall. C. 122.5"
+],
+"date": "s. xi 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"rostock-msphilol27"
+],
+"volume": "V",
+"printed_page": 409
 }
 ],
-"id": "fulda-saint-sauveur-saints-pierre-et-paul-saint-boniface"
+"id": "fulda-saint-sauveur-saints-pierre-et-paul-saint-boniface",
+"tome5_pages": [
+409
+]
 },
 {
 "name": "Füssen, Saint-Mang",
@@ -15055,10 +17343,19 @@
 "cf": false,
 "ms_ids": [
 "augsburg-i2417"
+],
+"tome5": {
+"printed_page": 408,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+}
 ],
-"id": "fussen-saint-mang"
+"id": "fussen-saint-mang",
+"tome5_pages": [
+408
+]
 },
 {
 "name": "Gand, Saint-Bavon",
@@ -15102,7 +17399,10 @@
 ]
 }
 ],
-"id": "gand-saint-bavon"
+"id": "gand-saint-bavon",
+"tome5_pages": [
+411
+]
 },
 {
 "name": "Gand, Saint-Pierre-au-Mont-Blandin",
@@ -15175,9 +17475,28 @@
 "ms_ids": [
 "oxford-rawlinsong44"
 ]
+},
+{
+"shelfmark": "Escorial, Real Biblioteca, M.III.14",
+"sigla": [
+"Ov. B. 24.5"
+],
+"date": "s. ix2",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"escorial-miii14"
+],
+"volume": "V",
+"printed_page": 411
 }
 ],
-"id": "gand-saint-pierre-au-mont-blandin"
+"id": "gand-saint-pierre-au-mont-blandin",
+"tome5_pages": [
+411
+]
 },
 {
 "name": "Gap, diocèse",
@@ -15278,7 +17597,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-5336"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 5337-5338",
@@ -15292,7 +17617,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-53375338"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 5348-5352",
@@ -15307,7 +17638,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-53485352"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 5447-5458",
@@ -15321,7 +17658,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-54475458"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 10012-10013",
@@ -15378,7 +17721,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-5345"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 5346-5347",
@@ -15392,7 +17741,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-53465347"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 5369-5373",
@@ -15406,7 +17761,13 @@
 "cf": false,
 "ms_ids": [
 "bruxelles-53695373"
+],
+"tome5": {
+"printed_page": 412,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Bruxelles, Bibliothèque royale, 10470-10473",
@@ -15437,7 +17798,10 @@
 ]
 }
 ],
-"id": "gembloux-saint-pierre"
+"id": "gembloux-saint-pierre",
+"tome5_pages": [
+412
+]
 },
 {
 "name": "Genève, cathédrale Saint-Pierre",
@@ -15582,7 +17946,10 @@
 ]
 }
 ],
-"id": "glastonbury-notre-dame"
+"id": "glastonbury-notre-dame",
+"tome5_pages": [
+413
+]
 },
 {
 "name": "Gloucester, Saint-Pierre",
@@ -15609,10 +17976,19 @@
 "cf": false,
 "ms_ids": [
 "london-harley2659"
+],
+"tome5": {
+"printed_page": 414,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "gloucester-saint-pierre"
+"id": "gloucester-saint-pierre",
+"tome5_pages": [
+414
+]
 },
 {
 "name": "Göttweig, Notre-Dame",
@@ -15694,7 +18070,10 @@
 ]
 }
 ],
-"id": "gottweig-notre-dame"
+"id": "gottweig-notre-dame",
+"tome5_pages": [
+414
+]
 },
 {
 "name": "Gorze, Saint-Gorgon",
@@ -16026,7 +18405,10 @@
 }
 ],
 "holdings": [],
-"id": "gorze-saint-gorgon"
+"id": "gorze-saint-gorgon",
+"tome5_pages": [
+414
+]
 },
 {
 "name": "Guimarâes, Notre-Dame ou Saint-Sauveur",
@@ -16179,8 +18561,28 @@
 ]
 }
 ],
-"holdings": [],
-"id": "halberstadt-cathedrale-saint-etienne"
+"holdings": [
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 84.3 Aug. 2°-REL (2868)",
+"sigla": [
+"Iuv. B. 143.5"
+],
+"date": "s. x/xi",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-843aug2rel2868"
+],
+"volume": "V",
+"printed_page": 415
+}
+],
+"id": "halberstadt-cathedrale-saint-etienne",
+"tome5_pages": [
+415
+]
 },
 {
 "name": "Hamersleben, Saint-Pancrace",
@@ -16207,10 +18609,35 @@
 "cf": false,
 "ms_ids": [
 "pommersfelden-1332693"
+],
+"tome5": {
+"printed_page": 416,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "Hannover, Kestner-Museum, 3927",
+"sigla": [
+"Floril. C. 22.5"
 ],
-"id": "hamersleben-saint-pancrace"
+"date": "a. 1173/1181",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"hannover-3927"
+],
+"volume": "V",
+"printed_page": 416
+}
+],
+"id": "hamersleben-saint-pancrace",
+"tome5_pages": [
+416
+]
 },
 {
 "name": "Hautecombe, Notre-Dame",
@@ -16237,10 +18664,19 @@
 "cf": false,
 "ms_ids": [
 "cambridgemass-fmstyp424"
+],
+"tome5": {
+"printed_page": 416,
+"evidence": [
+"later ex-libris (after s. xii)"
 ]
 }
+}
 ],
-"id": "hautecombe-notre-dame"
+"id": "hautecombe-notre-dame",
+"tome5_pages": [
+416
+]
 },
 {
 "name": "Haute-Fontaine, Notre-Dame",
@@ -16284,7 +18720,10 @@
 }
 ],
 "holdings": [],
-"id": "haute-fontaine-notre-dame"
+"id": "haute-fontaine-notre-dame",
+"tome5_pages": [
+416
+]
 },
 {
 "name": "Heiligenkreuz, Notre-Dame",
@@ -16374,9 +18813,28 @@
 "ms_ids": [
 "heiligenkreuz-228"
 ]
+},
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 240",
+"sigla": [
+"Cic. C. 564"
+],
+"date": "s. xii ex.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"wien-240"
+],
+"volume": "V",
+"printed_page": 417
 }
 ],
-"id": "heiligenkreuz-notre-dame"
+"id": "heiligenkreuz-notre-dame",
+"tome5_pages": [
+417
+]
 },
 {
 "name": "Heilsbronn, Notre-Dame",
@@ -16578,9 +19036,28 @@
 "ms_ids": [
 "roma-vittem1631"
 ]
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14477",
+"sigla": [
+"Sall. C. 71"
+],
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm14477"
+],
+"volume": "V",
+"printed_page": 418
 }
 ],
-"id": "hersfeld-saints-simon-et-thaddee"
+"id": "hersfeld-saints-simon-et-thaddee",
+"tome5_pages": [
+418
+]
 },
 {
 "name": "Hildesheim, ville",
@@ -16595,7 +19072,10 @@
 "pdf_index": 129,
 "inventories": [],
 "holdings": [],
-"id": "hildesheim-ville"
+"id": "hildesheim-ville",
+"tome5_pages": [
+418
+]
 },
 {
 "name": "Hildesheim, cathédrale Notre-Dame",
@@ -16633,9 +19113,28 @@
 "ms_ids": [
 "uppsala-c908"
 ]
+},
+{
+"shelfmark": "Hildesheim, Dombibliothek, J 70",
+"sigla": [
+"Cic. C. 178.5"
+],
+"date": "s. xi1",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"hildesheim-j70"
+],
+"volume": "V",
+"printed_page": 418
 }
 ],
-"id": "hildesheim-cathedrale-notre-dame"
+"id": "hildesheim-cathedrale-notre-dame",
+"tome5_pages": [
+418
+]
 },
 {
 "name": "Hildesheim, Saint-Gotthard",
@@ -16748,7 +19247,10 @@
 ]
 }
 ],
-"id": "hildesheim-saint-gotthard"
+"id": "hildesheim-saint-gotthard",
+"tome5_pages": [
+419
+]
 },
 {
 "name": "Hildesheim, Saint-Michel",
@@ -16875,9 +19377,28 @@
 "ms_ids": [
 "wolfenbuttel-5112aug43552"
 ]
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 29.12 Aug. 4° (3334)",
+"sigla": [
+"Pers. C. 101.5"
+],
+"date": "s. xii ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-2912aug43334"
+],
+"volume": "V",
+"printed_page": 419
 }
 ],
-"id": "hildesheim-saint-michel"
+"id": "hildesheim-saint-michel",
+"tome5_pages": [
+419
+]
 },
 {
 "name": "Himmerod, Notre-Dame et Saint-Thomas",
@@ -16931,8 +19452,28 @@
 "mentions": []
 }
 ],
-"holdings": [],
-"id": "hirsau-saints-pierre-et-paul-saint-nazaire"
+"holdings": [
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 223",
+"sigla": [
+"Hor. Cc. 27"
+],
+"date": "s. xi",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"wien-223"
+],
+"volume": "V",
+"printed_page": 419
+}
+],
+"id": "hirsau-saints-pierre-et-paul-saint-nazaire",
+"tome5_pages": [
+419
+]
 },
 {
 "name": "Igny, Notre-Dame",
@@ -16959,10 +19500,19 @@
 "cf": false,
 "ms_ids": [
 "newhaven-marston45"
+],
+"tome5": {
+"printed_page": 420,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "igny-notre-dame"
+"id": "igny-notre-dame",
+"tome5_pages": [
+420
+]
 },
 {
 "name": "Ile-Barbe, Saint-Martin",
@@ -17032,7 +19582,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292204"
+],
+"tome5": {
+"printed_page": 420,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (4",
@@ -17046,10 +19602,67 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292264"
+],
+"tome5": {
+"printed_page": 420,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (3",
+"sigla": [
+"Sall. Cc. 6"
 ],
-"id": "indersdorf-notre-dame"
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292263"
+],
+"volume": "V",
+"printed_page": 420
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (5",
+"sigla": [
+"Sall. C. 81"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292265"
+],
+"volume": "V",
+"printed_page": 420
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226",
+"sigla": [
+"Sall. C. 91.5"
+],
+"date": "s. xii1",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm29226"
+],
+"volume": "V",
+"printed_page": 420
+}
+],
+"id": "indersdorf-notre-dame",
+"tome5_pages": [
+420
+]
 },
 {
 "name": "Jumièges, Saint-Pierre",
@@ -17259,7 +19872,13 @@
 "cf": false,
 "ms_ids": [
 "klosterneuburg-742"
+],
+"tome5": {
+"printed_page": 420,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Klosterneuburg, Stiftsbibliothek, 778",
@@ -17291,7 +19910,10 @@
 ]
 }
 ],
-"id": "klosterneuburg-saint-sauveur-et-notre-dame"
+"id": "klosterneuburg-saint-sauveur-et-notre-dame",
+"tome5_pages": [
+420
+]
 },
 {
 "name": "Kremsmünster, Saint-Agapit",
@@ -17392,7 +20014,10 @@
 ]
 }
 ],
-"id": "kremsmunster-saint-agapit"
+"id": "kremsmunster-saint-agapit",
+"tome5_pages": [
+421
+]
 },
 {
 "name": "Lambach, Notre-Dame",
@@ -17487,7 +20112,10 @@
 ]
 }
 ],
-"id": "lambach-notre-dame"
+"id": "lambach-notre-dame",
+"tome5_pages": [
+421
+]
 },
 {
 "name": "Langres, diocèse",
@@ -17608,7 +20236,13 @@
 "cf": false,
 "ms_ids": [
 "laon-468"
+],
+"tome5": {
+"printed_page": 421,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 10307 -R",
@@ -17639,7 +20273,10 @@
 ]
 }
 ],
-"id": "laon-cathedale-notre-dame"
+"id": "laon-cathedale-notre-dame",
+"tome5_pages": [
+421
+]
 },
 {
 "name": "Laon, Saint-Vincent",
@@ -17666,7 +20303,13 @@
 "cf": false,
 "ms_ids": [
 "laon-400"
+],
+"tome5": {
+"printed_page": 421,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Laon, Bibliothèque municipale, 463",
@@ -17698,7 +20341,10 @@
 ]
 }
 ],
-"id": "laon-saint-vincent"
+"id": "laon-saint-vincent",
+"tome5_pages": [
+421
+]
 },
 {
 "name": "Larino, Saint-Benoît",
@@ -17733,7 +20379,10 @@
 }
 ],
 "holdings": [],
-"id": "larino-saint-benoit"
+"id": "larino-saint-benoit",
+"tome5_pages": [
+421
+]
 },
 {
 "name": "Leicester, Notre-Dame-des-Prés",
@@ -17791,7 +20440,10 @@
 ]
 }
 ],
-"id": "leicester-notre-dame-des-pres"
+"id": "leicester-notre-dame-des-pres",
+"tome5_pages": [
+422
+]
 },
 {
 "name": "Leitzkau, Notre-Dame, Saint-Pierre et Saint-Eleuthère",
@@ -17912,7 +20564,10 @@
 "pdf_index": 139,
 "inventories": [],
 "holdings": [],
-"id": "leominster-saint-pierre"
+"id": "leominster-saint-pierre",
+"tome5_pages": [
+422
+]
 },
 {
 "name": "Léon, province",
@@ -18062,7 +20717,10 @@
 ]
 }
 ],
-"id": "liege-ville"
+"id": "liege-ville",
+"tome5_pages": [
+422
+]
 },
 {
 "name": "Liège, Saint-Jacques-le-Mineur",
@@ -18105,9 +20763,28 @@
 "ms_ids": [
 "paris-lat6811"
 ]
+},
+{
+"shelfmark": "Darmstadt, Universitäts- und Landesbibliothek, 816",
+"sigla": [
+"Lucan. Cc. 5.5"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"darmstadt-816"
+],
+"volume": "V",
+"printed_page": 422
 }
 ],
-"id": "liege-saint-jacques-le-mineur"
+"id": "liege-saint-jacques-le-mineur",
+"tome5_pages": [
+422
+]
 },
 {
 "name": "Liège, Saint-Laurent",
@@ -18194,7 +20871,10 @@
 ]
 }
 ],
-"id": "liege-saint-laurent"
+"id": "liege-saint-laurent",
+"tome5_pages": [
+422
+]
 },
 {
 "name": "Liesborn, Saints-Cosme-et-Damien",
@@ -18238,9 +20918,28 @@
 "ms_ids": [
 "kbenhavn-fabricius818"
 ]
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 133 Gud. lat. (4437)",
+"sigla": [
+"Sol. B. 101"
+],
+"date": "s. x/xi",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-133gudlat4437"
+],
+"volume": "V",
+"printed_page": 423
 }
 ],
-"id": "liesborn-saints-cosme-et-damien"
+"id": "liesborn-saints-cosme-et-damien",
+"tome5_pages": [
+423
+]
 },
 {
 "name": "Limoges, Saint-Martial",
@@ -18739,7 +21438,10 @@
 ]
 }
 ],
-"id": "limoges-saint-martial"
+"id": "limoges-saint-martial",
+"tome5_pages": [
+423
+]
 },
 {
 "name": "Lincoln, diocèse",
@@ -18833,7 +21535,10 @@
 }
 ],
 "holdings": [],
-"id": "lippoldsberg-saint-georges"
+"id": "lippoldsberg-saint-georges",
+"tome5_pages": [
+424
+]
 },
 {
 "name": "Lisieux, diocèse",
@@ -19347,7 +22052,10 @@
 }
 ],
 "holdings": [],
-"id": "lobbes-saint-pierre"
+"id": "lobbes-saint-pierre",
+"tome5_pages": [
+425
+]
 },
 {
 "name": "Londres, diocèse",
@@ -19874,7 +22582,13 @@
 "cf": false,
 "ms_ids": [
 "montpellier-125"
+],
+"tome5": {
+"printed_page": 426,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "New York, Pierpont Morgan Library, M. 871",
@@ -19932,7 +22646,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-palatlat889"
+],
+"tome5": {
+"printed_page": 426,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Palat. lat. 920",
@@ -20063,9 +22783,28 @@
 "ms_ids": [
 "vatican-palatlat1513"
 ]
+},
+{
+"shelfmark": "Zürich, Zentralbibliothek, C 132",
+"sigla": [
+"Cic. C. 587"
+],
+"date": "s. xi 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"zurich-c132"
+],
+"volume": "V",
+"printed_page": 426
 }
 ],
-"id": "lorsch-notre-dame-et-saint-nazaire"
+"id": "lorsch-notre-dame-et-saint-nazaire",
+"tome5_pages": [
+426
+]
 },
 {
 "name": "Lübeck, diocèse",
@@ -20122,9 +22861,28 @@
 "ms_ids": [
 "paris-lat7517"
 ]
+},
+{
+"shelfmark": "Lucca, Biblioteca Capitolare, 490",
+"sigla": [
+"Plin. A. 3"
+],
+"date": "s. viii/ix",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"lucca-490"
+],
+"volume": "V",
+"printed_page": 427
 }
 ],
-"id": "lucques-ville"
+"id": "lucques-ville",
+"tome5_pages": [
+427
+]
 },
 {
 "name": "Lucques, cathédrale Saint-Martin",
@@ -20164,7 +22922,10 @@
 ]
 }
 ],
-"id": "lucques-cathedrale-saint-martin"
+"id": "lucques-cathedrale-saint-martin",
+"tome5_pages": [
+427
+]
 },
 {
 "name": "Luxeuil, Saint-Pierre",
@@ -20206,7 +22967,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat1512"
+],
+"tome5": {
+"printed_page": 427,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Lips. 7",
@@ -20220,10 +22987,19 @@
 "cf": false,
 "ms_ids": [
 "leiden-lips7"
+],
+"tome5": {
+"printed_page": 427,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "luxeuil-saint-pierre"
+"id": "luxeuil-saint-pierre",
+"tome5_pages": [
+427
+]
 },
 {
 "name": "Lyon, diocèse",
@@ -20279,7 +23055,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-palatlat1088"
+],
+"tome5": {
+"printed_page": 428,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 70 Gud. lat. (4374)",
@@ -20293,10 +23075,51 @@
 "cf": false,
 "ms_ids": [
 "wolfenbuttel-70gudlat4374"
+],
+"tome5": {
+"printed_page": 428,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 2772",
+"sigla": [
+"Cato Min. B. 32"
 ],
-"id": "lyon-region-et-ville"
+"date": "s. ix2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat2772"
+],
+"volume": "V",
+"printed_page": 428
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 8093",
+"sigla": [
+"Cato Min. B. 36"
+],
+"date": "s. ix 1/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat8093"
+],
+"volume": "V",
+"printed_page": 428
+}
+],
+"id": "lyon-region-et-ville",
+"tome5_pages": [
+428
+]
 },
 {
 "name": "Lyon, cathédrale Saint-Étienne",
@@ -20367,9 +23190,29 @@
 "ms_ids": [
 "paris-lat2772"
 ]
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 9",
+"sigla": [
+"Apul. A. 1"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there",
+"note in the manuscript"
+],
+"cf": false,
+"ms_ids": [
+"leiden-vosslatq9"
+],
+"volume": "V",
+"printed_page": 428
 }
 ],
-"id": "lyon-cathedrale-saint-etienne"
+"id": "lyon-cathedrale-saint-etienne",
+"tome5_pages": [
+428
+]
 },
 {
 "name": "Lyre, Notre-Dame",
@@ -20479,7 +23322,10 @@
 }
 ],
 "holdings": [],
-"id": "maiella-saint-liberateur"
+"id": "maiella-saint-liberateur",
+"tome5_pages": [
+429
+]
 },
 {
 "name": "Maillezais, Saint-Pierre",
@@ -20504,7 +23350,10 @@
 }
 ],
 "holdings": [],
-"id": "maillezais-saint-pierre"
+"id": "maillezais-saint-pierre",
+"tome5_pages": [
+429
+]
 },
 {
 "name": "Mallersdorf, Saint-Jean-1’ Évangéliste",
@@ -20575,7 +23424,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-auctf314"
+],
+"tome5": {
+"printed_page": 429,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Bodleian Library, Rawlinson 0.139",
@@ -20589,7 +23444,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-rawlinson0139"
+],
+"tome5": {
+"printed_page": 429,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Oxford, Lincoln College, lat. 100",
@@ -20603,10 +23464,19 @@
 "cf": false,
 "ms_ids": [
 "oxford-lat100"
+],
+"tome5": {
+"printed_page": 429,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "malmesbury-notre-dame-et-saint-aldhelm"
+"id": "malmesbury-notre-dame-et-saint-aldhelm",
+"tome5_pages": [
+429
+]
 },
 {
 "name": "Le Mans, Saint-Yincent et Saint-Laurent",
@@ -20691,6 +23561,18 @@
 "ms_ids": []
 }
 ]
+},
+{
+"n": "",
+"date": "S. xi",
+"pdf_index": 428,
+"printed_page": 430,
+"kind": "inventory",
+"source": "Bruxelles, Bibliothèque des Bollandistes, 506-II",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ],
 "holdings": [
@@ -20780,7 +23662,10 @@
 ]
 }
 ],
-"id": "marchiennes-sainte-rictrude"
+"id": "marchiennes-sainte-rictrude",
+"tome5_pages": [
+430
+]
 },
 {
 "name": "Margaretenhaun, église?",
@@ -20893,7 +23778,10 @@
 }
 ],
 "holdings": [],
-"id": "marienfeld-notre-dame"
+"id": "marienfeld-notre-dame",
+"tome5_pages": [
+430
+]
 },
 {
 "name": "Marmoutiers, Saint-Martin",
@@ -21090,7 +23978,10 @@
 ]
 }
 ],
-"id": "marseille-saint-yictor"
+"id": "marseille-saint-yictor",
+"tome5_pages": [
+431
+]
 },
 {
 "name": "Massay, Saint-Martin",
@@ -21247,9 +24138,76 @@
 "ms_ids": [
 "wien-751"
 ]
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Gronoy. 70",
+"sigla": [
+"Stat. C. 44"
+],
+"date": "s. xi in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-gronoy70"
+],
+"volume": "V",
+"printed_page": 432
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 6369",
+"sigla": [
+"Cic. C. 297"
+],
+"date": "s. xi in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm6369"
+],
+"volume": "V",
+"printed_page": 432
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 69 Gud. lat. (4373)",
+"sigla": [
+"Vitr. C. 20"
+],
+"date": "s. xi1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-69gudlat4373"
+],
+"volume": "V",
+"printed_page": 432
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 156 Gud. lat. (4460)",
+"sigla": [
+"Iuv. C. 144"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-156gudlat4460"
+],
+"volume": "V",
+"printed_page": 432
 }
 ],
-"id": "mayence-ville"
+"id": "mayence-ville",
+"tome5_pages": [
+432
+]
 },
 {
 "name": "Mayence, cathédrale Saint-Martin",
@@ -21307,7 +24265,10 @@
 ]
 }
 ],
-"id": "mayence-saint-alban"
+"id": "mayence-saint-alban",
+"tome5_pages": [
+432
+]
 },
 {
 "name": "Mayence, Saint-Jacques",
@@ -21405,9 +24366,44 @@
 "ms_ids": [
 "melk-1545"
 ]
+},
+{
+"shelfmark": "Melk, Stiftsbibliothek, 714",
+"sigla": [
+"Sen. C. 105"
+],
+"date": "s. xii2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"melk-714"
+],
+"volume": "V",
+"printed_page": 432
+},
+{
+"shelfmark": "Melk, Stiftsbibliothek, 725",
+"sigla": [
+"Cic. C. 271"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"melk-725"
+],
+"volume": "V",
+"printed_page": 432
 }
 ],
-"id": "melk-saints-pierre-et-paul"
+"id": "melk-saints-pierre-et-paul",
+"tome5_pages": [
+432
+]
 },
 {
 "name": "Mende, diocèse",
@@ -21537,9 +24533,44 @@
 "ms_ids": [
 "wroclaw-d3f19"
 ]
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 4952",
+"sigla": [
+"Iustin. C. 27"
+],
+"date": "s. xi/xii",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat4952"
+],
+"volume": "V",
+"printed_page": 433
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, nouv. acq. lat. 2059",
+"sigla": [
+"Verg. C. 204"
+],
+"date": "s. xi1",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-nouvacqlat2059"
+],
+"volume": "V",
+"printed_page": 433
 }
 ],
-"id": "metz-region-et-yille"
+"id": "metz-region-et-yille",
+"tome5_pages": [
+433
+]
 },
 {
 "name": "Metz, cathédrale",
@@ -21715,7 +24746,10 @@
 }
 ],
 "holdings": [],
-"id": "metz-saint-vincent"
+"id": "metz-saint-vincent",
+"tome5_pages": [
+433
+]
 },
 {
 "name": "Michelsberg, Saint-Michel",
@@ -21758,10 +24792,19 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslatq87"
+],
+"tome5": {
+"printed_page": 433,
+"evidence": [
+"see the printed page"
 ]
 }
+}
 ],
-"id": "micy-saint-mesmin"
+"id": "micy-saint-mesmin",
+"tome5_pages": [
+433
+]
 },
 {
 "name": "Milan, diocèse",
@@ -21836,10 +24879,35 @@
 "cf": false,
 "ms_ids": [
 "firenze-plut731"
+],
+"tome5": {
+"printed_page": 433,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "Milano, Archivio Capitulare della Basilica di S. Ambrogio, ",
+"sigla": [
+"Plin. B. 38.5"
 ],
-"id": "milan-saint-ambroise"
+"date": "s. ix 2/4",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"milano"
+],
+"volume": "V",
+"printed_page": 433
+}
+],
+"id": "milan-saint-ambroise",
+"tome5_pages": [
+433
+]
 },
 {
 "name": "Milan, Saint-Simplicien",
@@ -22036,7 +25104,10 @@
 ]
 }
 ],
-"id": "moissac-saint-pierre"
+"id": "moissac-saint-pierre",
+"tome5_pages": [
+434
+]
 },
 {
 "name": "Le Monastier, Saint-Chiffre",
@@ -22151,7 +25222,13 @@
 "cf": false,
 "ms_ids": [
 "wien-1757"
+],
+"tome5": {
+"printed_page": 434,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Wien, Osterreichische Nationalbibliothek, Series noya 107",
@@ -22168,7 +25245,10 @@
 ]
 }
 ],
-"id": "mondsee-saint-pierre-et-saint-michel"
+"id": "mondsee-saint-pierre-et-saint-michel",
+"tome5_pages": [
+434
+]
 },
 {
 "name": "Mont-Cassin, Saint-Benoît",
@@ -22577,7 +25657,10 @@
 ]
 }
 ],
-"id": "mont-cassin-saint-benoit"
+"id": "mont-cassin-saint-benoit",
+"tome5_pages": [
+435
+]
 },
 {
 "name": "Mont-Dieu, Notre-Dame",
@@ -22706,9 +25789,44 @@
 "ms_ids": [
 "paris-lat17812"
 ]
+},
+{
+"shelfmark": "Avranches, Bibliothèque municipale, 225",
+"sigla": [
+"Cic. C. 14"
+],
+"date": "s. xii1",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"avranches-225"
+],
+"volume": "V",
+"printed_page": 436
+},
+{
+"shelfmark": "Avranches, Bibliothèque municipale, 239",
+"sigla": [
+"Sen. C. 11"
+],
+"date": "s. xii 3/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"avranches-239"
+],
+"volume": "V",
+"printed_page": 436
 }
 ],
-"id": "mont-saint-michel"
+"id": "mont-saint-michel",
+"tome5_pages": [
+436
+]
 },
 {
 "name": "Montier-en-Der, Saints-Pierre-et-Paul",
@@ -22779,7 +25897,10 @@
 }
 ],
 "holdings": [],
-"id": "montier-en-der-saints-pierre-et-paul"
+"id": "montier-en-der-saints-pierre-et-paul",
+"tome5_pages": [
+437
+]
 },
 {
 "name": "Montserrat, Notre-Dame",
@@ -22829,7 +25950,10 @@
 }
 ],
 "holdings": [],
-"id": "morimondo-notre-dame"
+"id": "morimondo-notre-dame",
+"tome5_pages": [
+437
+]
 },
 {
 "name": "Moyenmoutier, Notre-Dame et Saint-Grégoire",
@@ -23229,9 +26353,28 @@
 "ms_ids": [
 "madrid-3307"
 ]
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Lips. 7",
+"sigla": [
+"Plin. B. 22"
+],
+"date": "s. ix 1/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"leiden-lips7"
+],
+"volume": "V",
+"printed_page": 437
 }
 ],
-"id": "murbach-notre-dame-saints-pierre-et-paul-saint-leger"
+"id": "murbach-notre-dame-saints-pierre-et-paul-saint-leger",
+"tome5_pages": [
+437
+]
 },
 {
 "name": "Muri, Saint-Martin",
@@ -23267,7 +26410,10 @@
 }
 ],
 "holdings": [],
-"id": "muri-saint-martin"
+"id": "muri-saint-martin",
+"tome5_pages": [
+438
+]
 },
 {
 "name": "Münster, diocèse",
@@ -23580,7 +26726,13 @@
 "cf": false,
 "ms_ids": [
 "kbenhavn-glkgls35608"
+],
+"tome5": {
+"printed_page": 438,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "København, Det kgl. Bibliotek, Gl. kgl. S. 1905 4<>",
@@ -23625,7 +26777,10 @@
 ]
 }
 ],
-"id": "neumunster-notre-dame"
+"id": "neumunster-notre-dame",
+"tome5_pages": [
+438
+]
 },
 {
 "name": "Nevers, cathédrale Saint-Cyr",
@@ -23919,7 +27074,11 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat5951"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 439
+}
 },
 {
 "shelfmark": "Roma, Biblioteca Nazionale Centrale, Sess. 17/1352",
@@ -23934,7 +27093,11 @@
 "cf": false,
 "ms_ids": [
 "roma-sess171352"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 439
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Palat. lat. 862",
@@ -23949,9 +27112,28 @@
 "ms_ids": [
 "vatican-palatlat862"
 ]
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 251",
+"sigla": [
+"Sen. C. 247"
+],
+"date": "s. xi ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat251"
+],
+"volume": "V",
+"printed_page": 439
 }
 ],
-"id": "nonantola-saint-silvestre"
+"id": "nonantola-saint-silvestre",
+"tome5_pages": [
+439
+]
 },
 {
 "name": "Northeim, Notre-Dame et Saint-Biaise",
@@ -24053,7 +27235,10 @@
 }
 ],
 "holdings": [],
-"id": "la-novalesa-saint-pierre-et-saint-andre"
+"id": "la-novalesa-saint-pierre-et-saint-andre",
+"tome5_pages": [
+440
+]
 },
 {
 "name": "Novare, diocèse",
@@ -24100,10 +27285,25 @@
 "ms_ids": []
 }
 ]
+},
+{
+"n": "2",
+"date": "A. 1212",
+"pdf_index": 438,
+"printed_page": 440,
+"kind": "inventory",
+"source": "Novara, Archivio Storico Diocesano. Documentarium Capitolare. Fondo Frasconi J. n. 29",
+"no_classics": false,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ],
 "holdings": [],
-"id": "novare-cathedrale-notre-dame"
+"id": "novare-cathedrale-notre-dame",
+"tome5_pages": [
+440
+]
 },
 {
 "name": "Oberaltaich, Saints-Pierre-et-Paul",
@@ -24524,10 +27724,51 @@
 "cf": false,
 "ms_ids": [
 "leiden-gronov1"
+],
+"tome5": {
+"printed_page": 440,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "London, British Library, Harley 2682",
+"sigla": [
+"Cic. C. 245"
 ],
-"id": "paderborn-cathedrale-notre-dame-et-saint-liboire"
+"date": "s. xi 4/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley2682"
+],
+"volume": "V",
+"printed_page": 440
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3234",
+"sigla": [
+"Cic. C. 541"
+],
+"date": "s. xi 4/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat3234"
+],
+"volume": "V",
+"printed_page": 440
+}
+],
+"id": "paderborn-cathedrale-notre-dame-et-saint-liboire",
+"tome5_pages": [
+440
+]
 },
 {
 "name": "Padoue, Sainte-Justine",
@@ -24611,7 +27852,10 @@
 }
 ],
 "holdings": [],
-"id": "pannonhalma-saint-martin"
+"id": "pannonhalma-saint-martin",
+"tome5_pages": [
+441
+]
 },
 {
 "name": "Paray-le-Monial, Notre-Dame et Saint-Jean-Baptiste",
@@ -24729,7 +27973,13 @@
 "cf": false,
 "ms_ids": [
 "leeuwarden-bafr51"
+],
+"tome5": {
+"printed_page": 441,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7936",
@@ -24758,7 +28008,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7962"
+],
+"tome5": {
+"printed_page": 441,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Lyon, Bibliothèque de la Ville, 788",
@@ -24773,9 +28029,124 @@
 "ms_ids": [
 "lyon-788"
 ]
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Santa Croce 22 sin. 1",
+"sigla": [
+"Verg. Bc. 24"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"firenze-santacroce22sin1"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Milano, Biblioteca Ambrosiana, C 74 sup",
+"sigla": [
+"Cato Min. B. 23"
+],
+"date": "vers 825",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"milano-c74sup"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Oxford, Bodleian Library, Auct. F.2.8",
+"sigla": [
+"Verg. B. 155"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"oxford-auctf28"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 6332",
+"sigla": [
+"Cic. B. 381"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat6332"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Leningrad, Biblioteka Akademii Nauk SSSR, O. No. l(XXAb/la)",
+"sigla": [
+"Cic. C. 224.5"
+],
+"date": "s. xii 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leningrad-onolxxabla"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Leeuwarden, Provinciale Bibliotheek, B. A. Fr. 52",
+"sigla": [
+"Iustin. C. 14"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"leeuwarden-bafr52"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "London, British Library, Hailey 3072",
+"sigla": [
+"Verg. Bc. 42.3"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-hailey3072"
+],
+"volume": "V",
+"printed_page": 441
 }
 ],
-"id": "paris-ville-et-region"
+"id": "paris-ville-et-region",
+"tome5_pages": [
+441
+]
 },
 {
 "name": "Paris, cathédrale Notre-Dame",
@@ -24914,10 +28285,35 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292269"
+],
+"tome5": {
+"printed_page": 442,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (4",
+"sigla": [
+"Ov. C. 89.7"
 ],
-"id": "passau-saint-nicolas"
+"date": "s. xii ex.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292084"
+],
+"volume": "V",
+"printed_page": 442
+}
+],
+"id": "passau-saint-nicolas",
+"tome5_pages": [
+442
+]
 },
 {
 "name": "Perrecy-les-Forges, Saint-Benoît",
@@ -25056,7 +28452,10 @@
 ]
 }
 ],
-"id": "peterborough-saint-pierre"
+"id": "peterborough-saint-pierre",
+"tome5_pages": [
+443
+]
 },
 {
 "name": "Petershausen, Saint-Grégoire-le-Grand",
@@ -25293,7 +28692,10 @@
 ]
 }
 ],
-"id": "pfafers-notre-dame"
+"id": "pfafers-notre-dame",
+"tome5_pages": [
+443
+]
 },
 {
 "name": "Pistoia, ville",
@@ -25323,7 +28725,10 @@
 "pdf_index": 191,
 "inventories": [],
 "holdings": [],
-"id": "plaisance-ville"
+"id": "plaisance-ville",
+"tome5_pages": [
+444
+]
 },
 {
 "name": "Plaisance, Saint-Antonin",
@@ -25555,8 +28960,60 @@
 ]
 }
 ],
-"holdings": [],
-"id": "plaisance-saint-antonin"
+"holdings": [
+{
+"shelfmark": "Piacenza, Biblioteca Comunale « Passerini Landi », 126",
+"sigla": [
+"Ter. C. 83.6"
+],
+"date": "s. xii2",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"piacenza-126"
+],
+"volume": "V",
+"printed_page": 444
+},
+{
+"shelfmark": "Piacenza, Archivio Capitolare di S. Antonino, Cass. 48, fr. 15",
+"sigla": [
+"Cic. C. 461.5"
+],
+"date": "s. xii m.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"piacenza-fr15"
+],
+"volume": "V",
+"printed_page": 444
+},
+{
+"shelfmark": "Piacenza, Archivio Capitolare di S. Antonino, Cass. 48, fr. 48",
+"sigla": [
+"Hor. Cc. 21.5"
+],
+"date": "s. xii m.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"piacenza-fr48"
+],
+"volume": "V",
+"printed_page": 444
+}
+],
+"id": "plaisance-saint-antonin",
+"tome5_pages": [
+444
+]
 },
 {
 "name": "Plaisance, Saint-Savin",
@@ -25668,7 +29125,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292121"
+],
+"tome5": {
+"printed_page": 446,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29216 (5",
@@ -25699,7 +29162,10 @@
 ]
 }
 ],
-"id": "polling-saint-sauveur"
+"id": "polling-saint-sauveur",
+"tome5_pages": [
+446
+]
 },
 {
 "name": "Pomposa, Notre-Dame",
@@ -25824,7 +29290,10 @@
 ]
 }
 ],
-"id": "pomposa-notre-dame"
+"id": "pomposa-notre-dame",
+"tome5_pages": [
+446
+]
 },
 {
 "name": "Pontigny, Notre-Dame",
@@ -25959,7 +29428,13 @@
 "cf": false,
 "ms_ids": [
 "montpellier-131"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Montpellier, Faculté de médecine, 132",
@@ -25973,7 +29448,14 @@
 "cf": false,
 "ms_ids": [
 "montpellier-132"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"matches a medieval inventory or document",
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6331",
@@ -25988,7 +29470,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat6331"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"matches a medieval inventory or document"
 ]
+}
 },
 {
 "shelfmark": "Amsterdam, Universiteitsbibliotheek, I.C.47 (77)",
@@ -26002,7 +29490,11 @@
 "cf": false,
 "ms_ids": [
 "amsterdam-ic4777"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 447
+}
 },
 {
 "shelfmark": "Auxerre, Bibliothèque municipale, 91",
@@ -26016,7 +29508,11 @@
 "cf": false,
 "ms_ids": [
 "auxerre-91"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 447
+}
 },
 {
 "shelfmark": "Montpellier, Faculté de médecine, 35",
@@ -26030,7 +29526,13 @@
 "cf": false,
 "ms_ids": [
 "montpellier-35"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Montpellier, Faculté de médecine, 133",
@@ -26044,7 +29546,14 @@
 "cf": false,
 "ms_ids": [
 "montpellier-133"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"matches a medieval inventory or document",
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Montpellier, Faculté de médecine, 360",
@@ -26058,7 +29567,13 @@
 "cf": false,
 "ms_ids": [
 "montpellier-360"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"later ex-libris (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 905",
@@ -26072,10 +29587,19 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat905"
+],
+"tome5": {
+"printed_page": 447,
+"evidence": [
+"probably copied there"
 ]
 }
+}
 ],
-"id": "pontigny-notre-dame"
+"id": "pontigny-notre-dame",
+"tome5_pages": [
+447
+]
 },
 {
 "name": "Porto, cathédrale Saint-Hippolyte",
@@ -26131,7 +29655,10 @@
 ]
 }
 ],
-"id": "preuilly-notre-dame"
+"id": "preuilly-notre-dame",
+"tome5_pages": [
+449
+]
 },
 {
 "name": "Prüfening, Saint-Georges",
@@ -26216,7 +29743,10 @@
 ]
 }
 ],
-"id": "prufening-saint-georges"
+"id": "prufening-saint-georges",
+"tome5_pages": [
+449
+]
 },
 {
 "name": "Prüll, Saint-Vit",
@@ -26254,9 +29784,44 @@
 "ms_ids": [
 "munchen-clm210"
 ]
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 536",
+"sigla": [
+"Sen. C. 116"
+],
+"date": "s. xii m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm536"
+],
+"volume": "V",
+"printed_page": 449
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 312",
+"sigla": [
+"Stat. C. 60"
+],
+"date": "s. xii m.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm312"
+],
+"volume": "V",
+"printed_page": 449
 }
 ],
-"id": "prull-saint-vit"
+"id": "prull-saint-vit",
+"tome5_pages": [
+449
+]
 },
 {
 "name": "Prüm, Saint-Sauveur",
@@ -26286,7 +29851,10 @@
 ]
 }
 ],
-"id": "prum-saint-sauveur"
+"id": "prum-saint-sauveur",
+"tome5_pages": [
+449
+]
 },
 {
 "name": "Le Puy, diocèse",
@@ -26505,7 +30073,10 @@
 ]
 }
 ],
-"id": "le-puy-cathedrale"
+"id": "le-puy-cathedrale",
+"tome5_pages": [
+450
+]
 },
 {
 "name": "Ranshofen, Saint-Pancrace",
@@ -26594,7 +30165,10 @@
 "pdf_index": 200,
 "inventories": [],
 "holdings": [],
-"id": "ratisbonne-diocese"
+"id": "ratisbonne-diocese",
+"tome5_pages": [
+450
+]
 },
 {
 "name": "Ratisbonne, ville",
@@ -26801,7 +30375,13 @@
 "cf": false,
 "ms_ids": [
 "berlin-lat2421"
+],
+"tome5": {
+"printed_page": 451,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 210",
@@ -26843,7 +30423,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm11252"
+],
+"tome5": {
+"printed_page": 451,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 14632",
@@ -26916,7 +30502,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm14272"
+],
+"tome5": {
+"printed_page": 451,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 14436",
@@ -27022,7 +30614,7 @@
 ]
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420-VL",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420",
 "sigla": [
 "Stat. Cc. 8"
 ],
@@ -27032,7 +30624,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm14420vl"
+"munchen-clm14420"
 ]
 },
 {
@@ -27495,7 +31087,10 @@
 ]
 }
 ],
-"id": "ratisbonne-saint-emmcran"
+"id": "ratisbonne-saint-emmcran",
+"tome5_pages": [
+451
+]
 },
 {
 "name": "Ratisbonne, Niedermünster (Saint-Erhard)",
@@ -27601,8 +31196,29 @@
 ]
 }
 ],
-"holdings": [],
-"id": "reading-notre-dame"
+"holdings": [
+{
+"shelfmark": "London, British Library, Addit. 30898",
+"sigla": [
+"Sol. C. 33.5"
+],
+"date": "s. xii",
+"evidence": [
+"ex-libris",
+"matches a medieval inventory or document"
+],
+"cf": false,
+"ms_ids": [
+"london-addit30898"
+],
+"volume": "V",
+"printed_page": 451
+}
+],
+"id": "reading-notre-dame",
+"tome5_pages": [
+451
+]
 },
 {
 "name": "Rebais, Saint-Pierre",
@@ -28220,9 +31836,76 @@
 "ms_ids": [
 "wien-131"
 ]
+},
+{
+"shelfmark": "Chur, BischOfliches Archiv, Fragm. s. c",
+"sigla": [
+"Cic. B. 92"
+],
+"date": "s. x1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"chur-fragmsc"
+],
+"volume": "V",
+"printed_page": 452
+},
+{
+"shelfmark": "Giessen, Universitâtsbibliothek, 79",
+"sigla": [
+"Iustin. B. 10"
+],
+"date": "s. ix 3/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"giessen-79"
+],
+"volume": "V",
+"printed_page": 452
+},
+{
+"shelfmark": "Sankt Gallen, Stiftsbibliothek, 878",
+"sigla": [
+"Sen. B. 213"
+],
+"date": "s. ix1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"sanktgallen-878"
+],
+"volume": "V",
+"printed_page": 452
+},
+{
+"shelfmark": "Sankt Gallen, Stiftsbibliothek, 187",
+"sigla": [
+"Sol. B. 90"
+],
+"date": "s. ix/x",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"sanktgallen-187"
+],
+"volume": "V",
+"printed_page": 452
 }
 ],
-"id": "reichenau-notre-dame-et-saint-pierre"
+"id": "reichenau-notre-dame-et-saint-pierre",
+"tome5_pages": [
+452
+]
 },
 {
 "name": "Reichenhall, Saint-Zénon",
@@ -28250,9 +31933,28 @@
 "ms_ids": [
 "munchen-clm292207"
 ]
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29220 (6",
+"sigla": [
+"Cic. C. 330"
+],
+"date": "s. xi",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292206"
+],
+"volume": "V",
+"printed_page": 452
 }
 ],
-"id": "reichenhall-saint-zenon"
+"id": "reichenhall-saint-zenon",
+"tome5_pages": [
+452
+]
 },
 {
 "name": "Reims, diocèse",
@@ -28336,7 +32038,13 @@
 "cf": false,
 "ms_ids": [
 "milano-h75infsp4bis"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "New York, Pierpont Morgan Library, M. A. 906",
@@ -28463,7 +32171,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat2078"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 645",
@@ -28492,9 +32206,108 @@
 "ms_ids": [
 "wolfenbuttel-294gudlat4601"
 ]
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 25 (M.V.4)",
+"sigla": [
+"Cic. C. 23"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class25mv4"
+],
+"volume": "V",
+"printed_page": 453
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 26 (M.V.l)",
+"sigla": [
+"Cic. B. 24"
+],
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class26mvl"
+],
+"volume": "V",
+"printed_page": 453
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 55 (HJ.IV.22)",
+"sigla": [
+"Plin. B. 3"
+],
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class55hjiv22"
+],
+"volume": "V",
+"printed_page": 453
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 172 (Msc. 1128)",
+"sigla": [
+"Ter. Bc. 2"
+],
+"date": "s. ix/x",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-172msc1128"
+],
+"volume": "V",
+"printed_page": 453
+},
+{
+"shelfmark": "Erlangen, Universitâtsbibliothek, 380",
+"sigla": [
+"Cic. B. 115"
+],
+"date": "s. x 4/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"erlangen-380"
+],
+"volume": "V",
+"printed_page": 453
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 2773",
+"sigla": [
+"Cato Min. B. 33"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat2773"
+],
+"volume": "V",
+"printed_page": 453
 }
 ],
-"id": "reims-ville-et-region"
+"id": "reims-ville-et-region",
+"tome5_pages": [
+453
+]
 },
 {
 "name": "Reims, cathédrale Notre-Dame",
@@ -28610,7 +32423,10 @@
 ]
 }
 ],
-"id": "reims-cathedrale-notre-dame"
+"id": "reims-cathedrale-notre-dame",
+"tome5_pages": [
+453
+]
 },
 {
 "name": "Reims, Saint-Denis",
@@ -28713,7 +32529,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7974"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 9347",
@@ -28728,7 +32550,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat9347"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Ottob. lat 3027",
@@ -28757,7 +32585,13 @@
 "cf": false,
 "ms_ids": [
 "bern-427"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8728",
@@ -28771,7 +32605,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8728"
+],
+"tome5": {
+"printed_page": 453,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 191-FDG (d -f f)",
@@ -28786,9 +32626,28 @@
 "ms_ids": [
 "vatican-reglat191fdgdff"
 ]
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 11308",
+"sigla": [
+"Verg. Bc. 69"
+],
+"date": "s. ix m.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat11308"
+],
+"volume": "V",
+"printed_page": 453
 }
 ],
-"id": "reims-saint-remi"
+"id": "reims-saint-remi",
+"tome5_pages": [
+453
+]
 },
 {
 "name": "Reims, Saint-Thierry-au-Mont-d’Or",
@@ -28817,7 +32676,14 @@
 "cf": false,
 "ms_ids": [
 "montpellier-126"
+],
+"tome5": {
+"printed_page": 454,
+"evidence": [
+"ex-libris",
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Reims, Bibliothèque municipale, 139",
@@ -28831,7 +32697,13 @@
 "cf": false,
 "ms_ids": [
 "reims-139"
+],
+"tome5": {
+"printed_page": 454,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 235",
@@ -28862,7 +32734,14 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat1495"
+],
+"tome5": {
+"printed_page": 454,
+"evidence": [
+"ex-libris",
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Eeg. lat 1504",
@@ -28876,10 +32755,19 @@
 "cf": false,
 "ms_ids": [
 "vatican-eeglat1504"
+],
+"tome5": {
+"printed_page": 454,
+"evidence": [
+"ex-libris"
 ]
 }
+}
 ],
-"id": "reims-saint-thierry-au-mont-dor"
+"id": "reims-saint-thierry-au-mont-dor",
+"tome5_pages": [
+454
+]
 },
 {
 "name": "Rein, Notre-Dame",
@@ -28906,7 +32794,13 @@
 "cf": false,
 "ms_ids": [
 "rein-21"
+],
+"tome5": {
+"printed_page": 454,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Rein, Stiftsbibliothek, 23",
@@ -28923,7 +32817,10 @@
 ]
 }
 ],
-"id": "rein-notre-dame"
+"id": "rein-notre-dame",
+"tome5_pages": [
+454
+]
 },
 {
 "name": "Rheinau, Notre-Dame et Saint-Pierre",
@@ -29052,7 +32949,10 @@
 ]
 }
 ],
-"id": "rheinau-notre-dame-et-saint-pierre"
+"id": "rheinau-notre-dame-et-saint-pierre",
+"tome5_pages": [
+455
+]
 },
 {
 "name": "Rievaulx, Notre-Dame",
@@ -29204,7 +33104,10 @@
 ]
 }
 ],
-"id": "rievaulx-notre-dame"
+"id": "rievaulx-notre-dame",
+"tome5_pages": [
+455
+]
 },
 {
 "name": "Ripoll, Notre-Dame",
@@ -29308,6 +33211,18 @@
 "ms_ids": []
 }
 ]
+},
+{
+"n": "1",
+"date": "Vers. 1017",
+"pdf_index": 454,
+"printed_page": 456,
+"kind": "charter",
+"source": "Barcelona, Reial Acadèmia de Bones Lletres, ms. 3-III-8",
+"no_classics": false,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ],
 "holdings": [
@@ -29382,7 +33297,10 @@
 ]
 }
 ],
-"id": "ripoll-notre-dame"
+"id": "ripoll-notre-dame",
+"tome5_pages": [
+455
+]
 },
 {
 "name": "Rochester, Saint-André",
@@ -29634,6 +33552,18 @@
 "ms_ids": []
 }
 ]
+},
+{
+"n": "1.5",
+"date": "S. xii 1/4",
+"pdf_index": 455,
+"printed_page": 457,
+"kind": "other source",
+"source": "Rochester, Dean and Chapter Muniments, B. 854",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ],
 "holdings": [
@@ -29650,7 +33580,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-r330610"
+],
+"tome5": {
+"printed_page": 456,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Royal 12 C. iy",
@@ -29665,7 +33601,13 @@
 "cf": false,
 "ms_ids": [
 "london-royal12ciy"
+],
+"tome5": {
+"printed_page": 456,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Royal 15 A. xxii",
@@ -29680,7 +33622,13 @@
 "cf": false,
 "ms_ids": [
 "london-royal15axxii"
+],
+"tome5": {
+"printed_page": 456,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Royal 15 B. xi",
@@ -29725,9 +33673,28 @@
 "ms_ids": [
 "oxford-woodb3"
 ]
+},
+{
+"shelfmark": "London, British Library, Royal 12 E. xx",
+"sigla": [
+"Plin. C. 35"
+],
+"date": "s. xii1",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-royal12exx"
+],
+"volume": "V",
+"printed_page": 456
 }
 ],
-"id": "rochester-saint-andre"
+"id": "rochester-saint-andre",
+"tome5_pages": [
+456
+]
 },
 {
 "name": "Rolduc, (Kloosterrade)",
@@ -30094,7 +34061,10 @@
 ]
 }
 ],
-"id": "rome-ville"
+"id": "rome-ville",
+"tome5_pages": [
+457
+]
 },
 {
 "name": "Roskilde, diocèse",
@@ -30361,7 +34331,10 @@
 }
 ],
 "holdings": [],
-"id": "rouen-cathedrale"
+"id": "rouen-cathedrale",
+"tome5_pages": [
+458
+]
 },
 {
 "name": "Rouen, Notre-Dame-du-Pré",
@@ -30614,9 +34587,44 @@
 "ms_ids": [
 "oxford-274"
 ]
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 45.2",
+"sigla": [
+"Sall. C. 32"
+],
+"date": "s. xii 1/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"firenze-plut452"
+],
+"volume": "V",
+"printed_page": 458
+},
+{
+"shelfmark": "Cambridge, Clare College, NM.9 (Kk.4.5)",
+"sigla": [
+"Iustin. C. 3"
+],
+"date": "s. xii in.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"cambridge-nm9kk45"
+],
+"volume": "V",
+"printed_page": 458
 }
 ],
-"id": "saint-albans"
+"id": "saint-albans",
+"tome5_pages": [
+458
+]
 },
 {
 "name": "Saint-Amand-en-Pévèle",
@@ -31177,7 +35185,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-bpl141"
+],
+"tome5": {
+"printed_page": 458,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 2109",
@@ -31192,7 +35206,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat2109"
+],
+"tome5": {
+"printed_page": 458,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 2287",
@@ -31460,9 +35480,28 @@
 "ms_ids": [
 "valenciennes-409"
 ]
+},
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 89",
+"sigla": [
+"Cic. B. 738"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wien-89"
+],
+"volume": "V",
+"printed_page": 458
 }
 ],
-"id": "saint-amand-en-pevele"
+"id": "saint-amand-en-pevele",
+"tome5_pages": [
+458
+]
 },
 {
 "name": "Saint-André-de-Rosans",
@@ -31545,7 +35584,10 @@
 ]
 }
 ],
-"id": "saint-aubin-des-bois-notre-dame"
+"id": "saint-aubin-des-bois-notre-dame",
+"tome5_pages": [
+459
+]
 },
 {
 "name": "Saint-Bertin, Notre-Dame et Saint-Pierre",
@@ -31768,7 +35810,10 @@
 ]
 }
 ],
-"id": "saint-bertin-notre-dame-et-saint-pierre"
+"id": "saint-bertin-notre-dame-et-saint-pierre",
+"tome5_pages": [
+459
+]
 },
 {
 "name": "Saint-Blaise-en-Forêt-Noire",
@@ -31950,9 +35995,28 @@
 "ms_ids": [
 "saintclaude-5"
 ]
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 2078",
+"sigla": [
+"Cato Min. B. 66"
+],
+"date": "s. ix 1/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"vatican-reglat2078"
+],
+"volume": "V",
+"printed_page": 459
 }
 ],
-"id": "saint-claude-saint-oyen"
+"id": "saint-claude-saint-oyen",
+"tome5_pages": [
+459
+]
 },
 {
 "name": "Saint-Denis-en-France",
@@ -32009,7 +36073,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7561"
+],
+"tome5": {
+"printed_page": 459,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 309",
@@ -32024,7 +36094,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat309"
+],
+"tome5": {
+"printed_page": 459,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 1",
@@ -32152,9 +36228,44 @@
 "ms_ids": [
 "vatican-vatlat3867"
 ]
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 172",
+"sigla": [
+"Verg. B. 12"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-172"
+],
+"volume": "V",
+"printed_page": 459
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale de France, lat. 5736",
+"sigla": [
+"Liv. C. 30.5"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat5736"
+],
+"volume": "V",
+"printed_page": 459
 }
 ],
-"id": "saint-denis-en-france"
+"id": "saint-denis-en-france",
+"tome5_pages": [
+459
+]
 },
 {
 "name": "Saint-Eutice",
@@ -32179,7 +36290,10 @@
 }
 ],
 "holdings": [],
-"id": "saint-eutice"
+"id": "saint-eutice",
+"tome5_pages": [
+460
+]
 },
 {
 "name": "Saint-Evroult-D’Ouche",
@@ -32245,7 +36359,10 @@
 ]
 }
 ],
-"id": "saint-evroult-douche"
+"id": "saint-evroult-douche",
+"tome5_pages": [
+460
+]
 },
 {
 "name": "Saint-Florian",
@@ -32331,9 +36448,28 @@
 "ms_ids": [
 "sanktflorian-xi586"
 ]
+},
+{
+"shelfmark": "Sankt Florian, Stiftsbibliothek, XI. 581",
+"sigla": [
+"Lucan. C. 156.1"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"sanktflorian-xi581"
+],
+"volume": "V",
+"printed_page": 460
 }
 ],
-"id": "saint-florian"
+"id": "saint-florian",
+"tome5_pages": [
+460
+]
 },
 {
 "name": "Saint-Gall",
@@ -32522,7 +36658,13 @@
 "cf": false,
 "ms_ids": [
 "glasgow-hunterianmuseumu68290"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 67",
@@ -32537,7 +36679,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslatf67"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 33",
@@ -32551,7 +36699,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslatq33"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stadtbibliothek, 312",
@@ -32593,7 +36747,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-64"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 65",
@@ -32636,7 +36796,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-197"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 238",
@@ -32650,7 +36816,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-238"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 250",
@@ -32664,7 +36836,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-250"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 397",
@@ -32708,7 +36886,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-623"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 751",
@@ -32722,7 +36906,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-751"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 752",
@@ -32736,7 +36926,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-752"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 818",
@@ -32764,7 +36960,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-820"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 830",
@@ -32822,7 +37024,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-863"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 866",
@@ -32850,7 +37058,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-870"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 871",
@@ -32878,7 +37092,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-877"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 897",
@@ -32906,7 +37126,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-899"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 1394-VH",
@@ -32962,7 +37188,13 @@
 "cf": false,
 "ms_ids": [
 "zurich-c62"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Zürich, Zentralbibliothek, C. 74 a",
@@ -32977,7 +37209,13 @@
 "cf": false,
 "ms_ids": [
 "zurich-c74a"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 69",
@@ -32991,7 +37229,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslatq69"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Egerton 267",
@@ -33034,7 +37278,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-197"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 821",
@@ -33062,7 +37312,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-864"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 864",
@@ -33076,7 +37332,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-864"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Sankt Gallen, Stiftsbibliothek, 864",
@@ -33090,7 +37352,13 @@
 "cf": false,
 "ms_ids": [
 "sanktgallen-864"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1562",
@@ -33132,10 +37400,83 @@
 "cf": false,
 "ms_ids": [
 "zurich-c12913"
+],
+"tome5": {
+"printed_page": 460,
+"evidence": [
+"probably copied there"
 ]
 }
+},
+{
+"shelfmark": "Ottobeuren, Archiv der Abtei, Fragm. 37",
+"sigla": [
+"Lucan. C. 107.5"
 ],
-"id": "saint-gall"
+"date": "s. xi2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"ottobeuren-fragm37"
+],
+"volume": "V",
+"printed_page": 460
+},
+{
+"shelfmark": "Sankt Gallen, Stiftsbibliothek, 459",
+"sigla": [
+"Cic. B. 649"
+],
+"date": "s. ix 4/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"sanktgallen-459"
+],
+"volume": "V",
+"printed_page": 460
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Chigi H. V. 165",
+"sigla": [
+"Hor. C. 194"
+],
+"date": "s. xi 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-chigihv165"
+],
+"volume": "V",
+"printed_page": 460
+},
+{
+"shelfmark": "Zürich, Zentralbibliothek, C. 78",
+"sigla": [
+"Cato Min. B. 71"
+],
+"date": "s. ix/x",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"zurich-c78"
+],
+"volume": "V",
+"printed_page": 460
+}
+],
+"id": "saint-gall",
+"tome5_pages": [
+460
+]
 },
 {
 "name": "Saint-Germain-des-Prés",
@@ -33356,7 +37697,10 @@
 ]
 }
 ],
-"id": "saint-lambrecht"
+"id": "saint-lambrecht",
+"tome5_pages": [
+463
+]
 },
 {
 "name": "Saint-Macaire",
@@ -33482,7 +37826,10 @@
 ]
 }
 ],
-"id": "saint-martin-des-champs"
+"id": "saint-martin-des-champs",
+"tome5_pages": [
+463
+]
 },
 {
 "name": "Saint-Maur-des-Fossés, Notre-Dame, Saints-Pierre-et-Paul, Saint-Maur",
@@ -33615,7 +37962,10 @@
 ]
 }
 ],
-"id": "saint-maur-des-fosses-notre-dame-saints-pierre-et-paul-saint"
+"id": "saint-maur-des-fosses-notre-dame-saints-pierre-et-paul-saint",
+"tome5_pages": [
+464
+]
 },
 {
 "name": "Saint-Mihiel",
@@ -33629,8 +37979,28 @@
 "printed_page": 233,
 "pdf_index": 238,
 "inventories": [],
-"holdings": [],
-"id": "saint-mihiel"
+"holdings": [
+{
+"shelfmark": "Bar-Le-Duc, Archives départementales, 4H131, pièces 14 et 15",
+"sigla": [
+"Sen. C. 14.5"
+],
+"date": "s. xii",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"barleduc-pieces14et15"
+],
+"volume": "V",
+"printed_page": 464
+}
+],
+"id": "saint-mihiel",
+"tome5_pages": [
+464
+]
 },
 {
 "name": "Saint-Omer",
@@ -33657,7 +38027,13 @@
 "cf": false,
 "ms_ids": [
 "gent-92"
+],
+"tome5": {
+"printed_page": 464,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Saint-Mihiel, Bibliothèque municipale, 42",
@@ -33674,7 +38050,10 @@
 ]
 }
 ],
-"id": "saint-omer"
+"id": "saint-omer",
+"tome5_pages": [
+464
+]
 },
 {
 "name": "Saint-Riquier",
@@ -33780,8 +38159,28 @@
 "mentions": []
 }
 ],
-"holdings": [],
-"id": "saint-riquier"
+"holdings": [
+{
+"shelfmark": "Bruxelles, Bibliothèque royale, 10470-10473",
+"sigla": [
+"Floril. B. 8"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bruxelles-1047010473"
+],
+"volume": "V",
+"printed_page": 465
+}
+],
+"id": "saint-riquier",
+"tome5_pages": [
+465
+]
 },
 {
 "name": "Saint-Trond",
@@ -33896,7 +38295,129 @@
 "see": "",
 "printed_page": 236,
 "pdf_index": 241,
-"inventories": [],
+"inventories": [
+{
+"n": "1",
+"date": "S. xii2",
+"pdf_index": 463,
+"printed_page": 465,
+"kind": "inventory",
+"source": "Paris, Bibliothèque nationale de France, lat. 15149-V-FDG(d)",
+"no_classics": false,
+"mentions": [
+{
+"abbr": "Apul.",
+"quote": "Apul. liber pery",
+"commentary": false,
+"locus": "l. 1",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Cic.",
+"quote": "Tullius de natura deorum",
+"commentary": false,
+"locus": "l. 19",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Cic.",
+"quote": "Liber institutionum legalium",
+"commentary": false,
+"locus": "leg. ?",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Frontin.",
+"quote": "Strategemata Sexti Iul.",
+"commentary": false,
+"locus": "l. 16",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Gell.",
+"quote": "Agellius noctium aticarum",
+"commentary": false,
+"locus": "l. 15",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Quint.",
+"quote": "Quintiliani de inst. or.",
+"commentary": false,
+"locus": "l. 13",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sen.",
+"quote": "Seneca de clementia",
+"commentary": false,
+"locus": "l. 8",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sen.",
+"quote": "Seneca de beneficiis",
+"commentary": false,
+"locus": "l. 9",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sen.",
+"quote": "Seneca epistole ad Lucilium",
+"commentary": false,
+"locus": "l. 10",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sen.",
+"quote": "Seneca de clamatione",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sen.",
+"quote": "Seneca de naturalibus quest.",
+"commentary": false,
+"locus": "l. 12",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Vitr.",
+"quote": "Victruuius de arch.",
+"commentary": false,
+"locus": "l. 14",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+}
+],
+"volume": "V",
+"new": true
+}
+],
 "holdings": [
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6628",
@@ -34012,7 +38533,13 @@
 "cf": false,
 "ms_ids": [
 "paris-912"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 5717",
@@ -34082,7 +38609,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8302"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8302",
@@ -34096,7 +38629,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8302"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8302",
@@ -34110,7 +38649,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat8302"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 8302-VT",
@@ -34152,7 +38697,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat14699"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 14751",
@@ -34166,7 +38717,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat14751"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 14755",
@@ -34195,7 +38752,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat15085"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 15086",
@@ -34310,7 +38873,10 @@
 ]
 }
 ],
-"id": "saint-victor"
+"id": "saint-victor",
+"tome5_pages": [
+465
+]
 },
 {
 "name": "Saint-Vivant-sous-Vergy",
@@ -34353,8 +38919,28 @@
 ]
 }
 ],
-"holdings": [],
-"id": "saint-vivant-sous-vergy"
+"holdings": [
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3862",
+"sigla": [
+"Cic. Bc. 38"
+],
+"date": "s. ix m.",
+"evidence": [
+"matches a medieval inventory or document"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat3862"
+],
+"volume": "V",
+"printed_page": 466
+}
+],
+"id": "saint-vivant-sous-vergy",
+"tome5_pages": [
+466
+]
 },
 {
 "name": "Saint-Wandrille, (FONTENELLE), Saints-Pierre-et-Paul",
@@ -34379,7 +38965,10 @@
 }
 ],
 "holdings": [],
-"id": "saint-wandrille-fontenelle-saints-pierre-et-paul"
+"id": "saint-wandrille-fontenelle-saints-pierre-et-paul",
+"tome5_pages": [
+467
+]
 },
 {
 "name": "Salem, Notre-Dame",
@@ -34406,10 +38995,19 @@
 "cf": false,
 "ms_ids": [
 "heidelberg-salem923"
+],
+"tome5": {
+"printed_page": 467,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "salem-notre-dame"
+"id": "salem-notre-dame",
+"tome5_pages": [
+467
+]
 },
 {
 "name": "Salerne, diocèse",
@@ -34466,7 +39064,13 @@
 "cf": false,
 "ms_ids": [
 "cambridge-r1634982"
+],
+"tome5": {
+"printed_page": 468,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Royal 15 C. ii",
@@ -34481,9 +39085,34 @@
 "ms_ids": [
 "london-royal15cii"
 ]
+},
+{
+"shelfmark": "London, British Library, Royal 15 C. xi",
+"sigla": [
+"Cic. C. 260"
+],
+"date": "s. xii in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-royal15cxi"
+],
+"volume": "V",
+"printed_page": 468,
+"tome5": {
+"printed_page": 468,
+"evidence": [
+"copied there"
+]
+}
 }
 ],
-"id": "salisbury-cathedrale-notre-dame"
+"id": "salisbury-cathedrale-notre-dame",
+"tome5_pages": [
+468
+]
 },
 {
 "name": "Salzbourg, diocèse",
@@ -34525,7 +39154,13 @@
 "cf": false,
 "ms_ids": [
 "wien-387"
+],
+"tome5": {
+"printed_page": 468,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vorau, Stiftsbibliothek, 277",
@@ -34554,9 +39189,44 @@
 "ms_ids": [
 "wien-299"
 ]
+},
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 89",
+"sigla": [
+"Cic. B. 738"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wien-89"
+],
+"volume": "V",
+"printed_page": 468
+},
+{
+"shelfmark": "Salzburg, Salzburg Museum, 2163",
+"sigla": [
+"Sol. C. 89.5"
+],
+"date": "s. ix 1/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"salzburg-2163"
+],
+"volume": "V",
+"printed_page": 468
 }
 ],
-"id": "salzbourg-ville"
+"id": "salzbourg-ville",
+"tome5_pages": [
+468
+]
 },
 {
 "name": "Salzbourg, cathédrale Saint-Rupert",
@@ -34699,7 +39369,10 @@
 ]
 }
 ],
-"id": "salzbourg-cathedrale-saint-rupert"
+"id": "salzbourg-cathedrale-saint-rupert",
+"tome5_pages": [
+468
+]
 },
 {
 "name": "Salzbourg, Saint-Pierre",
@@ -35117,7 +39790,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm17206"
+],
+"tome5": {
+"printed_page": 469,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 17207",
@@ -35176,7 +39855,10 @@
 ]
 }
 ],
-"id": "schaftlarn-saint-denis-et-sainte-julienne"
+"id": "schaftlarn-saint-denis-et-sainte-julienne",
+"tome5_pages": [
+469
+]
 },
 {
 "name": "Schaffhouse, Saint-Sauveur et Toussaints",
@@ -35211,7 +39893,10 @@
 }
 ],
 "holdings": [],
-"id": "schaffhouse-saint-sauveur-et-toussaints"
+"id": "schaffhouse-saint-sauveur-et-toussaints",
+"tome5_pages": [
+468
+]
 },
 {
 "name": "Schöntal, Notre-Dame",
@@ -35382,10 +40067,36 @@
 "cf": false,
 "ms_ids": [
 "amiens-221"
+],
+"tome5": {
+"printed_page": 469,
+"evidence": [
+"later ex-libris (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "Amiens, Bibliothèque municipale, 226",
+"sigla": [
+"Sen. C. 3.5"
 ],
-"id": "selincourt-saint-pierre"
+"date": "s. xii/xiii",
+"evidence": [
+"ex-libris",
+"note in the manuscript"
+],
+"cf": false,
+"ms_ids": [
+"amiens-226"
+],
+"volume": "V",
+"printed_page": 469
+}
+],
+"id": "selincourt-saint-pierre",
+"tome5_pages": [
+469
+]
 },
 {
 "name": "Sempringham, Notre-Dame",
@@ -35549,10 +40260,19 @@
 "cf": false,
 "ms_ids": [
 "oxford-auctf214"
+],
+"tome5": {
+"printed_page": 471,
+"evidence": [
+"see the printed page"
 ]
 }
+}
 ],
-"id": "sherborne-notre-dame"
+"id": "sherborne-notre-dame",
+"tome5_pages": [
+471
+]
 },
 {
 "name": "Sienne, Saint-Eugène",
@@ -35623,7 +40343,13 @@
 "cf": false,
 "ms_ids": [
 "charleville-121"
+],
+"tome5": {
+"printed_page": 471,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "Charleville, Bibliothèque municipale, 206",
@@ -35637,10 +40363,35 @@
 "cf": false,
 "ms_ids": [
 "charleville-206"
+],
+"tome5": {
+"printed_page": 471,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "Charleville, Bibliothèque municipale, 184",
+"sigla": [
+"Iuv. Cc. 1.5"
 ],
-"id": "signy-notre-dame"
+"date": "s. xii ex.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"charleville-184"
+],
+"volume": "V",
+"printed_page": 471
+}
+],
+"id": "signy-notre-dame",
+"tome5_pages": [
+471
+]
 },
 {
 "name": "Silos, Saint-Dominique",
@@ -35750,9 +40501,28 @@
 "ms_ids": [
 "paris-lat16024"
 ]
+},
+{
+"shelfmark": "Cambrai, Bibliothèque municipale, 943 (842)",
+"sigla": [
+"Cic. B. 78"
+],
+"date": "s. ix ex.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"cambrai-943842"
+],
+"volume": "V",
+"printed_page": 471
 }
 ],
-"id": "soissons-saint-medard"
+"id": "soissons-saint-medard",
+"tome5_pages": [
+471
+]
 },
 {
 "name": "Sorø, Notre-Dame",
@@ -35834,10 +40604,25 @@
 "source": "Torino, Biblioteca Nazionale, D.I.ll (392)",
 "no_classics": true,
 "mentions": []
+},
+{
+"n": "",
+"date": "S. xii ex",
+"pdf_index": 470,
+"printed_page": 472,
+"kind": "inventory",
+"source": "Torino, Biblioteca Nazionale e Universitaria, D.I.11 (392)",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ],
 "holdings": [],
-"id": "staffarda-notre-dame"
+"id": "staffarda-notre-dame",
+"tome5_pages": [
+472
+]
 },
 {
 "name": "Staffelsee, Saint-Michel",
@@ -35862,7 +40647,10 @@
 }
 ],
 "holdings": [],
-"id": "staffelsee-saint-michel"
+"id": "staffelsee-saint-michel",
+"tome5_pages": [
+472
+]
 },
 {
 "name": "Stavelot, Saint-Rémacle",
@@ -35956,9 +40744,28 @@
 "ms_ids": [
 "paris-lat17177xl1v"
 ]
+},
+{
+"shelfmark": "Düsseldorf, Universitäts- und Landesbibliothek, K 6 : 009",
+"sigla": [
+"Plin. B. 9.5"
+],
+"date": "s. ix m.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"dusseldorf-k6009"
+],
+"volume": "V",
+"printed_page": 472
 }
 ],
-"id": "stavelot-saint-remacle"
+"id": "stavelot-saint-remacle",
+"tome5_pages": [
+472
+]
 },
 {
 "name": "Steinfeld, Notre-Dame et les Saints-Apôtres",
@@ -36353,7 +41160,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm18059"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 18474",
@@ -36410,7 +41223,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm19479"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 19482",
@@ -36424,7 +41243,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm19482"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (1 (a) -(- Cgm 4286-FDG(î) (p)",
@@ -36440,7 +41265,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292081cgm4286fdgi"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "Berlin, Staatsbibliothek Preussischer Kulturbesitz, lat. 4° 215",
@@ -36539,7 +41370,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm19472"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 19473",
@@ -36570,7 +41407,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm19474"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 19475",
@@ -36726,7 +41569,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292065"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (16",
@@ -36740,7 +41589,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2920816"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (17",
@@ -36754,7 +41609,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2920817"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (19",
@@ -36768,7 +41629,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2920819"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29210 (1",
@@ -36782,7 +41649,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292101"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29212 (5",
@@ -36796,7 +41669,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292125"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29212 (6",
@@ -36810,7 +41689,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292126"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29216 (16",
@@ -36824,7 +41709,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2921616"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29220 (12",
@@ -36838,7 +41729,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2922012"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (3",
@@ -36852,7 +41749,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292263"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29226 (15",
@@ -36866,7 +41769,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm2922615"
+],
+"tome5": {
+"printed_page": 473,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Burney 357",
@@ -36881,9 +41790,124 @@
 "ms_ids": [
 "london-burney357"
 ]
+},
+{
+"shelfmark": "Berlin, Staatsbibliothek Preussischer Kulturbesitz, lat. 2° 36",
+"sigla": [
+"Lucan. C. 6"
+],
+"date": "s. xi2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"berlin-lat236"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "München, Stadtarchiv, Archiv des Historischen Vereins far",
+"sigla": [
+"Cic. Cc. 22.5"
+],
+"date": "s. xi2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-archivdeshistorischenvereinsfar"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (2",
+"sigla": [
+"Ov. C. 89"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292082"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208",
+"sigla": [
+"Ov. C. 92.7"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm29208"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29220 (11",
+"sigla": [
+"Cic. Bc. 19"
+],
+"date": "s. xi1",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm2922011"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Vat. lat 3866",
+"sigla": [
+"Hor. C. 229"
+],
+"date": "s. xi 2/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-vatlat3866"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 81*",
+"sigla": [
+"Verg. B. 274"
+],
+"date": "s. x ex.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"wien-81"
+],
+"volume": "V",
+"printed_page": 473
 }
 ],
-"id": "tegernsee-saint-quirin"
+"id": "tegernsee-saint-quirin",
+"tome5_pages": [
+473
+]
 },
 {
 "name": "Thérouanne, diocèse",
@@ -37337,7 +42361,10 @@
 }
 ],
 "holdings": [],
-"id": "toul-saint-epvre"
+"id": "toul-saint-epvre",
+"tome5_pages": [
+474
+]
 },
 {
 "name": "Tournai, diocèse",
@@ -37447,7 +42474,10 @@
 ]
 }
 ],
-"id": "tournai-saint-martin"
+"id": "tournai-saint-martin",
+"tome5_pages": [
+475
+]
 },
 {
 "name": "Tours, diocèse",
@@ -37578,7 +42608,13 @@
 "cf": false,
 "ms_ids": [
 "bern-165"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Tours, Bibliothèque municipale, 659",
@@ -37620,7 +42656,13 @@
 "cf": false,
 "ms_ids": [
 "firenze-plut4515"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Kraków, Biblioteka Jagiellonska, Berol. lat. 4° 404",
@@ -37636,7 +42678,13 @@
 "cf": false,
 "ms_ids": [
 "krakow-berollat4404"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 113",
@@ -37651,7 +42699,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-vosslatf113"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 20",
@@ -37666,7 +42720,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-yosslatq20"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 98",
@@ -37694,7 +42754,13 @@
 "cf": false,
 "ms_ids": [
 "leiden-tosslatq130"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "London, British Library, Addit. 47678",
@@ -37708,7 +42774,13 @@
 "cf": false,
 "ms_ids": [
 "london-addit47678"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 5724",
@@ -37736,7 +42808,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat5726"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6115",
@@ -37751,7 +42829,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat6115"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7502",
@@ -37765,7 +42849,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7502"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7774 A",
@@ -37781,7 +42871,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7774a"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 7794",
@@ -37795,7 +42891,13 @@
 "cf": false,
 "ms_ids": [
 "paris-lat7794"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, nouy. acq. lat. 1613",
@@ -37854,7 +42956,13 @@
 "cf": false,
 "ms_ids": [
 "trier-10862180"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 215",
@@ -37883,7 +42991,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat762"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1484",
@@ -37897,7 +43011,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat1484"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Urbinate lat. 1146",
@@ -37911,7 +43031,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-urbinatelat1146"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Zürich, Zentralbibliothek, Z.XIV.14",
@@ -37925,7 +43051,13 @@
 "cf": false,
 "ms_ids": [
 "zurich-zxiv14"
+],
+"tome5": {
+"printed_page": 475,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Paris, Bibliothèque nationale, lat. 6347",
@@ -37968,9 +43100,76 @@
 "ms_ids": [
 "paris-nouvacqlat1624"
 ]
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Santa Croce 22 sin. 1",
+"sigla": [
+"Verg. Bc. 24"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"firenze-santacroce22sin1"
+],
+"volume": "V",
+"printed_page": 475
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 47.36",
+"sigla": [
+"Plin. Min. B. 4"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"firenze-plut4736"
+],
+"volume": "V",
+"printed_page": 475
+},
+{
+"shelfmark": "Lyon, Bibliothèque de la Ville, 788",
+"sigla": [
+"Ter. B. 51"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"lyon-788"
+],
+"volume": "V",
+"printed_page": 475
+},
+{
+"shelfmark": "Basel, Ôfîentliche Bibliothek der Universitât, F.II.22",
+"sigla": [
+"Verg. Cc. 1"
+],
+"date": "s. ix 1/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"basel-fii22"
+],
+"volume": "V",
+"printed_page": 475
 }
 ],
-"id": "tours-saint-martin"
+"id": "tours-saint-martin",
+"tome5_pages": [
+475
+]
 },
 {
 "name": "Tremiti, Notre-Dame",
@@ -38068,7 +43267,10 @@
 }
 ],
 "holdings": [],
-"id": "tremiti-notre-dame"
+"id": "tremiti-notre-dame",
+"tome5_pages": [
+476
+]
 },
 {
 "name": "Trêves, diocèse",
@@ -38097,8 +43299,92 @@
 "printed_page": 260,
 "pdf_index": 265,
 "inventories": [],
-"holdings": [],
-"id": "treves-ville"
+"holdings": [
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Palat. lat. 1448",
+"sigla": [
+"Cic. B. 654"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-palatlat1448"
+],
+"volume": "V",
+"printed_page": 476
+},
+{
+"shelfmark": "Trier, Bibliothek des Bischdflichen Priesterseminars, R.III.61",
+"sigla": [
+"Sol. C. 91"
+],
+"date": "s. xi 1/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"trier-riii61"
+],
+"volume": "V",
+"printed_page": 476
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 324 (Msc. 1154)",
+"sigla": [
+"Cic. B. 111"
+],
+"date": "s. x 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-324msc1154"
+],
+"volume": "V",
+"printed_page": 476
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 9345",
+"sigla": [
+"Hor. B. 154"
+],
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat9345"
+],
+"volume": "V",
+"printed_page": 476
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 10195",
+"sigla": [
+"Cic. B. 430"
+],
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat10195"
+],
+"volume": "V",
+"printed_page": 476
+}
+],
+"id": "treves-ville",
+"tome5_pages": [
+476
+]
 },
 {
 "name": "Trêves, Saint-Euchaire et Saint-Matthias",
@@ -38173,7 +43459,13 @@
 "cf": false,
 "ms_ids": [
 "london-addit11035"
+],
+"tome5": {
+"printed_page": 477,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Trier, Stadtbibliothek, 1084 (115)",
@@ -38351,7 +43643,10 @@
 ]
 }
 ],
-"id": "treves-saint-euchaire-et-saint-matthias"
+"id": "treves-saint-euchaire-et-saint-matthias",
+"tome5_pages": [
+477
+]
 },
 {
 "name": "Trêves, Saint-Maximin",
@@ -38388,10 +43683,17 @@
 "cf": false,
 "ms_ids": [
 "paris-na1763"
-]
+],
+"retracted": {
+"volume": "V",
+"printed_page": 477
+}
 }
 ],
-"id": "treves-saint-maximin"
+"id": "treves-saint-maximin",
+"tome5_pages": [
+477
+]
 },
 {
 "name": "Trévise, cathédrale",
@@ -38479,7 +43781,10 @@
 ]
 }
 ],
-"id": "trevise-cathedrale"
+"id": "trevise-cathedrale",
+"tome5_pages": [
+478
+]
 },
 {
 "name": "Troja, cathédrale",
@@ -38504,7 +43809,10 @@
 }
 ],
 "holdings": [],
-"id": "troja-cathedrale"
+"id": "troja-cathedrale",
+"tome5_pages": [
+478
+]
 },
 {
 "name": "Troyes, ville",
@@ -38593,7 +43901,10 @@
 ]
 }
 ],
-"id": "vauclair-notre-dame"
+"id": "vauclair-notre-dame",
+"tome5_pages": [
+478
+]
 },
 {
 "name": "Vaux-de-Cernay, Notre-Dame et Saint-Jean-Baptiste",
@@ -38711,7 +44022,10 @@
 ]
 }
 ],
-"id": "vendome-sainte-trinite"
+"id": "vendome-sainte-trinite",
+"tome5_pages": [
+479
+]
 },
 {
 "name": "Verceil, cathédrale Saint-Eusèbe",
@@ -38765,7 +44079,10 @@
 ]
 }
 ],
-"id": "verceil-cathedrale-saint-eusebe"
+"id": "verceil-cathedrale-saint-eusebe",
+"tome5_pages": [
+479
+]
 },
 {
 "name": "Verdun, diocèse",
@@ -38839,7 +44156,10 @@
 ]
 }
 ],
-"id": "verdun-saint-airy"
+"id": "verdun-saint-airy",
+"tome5_pages": [
+479
+]
 },
 {
 "name": "Vérone, ville",
@@ -38882,7 +44202,39 @@
 "see": "",
 "printed_page": 265,
 "pdf_index": 270,
-"inventories": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xi2",
+"pdf_index": 478,
+"printed_page": 480,
+"kind": "loan",
+"source": "Verona, Biblioteca Capitolare, LXIII (61)",
+"no_classics": false,
+"mentions": [
+{
+"abbr": "Verg.",
+"quote": "Virgilium",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Verg.",
+"quote": "Br///",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+}
+],
+"volume": "V",
+"new": true
+}
+],
 "holdings": [
 {
 "shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 63.19",
@@ -38911,9 +44263,44 @@
 "ms_ids": [
 "verona-clxih150"
 ]
+},
+{
+"shelfmark": "Berlin, Deutsche Staatsbibliothek, Phill. 1831",
+"sigla": [
+"Cic. B. 622"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"berlin-phill1831"
+],
+"volume": "V",
+"printed_page": 480
+},
+{
+"shelfmark": "Leningrad, Publichnaïa Biblioteka, Q. v. IV. 5",
+"sigla": [
+"Iustin. B. 19"
+],
+"date": "s. ix1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leningrad-qviv5"
+],
+"volume": "V",
+"printed_page": 480
 }
 ],
-"id": "verone-cathedrale"
+"id": "verone-cathedrale",
+"tome5_pages": [
+480
+]
 },
 {
 "name": "Vérone, Saint-Georges-le-Majeur ‘in Braid a’",
@@ -38938,7 +44325,10 @@
 }
 ],
 "holdings": [],
-"id": "verone-saint-georges-le-majeur-in-braid-a"
+"id": "verone-saint-georges-le-majeur-in-braid-a",
+"tome5_pages": [
+480
+]
 },
 {
 "name": "Vérone, Sainte-Trinité (Monte Oliveto)",
@@ -39089,7 +44479,10 @@
 ]
 }
 ],
-"id": "vich-cathedrale-saint-pierre"
+"id": "vich-cathedrale-saint-pierre",
+"tome5_pages": [
+480
+]
 },
 {
 "name": "Vigliano, Saint-Jean",
@@ -39114,7 +44507,10 @@
 }
 ],
 "holdings": [],
-"id": "vigliano-saint-jean"
+"id": "vigliano-saint-jean",
+"tome5_pages": [
+481
+]
 },
 {
 "name": "Vœu, Notre-Dame",
@@ -39398,7 +44794,10 @@
 ]
 }
 ],
-"id": "vorau-notre-dame-et-saint-thomas"
+"id": "vorau-notre-dame-et-saint-thomas",
+"tome5_pages": [
+481
+]
 },
 {
 "name": "La Voulte, Sainte-Croix",
@@ -39575,7 +44974,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm21562"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 21563",
@@ -39589,10 +44994,16 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm21563"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 21579",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29222 (7",
 "sigla": [
 "Cic. C. 320"
 ],
@@ -39602,8 +45013,14 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm21579"
+"munchen-clm292227"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29204 (2",
@@ -39617,7 +45034,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292042"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29206 (6",
@@ -39631,7 +45054,13 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292066"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"later provenance (after s. xii)"
 ]
+}
 },
 {
 "shelfmark": "München, Bayerische Staatsbibliothek, Clm 29220 (2",
@@ -39645,10 +45074,37 @@
 "cf": false,
 "ms_ids": [
 "munchen-clm292202"
+],
+"tome5": {
+"printed_page": 481,
+"evidence": [
+"later provenance (after s. xii)"
 ]
 }
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29222 (1",
+"sigla": [
+"Cic. C. 332",
+"Cic. C. 333"
 ],
-"id": "weihenstephan-saint-etienne-et-saint-michel"
+"date": "s. xii1",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm292221",
+"munchen-clm292222"
+],
+"volume": "V",
+"printed_page": 481
+}
+],
+"id": "weihenstephan-saint-etienne-et-saint-michel",
+"tome5_pages": [
+481
+]
 },
 {
 "name": "Weingarten, Saint-Martin et Saint-Oswald",
@@ -39703,7 +45159,10 @@
 }
 ],
 "holdings": [],
-"id": "weissenau-saint-pierre"
+"id": "weissenau-saint-pierre",
+"tome5_pages": [
+482
+]
 },
 {
 "name": "Weltenburg, Saint-Georges et Saint-Martin",
@@ -39728,7 +45187,10 @@
 }
 ],
 "holdings": [],
-"id": "weltenburg-saint-georges-et-saint-martin"
+"id": "weltenburg-saint-georges-et-saint-martin",
+"tome5_pages": [
+482
+]
 },
 {
 "name": "Werden, Notre-Dame, Saint-Sauveur et Saint-Lugder",
@@ -39755,10 +45217,16 @@
 "cf": false,
 "ms_ids": [
 "budapest-7"
+],
+"tome5": {
+"printed_page": 483,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
-"shelfmark": "Münster, Universitâtsbibliothek, 716-1 (a) (t) -f DÜSSELDORF, Universitâtsbiblio-",
+"shelfmark": "Düsseldorf, Universitäts- und Landesbibliothek, K2 : F 49",
 "sigla": [
 "Stat. C. 69"
 ],
@@ -39768,11 +45236,30 @@
 ],
 "cf": false,
 "ms_ids": [
-"munster-universitatsbiblio"
+"dusseldorf-k2f49"
 ]
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 348 (Msc. 315)",
+"sigla": [
+"Liv. B. 2"
+],
+"date": "s. ix2",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-348msc315"
+],
+"volume": "V",
+"printed_page": 483
 }
 ],
-"id": "werden-notre-dame-saint-sauveur-et-saint-lugder"
+"id": "werden-notre-dame-saint-sauveur-et-saint-lugder",
+"tome5_pages": [
+483
+]
 },
 {
 "name": "Wessobrunn, Saints-Pierre-et-Paul",
@@ -39939,7 +45426,10 @@
 ]
 }
 ],
-"id": "wessobrunn-saints-pierre-et-paul"
+"id": "wessobrunn-saints-pierre-et-paul",
+"tome5_pages": [
+483
+]
 },
 {
 "name": "Whitby, Saint-Pierre et Sainte-Hilda",
@@ -40055,7 +45545,10 @@
 }
 ],
 "holdings": [],
-"id": "whitby-saint-pierre-et-sainte-hilda"
+"id": "whitby-saint-pierre-et-sainte-hilda",
+"tome5_pages": [
+483
+]
 },
 {
 "name": "Winchester, Saints -Pierre -et-Paul et Saint-Swithun",
@@ -40179,9 +45672,28 @@
 "ms_ids": [
 "munchen-clm22292"
 ]
+},
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 22272",
+"sigla": [
+"Cic. C. 320.5"
+],
+"date": "s. xii ex.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm22272"
+],
+"volume": "V",
+"printed_page": 483
 }
 ],
-"id": "windberg-notre-dame-saint-sabin-et-sainte-serena"
+"id": "windberg-notre-dame-saint-sabin-et-sainte-serena",
+"tome5_pages": [
+483
+]
 },
 {
 "name": "Wissembourg, Saints-Pierre-et-Paul",
@@ -40227,7 +45739,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-vatlat11506"
+],
+"tome5": {
+"printed_page": 484,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Archivio di San Pietro H. 36",
@@ -40256,7 +45774,13 @@
 "cf": false,
 "ms_ids": [
 "vatican-reglat1703"
+],
+"tome5": {
+"printed_page": 484,
+"evidence": [
+"probably copied there"
 ]
+}
 },
 {
 "shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 91 Weissenburg",
@@ -40273,7 +45797,10 @@
 ]
 }
 ],
-"id": "wissembourg-saints-pierre-et-paul"
+"id": "wissembourg-saints-pierre-et-paul",
+"tome5_pages": [
+484
+]
 },
 {
 "name": "Worcester, Notre-Dame",
@@ -40345,7 +45872,10 @@
 ]
 }
 ],
-"id": "worcester-notre-dame"
+"id": "worcester-notre-dame",
+"tome5_pages": [
+484
+]
 },
 {
 "name": "Worksop, (RADFORD), Notre-Dame et Saint-Cuthbert",
@@ -40370,7 +45900,10 @@
 }
 ],
 "holdings": [],
-"id": "worksop-radford-notre-dame-et-saint-cuthbert"
+"id": "worksop-radford-notre-dame-et-saint-cuthbert",
+"tome5_pages": [
+484
+]
 },
 {
 "name": "Worms, diocèse",
@@ -40455,7 +45988,13 @@
 "cf": false,
 "ms_ids": [
 "oxford-laudlat117"
+],
+"tome5": {
+"printed_page": 485,
+"evidence": [
+"see the printed page"
 ]
+}
 },
 {
 "shelfmark": "Würzburg, Universitâtsbibliothek, M. p. mise. f. 1",
@@ -40484,7 +46023,13 @@
 "cf": false,
 "ms_ids": [
 "wurzburg-mpmisef2"
+],
+"tome5": {
+"printed_page": 485,
+"evidence": [
+"copied there"
 ]
+}
 },
 {
 "shelfmark": "Würzburg, Universitâtsbibliothek, M. p. mise. f. 3",
@@ -40498,10 +46043,115 @@
 "cf": false,
 "ms_ids": [
 "wurzburg-mpmisef3"
+],
+"tome5": {
+"printed_page": 485,
+"evidence": [
+"copied there"
 ]
 }
+},
+{
+"shelfmark": "Bamberg, Staatsbibliothek, Class. 18 (M.V.15)",
+"sigla": [
+"Plaut. Bc. 1"
 ],
-"id": "wurtzbourg-cathedrale-saint-kilien"
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class18mv15"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 29 (M.V.3)",
+"sigla": [
+"Cic. B. 27"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class29mv3"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 361 (Ms. 695)",
+"sigla": [
+"Hor. B. 44"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"einsiedeln-361ms695"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 50.12",
+"sigla": [
+"Cic. C. 133"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"firenze-plut5012"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Würzburg, Universitâtsbibliothek, Fragm. s. c.",
+"sigla": [
+"Cic. C. 585"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wurzburg-fragmsc"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Zürich, Zentralbibliothek, Car. C. 154",
+"sigla": [
+"Hor. B. 242"
+],
+"date": "s. x ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"zurich-carc154"
+],
+"volume": "V",
+"printed_page": 485
+}
+],
+"id": "wurtzbourg-cathedrale-saint-kilien",
+"tome5_pages": [
+485
+]
 },
 {
 "name": "Wurtzbourg, Saint-Étienne",
@@ -40531,7 +46181,10 @@
 ]
 }
 ],
-"id": "wurtzbourg-saint-etienne"
+"id": "wurtzbourg-saint-etienne",
+"tome5_pages": [
+486
+]
 },
 {
 "name": "Xanten, Saint-Victor",
@@ -40620,10 +46273,19 @@
 "cf": false,
 "ms_ids": [
 "london-burney220"
+],
+"tome5": {
+"printed_page": 486,
+"evidence": [
+"copied there"
 ]
 }
+}
 ],
-"id": "york-notre-dame"
+"id": "york-notre-dame",
+"tome5_pages": [
+486
+]
 },
 {
 "name": "Zadar, (ZARA), ville",
@@ -40767,6 +46429,2031 @@
 }
 ],
 "id": "zwiefalten-notre-dame"
+},
+{
+"name": "Affligem, SS-Pierre-et-Paul",
+"place": "AFFLIGEM",
+"dedication": "SS-Pierre-et-Paul",
+"order": "O.S.B.",
+"founded": "1083",
+"diocese": "Cambrai",
+"region": "Belgique : Brabant",
+"see": "",
+"printed_page": 370,
+"pdf_index": 368,
+"volume": "V",
+"id": "affligem-ss-pierre-et-paul",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Gronov. 79",
+"sigla": [
+"Stat. C. 44.5"
+],
+"date": "s. xii",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"leiden-gronov79"
+],
+"volume": "V",
+"printed_page": 370
+}
+],
+"inventories": []
+},
+{
+"name": "Aix-la-Chapelle, cour de Louis le Pieux, empereur d’Occident",
+"place": "AIX-LA-CHAPELLE",
+"dedication": "cour de Louis le Pieux, empereur d’Occident",
+"order": "814-840",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 370,
+"pdf_index": 368,
+"volume": "V",
+"id": "aix-la-chapelle-cour-de-louis-le-pieux-empereur-doccident",
+"back_ref": {
+"volume": "III.1",
+"page": 305
+},
+"holdings": [
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 42 (M.Y.10)",
+"sigla": [
+"Plin. B. 2"
+],
+"date": "s. ix 2/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class42my10"
+],
+"volume": "V",
+"printed_page": 370
+},
+{
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 46 (M.Y.14)",
+"sigla": [
+"Sen. B. 14"
+],
+"date": "s. ix1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bamberg-class46my14"
+],
+"volume": "V",
+"printed_page": 370
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 79",
+"sigla": [
+"Germ. B. 10"
+],
+"date": "s. ix m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-yosslatq79"
+],
+"volume": "V",
+"printed_page": 370
+}
+],
+"inventories": []
+},
+{
+"name": "Arezzo, ville",
+"place": "AREZZO",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 373,
+"pdf_index": 371,
+"volume": "V",
+"id": "arezzo-ville",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Argenteuil, Notre-Dame",
+"place": "ARGENTEUIL",
+"dedication": "Notre-Dame",
+"order": "Bénédictines",
+"founded": "660",
+"diocese": "Paris",
+"region": "France : Seine-et-Oise",
+"see": "",
+"printed_page": 373,
+"pdf_index": 371,
+"volume": "V",
+"id": "argenteuil-notre-dame",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Bari, ville",
+"place": "BARI",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 378,
+"pdf_index": 376,
+"volume": "V",
+"id": "bari-ville",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Bellevaux, Notre-Dame",
+"place": "BELLEVAUX",
+"dedication": "Notre-Dame",
+"order": "Cist.",
+"founded": "1119",
+"diocese": "Besançon",
+"region": "France : Haute-Saône",
+"see": "",
+"printed_page": 380,
+"pdf_index": 378,
+"volume": "V",
+"id": "bellevaux-notre-dame",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Escorial, Real Biblioteca, Q.I.ll",
+"sigla": [
+"Sol. C. 16",
+"Sen. C. 57.5"
+],
+"date": "",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"escorial-qill"
+],
+"volume": "V",
+"printed_page": 380
+}
+],
+"inventories": []
+},
+{
+"name": "Beuerberg, SS-Pierre-et-Paul",
+"place": "BEUERBERG",
+"dedication": "SS-Pierre-et-Paul",
+"order": "can. reg. Aug.",
+"founded": "1121",
+"diocese": "Freising",
+"region": "Allemagne : Bayern",
+"see": "",
+"printed_page": 381,
+"pdf_index": 379,
+"volume": "V",
+"id": "beuerberg-ss-pierre-et-paul",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "München, Universitätsbibliothek, 4° 941",
+"sigla": [
+"Iuv. Cc. 17"
+],
+"date": "s. xii 4/4",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [],
+"volume": "V",
+"printed_page": 381
+}
+],
+"inventories": []
+},
+{
+"name": "Bologne, ville",
+"place": "BOLOGNE",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 381,
+"pdf_index": 379,
+"volume": "V",
+"id": "bologne-ville",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Champagne",
+"place": "CHAMPAGNE",
+"dedication": "",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 387,
+"pdf_index": 385,
+"volume": "V",
+"id": "champagne",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "La Charité, Notre-Dame",
+"place": "La CHARITÉ",
+"dedication": "Notre-Dame",
+"order": "can. reg. Aug., prieuré, puis Cist. en 1133",
+"founded": "1133",
+"diocese": "Besançon",
+"region": "France : Haute-Saône",
+"see": "",
+"printed_page": 387,
+"pdf_index": 385,
+"volume": "V",
+"id": "la-charite-notre-dame",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Roma, Biblioteca Casanatense, 1090",
+"sigla": [
+"Sol. C. 86.5"
+],
+"date": "s. xii ex.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"roma-1090"
+],
+"volume": "V",
+"printed_page": 387
+}
+],
+"inventories": []
+},
+{
+"name": "Chelles, Notre-Dame, St-Georges, Ste-Croix",
+"place": "CHELLES",
+"dedication": "Notre-Dame, St-Georges, Ste-Croix",
+"order": "Bénédictines",
+"founded": "avant 646",
+"diocese": "Paris",
+"region": "France : Seine-et-Marne",
+"see": "",
+"printed_page": 387,
+"pdf_index": 385,
+"volume": "V",
+"id": "chelles-notre-dame-st-georges-ste-croix",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Constance, ville",
+"place": "CONSTANCE",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 394,
+"pdf_index": 392,
+"volume": "V",
+"id": "constance-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Sankt Paul Im Lavanttal, Bibliothek des Benediktinerstifts, 16/1",
+"sigla": [
+"Hyg. B. 31"
+],
+"date": "s. x",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"sanktpaulimlavanttal-161"
+],
+"volume": "V",
+"printed_page": 394
+}
+],
+"inventories": []
+},
+{
+"name": "Doberan, Notre-Dame",
+"place": "DOBERAN",
+"dedication": "Notre-Dame",
+"order": "Cist.",
+"founded": "1171",
+"diocese": "Schwerin",
+"region": "Allemagne : Mecklenburg-Vorpommern",
+"see": "",
+"printed_page": 398,
+"pdf_index": 396,
+"volume": "V",
+"id": "doberan-notre-dame",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Kórnik, Biblioteka Polskiej Akademii Nauk, 628",
+"sigla": [
+"Sen. C. 82.3"
+],
+"date": "s. xii/xiii",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"kornik-628"
+],
+"volume": "V",
+"printed_page": 398
+}
+],
+"inventories": []
+},
+{
+"name": "Eichstätt, cathédrale St-Willibald",
+"place": "EICHSTÄTT",
+"dedication": "cathédrale St-Willibald",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 402,
+"pdf_index": 400,
+"volume": "V",
+"id": "eichstatt-cathedrale-st-willibald",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Wien, Osterreichische Nationalbibliothek, 275",
+"sigla": [
+"Cic. C. 566"
+],
+"date": "s. xi 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wien-275"
+],
+"volume": "V",
+"printed_page": 402
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 268 Gud. lat. (4573)",
+"sigla": [
+"Suet. C. 24"
+],
+"date": "s. xi 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-268gudlat4573"
+],
+"volume": "V",
+"printed_page": 402
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 335 Gud. lat. (4642)",
+"sigla": [
+"Cic. C. 578"
+],
+"date": "s. xi 1/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-335gudlat4642"
+],
+"volume": "V",
+"printed_page": 402
+}
+],
+"inventories": []
+},
+{
+"name": "Essen, Ste-Trinité",
+"place": "ESSEN",
+"dedication": "Ste-Trinité",
+"order": "abbaye de Bénédictines",
+"founded": "873",
+"diocese": "Cologne",
+"region": "Allemagne ; Nordrhein-Westfalen",
+"see": "",
+"printed_page": 403,
+"pdf_index": 401,
+"volume": "V",
+"id": "essen-ste-trinite",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Leipzig, Universitâtsbibliothek, Rep. 1.37",
+"sigla": [
+"Ter. B. 42"
+],
+"date": "s. x/xi",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leipzig-rep137"
+],
+"volume": "V",
+"printed_page": 403
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 54 Gud. lat. (4358)",
+"sigla": [
+"Stat. C. 125"
+],
+"date": "s. xi 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-54gudlat4358"
+],
+"volume": "V",
+"printed_page": 403
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 149 Extrav.",
+"sigla": [
+"Sall. C. 169"
+],
+"date": "s. xi 3/4",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-149extrav"
+],
+"volume": "V",
+"printed_page": 403
+}
+],
+"inventories": []
+},
+{
+"name": "Flaxley, Notre-Dame",
+"place": "FLAXLEY",
+"dedication": "Notre-Dame",
+"order": "Cist.",
+"founded": "1151",
+"diocese": "Hereford",
+"region": "Grande-Bretagne : Gloucestershire",
+"see": "",
+"printed_page": 405,
+"pdf_index": 403,
+"volume": "V",
+"id": "flaxley-notre-dame",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xiii in",
+"pdf_index": 403,
+"printed_page": 405,
+"kind": "inventory",
+"source": "London, British Library, Addit. 49996 [Phillipps 24180]",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
 }
 ]
+},
+{
+"name": "Gandersheim, SS-Anastase-et-Innocent",
+"place": "GANDERSHEIM",
+"dedication": "SS-Anastase-et-Innocent",
+"order": "abbaye de Bénédictines",
+"founded": "852",
+"diocese": "Hildesheim",
+"region": "Allemagne : Niedersachsen",
+"see": "",
+"printed_page": 412,
+"pdf_index": 410,
+"volume": "V",
+"id": "gandersheim-ss-anastase-et-innocent",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Gandersheim, Ev.-luth. Stiftskirchengemeinde, Fragm. s. c",
+"sigla": [
+"Verg. Bc. 24.8"
+],
+"date": "s. ix ex.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"gandersheim-fragmsc"
+],
+"volume": "V",
+"printed_page": 412
+},
+{
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 404.8.4 (15) Novi",
+"sigla": [
+"Verg. B. 283"
+],
+"date": "s. x1",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"wolfenbuttel-4048415novi"
+],
+"volume": "V",
+"printed_page": 412
+}
+],
+"inventories": []
+},
+{
+"name": "Gellone, St-Guilhem-le-Désert",
+"place": "GELLONE",
+"dedication": "St-Guilhem-le-Désert",
+"order": "O.S.B.",
+"founded": "804",
+"diocese": "Lodève",
+"region": "France : Hérault",
+"see": "",
+"printed_page": 412,
+"pdf_index": 410,
+"volume": "V",
+"id": "gellone-st-guilhem-le-desert",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 4841",
+"sigla": [
+"Cato B. 3"
+],
+"date": "s. ix m.",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat4841"
+],
+"volume": "V",
+"printed_page": 412
+}
+],
+"inventories": []
+},
+{
+"name": "Gladbach, Saint-Guy",
+"place": "GLADBACH",
+"dedication": "Saint-Guy",
+"order": "O.S.B.",
+"founded": "vers 793",
+"diocese": "Liège",
+"region": "Allemagne : Rheinland-Westfalen",
+"see": "",
+"printed_page": 413,
+"pdf_index": 411,
+"volume": "V",
+"id": "gladbach-saint-guy",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Mönchengladbach, Münsterarchiv, Hs 39",
+"sigla": [
+"Verg. B. 116.5"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"monchengladbach-hs39"
+],
+"volume": "V",
+"printed_page": 413
+}
+],
+"inventories": []
+},
+{
+"name": "Halberstadt, ville",
+"place": "HALBERSTADT",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 415,
+"pdf_index": 413,
+"volume": "V",
+"id": "halberstadt-ville",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Halle, St-Maurice",
+"place": "HALLE",
+"dedication": "St-Maurice",
+"order": "can. reg. Aug.",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 415,
+"pdf_index": 413,
+"volume": "V",
+"id": "halle-st-maurice",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Leipzig, Universitâtsbibliothek, Rep. I. 36 c",
+"sigla": [
+"Verg. C. 88.5"
+],
+"date": "s. xii ex.",
+"evidence": [
+"later provenance (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"leipzig-repi36c"
+],
+"volume": "V",
+"printed_page": 415
+}
+],
+"inventories": []
+},
+{
+"name": "Hasnon, St-Pierre",
+"place": "HASNON",
+"dedication": "St-Pierre",
+"order": "O.S.B.",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 416,
+"pdf_index": 414,
+"volume": "V",
+"id": "hasnon-st-pierre",
+"back_ref": {
+"volume": "III.2",
+"page": 169
+},
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii2",
+"pdf_index": 414,
+"printed_page": 416,
+"kind": "inventory",
+"source": "Firenze, Biblioteca Laurenziana, San Marco 622",
+"no_classics": false,
+"mentions": [],
+"volume": "V",
+"new": false
+}
+]
+},
+{
+"name": "Helmarshausen, St-Pierre",
+"place": "HELMARSHAUSEN",
+"dedication": "St-Pierre",
+"order": "O.S.B.",
+"founded": "998",
+"diocese": "Paderborn",
+"region": "Allemagne : Nordrhein-Westfalen",
+"see": "",
+"printed_page": 417,
+"pdf_index": 415,
+"volume": "V",
+"id": "helmarshausen-st-pierre",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Herford",
+"place": "HERFORD",
+"dedication": "",
+"order": "abbaye de Bénédictines",
+"founded": "vers 822",
+"diocese": "Paderborn",
+"region": "Allemagne : Nordrhein-Westfalen",
+"see": "",
+"printed_page": 418,
+"pdf_index": 416,
+"volume": "V",
+"id": "herford",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Milano, Biblioteca Ambrosiana, M 12 sup.",
+"sigla": [
+"Hyg. B. 21"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"milano-m12sup"
+],
+"volume": "V",
+"printed_page": 418
+}
+],
+"inventories": []
+},
+{
+"name": "Ivrée, cathédrale",
+"place": "IVRÉE",
+"dedication": "cathédrale",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 420,
+"pdf_index": 418,
+"volume": "V",
+"id": "ivree-cathedrale",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Ivrea, Biblioteca Capitolare, LUI",
+"sigla": [
+"Mart. C. 10"
+],
+"date": "s. xii in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"ivrea-lui"
+],
+"volume": "V",
+"printed_page": 420
+}
+],
+"inventories": []
+},
+{
+"name": "Liessies, St-Lambert",
+"place": "LIESSIES",
+"dedication": "St-Lambert",
+"order": "O.S.B.",
+"founded": "s. viii2",
+"diocese": "Cambrai",
+"region": "France : Nord",
+"see": "",
+"printed_page": 423,
+"pdf_index": 421,
+"volume": "V",
+"id": "liessies-st-lambert",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Oxford, Bodleian Library, Douce 198",
+"sigla": [
+"Cens. C. 4.9"
+],
+"date": "s. xii",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"oxford-douce198"
+],
+"volume": "V",
+"printed_page": 423
+}
+],
+"inventories": []
+},
+{
+"name": "Londres, cathédrale St-Paul",
+"place": "LONDRES",
+"dedication": "cathédrale St-Paul",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 426,
+"pdf_index": 424,
+"volume": "V",
+"id": "londres-cathedrale-st-paul",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "London, British Library, R, oyal 15 C. iii",
+"sigla": [
+"Suet. C. 10"
+],
+"date": "s. xii in.",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"london-oyal15ciii"
+],
+"volume": "V",
+"printed_page": 426
+}
+],
+"inventories": []
+},
+{
+"name": "Mantoue, ville",
+"place": "MANTOUE",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 430,
+"pdf_index": 428,
+"volume": "V",
+"id": "mantoue-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Lucca, Biblioteca Statale, 296",
+"sigla": [
+"Apul. B. 87"
+],
+"date": "s. ix 3/3",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"lucca-296"
+],
+"volume": "V",
+"printed_page": 430
+}
+],
+"inventories": []
+},
+{
+"name": "Mattsee, St-Michel",
+"place": "MATTSEE",
+"dedication": "St-Michel",
+"order": "O.S.B.",
+"founded": "s. viii",
+"diocese": "Passau",
+"region": "Autriche : Salzburg",
+"see": "",
+"printed_page": 431,
+"pdf_index": 429,
+"volume": "V",
+"id": "mattsee-st-michel",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Mattsee, Stiftsbibliothek, Fragm. s. c",
+"sigla": [
+"Verg. B. 111"
+],
+"date": "s. ix 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"mattsee-fragmsc"
+],
+"volume": "V",
+"printed_page": 431
+}
+],
+"inventories": []
+},
+{
+"name": "Milan, ville",
+"place": "MILAN",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 433,
+"pdf_index": 431,
+"volume": "V",
+"id": "milan-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 7900 A",
+"sigla": [
+"Ter. B. 68"
+],
+"date": "s. ix/x",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat7900a"
+],
+"volume": "V",
+"printed_page": 433
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 7900 A",
+"sigla": [
+"Hor. B. 135"
+],
+"date": "s. ix/x",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat7900a"
+],
+"volume": "V",
+"printed_page": 433
+}
+],
+"inventories": []
+},
+{
+"name": "Milan, St-Bartholomée",
+"place": "MILAN",
+"dedication": "St-Bartholomée",
+"order": "église canoniale",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 434,
+"pdf_index": 432,
+"volume": "V",
+"id": "milan-st-bartholomee",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii2 (env. 1164)",
+"pdf_index": 432,
+"printed_page": 434,
+"kind": "inventory",
+"source": "Milano, Biblioteca Ambrosiana, B 27 inf",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Mönchennienburg, Notre-Dame et St-Cyprien",
+"place": "MÖNCHENNIENBURG",
+"dedication": "Notre-Dame et St-Cyprien",
+"order": "O.S.B.",
+"founded": "971",
+"diocese": "Magdebourg",
+"region": "Allemagne : Sachsen-Anhalt",
+"see": "",
+"printed_page": 434,
+"pdf_index": 432,
+"volume": "V",
+"id": "monchennienburg-notre-dame-et-st-cyprien",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Dessau, Stadtbibliothek, HB 1",
+"sigla": [
+"Hor. C. 35"
+],
+"date": "s. x2",
+"evidence": [
+"ex-libris"
+],
+"cf": false,
+"ms_ids": [
+"dessau-hb1"
+],
+"volume": "V",
+"printed_page": 434
+}
+],
+"inventories": []
+},
+{
+"name": "Monte Amiata, St-Sauveur",
+"place": "MONTE AMIATA",
+"dedication": "St-Sauveur",
+"order": "O.S.B.",
+"founded": "vers 743",
+"diocese": "Chiusi",
+"region": "Italie : Toscana",
+"see": "",
+"printed_page": 437,
+"pdf_index": 435,
+"volume": "V",
+"id": "monte-amiata-st-sauveur",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Nevers, ville",
+"place": "NEVERS",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 438,
+"pdf_index": 436,
+"volume": "V",
+"id": "nevers-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "London, British Library, Harley 3091",
+"sigla": [
+"Cic. B. 635"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"london-harley3091"
+],
+"volume": "V",
+"printed_page": 438
+}
+],
+"inventories": []
+},
+{
+"name": "Niederaltaich, St-Maurice",
+"place": "NIEDERALTAICH",
+"dedication": "St-Maurice",
+"order": "O.S.B.",
+"founded": "985",
+"diocese": "Passau",
+"region": "Allemagne : Bayern",
+"see": "",
+"printed_page": 438,
+"pdf_index": 436,
+"volume": "V",
+"id": "niederaltaich-st-maurice",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Nordhausen, Notre-Dame et Ste-Croix",
+"place": "NORDHAUSEN",
+"dedication": "Notre-Dame et Ste-Croix",
+"order": "abbaye de Bénédictines",
+"founded": "s. x",
+"diocese": "Mayence",
+"region": "Allemagne : Thüringen",
+"see": "",
+"printed_page": 439,
+"pdf_index": 437,
+"volume": "V",
+"id": "nordhausen-notre-dame-et-ste-croix",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Bonn, Uniyersitâtsbibliothek, S 251, z (188)",
+"sigla": [
+"Lucan. C. 14"
+],
+"date": "s. xi in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bonn-z188"
+],
+"volume": "V",
+"printed_page": 439
+}
+],
+"inventories": []
+},
+{
+"name": "Paris, St-Germain-des-Prés, Ste-Croix et St-Vincent",
+"place": "PARIS",
+"dedication": "St-Germain-des-Prés, Ste-Croix et St-Vincent",
+"order": "O.S.B.",
+"founded": "s. vi",
+"diocese": "Paris",
+"region": "France : Paris",
+"see": "",
+"printed_page": 441,
+"pdf_index": 439,
+"volume": "V",
+"id": "paris-st-germain-des-pres-ste-croix-et-st-vincent",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Bruxelles, Bibliothèque royale, 2839-2843",
+"sigla": [
+"Sen. B. 27"
+],
+"date": "s. ix 1/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bruxelles-28392843"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 82",
+"sigla": [
+"Cic. A. 3"
+],
+"date": "s. ix in.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"leiden-yosslatf82"
+],
+"volume": "V",
+"printed_page": 441
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 12117",
+"sigla": [
+"Plin. C. 67"
+],
+"date": "1060/1063",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat12117"
+],
+"volume": "V",
+"printed_page": 441
+}
+],
+"inventories": []
+},
+{
+"name": "Passau, ville",
+"place": "PASSAU",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 442,
+"pdf_index": 440,
+"volume": "V",
+"id": "passau-ville",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Pavie, ville",
+"place": "PAVIE",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 442,
+"pdf_index": 440,
+"volume": "V",
+"id": "pavie-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Cremona, ArchiYio Storico Comunale, Framm. s. c",
+"sigla": [
+"Cic. B. 95"
+],
+"date": "s. ix 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"cremona-frammsc"
+],
+"volume": "V",
+"printed_page": 442
+}
+],
+"inventories": []
+},
+{
+"name": "Pegau, St-Jacques-le-Majeur",
+"place": "PEGAU",
+"dedication": "St-Jacques-le-Majeur",
+"order": "O.S.B.",
+"founded": "1096",
+"diocese": "Mersebourg",
+"region": "Allemagne : Sachsen-Anhalt",
+"see": "",
+"printed_page": 442,
+"pdf_index": 440,
+"volume": "V",
+"id": "pegau-st-jacques-le-majeur",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Pistoia, cathédrale St-Zénon",
+"place": "PISTOIA",
+"dedication": "cathédrale St-Zénon",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 443,
+"pdf_index": 441,
+"volume": "V",
+"id": "pistoia-cathedrale-st-zenon",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii 1/4",
+"pdf_index": 441,
+"printed_page": 443,
+"kind": "inventory",
+"source": "Pistoia, Archivio Capitolare, 115-I",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Plympton, SS-Pierre-et-Paul",
+"place": "PLYMPTON",
+"dedication": "SS-Pierre-et-Paul",
+"order": "can. reg. Aug.",
+"founded": "1121",
+"diocese": "Exeter",
+"region": "Grande-Bretagne : Devon",
+"see": "",
+"printed_page": 445,
+"pdf_index": 443,
+"volume": "V",
+"id": "plympton-ss-pierre-et-paul",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii2",
+"pdf_index": 443,
+"printed_page": 445,
+"kind": "will",
+"source": "Oxford, Bodleian Library, James 23 (SC 3860)",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Polirone, St-Benoît",
+"place": "POLIRONE",
+"dedication": "St-Benoît",
+"order": "O.S.B.",
+"founded": "1080",
+"diocese": "Mantoue",
+"region": "Italie : Lombardia, Mantova",
+"see": "",
+"printed_page": 446,
+"pdf_index": 444,
+"volume": "V",
+"id": "polirone-st-benoit",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xi ex",
+"pdf_index": 444,
+"printed_page": 446,
+"kind": "book list",
+"source": "Padova, Biblioteca del Seminario Vescovile, 522",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Quedlinbourg, Notre-Dame, puis St-Servais",
+"place": "QUEDLINBOURG",
+"dedication": "Notre-Dame, puis St-Servais",
+"order": "Bénédictines",
+"founded": "vers 936",
+"diocese": "Halberstadt",
+"region": "Allemagne : Sachsen-Anhalt",
+"see": "",
+"printed_page": 450,
+"pdf_index": 448,
+"volume": "V",
+"id": "quedlinbourg-notre-dame-puis-st-servais",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Halle, Universitâts- und Landesbibliothek Sachsen-Anhalt, Fragm. 86",
+"sigla": [
+"Stat. B. 38"
+],
+"date": "s. x/xi",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"halle-fragm86"
+],
+"volume": "V",
+"printed_page": 450
+}
+],
+"inventories": []
+},
+{
+"name": "Reims, province",
+"place": "REIMS",
+"dedication": "province",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 453,
+"pdf_index": 451,
+"volume": "V",
+"id": "reims-province",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Remiremont",
+"place": "REMIREMONT",
+"dedication": "",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 455,
+"pdf_index": 453,
+"volume": "V",
+"id": "remiremont",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Saint-Paul-en-Carinthie",
+"place": "SAINT-PAUL-EN-CARINTHIE",
+"dedication": "",
+"order": "O.S.B.",
+"founded": "1091",
+"diocese": "Salzbourg",
+"region": "Autriche : Kärnten",
+"see": "",
+"printed_page": 464,
+"pdf_index": 462,
+"volume": "V",
+"id": "saint-paul-en-carinthie",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Sens, ville",
+"place": "SENS",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 469,
+"pdf_index": 467,
+"volume": "V",
+"id": "sens-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Paris, Bibliothèque nationale de France, lat. 6367",
+"sigla": [
+"Cic. C. 385.5"
+],
+"date": "s. xii 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat6367"
+],
+"volume": "V",
+"printed_page": 469
+},
+{
+"shelfmark": "Paris, Bibliothèque nationale, lat. 7647",
+"sigla": [
+"Floril. C. 42"
+],
+"date": "s. xii 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"paris-lat7647"
+],
+"volume": "V",
+"printed_page": 469
+}
+],
+"inventories": []
+},
+{
+"name": "Séu D’Urgell, cathédrale Notre-Dame",
+"place": "SÉU D’URGELL",
+"dedication": "cathédrale Notre-Dame",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 470,
+"pdf_index": 468,
+"volume": "V",
+"id": "seu-durgell-cathedrale-notre-dame",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "1",
+"date": "S. xi1",
+"pdf_index": 468,
+"printed_page": 470,
+"kind": "inventory",
+"source": "Seu d’Urgell, Arxiu Capitular, 2005-FDG (d)",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+},
+{
+"n": "2",
+"date": "A. 1147",
+"pdf_index": 468,
+"printed_page": 470,
+"kind": "inventory",
+"source": "Seu d’Urgell, Arxiu Capitular, 2005",
+"no_classics": false,
+"mentions": [
+{
+"abbr": "Cic.",
+"quote": "I. Tullium de ami[ci]cia",
+"commentary": false,
+"locus": "n° 80",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Cic.",
+"quote": "I. Oratore",
+"commentary": false,
+"locus": "n° 83",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Homer.",
+"quote": "In .I. uolumine Omerum et totum Virgilium",
+"commentary": false,
+"locus": "n° 76",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Hor.",
+"quote": "--- Oracii",
+"commentary": false,
+"locus": "n° 75",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Hor.",
+"quote": "In alio uolumine Salustium et Luchanum et Oracium",
+"commentary": false,
+"locus": "n° 77",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Lucan.",
+"quote": "…Luchanum…",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Pers.",
+"quote": "I. Persium",
+"commentary": false,
+"locus": "n° 82",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sall.",
+"quote": "…Salustium…",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Sall.",
+"quote": "et duo alia uolumina Salustii",
+"commentary": false,
+"locus": "n° 78",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Ter.",
+"quote": "I. Terencium",
+"commentary": false,
+"locus": "n° 79",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Verg.",
+"quote": "Librum Virgilii Eneidos",
+"commentary": false,
+"locus": "n° 73",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+},
+{
+"abbr": "Verg.",
+"quote": "…et totum Virgilium",
+"commentary": false,
+"locus": "",
+"identified_as": "",
+"sigla": [],
+"ms_ids": []
+}
+],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Spire, ville",
+"place": "SPIRE",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 471,
+"pdf_index": 469,
+"volume": "V",
+"id": "spire-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 621",
+"sigla": [
+"Apul. C. 26"
+],
+"date": "s. xi m.",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"munchen-clm621"
+],
+"volume": "V",
+"printed_page": 471
+}
+],
+"inventories": []
+},
+{
+"name": "Steterburg, St-Christophe",
+"place": "STETERBURG",
+"dedication": "St-Christophe",
+"order": "chanoinesses, can. reg. aug., 1142",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 473,
+"pdf_index": 471,
+"volume": "V",
+"id": "steterburg-st-christophe",
+"back_ref": {
+"volume": "III.2",
+"page": 178
+},
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii/xiii (?)",
+"pdf_index": 471,
+"printed_page": 473,
+"kind": "inventory",
+"source": "Wolfenbüttel, Niedersächsisches Landes- und Staatsarchiv, VII B Hs. 365",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": false
+}
+]
+},
+{
+"name": "Strasbourg, ville",
+"place": "STRASBOURG",
+"dedication": "ville",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 473,
+"pdf_index": 471,
+"volume": "V",
+"id": "strasbourg-ville",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Bern, Burgerbibliothek, 257",
+"sigla": [
+"Pers. B. 5"
+],
+"date": "s. x 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-257"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Ottob. lat 1031",
+"sigla": [
+"Ter. C. 97"
+],
+"date": "s. xi 2/3",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-ottoblat1031"
+],
+"volume": "V",
+"printed_page": 473
+},
+{
+"shelfmark": "Cambridge, Trinity College, 0.4.11 (1242)",
+"sigla": [
+"Iuv. B. 18"
+],
+"date": "s. x 2/3",
+"evidence": [
+"probably copied there"
+],
+"cf": false,
+"ms_ids": [
+"cambridge-04111242"
+],
+"volume": "V",
+"printed_page": 473
+}
+],
+"inventories": []
+},
+{
+"name": "Vauluisant, Notre-Dame",
+"place": "VAULUISANT",
+"dedication": "Notre-Dame",
+"order": "Cist.",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 478,
+"pdf_index": 476,
+"volume": "V",
+"id": "vauluisant-notre-dame",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Auxerre, Bibliothèque municipale, 91",
+"sigla": [
+"Dares C. 3"
+],
+"date": "s. xii 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"auxerre-91"
+],
+"volume": "V",
+"printed_page": 478
+},
+{
+"shelfmark": "Bern, Burgerbibliothek, 225",
+"sigla": [
+"Sen. C. 20"
+],
+"date": "s. xii 3/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"bern-225"
+],
+"volume": "V",
+"printed_page": 478
+}
+],
+"inventories": []
+},
+{
+"name": "Verdun, Saint-Vanne",
+"place": "VERDUN",
+"dedication": "Saint-Vanne",
+"order": "O.S.B.",
+"founded": "Vers 952",
+"diocese": "Verdun",
+"region": "France : Meuse",
+"see": "",
+"printed_page": 479,
+"pdf_index": 477,
+"volume": "V",
+"id": "verdun-saint-vanne",
+"back_ref": null,
+"holdings": [],
+"inventories": []
+},
+{
+"name": "Waltham, Ste-Croix et St-Laurent",
+"place": "WALTHAM",
+"dedication": "Ste-Croix et St-Laurent",
+"order": "can. reg. Aug.",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 481,
+"pdf_index": 479,
+"volume": "V",
+"id": "waltham-ste-croix-et-st-laurent",
+"back_ref": {
+"volume": "III.2",
+"page": 180
+},
+"holdings": [
+{
+"shelfmark": "Princeton, University Library, Garrett 114",
+"sigla": [
+"Sen. C. 199.5",
+"Sen. C. 199.7"
+],
+"date": "s. xii2-xii/xii",
+"evidence": [
+"later ex-libris (after s. xii)"
+],
+"cf": false,
+"ms_ids": [
+"princeton-garrett114"
+],
+"volume": "V",
+"printed_page": 481
+}
+],
+"inventories": [
+{
+"n": "",
+"date": "S. xii/xiii",
+"pdf_index": 479,
+"printed_page": 481,
+"kind": "inventory",
+"source": "London, Newham Museum Service, MS LD PEM AD/AY 0001",
+"no_classics": false,
+"mentions": [],
+"volume": "V",
+"new": false
+}
+]
+},
+{
+"name": "Welbeck, St-Jacques",
+"place": "WELBECK",
+"dedication": "St-Jacques",
+"order": "Praem.",
+"founded": "1155",
+"diocese": "York",
+"region": "Grande-Bretagne : Nottinghamshire",
+"see": "",
+"printed_page": 482,
+"pdf_index": 480,
+"volume": "V",
+"id": "welbeck-st-jacques",
+"back_ref": null,
+"holdings": [],
+"inventories": [
+{
+"n": "",
+"date": "S. xii ex",
+"pdf_index": 480,
+"printed_page": 482,
+"kind": "inventory",
+"source": "Cambridge, St John’s College, 9-FDG(f)",
+"no_classics": true,
+"mentions": [],
+"volume": "V",
+"new": true
+}
+]
+},
+{
+"name": "Worms, cathédrale St-Pierre",
+"place": "WORMS",
+"dedication": "cathédrale St-Pierre",
+"order": "",
+"founded": "",
+"diocese": "",
+"region": "",
+"see": "",
+"printed_page": 485,
+"pdf_index": 483,
+"volume": "V",
+"id": "worms-cathedrale-st-pierre",
+"back_ref": null,
+"holdings": [
+{
+"shelfmark": "Berlin, Staatsbibliothek Preussischer Kulturbesitz, lat. 4° 310",
+"sigla": [
+"Pers. C. 3"
+],
+"date": "s. x/xi",
+"evidence": [
+"see the printed page"
+],
+"cf": false,
+"ms_ids": [
+"berlin-lat4310"
+],
+"volume": "V",
+"printed_page": 485
+},
+{
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Palat. lat 1615",
+"sigla": [
+"Plaut. B. 14"
+],
+"date": "s. xi 1/4",
+"evidence": [
+"copied there"
+],
+"cf": false,
+"ms_ids": [
+"vatican-palatlat1615"
+],
+"volume": "V",
+"printed_page": 485
+}
+],
+"inventories": []
+}
+],
+"sources": {
+"V": {
+"volume": "V",
+"year": 2020,
+"persee": "https://www.persee.fr/doc/dirht_0073-8212_2020_cat_90_1_1266",
+"anchor": "dirht_0073-8212_2020_cat_90_1_T1",
+"pages": "369-486"
+}
+}
 }

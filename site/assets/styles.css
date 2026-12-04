@@ -304,6 +304,9 @@ table.tbl th { font-family: var(--sans); font-size: .74rem; text-transform: uppe
 .ev { display: inline-block; font-family: var(--sans); font-size: .66rem; padding: .02rem .38rem; margin: 0 .15rem;
   border-radius: 2px; background: var(--ok); color: #fff; }
 .ev.later { background: transparent; color: var(--ink-soft); box-shadow: inset 0 0 0 1px var(--line-2); }
+.ev.t5 { background: transparent; color: var(--accent-2); box-shadow: inset 0 0 0 1px var(--accent-2); }
+.rec.withdrawn .sm { text-decoration: line-through; text-decoration-color: var(--ink-soft); }
+.rec.withdrawn .sm a { color: var(--ink-soft); }
 .provlist { padding-left: 1.1rem; }
 .provlist li { margin: .25rem 0; }
 .legend { border-left: 3px solid var(--line-2); padding-left: .7rem; }
