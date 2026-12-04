@@ -244,7 +244,7 @@ tac-ann,Tac.,Tacitus,899,ann.,Annales,381,Annales,https://www.trismegistos.org/a
 tac-agr,Tac.,Tacitus,899,Agr.,De uita Iulii Agricolae,4409,Agricola,https://www.trismegistos.org/authorwork/4409,Q1244446,1351/1,,1,0
 tac-hist,Tac.,Tacitus,899,hist.,Historiae,494,Historiae,https://www.trismegistos.org/authorwork/494,Q1247073,1351/4,,1,0
 ter-andr,Ter.,Terence,906,Andr.,Andria,1022,Andria,https://www.trismegistos.org/authorwork/1022,Q1233645,134/1,,94,7
-ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,93,5
+ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,92,5
 ter-haut,Ter.,Terence,906,Haut.,Heauton timorumenos,1218,Heauton timoroumenos,https://www.trismegistos.org/authorwork/1218,Q678909,134/2,,85,3
 ter-ad,Ter.,Terence,906,Ad.,Adelphoe,5834,Adelphoe,https://www.trismegistos.org/authorwork/5834,Q355342,134/6,,79,4
 ter-hec,Ter.,Terence,906,Hec.,Hecyra,5836,Hecyra,https://www.trismegistos.org/authorwork/5836,Q545258,134/5,,78,3
@@ -257,9 +257,9 @@ val-max-facta-et-dicta,Val. Max.,Valerius Maximus,951,facta et dicta,Facta et di
 varro-ling,Varro,Varro,953,ling.,De lingua Latina,486,De lingua Latina,https://www.trismegistos.org/authorwork/486,Q3704127,684/1,,2,0
 varro-prou,Varro,Varro,,prou.,Prouerbia (Ps.-Varro),,,,,,,2,0
 varro-rust,Varro,Varro,953,rust.,Res rusticae,5336,Res rusticae,https://www.trismegistos.org/authorwork/5336,,,,1,0
-verg-aen,Verg.,Virgil,958,Aen.,Aeneis,1078,Aeneis,https://www.trismegistos.org/authorwork/1078,Q60220,690/3,,281,22
-verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,188,13
-verg-ecl,Verg.,Virgil,958,ecl.,Eclogae (Bucolica),1042,Bucolica,https://www.trismegistos.org/authorwork/1042,Q546203,690/1,,166,15
+verg-aen,Verg.,Virgil,958,Aen.,Aeneis,1078,Aeneis,https://www.trismegistos.org/authorwork/1078,Q60220,690/3,,280,21
+verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,187,13
+verg-ecl,Verg.,Virgil,958,ecl.,Eclogae (Bucolica),1042,Bucolica,https://www.trismegistos.org/authorwork/1042,Q546203,690/1,,165,15
 verg-moret,Verg.,Virgil,5098,moret.,Moretum,5965,Moretum,https://www.trismegistos.org/authorwork/5965,,,,26,0
 verg-culex,Verg.,Virgil,5098,culex,Culex,5962,Culex,https://www.trismegistos.org/authorwork/5962,,,,23,0
 verg-copa,Verg.,Virgil,5098,copa,Copa,5964,Copa,https://www.trismegistos.org/authorwork/5964,,,,20,0

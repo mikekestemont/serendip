@@ -30,7 +30,7 @@ TRIER,Stadtbibliothek,Stadtbibliothek,26
 NAPOLI,Biblioteca Nazionale,Biblioteca Nazionale,25
 ESCORIAL,Real Biblioteca,Real Biblioteca,25
 BERLIN,Deutsche Staatsbibliothek,Deutsche Staatsbibliothek,24
-MONTE CASSINO,Biblioteca dei Monumento Nazionale,Biblioteca dei Monumento Nazionale,23
+MONTE CASSINO,Biblioteca dei Monumento Nazionale,Biblioteca del Monumento Nazionale,23
 EINSIEDELN,Stiftsbibliothek,Stiftsbibliothek,23
 KØBENHAVN,Det kongelige Bibliotek,Det kongelige Bibliotek,23
 WIEN,Ôsterreichische Nationalbibliothek,Österreichische Nationalbibliothek,22
@@ -341,7 +341,7 @@ LYON,Bibliothèque de la Ville,Bibliothèque de la Ville,1
 MILANO,Biblioteca Nazionale Braidense,Biblioteca Nazionale Braidense,1
 NAPOLI,Bîblioteca Nazionale,Biblioteca Nazionale,1
 OXFORD,"Bodleian Library, Canon, class","Bodleian Library, Canon. Class",1
-PARIS,Bibliothèque de PArsenal,Bibliothèque de PArsenal,1
+PARIS,Bibliothèque de PArsenal,Bibliothèque de l’Arsenal,1
 POMMERSFELDEN,Graîlich Schônbornsche Bibliothek,Gräflich Schönbornsche Bibliothek,1
 PRAHA,Statni knihovna CSR,Státní knihovna ČSR,1
 SEVILLA,Blblioteca Colombina,Biblioteca Colombina,1
@@ -353,19 +353,19 @@ VATICAN,Chigi H. V. 144,Biblioteca Apostolica Vaticana,1
 VATICAN,Chigi H. VI. 179,Biblioteca Apostolica Vaticana,1
 VATICAN,Beg. lat,Biblioteca Apostolica Vaticana,1
 VATICAN,B eg. lat,Biblioteca Apostolica Vaticana,1
-VENEZIA,"Biblioteca Marciana, Cl. 6","Biblioteca Marciana, Cl. 10",1
-VENEZIA,"Biblioteca Marciana, Cl. 14","Biblioteca Marciana, Cl. 10",1
-WOLFENBÜTTEL,Herzog-August-Bibbothek,Herzog-August-Bibbothek,1
+VENEZIA,"Biblioteca Marciana, Cl. 6","Biblioteca Marciana, Cl. 6",1
+VENEZIA,"Biblioteca Marciana, Cl. 14","Biblioteca Marciana, Cl. 14",1
+WOLFENBÜTTEL,Herzog-August-Bibbothek,Herzog-August Bibliothek,1
 WORCESTER,"Cathedral Library, Add. 67","Cathedral Library, Add. 67",1
 KÖLN,Erzbischôfliche Diozesan-und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
 KÖLN,Erzbischôfliche Diôzesan-imd Dombibliothek,Erzbischöfliche Diözesan-imd Dombibliothek,1
 VATICAN,Borghese 57-11,Biblioteca Apostolica Vaticana,1
-VENEZIA,"Biblioteca Marciana, Cl. 11","Biblioteca Marciana, Cl. 10",1
+VENEZIA,"Biblioteca Marciana, Cl. 11","Biblioteca Marciana, Cl. 11",1
 CAVA DEI TIRRENI,Biblioteca del Monastero della SS. Trinità,Biblioteca del Monastero della SS. Trinità,1
 EXETER,Cathedral Library,Cathedral Library,1
 KÖLN,Erzbischëfliche Diozesan-und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
 BERLIN,Deutsche Staatsbliothek,Deutsche Staatsbibliothek,1
-VENEZIA,"Biblioteca Marciana, Cl. 1","Biblioteca Marciana, Cl. 10",1
+VENEZIA,"Biblioteca Marciana, Cl. 1","Biblioteca Marciana, Cl. 1",1
 LENINGRAD,"Publichnaïa Bibliotheka, Class","Publichnaïa Bibliotheka, Class",1
 DARMSTADT,Hessische Landcsbibliothek,Hessische Landcsbibliothek,1
 WÜRZBURG,"Universitâtsbibliothek, Fragmentensamml.","Universitätsbibliothek, Fragmentensamml.",1
@@ -381,7 +381,7 @@ ROMA,Bibüoteca Angelica,Biblioteca Angelica,1
 PRAHA,Stâtnî knihovna CSR,Státní knihovna ČSR,1
 REGENSBURG,Bisclibfliche Zentralbibliothek,Bisclibfliche Zentralbibliothek,1
 TORINO,Biblîoteca Nazionale,Biblioteca Nazionale,1
-WOLFENBÜTTEL,Ilerzog-August-Bibliotliek,Ilerzog-August-Bibliotliek,1
+WOLFENBÜTTEL,Ilerzog-August-Bibliotliek,Herzog-August Bibliothek,1
 AMSTERDAM,Uniyersiteitsbibliotheek,Universiteitsbibliotheek,1
 BASEL,Offentliche Bibliothek der Uniyersitât,Öffentliche Bibliothek der Universität,1
 BONN,"Universitâtsbibliothek, 241","Universitätsbibliothek, 241",1
@@ -456,7 +456,7 @@ PAVIA,Biblioteca universitaria,Biblioteca Universitaria,1
 SAVIGNANO DI ROMAGNO,Biblioteca Comunale,Biblioteca Comunale,1
 WOLFENBÜTTEL,"Herzog-August Bibliothek, 404.1 (1","Herzog-August Bibliothek, 404.1 (1",1
 PRAHA,Stâtm knihovna ÛSR,Státní knihovna ČSR,1
-VENEZIA,"Biblioteca Marciana, cl. 14","Biblioteca Marciana, Cl. 10",1
+VENEZIA,"Biblioteca Marciana, cl. 14","Biblioteca Marciana, Cl. 14",1
 WIEN,Üsterreichische Nationalbibliothek,Österreichische Nationalbibliothek,1
 KRIVOKLÁT,Zameckâ knihovna,Zámecká knihovna,1
 ROMA,Biblioteca Vallicclliana,Biblioteca Vallicelliana,1
@@ -503,8 +503,8 @@ KUES,St. Nikolaus - Hospital,St. Nikolaus-Hospital,1
 LONDON,University of London Library,University of London Library,1
 OXFORD,St. John’s College,St. John’s College,1
 PARIS,"Archives nationales, AB XIX 1734 (4/2","Archives nationales, AB XIX 1734 (4/2",1
-PARIS,Bibliothèque de P Arsenal,Bibliothèque de PArsenal,1
-PARIS,Bibliothèque de l’Arsenal,Bibliothèque de PArsenal,1
+PARIS,Bibliothèque de P Arsenal,Bibliothèque de l’Arsenal,1
+PARIS,Bibliothèque de l’Arsenal,Bibliothèque de l’Arsenal,1
 SALZBURG,Stiftsbibliothek St. Peter,Stiftsbibliothek St. Peter,1
 SOISSONS,Bibliothèque municipale,Bibliothèque municipale,1
 VATICAN,Reg. lat. 1637,Biblioteca Apostolica Vaticana,1
@@ -535,7 +535,7 @@ ROMA,"Biblioteca Vallicelliana, C.97","Biblioteca Vallicelliana, C.97",1
 TORTOSA,Archivo Capitular de la Catedral,Archivo Capitular de la Catedral,1
 VATICAN,Chigi H. VI. 209,Biblioteca Apostolica Vaticana,1
 WORCESTER,Cathedral Library,Cathedral Library,1
-LONDON,"British Library, R","British Library, R",1
+LONDON,"British Library, R",British Library,1
 SAN MARINO (Calif.),Huntington Library,Huntington Library,1
 FIRENZE (IESI),Biblioteca del Conte Baldeschi-Balleani,Biblioteca del Conte Baldeschi-Balleani,1
 ADMONT,Stiîtsbibliothek,Stiftsbibliothek,1
@@ -586,7 +586,7 @@ OSLO,The Schøyen Collection,The Schøyen Collection,1
 URBANA,"University ol Illinois, World Heritage Museum","University ol Illinois, World Heritage Museum",1
 VATICAN,Rossi 503,Biblioteca Apostolica Vaticana,1
 VATICAN,Vat. gr,Biblioteca Apostolica Vaticana,1
-VENEZIA,"Biblioteca Marciana, Cl. 12","Biblioteca Marciana, Cl. 10",1
+VENEZIA,"Biblioteca Marciana, Cl. 12","Biblioteca Marciana, Cl. 12",1
 VIC,Archivo Capitular,Archivo Capitular,1
 VORAU,Stiîtsbibliothek,Stiftsbibliothek,1
 WIEN,Ôsterreichisclie Nationalbibliothek,Österreichische Nationalbibliothek,1
@@ -603,7 +603,7 @@ BERN,Bnrgerbibliothek,Burgerbibliothek,1
 WIEN,Üsterreicliisclie Nationalbibliothek,Österreichische Nationalbibliothek,1
 ZÜRICH,Zentralbiblîothek,Zentralbibliothek,1
 FIRENZE,Biblioteea Nazionale Centrale,Biblioteca Nazionale Centrale,1
-LONDON,"Inner Temple, The Petyt Collection, Ms. 511","Inner Temple, The Petyt Collection, Ms. 511",1
+LONDON,"Inner Temple, The Petyt Collection, Ms. 511",Inner Temple Library,1
 MODENA,Biblioteca Estense e Universitaria,Biblioteca Estense e Universitaria,1
 TRIER,"Bistumsarchiv, Abt. 95","Bistumsarchiv, Abt. 95",1
 TRIER,Bistumsarckiv,Bistumsarchiv,1
@@ -631,7 +631,7 @@ TORONTO,The Bergendal Collection,The Bergendal Collection,1
 KRAKÓW,Biblioteka Czartoryskich,Biblioteka Czartoryskich,1
 OLOMOUC,Statni oblastni archiv opava,Statni oblastni archiv opava,1
 GOSLAR,Stadtarchiv,Stadtarchiv,1
-SANKT GALLEN,"Stiftsbibliothek, 1394","Stiftsbibliothek, 1396",1
+SANKT GALLEN,"Stiftsbibliothek, 1394",Stiftsbibliothek,1
 LONDON,Maggs Bros Ltd. [1980],Maggs Bros Ltd. [1980],1
 MERSEBURG,Stiftsbibliothek,Stiftsbibliothek,1
 NAPOLI,Biblioteca della Pontificia Facoltà Teologica delPItalia meridionale,Biblioteca della Pontificia Facoltà Teologica dell’Italia meridionale,1
@@ -709,7 +709,7 @@ MILANO,Biblioteca Braidense,Biblioteca Braidense,1
 NEW YORK,Columbia University Library,Columbia University Library,1
 PRAHA,Národní knihovna,Národní knihovna,1
 PAMPLONA,Biblioteca de la Catedral,Biblioteca de la Catedral,1
-HOLKHAM HALL LIBRARY,303,303,1
+HOLKHAM HALL,303,Library,1
 MÖNCHENGLADBACH,Münsterarchiv,Münsterarchiv,1
 NEW HAVEN,"Yale University Library, Beinecke Library, Marc Antoine Muret","Yale University Library, Beinecke Library, Marc Antoine Muret",1
 TOKYO,Takamiya Collection,Takamiya Collection,1

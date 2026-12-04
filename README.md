@@ -71,6 +71,12 @@ manuscripts, the holding library's own catalogue: 1,319 manuscripts have a
 IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
+**Hand corrections.** Reviewable tables in `data/authorities/`:
+`place_overrides.csv` and `library_overrides.csv` (OCR'd names),
+`shelfmark_overrides.csv` (city, library and shelfmark split into the wrong
+fields), and `library_additions.csv` (provenances and inventory entries
+reported outside Munk Olsen, shown apart from his data with their source).
+
 **Known gaps.** `data/lacunae.csv` lists what Serendip does not (yet) cover:
 authors outside Munk Olsen's scope with candidate manuscript censuses,
 reviewers' corrections, provenances to add and known data errors, for future

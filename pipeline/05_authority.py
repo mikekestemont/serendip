@@ -85,6 +85,18 @@ def load_overrides():
             if row.get("city") and row.get("raw_library") and row.get("canonical_library"):
                 lib[(row["city"], row["raw_library"])] = row["canonical_library"]
     return place, lib
+def load_shelf_overrides():
+    """Hand corrections where the parse put city, library and shelfmark in the
+    wrong fields: (raw city, raw library, raw shelfmark) -> (city, library, shelfmark)."""
+    out = {}
+    f = os.path.join(AUTH, "shelfmark_overrides.csv")
+    if os.path.exists(f):
+        for row in csv.DictReader(open(f, encoding="utf-8")):
+            out[(row["raw_city"], row["raw_library"], row["raw_shelfmark"])] = (
+                row["city"], row["library"], row["shelfmark"])
+    return out
+
+
 # libraries that these merged-in cities actually name (so we don't lose them)
 CITY_ABSORBED_LIB = {
     "ANTWERPEN Museum Plantin-Moretus": "Museum Plantin-Moretus",
@@ -126,6 +138,9 @@ LIB_OCR_FIX = [
     (r"metropolitnî kapituli", "metropolitní kapituly"), (r"\bÔsterreichische", "Österreichische"),
     (r"(?<=\w)-und\b", "- und"), (r"Sachsen Anhalt", "Sachsen-Anhalt"),
     (r"\bStads- ?o[fî] ", "Stads- of "), (r"\bConmnale\b", "Comunale"),
+    # found by the OCR pilot of 2026-12-04, checked against page images
+    (r"\bde PArsenal\b", "de l’Arsenal"), (r"\bdei Monumento\b", "del Monumento"),
+    (r"\bIlerzog\b", "Herzog"), (r"\bBibliot(?:li|b)ek\b|\bBibbothek\b", "Bibliothek"),
 ]
 
 
@@ -350,6 +365,10 @@ def fix_v_as_y(sm):
                   lambda m: m.group(0).replace("Y", "V"), sm)
 
 
+def _is_roman(t):
+    return bool(t) and re.fullmatch(r"M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})", t.upper()) is not None
+
+
 def fix_shelf_ocr(sm):
     """Display-only OCR repairs of a shelfmark, besides V-as-Y:
     'Voss. lat. 0. 79' -> 'Voss. lat. O. 79' (zero for the octavo O),
@@ -358,15 +377,42 @@ def fix_shelf_ocr(sm):
     if not sm:
         return sm
     sm = fix_v_as_y(sm)
+    # lower-case roman numerals with v read as y ('Royal 15 A. yi' = vi)
+    sm = re.sub(r"(?<![A-Za-z])(?=[ivx]*y)[ivxy]{2,}(?![A-Za-z])",
+                lambda m: m[0].replace("y", "v") if _is_roman(m[0].replace("y", "v")) else m[0], sm)
+    # I read as L in a damaged roman numeral ('398-VIL' = VII, 'L.IIL13' = L.III.13)
+    sm = re.sub(r"\b([IVX]+)L(?=\d)", r"\1I.", sm)
+    sm = re.sub(r"(?<![A-Za-z])[IVX]+L+(?![A-Za-z])",
+                lambda m: m[0].replace("L", "I") if not _is_roman(m[0]) and _is_roman(m[0].replace("L", "I")) else m[0], sm)
+    sm = re.sub(r"\bVHI\.", "VIII.", sm)                 # 'VHI.H.ll' = VIII.H.11 (Praha)
+    sm = re.sub(r"\b([IVX]+)L([A-Z])\.", r"\1I.\2.", sm)  # 'VIILH.9' = VIII.H.9
+    sm = re.sub(r"\bFragm\. Ill /", "Fragm. III/", sm)
+    sm = re.sub(r"(?<=\b[A-Z]\.)ll\b|(?<=[IVX]\.)ll\b", "11", sm)   # 'Dd.IV.ll', 'IV.Q.ll' = .11
+    sm = re.sub(r"\bBoyal\b", "Royal", sm)
+    sm = re.sub(r"\bEgerton 332 3- ", "Egerton 3323-", sm)
     sm = re.sub(r"\b(Voss\.\s*lat\.\s*)0\.", r"\1O.", sm)
     sm = re.sub(r"\b(Vat|Reg|Ottob|Pal|Urb|Barb|Ross|Chig)\.\s*Iat\b", r"\1. lat", sm)
     sm = re.sub(r"\b(lat\.?\s*)(\d) (\d{3})\b", r"\1\2\3", sm)
+    # found by the OCR pilot of 2026-12-04, each checked against page images
+    sm = re.sub(r"^62\.5\. Aug\. 4\S* \(3661\)$", "52.5 Aug. 4° (3561)", sm)   # Lucan. C. 199
+    sm = re.sub(r"\bSJII\.", "S.III.", sm)                                    # Escorial S.III.5
+    sm = re.sub(r"(?<=\.[A-Z]\.)I1\b", "11", sm)                              # Napoli IV.C.11
+    sm = re.sub(r"FDG(\s*)\(([^)]*)\)",                                       # FDG(f), FDG (d + f)
+                lambda m: "FDG" + m[1] + "(" + re.sub(r"\s-f\s", " + ", re.sub(r"[ÎîïÏ]", "f", m[2])) + ")", sm)
+    sm = re.sub(r"\bMise\.(?=\s*\d)", "Misc.", sm)                            # Holkham Misc.
+    sm = re.sub(r"\bExtray\b", "Extrav", sm)                                  # Wolfenbüttel Extrav.
+    sm = re.sub(r"\bCony\.(?=\s*Soppr)", "Conv.", sm)                         # Conv. Soppr.
+    sm = re.sub(r"\b[YV]itt\. Email\.", "Vitt. Eman.", sm)                    # Vitt. Eman.
+    sm = re.sub(r"(?<=\s)([248])\s?(?:[»«]|<>)", r"\1°", sm)                  # 4° / 8° format
+    sm = re.sub(r"(?<=-)VH\b", "VII", sm)                                     # Amplon. 2° 9 a-VII
+    sm = re.sub(r"\(co(?:il|li)\.", "(coll.", sm)                              # Marciana (coll. ...)
     return sm
 
 
 def main():
     notices = json.load(open(os.path.join(RAW, "notices_parsed.json"), encoding="utf-8"))
     place_over, lib_over = load_overrides()
+    shelf_over = load_shelf_overrides()
 
     # ---- repair Vatican-style shelfmarks & absorbed-library cities ----
     for n in notices:
@@ -394,9 +440,15 @@ def main():
         else:
             n["library"] = fix_library_ocr(n["shelf_library_raw"])
             n["shelfmark"] = n["shelf_shelfmark_raw"]
+        ov = shelf_over.get((raw_city, n["shelf_library_raw"], n["shelf_shelfmark_raw"]))
+        if ov:
+            n["city"], n["library"], n["shelfmark"] = ov
 
         # finalise element: prefer one found in stage 4; else strip it here
         # (Vatican fonds carry the element inside the reassembled shelfmark)
+        # element 'VII' read as 'VH' was not recognised, so the element stayed in
+        # the shelfmark and split it from its volume (OCR pilot, 2026-12-04)
+        n["shelfmark"] = re.sub(r"-VH$", "-VII", n["shelfmark"] or "")
         bare, _eraw, ecanon, part = elements.split_element(n["shelfmark"])
         n["element"] = n.get("shelf_element") or ecanon or part
         n["shelfmark"] = bare
@@ -439,6 +491,10 @@ def main():
             folded = strip_diacritic_noise(lib)
             match = None
             for rep in reps:
+                # never merge names that differ in their digits (Marciana Cl. 10
+                # vs Cl. 14, Stiftsbibliothek 1394 vs 1396): those are shelfmark parts
+                if re.sub(r"\D", "", lib) != re.sub(r"\D", "", rep):
+                    continue
                 if folded == strip_diacritic_noise(rep) or \
                    levenshtein(folded, strip_diacritic_noise(rep)) <= 2:
                     match = rep

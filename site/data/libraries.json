@@ -4737,7 +4737,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Escorial, Real Biblioteca, Q.I.ll",
+"shelfmark": "Escorial, Real Biblioteca, Q.I.11",
 "sigla": [
 "Sol. C. 16",
 "Sen. C. 57.5"
@@ -6208,7 +6208,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420-VH",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420",
 "sigla": [
 "Ter. Bc. 9"
 ],
@@ -6218,7 +6218,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm14420vh"
+"munchen-clm14420"
 ]
 }
 ],
@@ -7949,7 +7949,7 @@
 ]
 },
 {
-"shelfmark": "London, Inner Temple, The Petyt Collection, Ms. 511, Toi. 10",
+"shelfmark": "London, Inner Temple Library, Petyt 511.10",
 "sigla": [
 "Cic. C. 260.5"
 ],
@@ -7959,7 +7959,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-toi10"
+"london-petyt51110"
 ],
 "volume": "V",
 "printed_page": 385
@@ -8166,7 +8166,7 @@
 ]
 },
 {
-"shelfmark": "London, British Library, Royal 15 A. yi",
+"shelfmark": "London, British Library, Royal 15 A. vi",
 "sigla": [
 "Cic. C. 253"
 ],
@@ -13817,7 +13817,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Oxford, Bodleian Library, Laud. Mise. 350",
+"shelfmark": "Oxford, Bodleian Library, Laud. Misc. 350",
 "sigla": [
 "Sen. C. 134"
 ],
@@ -14279,7 +14279,7 @@
 }
 },
 {
-"shelfmark": "Oxford, Bodleian Library, Holkham Mise. 34",
+"shelfmark": "Oxford, Bodleian Library, Holkham Misc. 34",
 "sigla": [
 "Caes. C. 11"
 ],
@@ -16202,7 +16202,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Paris, Bibliothèque de PArsenal, 1086",
+"shelfmark": "Paris, Bibliothèque de l’Arsenal, 1086",
 "sigla": [
 "Sen. C. 142"
 ],
@@ -19266,7 +19266,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 4.11.Aug. 4<> (2942)",
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 4.11.Aug. 4° (2942)",
 "sigla": [
 "Cic. C. 573"
 ],
@@ -19280,7 +19280,7 @@
 ]
 },
 {
-"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 4.11.Aug. 4<> (2942)",
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 4.11.Aug. 4° (2942)",
 "sigla": [
 "Ov. C. 184"
 ],
@@ -19322,7 +19322,7 @@
 ]
 },
 {
-"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 61.12. Aug. 4«(3552)",
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 51.12.Aug. 4°(3552)",
 "sigla": [
 "Sall. C. 166"
 ],
@@ -19332,7 +19332,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"wolfenbuttel-6112aug43552"
+"wolfenbuttel-5112aug43552"
 ]
 },
 {
@@ -19365,7 +19365,7 @@
 ]
 },
 {
-"shelfmark": "Wolfenbüttel, Herzog-August-Bibbothek, 51.12.Aug. 4«(3552)",
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 51.12.Aug. 4°(3552)",
 "sigla": [
 "Cic. C. 574"
 ],
@@ -20000,7 +20000,7 @@
 ]
 },
 {
-"shelfmark": "Kremsmünster, Stiftsbibliothek, Fragm. Ill /156",
+"shelfmark": "Kremsmünster, Stiftsbibliothek, Fragm. III/156",
 "sigla": [
 "Verg. Cc. 31"
 ],
@@ -25401,7 +25401,9 @@
 "locus": "1. 20",
 "identified_as": "Wolfenbüttel, Herzog-August Bibliothek, 52.5. Aug. 4° (3561)",
 "sigla": [],
-"ms_ids": []
+"ms_ids": [
+"wolfenbuttel-625aug43661"
+]
 },
 {
 "abbr": "Sen.",
@@ -25515,7 +25517,7 @@
 ]
 },
 {
-"shelfmark": "Monte Cassino, Biblioteca dei Monumento Nazionale, 361 P",
+"shelfmark": "Monte Cassino, Biblioteca del Monumento Nazionale, 361 P",
 "sigla": [
 "Frontin. C. 1"
 ],
@@ -25601,7 +25603,7 @@
 ]
 },
 {
-"shelfmark": "Monte Cassino, Biblioteca dei Monumento Nazionale, 97 Y",
+"shelfmark": "Monte Cassino, Biblioteca del Monumento Nazionale, 97 Y",
 "sigla": [
 "Apul. B. 88"
 ],
@@ -26735,7 +26737,7 @@
 }
 },
 {
-"shelfmark": "København, Det kgl. Bibliotek, Gl. kgl. S. 1905 4<>",
+"shelfmark": "København, Det kgl. Bibliotek, Gl. kgl. S. 1905 4°",
 "sigla": [
 "Cic. C. 184"
 ],
@@ -26749,7 +26751,7 @@
 ]
 },
 {
-"shelfmark": "København, Det kgl. Bibliotek, Gl. kgl. S. 2000 4«",
+"shelfmark": "København, Det kgl. Bibliotek, Gl. kgl. S. 2000 4°",
 "sigla": [
 "Cic. C. 188"
 ],
@@ -30628,7 +30630,7 @@
 ]
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420-VH",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14420",
 "sigla": [
 "Ter. Bc. 9"
 ],
@@ -30639,7 +30641,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm14420vh"
+"munchen-clm14420"
 ]
 },
 {
@@ -32614,7 +32616,7 @@
 }
 },
 {
-"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 191-FDG (d -f f)",
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 191-FDG (d + f)",
 "sigla": [
 "Sen. B. 237"
 ],
@@ -33402,7 +33404,9 @@
 "locus": "f. 2 v° a29\"30",
 "identified_as": "London, British Library, Royal 12 C. iv-I",
 "sigla": [],
-"ms_ids": []
+"ms_ids": [
+"london-royal12ciy"
+]
 },
 {
 "abbr": "Iustin.",
@@ -33494,7 +33498,9 @@
 "locus": "f. 3 r° a34",
 "identified_as": "London, British Library, Royal 15 C. x",
 "sigla": [],
-"ms_ids": []
+"ms_ids": [
+"london-boyal15cx"
+]
 },
 {
 "abbr": "Suet.",
@@ -33589,7 +33595,7 @@
 }
 },
 {
-"shelfmark": "London, British Library, Royal 12 C. iy",
+"shelfmark": "London, British Library, Royal 12 C. iv",
 "sigla": [
 "Hyg. C. 20"
 ],
@@ -33646,7 +33652,7 @@
 ]
 },
 {
-"shelfmark": "London, British Library, Boyal 15 C. x",
+"shelfmark": "London, British Library, Royal 15 C. x",
 "sigla": [
 "Stat. B. 55"
 ],
@@ -34456,7 +34462,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "London, British Library, Cotton Titus D. xxiy",
+"shelfmark": "London, British Library, Cotton Titus D. xxiv",
 "sigla": [
 "Floril. C. 29"
 ],
@@ -37135,7 +37141,7 @@
 }
 },
 {
-"shelfmark": "Sankt Gallen, Stiftsbibliothek, 1394-VH",
+"shelfmark": "Sankt Gallen, Stiftsbibliothek, 1394",
 "sigla": [
 "Verg. B. 223"
 ],
@@ -37145,7 +37151,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"sanktgallen-1394vh"
+"sanktgallen-1394"
 ]
 },
 {
@@ -38508,7 +38514,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque de PArsenal, 821",
+"shelfmark": "Paris, Bibliothèque de l’Arsenal, 821",
 "sigla": [
 "Sen. C. 141"
 ],
@@ -38522,7 +38528,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque de PArsenal, 912",
+"shelfmark": "Paris, Bibliothèque de l’Arsenal, 912",
 "sigla": [
 "Cic. C. 370"
 ],
@@ -40732,7 +40738,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat. 17177-XL1V",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 17177-XI.1V",
 "sigla": [
 "Verg. B. 198"
 ],
@@ -41252,7 +41258,7 @@
 }
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (1 (a) -(- Cgm 4286-FDG(î) (p)",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 29208 (1 (a) -(- Cgm 4286-FDG(f) (p)",
 "sigla": [
 "Ov. C. 88"
 ],
@@ -46602,7 +46608,7 @@
 "back_ref": null,
 "holdings": [
 {
-"shelfmark": "Escorial, Real Biblioteca, Q.I.ll",
+"shelfmark": "Escorial, Real Biblioteca, Q.I.11",
 "sigla": [
 "Sol. C. 16",
 "Sen. C. 57.5"
@@ -47305,7 +47311,7 @@
 "back_ref": null,
 "holdings": [
 {
-"shelfmark": "London, British Library, R, oyal 15 C. iii",
+"shelfmark": "London, British Library, Royal 15 C. iii",
 "sigla": [
 "Suet. C. 10"
 ],
@@ -47315,7 +47321,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-oyal15ciii"
+"london-royal15ciii"
 ],
 "volume": "V",
 "printed_page": 426

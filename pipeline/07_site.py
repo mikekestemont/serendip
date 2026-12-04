@@ -7,7 +7,7 @@ composite), one page per author, per place, per manuscript, plus about /
 methodology / glossary. Pure static HTML + shared CSS/JS; relative paths so it
 works at any base path (e.g. GitHub Pages /serendip/). Needs .nojekyll (present).
 """
-import os, re, json, html, unicodedata, datetime, shutil
+import os, re, json, csv, html, unicodedata, datetime, shutil
 from collections import defaultdict
 from importlib.machinery import SourceFileLoader
 
@@ -80,6 +80,16 @@ if LIBDATA.get("source"):
 # confirms, books it withdraws, and inventories first described there. Each record carries
 # its own volume ('volume': 'V'; absent = III.1) and is cited to that volume's page.
 LIBS = [l for l in LIBDATA["libraries"] if l["inventories"] or l["holdings"]]
+
+# Additions reported outside Munk Olsen (reviews, later scholarship): a curated
+# table, shown apart from his own data and always with its source.
+_LA = os.path.join(HERE, "..", "data", "authorities", "library_additions.csv")
+LIB_ADD = list(csv.DictReader(open(_LA, encoding="utf-8"))) if os.path.exists(_LA) else []
+
+
+def addition_src(a):
+    return (f'<a href="{e(a["source_url"])}" target="_blank" rel="noopener">{e(a["source"])}&nbsp;↗</a>'
+            if a.get("source_url") else e(a["source"]))
 LIB_PG_OFFSET = (LIBDATA.get("source") or {}).get("page_offset", 0)
 PROV_BY_MS = defaultdict(list)      # ms_id -> [(lib, holding)]
 INV_BY_MS = defaultdict(list)       # ms_id -> [(lib, inventory, mention)]
@@ -1003,6 +1013,14 @@ def build_libraries():
                 body_ = '<p class="small muted">Classical items not read automatically; see the printed page.</p>'
             invs += (f'<div class="invsrc"><div class="invsrc-hd"><b>{inv_label(inv).capitalize()}</b> · {e(inv["date"])} · '
                      f'{e(inv["kind"])}{src_} · {lib_cite(lib_vol(inv), pg)}</div>{body_}</div>')
+        adds = [a for a in LIB_ADD if a["library_id"] == l["id"]]
+        if adds:
+            invs += ('<div class="invsrc"><div class="invsrc-hd"><b>Reported elsewhere</b> · not in Munk&nbsp;Olsen</div><ul class="invlist">'
+                     + "".join(f'<li class="invm"><span class="invm-tag">{e(a["kind"].capitalize())}</span>'
+                               f'<span class="invm-au">{e(author_name_short(a["author"]) if a["author"] in AUTHOR_SLUG else a["author"])}</span>'
+                               + (f'<span class="invm-q">« {e(a["item"])} »</span>' if a["item"] else "")
+                               + f'<span class="invm-meta">{" · ".join(x for x in (e(a["where"]), e(a["evidence"]), addition_src(a)) if x)}</span></li>'
+                               for a in adds) + "</ul></div>")
         facts = [x for x in (l["order"], f'founded {l["founded"]}' if l["founded"] else "",
                              f'diocese of {l["diocese"]}' if l["diocese"] else "", l["region"]) if x]
         chips = "".join(f'<span class="chip">{e(x)}</span>' for x in facts)
@@ -1312,6 +1330,7 @@ def build_manuscripts():
                 links.append(f'<a href="{e(man)}" title="{e(tip)}">IIIF manifest{e(what)}</a>')
         for c in m.get("cla") or []:
             links.append(f'<span title="E. A. Lowe, Codices Latini Antiquiores">{e(c)}</span>')
+        prov_add = [a for a in LIB_ADD if a["ms_id"] == m["id"] and a["kind"] == "provenance"]
         if links:
             bib_html = ('<p class="authority"><span class="tag">Linked data</span> '
                         + " · ".join(links) + '</p>')
@@ -1358,7 +1377,7 @@ def build_manuscripts():
 <div class="mshead"><h1>{ms_shelf_display(m)}</h1> {dead}</div>
 <div class="chips" style="margin:.2rem 0">{auchips}</div>
 <div class="msmeta">{fieldhtml}</div>
-{bib_html}
+{bib_html}{"".join(f'<p class="authority"><span class="tag">Provenance</span> {e(a["library_name"])}, proposed outside Munk&nbsp;Olsen: {e(a["evidence"])} — {addition_src(a)}</p>' for a in prov_add)}
 {comp_note}
 {provenance_html(m)}
 <h2>Notices in the catalogue <span class="muted small">({len(notices)})</span></h2>

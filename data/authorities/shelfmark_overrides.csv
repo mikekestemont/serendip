@@ -1,0 +1,6 @@
+raw_city,raw_library,raw_shelfmark,city,library,shelfmark,note
+LONDON,"British Library, R",oyal 15 C. iii,LONDON,British Library,Royal 15 C. iii,library/shelfmark split inside 'Royal' (Suet. C. 10)
+LONDON,"Inner Temple, The Petyt Collection, Ms. 511",Toi. 10,LONDON,Inner Temple Library,Petyt 511.10,"'Petyt Collection, Ms. 511, vol. 10' (Cic. C. 260.5); form as in Barker-Benfield, CR 38 (1988) 374"
+HOLKHAM HALL LIBRARY,303,,HOLKHAM HALL,Library,303,city/library/shelfmark shifted by one field (Verg. C. 71.7)
+SANKT GALLEN,"Stiftsbibliothek, 1394",VHM,SANKT GALLEN,Stiftsbibliothek,"1394, VIII-I","printed '1394, VIII-I' (Ter. B. 89.5, Tome III.2); checked against the page image, OCR pilot 2026-12-04"
+W OLFENBÜTTEL,Herzog-August Bibliothek,61.12. Aug. 4«(3552),W OLFENBÜTTEL,Herzog-August Bibliothek,51.12. Aug. 4° (3552),"printed '51.12. Aug. 4° (3552)' (Sall. C. 166); same volume as Cic. C. 574; checked against the page image, OCR pilot 2026-12-04"
