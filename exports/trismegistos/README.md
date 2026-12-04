@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,171 manuscripts; 1,172 with a IIIF manifest).
+  Biblissima QIDs (1,171 manuscripts; 1,240 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
@@ -63,8 +63,10 @@ our matches, not TM's.
   c. 800, so later manuscripts have no TM book number.
 - Other persistent ids (with URLs), each matched on city, institution and exact
   shelfmark: `digivatlib`, `handschriftenportal`, `oxford_mmol`, `ecodices`,
-  `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
-  when Biblissima has none.
+  `gallica_ark`, `fragmentarium`, `arca` (IRHT) and `library_record` (the holding
+  library's own catalogue). `iiif_manifest` falls back to these sources when
+  Biblissima has none; several manifests are separated by " ; ". Some Arca
+  manifests reproduce only selected pages.
 
 ## Licence and credit
 

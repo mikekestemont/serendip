@@ -465,7 +465,8 @@ def main():
         city = slug(m["city"])
         for sh in {m["shelfmark"], m.get("shelfmark_full") or ""} - {""}:
             by_city[city].setdefault(nshelf(sh), m["id"])
-    CITY_FIX = {"vatican": "vatican", "munchen": "munchen", "leningrad": "leningrad"}
+    # III.1 (1987) writes some cities as the catalogue did not: 'Vich' is the catalogue's 'Vic'
+    CITY_FIX = {"vatican": "vatican", "munchen": "munchen", "leningrad": "leningrad", "vich": "vic"}
 
     def inst_toks(x):
         x = unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()

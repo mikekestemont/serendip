@@ -62,6 +62,8 @@ ID_SCHEMES = {
     "ecodices": "e-codices",
     "bodleian": "Medieval Manuscripts in Oxford Libraries",
     "hsp": "Handschriftenportal",
+    "arca": "Arca (IRHT)",
+    "library": "Holding library's own catalogue",
 }
 
 
@@ -87,7 +89,10 @@ def load_ids():
                 out[mid].append({"scheme": scheme, "id": ident,
                                  "url": (row.get("url") or "").strip(),
                                  "label": (row.get("label") or "").strip(),
-                                 "manifest": man})
+                                 "manifest": man,
+                                 # complete / partial (selected pages) / part (one part of the codex)
+                                 "coverage": (row.get("coverage") or "").strip(),
+                                 "note": (row.get("note") or "").strip()})
     return out
 
 

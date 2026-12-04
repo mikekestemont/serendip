@@ -96,6 +96,45 @@ VATICAN_FONDS = ("Vat. lat", "Reg. lat", "Pal. lat", "Palat. lat", "Palat",
                  "Urb. lat", "Chigi", "Borghese", "Borgia lat", "Rossi",
                  "Archivio di San Pietro", "Vat. gr")
 
+# ---- OCR misreadings inside library names, word by word ---------------------
+# The 1982/1985 typescript's ä reads as â ('Universitâtsbibliothek'), v as y
+# ('Uniyersitäts'), Ö as Ô; the edit-distance clustering below merges such
+# variants but may keep the misread one as the canonical name, so they are
+# corrected first. Each rule is specific to the word it repairs.
+LIB_OCR_FIX = [
+    (r"\bU\s?ni\s?ver\s?sit", "Universit"), (r"\bUni versit", "Universit"),
+    (r"\b[UuüÜ]ni[yY]ersi(?:fc|t)", "Universit"), (r"\bUmyersit", "Universit"),
+    (r"\büniversit", "Universit"),
+    (r"Universit[aâàä]ts(?=[-\s]|bib)", "Universitäts"), (r"der Universit[aâàä]t\b", "der Universität"),
+    (r"bibli ?ot(?:ii|li) ?ek\b", "bibliothek"), (r"bibli oth ?ek\b", "bibliothek"), (r"bibliotbek\b", "bibliothek"),
+    (r"([Bb])ibliothck\b", r"\1ibliothek"), (r"Sâchsisch", "Sächsisch"), (r"\bZameck[aâ] knihovna", "Zámecká knihovna"), (r"b[iî]b[lî][iîü]othek\b", "bibliothek"), (r"bibüothek\b", "bibliothek"),
+    (r"Niedersâch(?:s)?ische", "Niedersächsische"), (r"Westfâlisch", "Westfälisch"),
+    (r"Steiermârkisch", "Steiermärkisch"),
+    (r"\b[ÔôOÖ]f[fîïl][eïî]?ntli[ce]he", "Öffentliche"),
+    (r"\bFiirstlich", "Fürstlich"), (r"\bHoîbibliothek", "Hofbibliothek"),
+    (r"\b[ÜOÖ]sterrei(?:clii|ehi|chi)s(?:cli|eh|ch)e(?: N ?ation ?al)?", lambda m: "Österreichische" + (" National" if "ation" in m.group(0) else "")),
+    (r"Erzbisch[ôoëö]fliche Di[ôoöb]z?esan", "Erzbischöfliche Diözesan"),
+    (r"\bSt[aâ]t(?:ni|nî|m)\s+kniho[vy]na\s+(?:[CÛ]SR)", "Státní knihovna ČSR"),
+    (r"\bBiblioteca [Cc]atedr[aâ]l(?:ic)?(?:i)?ca\b", "Biblioteca Catedralicia"),
+    (r"\bOrsz[àâa]g[ao]s [Ss]zéchényi [Kk][oôö]nyvt[aâ]r", "Országos Széchényi Könyvtár"),
+    (r"\bRi ?jks(?:iini|uni) ?versit ?eit", "Rijksuniversiteit"),
+    (r"Wissenscha[îf]tlich", "Wissenschaftlich"), (r"\bSti[îf]ts", "Stifts"), (r"\bGr[aàâä][îf]lich", "Gräflich"),
+    (r"\bBischOflich", "Bischöflich"), (r"\bArchiYio\b", "Archivio"), (r"\bKônigl", "Königl"),
+    (r"\bSch[ôo]nbornsche", "Schönbornsche"), (r"([Bb])ib[üU]oth", r"\1iblioth"), (r"([Bb])ibKoth", r"\1iblioth"),
+    (r"\bR(?:y|i ?j) ?ksuni ?[vy] ?ersiteit", "Rijksuniversiteit"), (r"\bGonyiüe\b", "Gonville"),
+    (r"\bP Université", "l’Université"), (r"\bdelPItalia", "dell’Italia"),
+    (r"metropolitnî kapituli", "metropolitní kapituly"), (r"\bÔsterreichische", "Österreichische"),
+    (r"(?<=\w)-und\b", "- und"), (r"Sachsen Anhalt", "Sachsen-Anhalt"),
+    (r"\bStads- ?o[fî] ", "Stads- of "), (r"\bConmnale\b", "Comunale"),
+]
+
+
+def fix_library_ocr(lib):
+    for pat, rep_ in LIB_OCR_FIX:
+        lib = re.sub(pat, rep_, lib)
+    return lib
+
+
 def strip_diacritic_noise(s):
     """Fold the OCR circumflex/umlaut noise used as a key for clustering."""
     s = unicodedata.normalize("NFKD", s)
@@ -334,10 +373,13 @@ def main():
         raw_city = n["shelf_city_raw"]
         if raw_city in CITY_ABSORBED_LIB and not n["shelf_library_raw"].strip():
             n["shelf_library_raw"] = CITY_ABSORBED_LIB[raw_city]
-        city = place_over.get(raw_city) or CITY_FIX.get(raw_city, raw_city)
+        fixed = place_over.get(raw_city) or CITY_FIX.get(raw_city)
+        city = fixed or raw_city
         city = re.sub(r"^SANKT\s+G\w*\s+ALLEN$", "SANKT GALLEN", city)
-        # fold diacritic OCR noise for the canonical display (keep Kristeller caps)
-        city = city.replace("Ô", "Ö").replace("ô", "ö")
+        # the typescript's Ö reads as Ô ('KÔLN', 'GÔTTWEIG'); a city corrected
+        # explicitly keeps its spelling (VENDÔME, whose Ô is real)
+        if not fixed:
+            city = city.replace("Ô", "Ö").replace("ô", "ö")
         n["city"] = city
 
         if city.upper().startswith("VATICAN"):
@@ -350,7 +392,7 @@ def main():
             n["library"] = "Biblioteca Apostolica Vaticana"
             n["shelfmark"] = rest
         else:
-            n["library"] = n["shelf_library_raw"]
+            n["library"] = fix_library_ocr(n["shelf_library_raw"])
             n["shelfmark"] = n["shelf_shelfmark_raw"]
 
         # finalise element: prefer one found in stage 4; else strip it here

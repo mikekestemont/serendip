@@ -1158,7 +1158,8 @@ APPARATUS_SHORT = {
 
 ID_NAMES = {"ldab": "TM", "elmss": "ELMSS", "fragmentarium": "Fragmentarium", "gallica": "Gallica",
             "digivatlib": "DigiVatLib", "ecodices": "e-codices",
-            "bodleian": "Oxford MMOL", "hsp": "Handschriftenportal"}
+            "bodleian": "Oxford MMOL", "hsp": "Handschriftenportal",
+            "arca": "Arca", "library": "library catalogue"}
 
 
 def render_parsed(p, author_abbr, origin=None):
@@ -1291,13 +1292,24 @@ def build_manuscripts():
             if x["scheme"] == "gallica":
                 continue   # already linked above as the digitised copy; kept in the data
             name = ID_NAMES.get(x["scheme"], x["scheme"])
-            links.append(f'<a href="{e(x["url"])}" title="{e(x["label"] or name)}">{e(name)} {e(x["id"])}</a>'
-                         if x.get("url") else f'{e(name)} {e(x["id"])}')
+            # the holding library's own record: its internal id means nothing to a reader
+            shown = (f'{name} ({x["note"]})' if x.get("note") else name) if x["scheme"] == "library" \
+                else f'{name} {x["id"]}'
+            links.append(f'<a href="{e(x["url"])}" title="{e(x["label"] or name)}">{e(shown)}</a>'
+                         if x.get("url") else e(shown))
         if not (bib or {}).get("manifest"):
-            man = next((x["manifest"] for x in m.get("ids") or [] if x.get("manifest")), "")
-            if man:
-                links.append(f'<a href="{e(man)}" title="IIIF Presentation manifest — '
-                             f'open in any IIIF viewer (Mirador, UV)">IIIF manifest</a>')
+            seen = set()
+            several = len({x["manifest"] for x in m.get("ids") or [] if x.get("manifest")}) > 1
+            for x in m.get("ids") or []:
+                man = x.get("manifest")
+                if not man or man in seen:
+                    continue
+                seen.add(man)
+                what = (f' ({x["note"]})' if x.get("note")
+                        else f' ({ID_NAMES.get(x["scheme"], x["scheme"])})' if several else "")
+                tip = ("IIIF Presentation manifest — open in any IIIF viewer (Mirador, UV)"
+                       + ("; reproduces only selected pages" if x.get("coverage") == "partial" else ""))
+                links.append(f'<a href="{e(man)}" title="{e(tip)}">IIIF manifest{e(what)}</a>')
         for c in m.get("cla") or []:
             links.append(f'<span title="E. A. Lowe, Codices Latini Antiquiores">{e(c)}</span>')
         if links:
@@ -1493,6 +1505,13 @@ def build_about(error_report=None):
     id_n = {k: sum(1 for m in MSS if any(x["scheme"] == k for x in m.get("ids") or []))
             for k in ID_NAMES}
     n_cla = sum(1 for m in MSS if m.get("cla"))
+    # IIIF manifests only through Arca (no Biblissima or other manifest), complete or selected pages
+    def only_arca(m):
+        xs = [x for x in m.get("ids") or [] if x.get("manifest")]
+        return (not (m.get("biblissima") or {}).get("manifest")) and xs and all(x["scheme"] == "arca" for x in xs)
+    n_arca_full = sum(1 for m in MSS if only_arca(m)
+                      and any(x["scheme"] == "arca" and x.get("coverage") == "complete" for x in m["ids"]))
+    n_arca_part = sum(1 for m in MSS if only_arca(m)) - n_arca_full
     n_works = len(WORKS)
     n_works_tm = sum(1 for w in WORKS if w.get("tm_work_id"))
     n_wd_a = sum(1 for a in AUTHORS if a.get("wikidata"))
@@ -1520,6 +1539,8 @@ def build_about(error_report=None):
 <ul class="small">
 <li><b>Trismegistos</b> — {id_n["ldab"]} books. Trismegistos (through its Leuven Database of Ancient Books) covers books written before c. 800, so only Munk&nbsp;Olsen's A-class manuscripts can be linked. {n_cla} of them cite Lowe's <i>Codices Latini Antiquiores</i>; the CLA number is joined to its TM number through the <a href="https://elmss.universityofgalway.ie/">Earlier Latin Manuscripts</a> database ({id_n["elmss"]} records linked) and every match is confirmed by the holding city. The IX<sup>th</sup>–XII<sup>th</sup>-century copies have no Trismegistos record.</li>
 <li><b>DigiVatLib</b> (Vatican) — {id_n["digivatlib"]}; <b>Handschriftenportal</b> (German libraries) — {id_n["hsp"]}; <b>Medieval Manuscripts in Oxford Libraries</b> — {id_n["bodleian"]}; <b>e-codices</b> (Swiss libraries and others) — {id_n["ecodices"]}; <b>Gallica</b> (BnF digitisations, via Biblissima) — {id_n["gallica"]}; <b>Fragmentarium</b> — {id_n["fragmentarium"]}.</li>
+<li><b><a href="https://arca.irht.cnrs.fr/">Arca</a></b> (IRHT, French municipal and other libraries) — {id_n["arca"]}, matched by searching Arca for the manuscripts that had no IIIF manifest yet: {n_arca_full} complete reproductions and {n_arca_part} of selected pages (decoration or a partial campaign), marked as such. Arca's current library names (a <i>médiathèque</i> for the old <i>bibliothèque municipale</i>) were matched to Munk&nbsp;Olsen's, and an old number in brackets was accepted only where both numbers agree.</li>
+<li><b>The holding library's own catalogue</b> — {id_n["library"]}, checked by hand (Siena, Biblioteca Comunale degli Intronati; Deventer, Athenaeumbibliotheek).</li>
 <li>With these, <b>{n_iiif}</b> manuscripts open in a IIIF viewer.</li>
 </ul>
 

@@ -48,7 +48,8 @@ def roman(c):
 # external identifier schemes (data/authorities/ids_<scheme>.csv), as columns
 ID_COLS = [("ldab", "tm_ldab"), ("elmss", "elmss"), ("fragmentarium", "fragmentarium"), ("gallica", "gallica_ark"),
            ("digivatlib", "digivatlib"), ("ecodices", "ecodices"),
-           ("bodleian", "oxford_mmol"), ("hsp", "handschriftenportal")]
+           ("bodleian", "oxford_mmol"), ("hsp", "handschriftenportal"),
+           ("arca", "arca"), ("library", "library_record")]
 
 
 def ext_cols(m):
@@ -114,8 +115,8 @@ def main():
             "state": m.get("state") or "",
             "biblissima_qid": b.get("qid", ""),
             "biblissima_url": BIBLISSIMA.format(b["qid"]) if b.get("qid") else "",
-            "iiif_manifest": b.get("manifest", "") or next(
-                (x["manifest"] for x in m.get("ids") or [] if x.get("manifest")), ""),
+            "iiif_manifest": b.get("manifest", "") or " ; ".join(dict.fromkeys(
+                x["manifest"] for x in m.get("ids") or [] if x.get("manifest"))),
             "digitised": b.get("digitized", ""),
             "cla": " ; ".join(m.get("cla") or []),
             **ext_cols(m),
@@ -324,8 +325,10 @@ our matches, not TM's.
   c. 800, so later manuscripts have no TM book number.
 - Other persistent ids (with URLs), each matched on city, institution and exact
   shelfmark: `digivatlib`, `handschriftenportal`, `oxford_mmol`, `ecodices`,
-  `gallica_ark`, `fragmentarium`. `iiif_manifest` falls back to these sources
-  when Biblissima has none.
+  `gallica_ark`, `fragmentarium`, `arca` (IRHT) and `library_record` (the holding
+  library's own catalogue). `iiif_manifest` falls back to these sources when
+  Biblissima has none; several manifests are separated by " ; ". Some Arca
+  manifests reproduce only selected pages.
 
 ## Licence and credit
 
