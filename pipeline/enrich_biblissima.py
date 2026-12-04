@@ -150,6 +150,9 @@ def norm_shelf(s):
     'Clm' is a real part of the Munich shelfmark, so it is never stripped."""
     s = s.strip().lower()
     s = re.sub(r"\s*\(\d+\)\s*$", "", s)      # 'Valenciennes 174 (166)': old number
+    # abbreviated ranges, as KBR writes them: '10057-62' == '10057-10062'
+    s = re.sub(r"\b(\d+)\s*-\s*(\d+)\b",
+               lambda m: f"{m[1]}-{m[1][:len(m[1]) - len(m[2])]}{m[2]}" if len(m[2]) < len(m[1]) else m[0], s)
     s = s.replace("latin", "lat")
     s = re.sub(r"voss\.?\s*lat\.?\s*([qfo])\b", r"vl\1", s)      # Leiden Vossiani
     # container words anywhere (prefix or infix), but never 'clm'

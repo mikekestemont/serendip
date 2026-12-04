@@ -63,6 +63,7 @@ ID_SCHEMES = {
     "bodleian": "Medieval Manuscripts in Oxford Libraries",
     "hsp": "Handschriftenportal",
     "arca": "Arca (IRHT)",
+    "kbr": "KBR (Royal Library of Belgium)",
     "library": "Holding library's own catalogue",
 }
 

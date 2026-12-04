@@ -65,11 +65,16 @@ VIAF, PHI Latin Texts, Perseus, the Digital Latin Library and others).
 Manuscripts are linked to [Biblissima](https://data.biblissima.fr/), with a IIIF
 manifest where one exists, and to Trismegistos/LDAB, DigiVatLib, the
 Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
-Fragmentarium, the IRHT's [Arca](https://arca.irht.cnrs.fr/) (some Arca
+Fragmentarium, KBR, the IRHT's [Arca](https://arca.irht.cnrs.fr/) (some Arca
 reproductions cover only selected pages, and are marked so) and, for a few
-manuscripts, the holding library's own catalogue: 1,240 manuscripts have a
+manuscripts, the holding library's own catalogue: 1,319 manuscripts have a
 IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
+
+**Known gaps.** `data/lacunae.csv` lists what Serendip does not (yet) cover:
+authors outside Munk Olsen's scope with candidate manuscript censuses,
+reviewers' corrections, provenances to add and known data errors, for future
+campaigns.
 
 **Trismegistos export.** `exports/trismegistos/` holds a CSV export (witnesses,
 manuscripts, works, authors) keyed on TM ids, with its own README.

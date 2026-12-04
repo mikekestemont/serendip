@@ -49,7 +49,7 @@ def roman(c):
 ID_COLS = [("ldab", "tm_ldab"), ("elmss", "elmss"), ("fragmentarium", "fragmentarium"), ("gallica", "gallica_ark"),
            ("digivatlib", "digivatlib"), ("ecodices", "ecodices"),
            ("bodleian", "oxford_mmol"), ("hsp", "handschriftenportal"),
-           ("arca", "arca"), ("library", "library_record")]
+           ("arca", "arca"), ("kbr", "kbr"), ("library", "library_record")]
 
 
 def ext_cols(m):
@@ -325,7 +325,7 @@ our matches, not TM's.
   c. 800, so later manuscripts have no TM book number.
 - Other persistent ids (with URLs), each matched on city, institution and exact
   shelfmark: `digivatlib`, `handschriftenportal`, `oxford_mmol`, `ecodices`,
-  `gallica_ark`, `fragmentarium`, `arca` (IRHT) and `library_record` (the holding
+  `gallica_ark`, `fragmentarium`, `arca` (IRHT), `kbr` (KBR permalink) and `library_record` (the holding
   library's own catalogue). `iiif_manifest` falls back to these sources when
   Biblissima has none; several manifests are separated by " ; ". Some Arca
   manifests reproduce only selected pages.
