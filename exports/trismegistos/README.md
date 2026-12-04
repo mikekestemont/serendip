@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,290 manuscripts; 1,451 with a IIIF manifest).
+  Biblissima QIDs (1,290 manuscripts; 1,454 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla

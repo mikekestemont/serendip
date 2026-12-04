@@ -68,7 +68,7 @@ Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
 Fragmentarium, KBR, manuscripta.at, the IRHT's [Arca](https://arca.irht.cnrs.fr/)
 (some Arca reproductions cover only selected pages, and are marked so) and the
 holding library's own catalogue (Leiden, Milan Ambrosiana, Antwerp, Siena,
-Deventer): 1,451 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
+Deventer): 1,454 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
 **Hand corrections.** Reviewable tables in `data/authorities/`:
