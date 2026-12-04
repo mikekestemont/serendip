@@ -148,7 +148,7 @@ EDINBURGH,University Library,University Library,3
 BERLIN,Preussische Staatsbibliothek,Preussische Staatsbibliothek,3
 KLOSTERNEUBURG,Stiftsbibliothek,Stiftsbibliothek,3
 TORINO,Biblioteca Nazionale,Biblioteca Nazionale,3
-BARCELONA,Archivo de la Corona de Aragon,Archivo de la Corona de Aragon,3
+BARCELONA,Archivo de la Corona de Aragon,Archivo de la Corona de Aragón,3
 TORTOSA,Biblioteca Catedrâlica,Biblioteca Catedralicia,3
 KÖLN,Erzbischofliche Diozesan- und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,3
 COLMAR,Bibliothèque municipale,Bibliothèque municipale,3
@@ -187,7 +187,7 @@ DÜSSELDORF,Universitâtsbibliothek,Universitätsbibliothek,3
 KOBLENZ,Landeshauptarchiv,Landeshauptarchiv,3
 UNCASTILLO,Archivo de la Iglesia Parroquial,Archivo de la Iglesia Parroquial,3
 FIRENZE,"Biblioteca Nazionale Centrale, Conventi Soppressi I","Biblioteca Nazionale Centrale, Conventi Soppressi I",2
-LEIDEN,"Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70","Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70",2
+LEIDEN,"Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70",Bibliotheek der Rijksuniversiteit,2
 TOULOUSE,Bibliothèque municipale,Bibliothèque municipale,2
 VERONA,Biblioteca Capitolare,Biblioteca Capitolare,2
 CAMBRIDGE,Gonville & Caius College,Gonville & Caius College,2
@@ -254,7 +254,7 @@ VENDÔME,Bibliothèque municipale,Bibliothèque municipale,2
 FRANKFURT AM MAIN,Stadt- und Universitâtsbibliothek,Stadt- und Universitätsbibliothek,2
 LEIPZIG,"Universitâtsbibliothek, Rep. I","Universitätsbibliothek, Rep. I",2
 FIRENZE,Biblioteea Lauren ziana,Biblioteca Laurenziana,2
-LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34","Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34",2
+LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34",Bibliotheek der Rijksuniversiteit,2
 LEIPZIG,Uniyersitâtsbibîiothek,Universitätsbibliothek,2
 TRENTO,Biblioteca Comunale,Biblioteca Comunale,2
 LENINGRAD,Biblioteka Akademii Nauk SSSR,Biblioteka Akademii Nauk SSSR,2
@@ -300,7 +300,7 @@ MADRID,Biblioteea Nacional,Biblioteca Nacional,1
 LUCCA,Bîblioteca Statale,Biblioteca Statale,1
 AGEN,Bibliothèque municipale,Bibliothèque municipale,1
 ANN ARBOR,University ol Michigan,University ol Michigan,1
-BARCELONA,Archivo de la Corona de Aragôn,Archivo de la Corona de Aragon,1
+BARCELONA,Archivo de la Corona de Aragôn,Archivo de la Corona de Aragón,1
 BASEL,Offentliche Bibliothek der Universitât,Öffentliche Bibliothek der Universität,1
 BERGAMO,Biblioteca Comunale,Biblioteca Comunale,1
 BESANÇON,Bibliothèque municipale,Bibliothèque municipale,1
@@ -331,7 +331,7 @@ KØBENHAVN,Det. kgl. Bibliotek,Det kgl. Bibliotek,1
 KÖLN,Erzbischofliche Diôzesan- und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
 LAMBALLE,Bibliothèque municipale,Bibliothèque municipale,1
 LEEDS,"University Library, Brotherton Collection","University Library, Brotherton Collection",1
-LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. F. 70","Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70",1
+LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. F. 70",Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Bibliotheek der Rikjsuniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Biblîotheek der Rijksuniversiteit,Bibliotheek der Rijksuniversiteit,1
 LENINGRAD,Gusudarstvennyi Ermitazli,Gusudarstvennyi Ermitazli,1

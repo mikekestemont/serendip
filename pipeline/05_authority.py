@@ -415,6 +415,10 @@ def fix_shelf_ocr(sm):
     # Paris nouvelles acquisitions latines (confirmed as NAL in Biblissima, 2026-12-04)
     sm = re.sub(r"^n\. a\. 1\. (?=\d)", "n. a. l. ", sm)
     sm = re.sub(r"^nou[vy]\. a[ce]q\. lat\.", "nouv. acq. lat.", sm)
+    # headings checked on the page image (OCR benchmark, 2026-12-04)
+    sm = re.sub(r"\bmise\. f\.", "misc. f.", sm)                             # Würzburg M. p. misc. f.
+    sm = re.sub(r"^Sch[âa]ftlarn\b", "Schäftlarn", sm)
+    sm = re.sub(r"^Diozesanbibl\.", "Diözesanbibl.", sm)
     return sm
 
 
@@ -461,6 +465,13 @@ def main():
         # numbers misread in the text layer, checked on the page image (2026-12-04)
         n["shelfmark"] = re.sub(r"^nouv\. aeq\. lat\. 1611(?=-|$)", "nouv. acq. lat. 1614", n["shelfmark"])
         n["shelfmark"] = re.sub(r"^lat\. 1303\$$", "lat. 13038", n["shelfmark"])
+        n["shelfmark"] = re.sub(r"^C\. 129-13$", "C. 129-II", n["shelfmark"])   # Zürich, Sen. B. 273
+        # Leiden 'Voss. lat. F. 70, tom. I': the fonds went into the library name
+        mv = re.search(r",\s*([YV]oss\. lat\. [FQO]\. \d+)$", n["library"] or "")
+        if n["city"] == "LEIDEN" and mv:
+            n["library"] = n["library"][:mv.start()]
+            n["shelfmark"] = "Voss" + mv.group(1)[4:] + ", " + n["shelfmark"]
+            n["shelfmark"] = re.sub(r", tom\. H$", ", tom. II", n["shelfmark"])   # Q. 34, tom. II (page image)
         # Paris BN numbers printed without fonds are Latin (Munk Olsen cites
         # Delisle's Inventaire des manuscrits latins for them): 10401-V, 14499-II
         if n["city"] == "PARIS" and "nationale" in (n["library"] or "") \

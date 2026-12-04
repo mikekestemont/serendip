@@ -94,10 +94,10 @@ bamberg-ph1hjiv16,BAMBERG,Staatsbibliothek,Ph. 1 (HJ.IV.16),Apul.,9,10,s. IX–s
 barleduc-pieces14et15,BAR-LE-DUC,"Archives départementales, 4H131",pièces 14 et 15,Sen.,12,12,s. XII,St-Mihiel,,1,Sen. C. 14.5
 barcelona-1743,BARCELONA,Biblioteca Central,1743,Ter.,12,12,s. XII,Midi de la France ou Espagne,,1,Ter. C. 3
 barcelona-1845,BARCELONA,Biblioteca de Catalunya,1845,Hor.,12,12,s. XII,,,1,Hor. C. 4.5
-barcelona-ripoll106,BARCELONA,Archivo de la Corona de Aragon,Ripoll 106,Cato Min.,9,9,s. IX,Catalogne (Bischoff),,1,Cato Min. B. 1
-barcelona-ripoll42,BARCELONA,Archivo de la Corona de Aragon,Ripoll 42,Cic.,11,11,s. XI,Espagne : peut-être Ripoll,,1,Cic. C. 29
-barcelona-ripoll59,BARCELONA,Archivo de la Corona de Aragon,Ripoll 59,Ser. Samm.,11,11,s. XI,Espagne : Catalogne,,1,Ser. Samm. C. 1
-barcelona-ripoll83,BARCELONA,Archivo de la Corona de Aragon,Ripoll 83,Stat.,11,11,s. XI,'meridionalis’ (Aristoteles latinus),,1,Stat. C. 3
+barcelona-ripoll106,BARCELONA,Archivo de la Corona de Aragón,Ripoll 106,Cato Min.,9,9,s. IX,Catalogne (Bischoff),,1,Cato Min. B. 1
+barcelona-ripoll42,BARCELONA,Archivo de la Corona de Aragón,Ripoll 42,Cic.,11,11,s. XI,Espagne : peut-être Ripoll,,1,Cic. C. 29
+barcelona-ripoll59,BARCELONA,Archivo de la Corona de Aragón,Ripoll 59,Ser. Samm.,11,11,s. XI,Espagne : Catalogne,,1,Ser. Samm. C. 1
+barcelona-ripoll83,BARCELONA,Archivo de la Corona de Aragón,Ripoll 83,Stat.,11,11,s. XI,'meridionalis’ (Aristoteles latinus),,1,Stat. C. 3
 basel-anivll,BASEL,Öffentliche Bibliothek der Universität,A. N. IV.11,Publil.; Sall.,11,11,s. XI,Allemagne,,2,Publil. C. 2 Sall. C. 8
 basel-aniy9,BASEL,Öffentliche Bibliothek der Universität,A. N. IV.9,Cic.,12,12,s. XII,Italie (ou Suisse)?,,1,Cic. C. 30
 basel-ai24a,BASEL,Öffentliche Bibliothek der Universität,A.λ.I.24 a,Lucan.,12,13,s. XII–s. XIII,Allemagne,,1,Lucan. Cc. 0.8
@@ -921,7 +921,7 @@ kues-171,KUES,St. Nikolaus-Hospital,171,Apul.,12,12,s. XII,Allemagne,,1,Apul. C.
 kues-37,KUES,St. Nikolaus-Hospital 52 (C. 14,37),Frontin.,12,12,s. XII,,,1,Frontin. C. 4
 kues-52,KUES,St. Nikolaus-Hospital,52,Cic.; Floril.; Hor.; Lucan.; Pers.; Plaut.; Plin.; Sall.; Sen.; Stat.; Ter.; Val. Max.,12,12,s. XII,"Ouest de l’Allemagne ; Ouest de l’Allemagne : 'Trêves, St-Euchaire’",,13,Cic. C. 195 Hor. C. 75 Lucan. C. 59 Pers. C. 32 Plaut. C. 4 Plin. C. 19 Sall. C. 47 Sen. C. 83 Stat. C. 42 Ter. C. 34 Val. Max. C. 14 Val. Max. C. 15 Floril. C. 25
 kornik-628,KÓRNIK,Biblioteka Polskiej Akademii Nauk,628,Sen.,12,13,s. XII–s. XIII,Allemagne,,1,Sen. C. 82.3
-koln-diozesanbibl110,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Diozesanbibl. 110,Dares,12,13,s. XII–s. XIII,Allemagne,,1,Dares C. 17
+koln-diozesanbibl110,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Diözesanbibl. 110,Dares,12,13,s. XII–s. XIII,Allemagne,,1,Dares C. 17
 koln-dombibl103,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 103,Cato Min.,8,9,s. VIII–s. IX,"Allemagne : Cologne, cathédrale",,1,Cato Min. A. 1
 koln-dombibl11,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 11,Cato Min.,11,12,s. XI–s. XII,Allemagne,,1,Cato Min. C. 16
 koln-dombibl166,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 166,Cens.; Cic.,,,,'Written in a continental center under insular influence’ (Lowe) ; 'Written in a continental centre under Insular influence’ (Lowe),,2,Cens. A. 1 Cic. Ac. 1
@@ -1086,6 +1086,7 @@ leiden-yosslatf64,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 64,Iuv.
 leiden-vosslatf67,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 67,Cic.; Iustin.,9,9,s. IX,"France : 'région de la Loire’ (Bischoff, cit. De Meyïer) ; Suisse : St-Gall (De Meyïer)",,2,Cic. B. 208 Iustin. B. 16
 leiden-yosslatf69,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 69,Sen.,12,12,s. XII,Angleterre (De Meyïer),,1,Sen. C. 88
 leiden-yosslatf7,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 7,Gell.,12,13,s. XII–s. XIII,"France : 'probablement Chartres’ (de la Mare, Marshall & Rouse, Pietro da Montagna and…)",,1,Gell. C. 11
+leiden-vosslatf70tomi,LEIDEN,Bibliotheek der Rijksuniversiteit,"Voss. lat. F. 70, tom. I",Apul.; Cic.; Sen.,9,10,s. IX–s. X,France : 'Fleury?’ (De Meyïer) ; France : 'regio septentrionalis vel inter septentriones et occasum solis spectans’ (De…),,3,Apul. B. 62 Cic. B. 209 Sen. B. 89
 leiden-yosslatf79,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 79,Verg.,9,9,s. IX,France : 'meridionalis? ; partim ager Aurelianensis vel monasterium Floriacense?’ (De…),,1,Verg. Bc. 36
 leiden-yosslatf82,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 82,Cic.,,,,"France : Paris, St-Germain",,1,Cic. A. 3
 leiden-vosslatf84,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 84,Cic.,9,9,s. IX,France,,1,Cic. B. 210
@@ -1133,6 +1134,8 @@ leiden-vosslatq30,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 30,Plau
 leiden-yosslatq32,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 32,Iustin.,9,9,s. IX,France : Fleury (Bischoff) ; f. 42 v° : « Americus .II. » (probablement de la main du…),,1,Iustin. B. 17
 leiden-vosslatq33,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 33,Cato Min.; Cic.; Hor.; Lucan.; Ser. Samm.,10,10,s. X,"France (Bischoff, cit. De Meyïer) ; Suisse : 'St-Gall’ (De Meyïer)",,5,Cato Min. B. 17 Cic. B. 214 Hor. Bc. 8 Lucan. B. 63 Ser. Samm. B. 12
 leiden-vosslatq33i1i,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 33-I1I,Pers.,10,10,s. X,'France?’ (De Meyïer),,1,Pers. B. 38
+leiden-vosslatq34tomi,LEIDEN,Bibliotheek der Rijksuniversiteit,"Voss. lat. Q. 34, tom. I",Ter.,11,11,s. XI,France,,1,Ter. Cc. 7
+leiden-vosslatq34tomii,LEIDEN,Bibliotheek der Rijksuniversiteit,"Voss. lat. Q. 34, tom. II",Ter.,10,10,s. X,'France?.’ (De Meyïer),,1,Ter. B. 39
 leiden-vosslatq36,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 36,Ter.,11,11,s. XI,France : 'Fleury-sur-Loire’,,1,Ter. Cc. 8
 leiden-yosslatq38,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 38,Ter.,10,11,s. X–s. XI,France,,1,Ter. B. 40
 leiden-vosslatq42,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 42,Verg.,12,12,s. XII,France,,1,Verg. C. 85
@@ -1155,9 +1158,6 @@ leiden-vosslatq9,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 9,Apul.,
 leiden-yosslatq92,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 92,Hyg.,12,12,s. XII,France : 'Gallia meridionalis?’ (De Meyïer),,1,Hyg. C. 13
 leiden-vosslatq94,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 94,Lucr.,9,9,s. IX,Nord de la France : 'Corbie?’ (De Meyïer),,1,Lucr. B. 6
 leiden-vosslatq98,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 98,Plin. Min.,9,9,s. IX,France : 'Tours’ (De Meyïer)?,,1,Plin. Min. B. 7
-leiden-tomh,LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34",tom. H,Ter.,10,10,s. X,'France?.’ (De Meyïer),,1,Ter. B. 39
-leiden-tomi,LEIDEN,"Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70",tom. I,Apul.; Cic.; Sen.,9,10,s. IX–s. X,France : 'Fleury?’ (De Meyïer) ; France : 'regio septentrionalis vel inter septentriones et occasum solis spectans’ (De…),,3,Apul. B. 62 Cic. B. 209 Sen. B. 89
-leiden-tomi-ter-cc-7,LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. Q. 34",tom. I,Ter.,11,11,s. XI,France,,1,Ter. Cc. 7
 leipzig-138,LEIPZIG,"Universitätsbibliothek, Rep",1.38,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 85
 leipzig-10a,LEIPZIG,"Universitätsbibliothek, Rep. I",10 a,Lucan.,11,11,s. XI,Allemagne,,1,Lucan. C. 69
 leipzig-1252,LEIPZIG,"Universitätsbibliothek, Rep. I",12 (52),Stat.,11,11,s. XI,Allemagne (ouest?),,1,Stat. C. 46
@@ -1781,7 +1781,7 @@ munchen-fragmsc-lucan-cc-18,MÜNCHEN,Universitätsbibliothek,Fragm. s. c.,Lucan.
 munchen-fragmsc-cic-cc-23,MÜNCHEN,Universitätsbibliothek,Fragm. s.c.,Cic.,11,11,s. XI,Sud de l’Allemagne,destroyed,1,Cic. Cc. 23
 munchen-histyereinmsnr692,MÜNCHEN,Stadtarchiv,Hist. Verein. Ms. Nr. 692,Verg.,12,12,s. XII,,,1,Verg. C. 146.7
 munchen-res4plat182,MÜNCHEN,Bayerische Staatsbibliothek,Res. 4°. P. lat. 182,Stat.,12,12,s. XII,Allemagne ?,,1,Stat. C. 68.5
-munchen-schaftlarnkllit18,MÜNCHEN,Bayerisches Hauptstaatsarchiv,Schâftlarn Kl. lit. 18,Hor.,10,10,s. X,,lost,1,Hor. B. 123
+munchen-schaftlarnkllit18,MÜNCHEN,Bayerisches Hauptstaatsarchiv,Schäftlarn Kl. lit. 18,Hor.,10,10,s. X,,lost,1,Hor. B. 123
 munster-716,MÜNSTER,Universitätsbibliothek,716,Lucan.,11,11,s. XI,,destroyed,1,Lucan. C. 104
 munster-grossefragmkapseli,MÜNSTER,Universitätsbibliothek,Grosse Fragm. Kapsel I,Sall.,12,12,s. XII,Allemagne?,,1,Sall. C. 92
 munster-kapseli,MÜNSTER,"Universitätsbibliothek, Grosse Fragm.",Kapsel I,Sol.,12,13,s. XII–s. XIII,Allemagne,,1,Sol. C. 63
@@ -3201,11 +3201,11 @@ wroclaw-rehd140,WROCLAW,Biblioteka Uniwersytecka,Rehd. 140,Hor.,12,13,s. XII–s
 wroclaw-rehd436,WROCLAW,Biblioteka Uniwersytecka,Rehd. 436,Cic.,12,12,s. XII,Allemagne (ou Autriche),,1,Cic. C. 580.5
 wroclaw-relui136,WROCLAW,Biblioteka Uniwersytecka,Relui. 136,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 284
 wurzburg-fragmsc,WÜRZBURG,Universitätsbibliothek,Fragm. s. c.,Cic.,11,11,s. XI,Wurtzbourg (Hoffmann),,1,Cic. C. 585
-wurzburg-mpmisef1,WÜRZBURG,Universitätsbibliothek,M. p. mise. f. 1,Cic.,10,10,s. X,Suisse : peut-être St-Gall (Bischofî),,1,Cic. B. 581
-wurzburg-mpmisef2,WÜRZBURG,Universitätsbibliothek,M. p. mise. f. 2,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischofî & Hoffmann)",,1,Cic. B. 582
-wurzburg-mpmisef27,WÜRZBURG,Universitätsbibliothek,M. p. mise. f. 27,Lucan.,11,11,s. XI,,,1,Lucan. C. 203
-wurzburg-mpmisef3,WÜRZBURG,Universitätsbibliothek,M. p. mise. f. 3,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischoff & Hoffmann)",,1,Cic. B. 583
-wurzburg-mpmisef37,WÜRZBURG,Universitätsbibliothek,M. p. mise. f. 37,Cic.,12,12,s. XII,'Allemagne?' (Thurn),,1,Cic. C. 583.5
+wurzburg-mpmisef1,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 1,Cic.,10,10,s. X,Suisse : peut-être St-Gall (Bischofî),,1,Cic. B. 581
+wurzburg-mpmisef2,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 2,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischofî & Hoffmann)",,1,Cic. B. 582
+wurzburg-mpmisef27,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 27,Lucan.,11,11,s. XI,,,1,Lucan. C. 203
+wurzburg-mpmisef3,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 3,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischoff & Hoffmann)",,1,Cic. B. 583
+wurzburg-mpmisef37,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 37,Cic.,12,12,s. XII,'Allemagne?' (Thurn),,1,Cic. C. 583.5
 wurzburg-mpmiseo1,WÜRZBURG,Universitätsbibliothek,M. p. mise. o. 1,Verg.,,,,Allemagne?,,1,Verg. B. 285
 wurzburg-mpthf185,WÜRZBURG,Universitätsbibliothek,M. p. th. f. 185,Cic.,9,9,s. IX,France (Bischoff),,1,Cic. B. 584
 wurzburg-mpthq16,WÜRZBURG,Universitätsbibliothek,M. p. th. q. 16,Sen.,11,12,s. XI–s. XII,Allemagne,,1,Sen. C. 272
@@ -3222,7 +3222,7 @@ zwettl-371,ZWETTL,Stiftsbibliothek,371,Sall.,12,12,s. XII,Autriche,,1,Sall. C. 1
 zwickau-xvi,ZWICKAU,Ratsschulbibliothek,XVI,Iuv.; Ov.,12,12,s. XII,,,2,Iuv. C. 145 Ov. C. 190
 zurich-c132,ZÜRICH,Zentralbibliothek,C 132,Cic.,11,11,s. XI,Allemagne ou Suisse,,1,Cic. C. 587
 zurich-c97,ZÜRICH,Zentralbibliothek,C 97,Lucan.,11,11,s. XI,Allemagne (ou Suisse),,1,Lucan. C. 204
-zurich-c12913,ZÜRICH,Zentralbibliothek,C. 129-13,Sen.,9,9,s. IX,Allemagne ou Suisse,,1,Sen. B. 273
+zurich-c129,ZÜRICH,Zentralbibliothek,C. 129,Sen.,9,9,s. IX,Allemagne ou Suisse,,1,Sen. B. 273
 zurich-c62,ZÜRICH,Zentralbibliothek,C. 62,Stat.,11,11,s. XI,"Suisse, 'St-Gall’ (Bruckner)",,1,Stat. C. 129
 zurich-c74a,ZÜRICH,Zentralbibliothek,C. 74 a,Quint.,10,11,s. X–s. XI,Suisse : 'St-Gall’ (Bruckner),,1,Quint. B. 45
 zurich-c78,ZÜRICH,Zentralbibliothek,C. 78,Cato Min.; Publil.; Ser. Samm.,9,10,s. IX–s. X,"Allemagne-Suisse ('fraglich ob durchwegs st. gallisch’, Bruckner)",,3,Cato Min. B. 71 Publil. B. 22 Ser. Samm. B. 33

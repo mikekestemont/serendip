@@ -1854,7 +1854,7 @@
 ]
 },
 {
-"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70, tom. I",
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 70, tom. I",
 "sigla": [
 "Sen. B. 89"
 ],
@@ -1864,7 +1864,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"leiden-tomi"
+"leiden-vosslatf70tomi"
 ]
 },
 {
@@ -4104,7 +4104,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"leiden-tomi-ter-cc-7"
+"leiden-vosslatq34tomi"
 ]
 },
 {
@@ -15763,7 +15763,7 @@
 }
 },
 {
-"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Yoss. lat. F. 70, tom. I",
+"shelfmark": "Leiden, Bibliotheek der Rijksuniversiteit, Voss. lat. F. 70, tom. I",
 "sigla": [
 "Cic. B. 209"
 ],
@@ -15773,7 +15773,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"leiden-tomi"
+"leiden-vosslatf70tomi"
 ]
 },
 {
@@ -33229,7 +33229,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Barcelona, Archivo de la Corona de Aragon, Ripoll 42",
+"shelfmark": "Barcelona, Archivo de la Corona de Aragón, Ripoll 42",
 "sigla": [
 "Cic. C. 29"
 ],
@@ -33243,7 +33243,7 @@
 ]
 },
 {
-"shelfmark": "Barcelona, Archivo de la Corona de Aragon, Ripoll 59",
+"shelfmark": "Barcelona, Archivo de la Corona de Aragón, Ripoll 59",
 "sigla": [
 "Ser. Samm. C. 1"
 ],
@@ -33257,7 +33257,7 @@
 ]
 },
 {
-"shelfmark": "Barcelona, Archivo de la Corona de Aragon, Ripoll 83",
+"shelfmark": "Barcelona, Archivo de la Corona de Aragón, Ripoll 83",
 "sigla": [
 "Stat. C. 3"
 ],
@@ -33271,7 +33271,7 @@
 ]
 },
 {
-"shelfmark": "Barcelona, Archivo de la Corona de Aragon, Ripoll 106",
+"shelfmark": "Barcelona, Archivo de la Corona de Aragón, Ripoll 106",
 "sigla": [
 "Cato Min. B. 1"
 ],
@@ -37169,7 +37169,7 @@
 ]
 },
 {
-"shelfmark": "Würzburg, Universitätsbibliothek, M. p. mise. f. 1",
+"shelfmark": "Würzburg, Universitätsbibliothek, M. p. misc. f. 1",
 "sigla": [
 "Cic. B. 581"
 ],
@@ -37395,7 +37395,7 @@
 ]
 },
 {
-"shelfmark": "Zürich, Zentralbibliothek, C. 129-13",
+"shelfmark": "Zürich, Zentralbibliothek, C. 129",
 "sigla": [
 "Sen. B. 273"
 ],
@@ -37405,7 +37405,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"zurich-c12913"
+"zurich-c129"
 ],
 "tome5": {
 "printed_page": 460,
@@ -40803,7 +40803,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Köln, Erzbischöfliche Diözesan- und Dombibliothek, Diozesanbibl. 110",
+"shelfmark": "Köln, Erzbischöfliche Diözesan- und Dombibliothek, Diözesanbibl. 110",
 "sigla": [
 "Dares C. 17"
 ],
@@ -46011,7 +46011,7 @@
 }
 },
 {
-"shelfmark": "Würzburg, Universitätsbibliothek, M. p. mise. f. 1",
+"shelfmark": "Würzburg, Universitätsbibliothek, M. p. misc. f. 1",
 "sigla": [
 "Cic. B. 581"
 ],
@@ -46026,7 +46026,7 @@
 ]
 },
 {
-"shelfmark": "Würzburg, Universitätsbibliothek, M. p. mise. f. 2",
+"shelfmark": "Würzburg, Universitätsbibliothek, M. p. misc. f. 2",
 "sigla": [
 "Cic. B. 582"
 ],
@@ -46046,7 +46046,7 @@
 }
 },
 {
-"shelfmark": "Würzburg, Universitätsbibliothek, M. p. mise. f. 3",
+"shelfmark": "Würzburg, Universitätsbibliothek, M. p. misc. f. 3",
 "sigla": [
 "Cic. B. 583"
 ],
