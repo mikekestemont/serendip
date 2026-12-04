@@ -11,14 +11,14 @@ catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 | File | Rows | One row per |
 |---|---|---|
 | `serendip_tm_witnesses.csv` | 8,145 | manuscript × author × work (× commentary) |
-| `serendip_tm_manuscripts.csv` | 3,250 | manuscript |
+| `serendip_tm_manuscripts.csv` | 3,247 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
 | `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
 none), 225 / 283 works, 6,975 / 8,145 witness rows carry a
-`tm_authorwork_id`, and 2,940 / 3,250 manuscripts carry at least one.
+`tm_authorwork_id`, and 2,937 / 3,247 manuscripts carry at least one.
 
 The two crosswalks also carry Wikidata links: 57 authors (through
 Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,243 manuscripts; 1,382 with a IIIF manifest).
+  Biblissima QIDs (1,290 manuscripts; 1,451 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla

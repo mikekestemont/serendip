@@ -16,7 +16,12 @@ RE_ARK = re.compile(r"ark:/12148/([a-z0-9]+)")
 
 def main():
     rows = []
-    for r in csv.DictReader(open(os.path.join(AUTH, "biblissima_manuscripts.csv"), encoding="utf-8")):
+    src_rows = []
+    for name in ("biblissima_manuscripts.csv", "biblissima_additions.csv"):
+        p = os.path.join(AUTH, name)
+        if os.path.exists(p):
+            src_rows += list(csv.DictReader(open(p, encoding="utf-8")))
+    for r in src_rows:
         for src in (r.get("digitized", ""), r.get("manifest", "")):
             if "gallica.bnf.fr" not in src:
                 continue

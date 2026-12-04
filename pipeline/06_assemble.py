@@ -64,6 +64,7 @@ ID_SCHEMES = {
     "hsp": "Handschriftenportal",
     "arca": "Arca (IRHT)",
     "kbr": "KBR (Royal Library of Belgium)",
+    "manuscripta": "manuscripta.at (Austrian Academy of Sciences)",
     "library": "Holding library's own catalogue",
 }
 
@@ -100,13 +101,17 @@ def load_ids():
 def load_biblissima():
     """Map ms_id -> Biblissima authority link (reviewable CSV from
     enrich_biblissima.py): the Biblissima id, IIIF manifest and digitised copy."""
-    path = os.path.join(AUTH, "biblissima_manuscripts.csv")
     out = {}
-    if os.path.exists(path):
+    # biblissima_additions.csv: matches made by hand-cleaned shelfmark where the
+    # OCR'd one defeated the matcher (reviewable; never overrides the main table)
+    for name in ("biblissima_manuscripts.csv", "biblissima_additions.csv"):
+        path = os.path.join(AUTH, name)
+        if not os.path.exists(path):
+            continue
         for row in csv.DictReader(open(path, encoding="utf-8")):
             mid = (row.get("ms_id") or "").strip()
             qid = (row.get("qid") or "").strip()
-            if not mid or not qid:
+            if not mid or not qid or mid in out:
                 continue
             out[mid] = {
                 "qid": qid,

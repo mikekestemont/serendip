@@ -44,9 +44,9 @@ never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,256** |
+| Manuscripts (reconstructed) | **3,247** |
 | Catalogue notices | **4,632** |
-| Composite codices (more than one author) | **521** |
+| Composite codices (more than one author) | **522** |
 | Chapters (57 authors + florilegia) | **58** |
 | Holding cities | **266** |
 | Destroyed / lost | **39** |
@@ -65,10 +65,10 @@ VIAF, PHI Latin Texts, Perseus, the Digital Latin Library and others).
 Manuscripts are linked to [Biblissima](https://data.biblissima.fr/), with a IIIF
 manifest where one exists, and to Trismegistos/LDAB, DigiVatLib, the
 Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
-Fragmentarium, KBR, the IRHT's [Arca](https://arca.irht.cnrs.fr/) (some Arca
-reproductions cover only selected pages, and are marked so) and the holding
-library's own catalogue (Leiden, Antwerp, Siena, Deventer): 1,382 manuscripts
-have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
+Fragmentarium, KBR, manuscripta.at, the IRHT's [Arca](https://arca.irht.cnrs.fr/)
+(some Arca reproductions cover only selected pages, and are marked so) and the
+holding library's own catalogue (Leiden, Milan Ambrosiana, Antwerp, Siena,
+Deventer): 1,451 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
 **Hand corrections.** Reviewable tables in `data/authorities/`:

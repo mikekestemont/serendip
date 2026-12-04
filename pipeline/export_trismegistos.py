@@ -49,7 +49,7 @@ def roman(c):
 ID_COLS = [("ldab", "tm_ldab"), ("elmss", "elmss"), ("fragmentarium", "fragmentarium"), ("gallica", "gallica_ark"),
            ("digivatlib", "digivatlib"), ("ecodices", "ecodices"),
            ("bodleian", "oxford_mmol"), ("hsp", "handschriftenportal"),
-           ("arca", "arca"), ("kbr", "kbr"), ("library", "library_record")]
+           ("arca", "arca"), ("kbr", "kbr"), ("manuscripta", "manuscripta"), ("library", "library_record")]
 
 
 def ext_cols(m):

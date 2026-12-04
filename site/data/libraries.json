@@ -10376,7 +10376,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 340",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 340",
 "sigla": [
 "Cic. Cc. 31.5"
 ],
@@ -12042,7 +12042,7 @@
 }
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 454",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 454",
 "sigla": [
 "Cic. B. 459"
 ],
@@ -12230,7 +12230,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat. 12999-VTI",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 12999",
 "sigla": [
 "Sen. C. 184"
 ],
@@ -12240,7 +12240,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-lat12999vti"
+"paris-lat12999"
 ]
 },
 {
@@ -15572,7 +15572,7 @@
 "ms_ids": []
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat, 5763",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 5763",
 "sigla": [
 "Caes. B. 15"
 ],
@@ -15582,7 +15582,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-5763"
+"paris-lat5763"
 ],
 "tome5": {
 "printed_page": 405,
@@ -16031,7 +16031,7 @@
 "printed_page": 405
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 1601",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 1601",
 "sigla": [
 "Iustin. B. 33"
 ],
@@ -36194,7 +36194,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 1601",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 1601",
 "sigla": [
 "Iustin. B. 33"
 ],
@@ -38664,7 +38664,7 @@
 }
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat. 8302-VT",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 8302",
 "sigla": [
 "Ov. Cc. 25"
 ],
@@ -38674,11 +38674,17 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-lat8302vt"
+"paris-lat8302"
+],
+"tome5": {
+"printed_page": 465,
+"evidence": [
+"ex-libris"
 ]
+}
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, 14499",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 14499",
 "sigla": [
 "Sen. C. 189"
 ],
@@ -38688,7 +38694,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-14499"
+"paris-lat14499"
 ]
 },
 {
@@ -42906,7 +42912,7 @@
 }
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, nouy. acq. lat. 1613",
+"shelfmark": "Paris, Bibliothèque nationale, nouv. acq. lat. 1613",
 "sigla": [
 "Ser. Samm. B. 25"
 ],
@@ -42920,7 +42926,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, nouv. aeq. lat. 1611",
+"shelfmark": "Paris, Bibliothèque nationale, nouv. acq. lat. 1614",
 "sigla": [
 "Cens. B. 5.5"
 ],
@@ -42930,7 +42936,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"paris-nouvaeqlat1611"
+"paris-nouvacqlat1614"
 ]
 },
 {
@@ -43080,7 +43086,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 454",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 454",
 "sigla": [
 "Cic. B. 459"
 ],
@@ -43678,7 +43684,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Paris, Bibliothèque nationale, n. a. 1. 763",
+"shelfmark": "Paris, Bibliothèque nationale, n. a. l. 763",
 "sigla": [
 "Cic. B. 732"
 ],

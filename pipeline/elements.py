@@ -10,7 +10,8 @@ ranges such as Bruxelles 10470-10473 or membra like 'lat. 7906 + lat. 5018'.
 import re
 
 CLEAN_ROMAN = {"I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII",
-               "XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX","XXIX"}
+               "XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX","XXI","XXII",
+               "XXIII","XXIV","XXV","XXVI","XXVII","XXVIII","XXIX"}
 
 # explicit OCR variants -> canonical roman (keys upper-cased)
 ELEM_OCR = {
@@ -18,6 +19,8 @@ ELEM_OCR = {
     "M":"III","IN":"III","N":"II","DI":"III","IImT":"III",
     "Y":"V","YI":"VI","YII":"VII","IY":"IV","YDI":"VIII","VIIL":"VIII","VIIL.":"VIII",
     "YIII":"VIII","YI II":"VIII",
+    # T, J, L, Ï and 1 read for I; Y for V (Paris, checked against Biblissima 2026-12-04)
+    "VT":"VI","VTI":"VII","VTL":"VII","IIJ":"III","II1":"III","VIÏÏ":"VIII","XXY":"XXV",
 }
 # part markers (flyleaf / binding fragment) — not element numbers, but still
 # stripped from the grouping key.
@@ -44,7 +47,7 @@ def canon_element(tok):
 
 
 # a trailing "-<token>" where <token> is 1–5 chars (letters/digits) or a part marker
-_TAIL = re.compile(r"-\s*([A-Za-z0-9]{1,5}|FDG(?:\([df]\))?|REL(?:\([is]\))?)\s*$")
+_TAIL = re.compile(r"-\s*([A-Za-z0-9Ï]{1,5}|FDG(?:\([df]\))?|REL(?:\([is]\))?)\s*$")
 
 
 def split_element(shelfmark):

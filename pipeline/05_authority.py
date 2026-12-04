@@ -412,6 +412,9 @@ def fix_shelf_ocr(sm):
     sm = re.sub(r"^Gronoy\.", "Gronov.", sm)
     sm = re.sub(r"^Ruknken\b", "Ruhnken", sm)
     sm = re.sub(r"^B\. P\. L\. 21 7$", "B. P. L. 217", sm)
+    # Paris nouvelles acquisitions latines (confirmed as NAL in Biblissima, 2026-12-04)
+    sm = re.sub(r"^n\. a\. 1\. (?=\d)", "n. a. l. ", sm)
+    sm = re.sub(r"^nou[vy]\. a[ce]q\. lat\.", "nouv. acq. lat.", sm)
     return sm
 
 
@@ -455,6 +458,15 @@ def main():
         # element 'VII' read as 'VH' was not recognised, so the element stayed in
         # the shelfmark and split it from its volume (OCR pilot, 2026-12-04)
         n["shelfmark"] = re.sub(r"-VH$", "-VII", n["shelfmark"] or "")
+        # numbers misread in the text layer, checked on the page image (2026-12-04)
+        n["shelfmark"] = re.sub(r"^nouv\. aeq\. lat\. 1611(?=-|$)", "nouv. acq. lat. 1614", n["shelfmark"])
+        n["shelfmark"] = re.sub(r"^lat\. 1303\$$", "lat. 13038", n["shelfmark"])
+        # Paris BN numbers printed without fonds are Latin (Munk Olsen cites
+        # Delisle's Inventaire des manuscrits latins for them): 10401-V, 14499-II
+        if n["city"] == "PARIS" and "nationale" in (n["library"] or "") \
+                and re.fullmatch(r"\d{3,5}(?:-\S+)?", n["shelfmark"]):
+            n["shelfmark"] = "lat. " + n["shelfmark"]
+            n["library"] = re.sub(r",\s*lat\.?$", "", n["library"])   # 'nationale, lat' + '5763'
         bare, _eraw, ecanon, part = elements.split_element(n["shelfmark"])
         n["element"] = n.get("shelf_element") or ecanon or part
         n["shelfmark"] = bare

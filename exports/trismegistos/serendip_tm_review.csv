@@ -1,7 +1,7 @@
 kind,serendip_id,author,serendip_label,tm_id,tm_label,tm_url,n_manuscripts,how_matched,serendip_url,tm_verdict (ok / wrong / unsure),tm_correct_id,tm_comment
 author,Cic.,Cicero,M. Tullius Cicero,187,Cicero,https://www.trismegistos.org/author/187,785,matched by hand,https://mikekestemont.github.io/serendip/author/cic.html,,,
 author,Verg.,Virgil,P. Vergilius Maro,958,Vergilius,https://www.trismegistos.org/author/958,457,matched by hand,https://mikekestemont.github.io/serendip/author/verg.html,,,
-author,Hor.,Horace,Q. Horatius Flaccus,395,Horatius,https://www.trismegistos.org/author/395,312,matched by hand,https://mikekestemont.github.io/serendip/author/hor.html,,,
+author,Hor.,Horace,Q. Horatius Flaccus,395,Horatius,https://www.trismegistos.org/author/395,311,matched by hand,https://mikekestemont.github.io/serendip/author/hor.html,,,
 author,Sen.,Seneca,L. Annaeus Seneca,1102,Seneca,https://www.trismegistos.org/author/1102,305,the philosopher; the chapter also holds Seneca rhetor and Ps.-Seneca (own TM authors at work level),https://mikekestemont.github.io/serendip/author/sen.html,,,
 author,Lucan.,Lucan,M. Annaeus Lucanus,525,Lucanus,https://www.trismegistos.org/author/525,270,matched by hand,https://mikekestemont.github.io/serendip/author/lucan.html,,,
 author,Ov.,Ovid,P. Ouidius Naso,614,Ovidius,https://www.trismegistos.org/author/614,260,matched by hand,https://mikekestemont.github.io/serendip/author/ov.html,,,

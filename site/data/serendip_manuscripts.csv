@@ -237,7 +237,7 @@ bern-704,BERN,Burgerbibliothek,704,Sen.,12,13,s. XII–s. XIII,Italie?,,1,Sen. C
 bern-710,BERN,Burgerbibliothek,710,Floril.; Hor.; Ov.; Verg.,12,13,s. XII–s. XIII,France,,5,Hor. C. 19 Ov. C. 9 Ov. C. 10 Verg. C. 19 Floril. C. 4
 bern-711,BERN,Burgerbibliothek,711,Ov.,12,12,s. XII,France,,1,Ov. Cc. 7
 bern-722,BERN,Burgerbibliothek,722,Sol.,11,11,s. XI,,,1,Sol. C. 5
-bern-756xxvii,BERN,Burgerbibliothek,756-XXVII,Stat.,12,12,s. XII,France,,1,Stat. C. 8
+bern-756,BERN,Burgerbibliothek,756,Stat.,12,12,s. XII,France,,1,Stat. C. 8
 bern-87,BERN,Burgerbibliothek,87,Cens.,11,11,s. XI,"France : Luxeuil, St-Pierre",,1,Cens. C. 1
 bern-88,BERN,Burgerbibliothek,88,Germ.,11,11,s. XI,Nord de la France : 'St-Bertin’ (Homburger),,1,Germ. C. 5
 bern-a91,BERN,Burgerbibliothek,A 91,Iuv.; Lucan.; Stat.,9,11,s. IX–s. XI,France : 'Fleury-sur-Loire’ (McKinlay & Rand),,3,Iuv. B. 9 Lucan. C. 10 Stat. Bc. 4
@@ -1002,7 +1002,7 @@ leiden-bpl113,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 113,Sol.,11,11,s
 leiden-bpl118,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 118,Cic.,11,11,s. XI,Italie du Sud : Mont-Cassin ; le ms. a été copié sous l’abbé Desiderius (1058-1085),,1,Cic. C. 200
 leiden-bpl127a,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 127 A,Hor.,12,12,s. XII,Italie,,1,Hor. C. 79
 leiden-bpl132,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 132,Quint.,12,12,s. XII,France?,,1,Quint. C. 12
-leiden-bpl135ii1,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 135-II1,Verg.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Verg. Bc. 34
+leiden-bpl135,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 135,Verg.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Verg. Bc. 34
 leiden-bpl136k,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 136 K,Stat.,12,12,s. XII,France?,,2,Stat. C. 43 Stat. C. 43.5
 leiden-bpl137,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 137,Curt.,10,10,s. X,,,1,Curt. B. 8
 leiden-bpl139b,LEIDEN,Bibliotheek der Rijksuniversiteit,B. P. L. 139 B,Apul.,10,11,s. X–s. XI,France,,2,Apul. B. 60 Apul. B. 61
@@ -1965,15 +1965,12 @@ padova-ms4scaffi,PADOVA,Biblioteca Antoniana,Ms. 4 Scaff. I,Sall.,12,13,s. XII�
 pamplona-38,PAMPLONA,Iglesia Catedral,38,Iuv.,11,11,s. XI,'France* (Campos),,1,Iuv. C. 85
 pamplona-sc,PAMPLONA,Biblioteca de la Catedral,s.c,Ter.,10,10,s. X,Espagne,,1,Ter. B. 62.7
 paris,PARIS,Collection privée,,Hyg.,12,12,s. XII,Nord de la France (Viré),,1,Hyg. C. 29.5
-paris-10401,PARIS,Bibliothèque nationale,10401,Hor.,12,12,s. XII,Italie : 'Centre (-Sud)?’ (Manuscrits enluminés ),,1,Hor. C. 155.5
 paris-1086,PARIS,Bibliothèque de l’Arsenal,1086,Sen.,12,12,s. XII,"France. [Prov. : Fontenay, diocèse d’Autun]",,1,Sen. C. 142
 paris-1170,PARIS,Bibliothèque universitaire,1170,Ov.; Ter.,12,13,s. XII–s. XIII,France ; France?,,2,Ov. C. 133 Ter. C. 83
-paris-14499,PARIS,Bibliothèque nationale,14499,Sen.,12,12,s. XII,Nord de la France,,1,Sen. C. 189
 paris-2408,PARIS,Bibliothèque Sainte-Geneviève,2408,Ov.; Stat.,12,13,s. XII–s. XIII,France,,2,Ov. C. 132 Stat. C. 97
+paris-3340,PARIS,Bibliothèque Sainte-Geneviève,3340,Verg.,12,12,s. XII,France?,,1,Verg. C. 205
 paris-3340xxiy,PARIS,Bibliothèque Sainte-Geneviève,3340-XXIV,Hor.,12,12,s. XII,,,1,Hor. C. 166
-paris-3340xxv,PARIS,Bibliothèque Sainte-Geneviève,3340-XXV,Verg.,12,12,s. XII,France?,,1,Verg. C. 205
 paris-4319,PARIS,Bibliothèque Mazarine,4319,Petron.; Sen.,12,12,s. XII,France?,,2,Petron. C. 7 Sen. C. 144
-paris-5763,PARIS,"Bibliothèque nationale, lat",5763,Caes.,9,9,s. IX,France : Fleury?,,1,Caes. B. 15
 paris-776575,PARIS,Bibliothèque Mazarine,776 (575),Sen.,12,12,s. XII,France,,1,Sen. C. 143
 paris-821,PARIS,Bibliothèque de l’Arsenal,821,Sen.,11,12,s. XI–s. XII,"France. [Prov. : Paris, St-Victor]",,1,Sen. C. 141
 paris-912,PARIS,Bibliothèque de l’Arsenal,912,Cic.,11,11,s. XI,France,,1,Cic. C. 370
@@ -1991,7 +1988,7 @@ paris-lat10314,PARIS,Bibliothèque nationale,lat. 10314,Lucan.,9,9,s. IX,"'wohl 
 paris-lat10315,PARIS,Bibliothèque nationale,lat. 10315,Lucan.,12,12,s. XII,Ouest de l’Allemagne,,1,Lucan. C. 138
 paris-lat10317,PARIS,Bibliothèque nationale,lat. 10317,Stat.,10,10,s. X,Echternach (Schroeder),,1,Stat. B. 92
 paris-lat10318,PARIS,Bibliothèque nationale,lat. 10318,Apic.; Apul.; Caes.; Mart.; Ov.; Prop.; Sen.; Verg.,8,8,s. VIII,Italie centrale,,8,Apic. A. 1 Apul. A. 3 Caes. A. 1 Mart. A. 1 Ov. A. 1 Prop. A. 1 Sen. A. 1 Verg. A. 4
-paris-lat10401,PARIS,Bibliothèque nationale,lat. 10401,Hor.,12,12,s. XII,France,,1,Hor. C. 155.3
+paris-lat10401,PARIS,Bibliothèque nationale,lat. 10401,Hor.,12,12,s. XII,France ; Italie : 'Centre (-Sud)?’ (Manuscrits enluminés ),,2,Hor. C. 155.3 Hor. C. 155.5
 paris-lat10403,PARIS,Bibliothèque nationale,lat. 10403,Cic.; Hor.; Lucan.,9,11,s. IX–s. XI,Allemagne? ; France (Bischofî),,4,Cic. C. 431 Hor. C. 156 Hor. C. 157 Lucan. B. 139
 paris-lat10588,PARIS,Bibliothèque nationale,lat. 10588,Cic.,10,10,s. X,,,1,Cic. B. 730
 paris-lat10631,PARIS,Bibliothèque nationale,lat. 10631,Sen.,12,12,s. XII,France,,1,Sen. C. 181
@@ -2010,13 +2007,13 @@ paris-lat12322,PARIS,Bibliothèque nationale,lat. 12322,Sen.; Ter.,9,12,s. IX–
 paris-lat12325,PARIS,Bibliothèque nationale,lat. 12325,Sen.,12,12,s. XII,France,,1,Sen. C. 186
 paris-lat12596,PARIS,Bibliothèque nationale,lat. 12596,Stat.,11,11,s. XI,France. –,,1,Stat. C. 92.5
 paris-lat12949,PARIS,Bibliothèque nationale,lat. 12949,Apul.,10,10,s. X,France,,1,Apul. B. 70
-paris-lat12999vti,PARIS,Bibliothèque nationale,lat. 12999-VTI,Sen.,12,12,s. XII,France,,1,Sen. C. 184
-paris-lat1303,PARIS,Bibliothèque nationale,lat. 1303$,Gell.,12,12,s. XII,France,,1,Gell. C. 18
+paris-lat12999,PARIS,Bibliothèque nationale,lat. 12999,Sen.,12,12,s. XII,France,,1,Sen. C. 184
+paris-lat13038,PARIS,Bibliothèque nationale,lat. 13038,Gell.,12,12,s. XII,France,,1,Gell. C. 18
 paris-lat13043,PARIS,Bibliothèque nationale,lat. 13043,Verg.,9,9,s. IX,"France. [Prov. : Corbie, St-Pierre]",,1,Verg. B. 192
 paris-lat13044,PARIS,Bibliothèque nationale,lat. 13044,Verg.,9,9,s. IX,France,,1,Verg. B. 193
 paris-lat13045,PARIS,Bibliothèque nationale,lat. 13045,Lucan.,11,12,s. XI–s. XII,France?,,1,Lucan. C. 140
 paris-lat13046,PARIS,Bibliothèque nationale,lat. 13046,Stat.,10,10,s. X,,,1,Stat. B. 93
-paris-lat13091xxiv,PARIS,Bibliothèque nationale,lat. 13091 -XXIV,Cic.,12,12,s. XII,France,,1,Cic. C. 731
+paris-lat13091,PARIS,Bibliothèque nationale,lat. 13091,Cic.,12,12,s. XII,France,,1,Cic. C. 731
 paris-lat13340,PARIS,Bibliothèque nationale,lat. 13340,Cic.,12,12,s. XII,Nord de la France,,1,Cic. C. 435
 paris-lat13368,PARIS,Bibliothèque nationale,lat. 13368,Ter.,12,12,s. XII,France,,1,Ter. Cc. 17
 paris-lat13582,PARIS,Bibliothèque nationale,lat. 13582,Cato Min.; Floril.; Hor.; Iuv.; Lucan.; Mart.; Ov.; Petron.; Stat.; Tib.; Verg.,12,12,s. XII,France,,11,Cato Min. C. 43 Hor. C. 159 Iuv. C. 107 Lucan. C. 141 Mart. C. 31 Ov. C. 129 Petron. C. 11 Stat. C. 94 Tib. C. 3 Verg. C. 194 Floril. C. 46
@@ -2028,6 +2025,7 @@ paris-lat14116,PARIS,Bibliothèque nationale,lat. 14116,Cic.,11,11,s. XI,Allemag
 paris-lat14138,PARIS,Bibliothèque nationale,lat. 14138,Iuv.,12,12,s. XII,France,,1,Iuv. C. 108
 paris-lat14140,PARIS,Bibliothèque nationale,lat. 14140,Stat.,12,12,s. XII,France,,1,Stat. C. 95
 paris-lat14146,PARIS,Bibliothèque nationale,lat. 14146,Cic.; Quint.; Sen.,12,12,s. XII,France : probablement le Bec-Hellouin ; le recueil a été compilé par Étienne de Rouen,,3,Cic. C. 437 Quint. C. 37 Sen. C. 188
+paris-lat14499,PARIS,Bibliothèque nationale,lat. 14499,Sen.,12,12,s. XII,Nord de la France,,1,Sen. C. 189
 paris-lat14633,PARIS,Bibliothèque nationale,lat. 14633,Val. Max.,12,12,s. XII,France,,1,Val. Max. C. 26
 paris-lat14699,PARIS,Bibliothèque nationale,lat. 14699,Cic.,11,11,s. XI,France,,1,Cic. C. 438
 paris-lat14751,PARIS,Bibliothèque nationale,lat. 14751,Cic.,11,11,s. XI,France,,1,Cic. Cc. 30
@@ -2044,7 +2042,7 @@ paris-lat15147,PARIS,Bibliothèque nationale,lat. 15147,Lucan.,12,13,s. XII–s.
 paris-lat15170,PARIS,Bibliothèque nationale,lat. 15170,Cic.,12,12,s. XII,France,,1,Cic. C. 445
 paris-lat15172,PARIS,Bibliothèque nationale,lat. 15172,Cens.; Floril.; Plaut.; Publil.; Quint.,12,13,s. XII–s. XIII,France,,5,Cens. C. 5 Plaut. C. 11 Publil. C. 11 Quint. C. 39 Floril. C. 48
 paris-lat15173,PARIS,Bibliothèque nationale,lat. 15173,Sen.,12,13,s. XII–s. XIII,,,1,Sen. C. 194
-paris-lat152vtl,PARIS,Bibliothèque nationale,lat. 152-VTL,Mela,12,12,s. XII,France,,1,Mela C. 2
+paris-lat152,PARIS,Bibliothèque nationale,lat. 152,Mela,12,12,s. XII,France,,1,Mela C. 2
 paris-lat15425,PARIS,Bibliothèque nationale,lat. 15425,Iustin.; Sen.,12,12,s. XII,France,,2,Iustin. C. 32 Sen. C. 195
 paris-lat15685,PARIS,Bibliothèque nationale,lat. 15685,Cic.,12,12,s. XII,Italie : 'Nord?’ (Manuscrits enluminés),,1,Cic. C. 446
 paris-lat16024,PARIS,Bibliothèque nationale,lat. 16024,Sall.,9,9,s. IX,France : 'Soissons’ (Bischofï),,1,Sall. B. 118
@@ -2127,8 +2125,7 @@ paris-lat4953,PARIS,Bibliothèque nationale,lat. 4953,Iustin.,12,12,s. XII,Nord-
 paris-lat4955,PARIS,Bibliothèque nationale,lat. 4955,Iustin.,12,12,s. XII,France,,1,Iustin. C. 29
 paris-lat5001,PARIS,Bibliothèque nationale,lat. 5001,Cic.,9,9,s. IX,France,,1,Cic. B. 377.5
 paris-lat5056,PARIS,Bibliothèque nationale,lat. 5056,Caes.,11,11,s. XI,France : Moissac (Dufour),,1,Caes. C. 14
-paris-lat5137,PARIS,Bibliothèque nationale,lat. 5137,Hor.; Ov.; Stat.; Verg.,12,13,s. XII–s. XIII,France,,5,Hor. Cc. 17 Hor. Cc. 18 Ov. Cc. 23 Stat. Cc. 11 Verg. Cc. 60
-paris-lat5137viii,PARIS,Bibliothèque nationale,lat. 5137-VIÏÏ,Pers.,12,13,s. XII–s. XIII,France,,1,Pers. Cc. 15
+paris-lat5137,PARIS,Bibliothèque nationale,lat. 5137,Hor.; Ov.; Pers.; Stat.; Verg.,12,13,s. XII–s. XIII,France,,6,Hor. Cc. 17 Hor. Cc. 18 Ov. Cc. 23 Pers. Cc. 15 Stat. Cc. 11 Verg. Cc. 60
 paris-lat5239,PARIS,Bibliothèque nationale,lat. 5239,Cic.; Germ.; Plin.; Verg.,10,11,s. X–s. XI,"France : 'Limoges, St-Martial’ (Gaborit-Chopin)",,4,Cic. B. 642 Germ. B. 13 Plin. B. 55 Verg. Bc. 60.5
 paris-lat544,PARIS,Bibliothèque nationale,lat. 544,Cic.,11,11,s. XI,France,,1,Cic. C. 371
 paris-lat5543,PARIS,Bibliothèque nationale,lat. 5543,Cic.; Plin.,9,9,s. IX,France,,2,Cic. B. 643 Plin. B. 56
@@ -2148,6 +2145,7 @@ paris-lat5750,PARIS,Bibliothèque nationale,lat. 5750,Sall.,11,12,s. XI–s. XII
 paris-lat5751,PARIS,Bibliothèque nationale,lat. 5751,Sall.,12,12,s. XII,France? ; Italie ; Midi de la France?,,3,Sall. C. 104 Sall. C. 105 Sall. C. 106
 paris-lat5752,PARIS,Bibliothèque nationale,lat. 5752,Cic.,10,11,s. X–s. XI,France?,,1,Cic. B. 378
 paris-lat5756,PARIS,Bibliothèque nationale,lat. 5756,Liv.,12,13,s. XII–s. XIII,France,,1,Liv. C. 16.5
+paris-lat5763,PARIS,Bibliothèque nationale,lat. 5763,Caes.,9,9,s. IX,France : Fleury?,,1,Caes. B. 15
 paris-lat5764,PARIS,Bibliothèque nationale,lat. 5764,Caes.,11,11,s. XI,'France?’ (Brown),,1,Caes. C. 16
 paris-lat5765,PARIS,Bibliothèque nationale,lat. 5765,Caes.; Gell.,12,12,s. XII,France,,2,Caes. C. 17 Gell. C. 17
 paris-lat5766,PARIS,Bibliothèque nationale,lat. 5766,Caes.,12,12,s. XII,France,,1,Caes. C. 18
@@ -2219,7 +2217,7 @@ paris-lat7230a,PARIS,Bibliothèque nationale,lat. 7230 A,Sol.,9,9,s. IX,France :
 paris-lat7231,PARIS,Bibliothèque nationale,lat. 7231,Cic.; Quint.; Sol.,10,11,s. X–s. XI,"Angoulême, St-Cybard ou Limoges, St-Martial : le ms. a été copié par Adémar de Cha- ; France : Angoulême, St-Cybard ou Limoges, St-Martial ; le ms. a été copié par Adémar de",,4,Cic. C. 396 Cic. C. 728 Quint. C. 30 Sol. C. 81
 paris-lat7240,PARIS,Bibliothèque nationale,lat. 7240,Frontin.,11,11,s. XI,France,,1,Frontin. C. 9
 paris-lat7299a,PARIS,Bibliothèque nationale,lat. 7299 A,Cic.; Plin.,12,12,s. XII,Sud-ouest de la France,,2,Cic. C. 644 Plin. C. 64
-paris-lat7311iij,PARIS,Bibliothèque nationale,lat. 7311-IIJ,Ov.,9,9,s. IX,France,,1,Ov. B. 114
+paris-lat7311,PARIS,Bibliothèque nationale,lat. 7311,Ov.,9,9,s. IX,France,,1,Ov. B. 114
 paris-lat7347,PARIS,Bibliothèque nationale,lat. 7347,Cic.,11,11,s. XI,Allemagne ou Suisse,,1,Cic. C. 397
 paris-lat7502,PARIS,Bibliothèque nationale,lat. 7502,Lucan.,9,9,s. IX,France : 'Tours5 (Rand),,1,Lucan. B. 116
 paris-lat7517,PARIS,Bibliothèque nationale,lat. 7517,Floril.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Stat.; Verg.,12,12,s. XII,Italie,,8,Hor. C. 133 Iuv. C. 93 Lucan. C. 117 Ov. C. 115 Pers. C. 62 Stat. C. 78 Verg. C. 168 Floril. C. 41
@@ -2343,8 +2341,7 @@ paris-lat8272,PARIS,Bibliothèque nationale,lat. 8272,Pers.,11,11,s. XI,France?,
 paris-lat8285,PARIS,Bibliothèque nationale,lat. 8285,Iuv.,12,12,s. XII,France ; France?,,2,Iuv. C. 102 Iuv. C. 103
 paris-lat8286,PARIS,Bibliothèque nationale,lat. 8286,Iuv.,12,13,s. XII–s. XIII,France,,1,Iuv. C. 104
 paris-lat8287,PARIS,Bibliothèque nationale,lat. 8287,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 105
-paris-lat8302,PARIS,Bibliothèque nationale,lat. 8302,Cic.; Lucan.; Ter.,12,13,s. XII–s. XIII,Allemagne? ; France,,3,Cic. Cc. 29 Lucan. Cc. 21 Ter. Cc. 16
-paris-lat8302vt,PARIS,Bibliothèque nationale,lat. 8302-VT,Ov.,12,13,s. XII–s. XIII,,,1,Ov. Cc. 25
+paris-lat8302,PARIS,Bibliothèque nationale,lat. 8302,Cic.; Lucan.; Ov.; Ter.,12,13,s. XII–s. XIII,Allemagne? ; France,,4,Cic. Cc. 29 Lucan. Cc. 21 Ov. Cc. 25 Ter. Cc. 16
 paris-lat8318,PARIS,Bibliothèque nationale,lat. 8318,Cato Min.,9,9,s. IX,,,1,Cato Min. B. 39
 paris-lat8319,PARIS,Bibliothèque nationale,lat. 8319,Cato Min.; Lucr.; Ser. Samm.,9,10,s. IX–s. X,France? ; Ouest de l’Allemagne (Bischofï),,3,Cato Min. B. 40 Lucr. B. 10 Ser. Samm. B. 21
 paris-lat8320,PARIS,Bibliothèque nationale,lat. 8320,Cato Min.,9,9,s. IX,France (Bischoff),,1,Cato Min. B. 41
@@ -2373,32 +2370,32 @@ paris-lat9347,PARIS,Bibliothèque nationale,lat. 9347,Cato Min.; Ser. Samm.,9,9,
 paris-lat9378,PARIS,Bibliothèque nationale,lat. 9378,Plin.,,,,"'Origin uncertain, probably Italy’ (Lowe). [Prov. : St-Amand-en-Pévèle]",,1,Plin. A. 4
 paris-lat9539,PARIS,Bibliothèque nationale,lat. 9539,Cic.,9,9,s. IX,France : 'Est de la France’ (Bischoff),,1,Cic. B. 429
 paris-lat9688,PARIS,Bibliothèque nationale,lat. 9688,Val. Max.,12,12,s. XII,France : Provins,,1,Val. Max. C. 25
-paris-na11601,PARIS,Bibliothèque nationale,n. a. 1. 1601,Iustin.,9,9,s. IX,France,,1,Iustin. B. 33
-paris-na11625,PARIS,Bibliothèque nationale,n. a. 1. 1625,Hor.,12,12,s. XII,Italie : 'Toscane?’ (Manuscrits enluminés ),,1,Hor. C. 165
-paris-na11630,PARIS,Bibliothèque nationale,n. a. 1. 1630,Colum.,11,11,s. XI,France,,1,Colum. C. 6
-paris-na11767,PARIS,Bibliothèque nationale,n. a. 1. 1767,Flor.; Liv.,11,11,s. XI,France?,,2,Flor. C. 15 Liv. C. 50
-paris-na12243,PARIS,Bibliothèque nationale,n. a. 1. 2243,Cic.,12,12,s. XII,,,1,Cic. C. 461
-paris-na12639,PARIS,Bibliothèque nationale,n. a. 1. 2639,Apul.,12,12,s. XII,France,,1,Apul. C. 31
-paris-na1269,PARIS,Bibliothèque nationale,n. a. 1. 269,Hor.,12,12,s. XII,France,,1,Hor. C. 163
-paris-na1340,PARIS,Bibliothèque nationale,n. a. 1. 340,Cic.,11,11,s. XI,France,,1,Cic. Cc. 31.5
-paris-na1350,PARIS,Bibliothèque nationale,n. a. 1. 350,Hor.; Verg.,12,13,s. XII–s. XIII,France,,3,Hor. Cc. 21 Hor. C. 164 Verg. Cc. 70
-paris-na1454,PARIS,Bibliothèque nationale,n. a. 1. 454,Cic.,9,9,s. IX,"France : Corbie, St-Pierre",,1,Cic. B. 459
-paris-na1763,PARIS,Bibliothèque nationale,n. a. 1. 763,Cic.,9,9,s. IX,Est de la France (Bischoff),,1,Cic. B. 732
+paris-na11601,PARIS,Bibliothèque nationale,n. a. l. 1601,Iustin.,9,9,s. IX,France,,1,Iustin. B. 33
+paris-na11625,PARIS,Bibliothèque nationale,n. a. l. 1625,Hor.,12,12,s. XII,Italie : 'Toscane?’ (Manuscrits enluminés ),,1,Hor. C. 165
+paris-na11630,PARIS,Bibliothèque nationale,n. a. l. 1630,Colum.,11,11,s. XI,France,,1,Colum. C. 6
+paris-na11767,PARIS,Bibliothèque nationale,n. a. l. 1767,Flor.; Liv.,11,11,s. XI,France?,,2,Flor. C. 15 Liv. C. 50
+paris-na12243,PARIS,Bibliothèque nationale,n. a. l. 2243,Cic.,12,12,s. XII,,,1,Cic. C. 461
+paris-na12639,PARIS,Bibliothèque nationale,n. a. l. 2639,Apul.,12,12,s. XII,France,,1,Apul. C. 31
+paris-na1269,PARIS,Bibliothèque nationale,n. a. l. 269,Hor.,12,12,s. XII,France,,1,Hor. C. 163
+paris-na1340,PARIS,Bibliothèque nationale,n. a. l. 340,Cic.,11,11,s. XI,France,,1,Cic. Cc. 31.5
+paris-na1350,PARIS,Bibliothèque nationale,n. a. l. 350,Hor.; Verg.,12,13,s. XII–s. XIII,France,,3,Hor. Cc. 21 Hor. C. 164 Verg. Cc. 70
+paris-na1454,PARIS,Bibliothèque nationale,n. a. l. 454,Cic.,9,9,s. IX,"France : Corbie, St-Pierre",,1,Cic. B. 459
+paris-na1763,PARIS,Bibliothèque nationale,n. a. l. 763,Cic.,9,9,s. IX,Est de la France (Bischoff),,1,Cic. B. 732
 paris-nouvacqlat1236,PARIS,Bibliothèque nationale,nouv. acq. lat. 1236,Vitr.,11,11,s. XI,France,,1,Vitr. C. 15
 paris-nouvacqlat1523,PARIS,Bibliothèque nationale,nouv. acq. lat. 1523,Ov.,12,12,s. XII,Allemagne,,2,Ov. Cc. 25.3 Ov. Cc. 25.5
-paris-nouvacqlat1525ii1,PARIS,Bibliothèque nationale,nouv. acq. lat. 1525-II1,Verg.,9,10,s. IX–s. X,France,,1,Verg. B. 201
+paris-nouvacqlat1525,PARIS,Bibliothèque nationale,nouv. acq. lat. 1525,Verg.,9,10,s. IX–s. X,France,,1,Verg. B. 201
+paris-nouyacqlat1613,PARIS,Bibliothèque nationale,nouv. acq. lat. 1613,Ser. Samm.,9,9,s. IX,France,,1,Ser. Samm. B. 25
+paris-nouvacqlat1614,PARIS,Bibliothèque nationale,nouv. acq. lat. 1614,Cens.,9,9,s. IX,"France : Tours, St-Martin",,1,Cens. B. 5.5
 paris-nouvacqlat1624,PARIS,Bibliothèque nationale,nouv. acq. lat. 1624,Verg.,11,11,s. XI,France,,1,Verg. C. 202
 paris-nouvacqlat1626,PARIS,Bibliothèque nationale,nouv. acq. lat. 1626,Lucan.,9,9,s. IX,Ouest de la France (Bischofï),,1,Lucan. B. 144
 paris-nouvacqlat1627,PARIS,Bibliothèque nationale,nouv. acq. lat. 1627,Stat.; Verg.,11,11,s. XI,"Italie? [Prov. : Tours, St-Martin]",,2,Stat. C. 96 Verg. C. 202.5
 paris-nouvacqlat1907,PARIS,Bibliothèque nationale,nouv. acq. lat. 1907,Cic.; Floril.; Lucan.; Petron.; Verg.,9,11,s. IX–s. XI,France ; France?,,6,Cic. B. 683 Lucan. B. 145 Lucan. B. 146 Petron. B. 12 Verg. B. 203 Floril. B. 51
 paris-nouvacqlat2059,PARIS,Bibliothèque nationale,nouv. acq. lat. 2059,Verg.,11,11,s. XI,Ouest de l’Allemagne?,,1,Verg. C. 204
 paris-nouvacqlat2389,PARIS,Bibliothèque nationale,nouv. acq. lat. 2389-,Cic.,11,11,s. XI,France,,1,Cic. C. 460.5
-paris-nouvacqlat2442xxy,PARIS,Bibliothèque nationale,nouv. acq. lat. 2442-XXV,Ter.,12,12,s. XII,France,,1,Ter. C. 82
+paris-nouvacqlat2442,PARIS,Bibliothèque nationale,nouv. acq. lat. 2442,Ter.,12,12,s. XII,France,,1,Ter. C. 82
 paris-nouvacqlat456,PARIS,Bibliothèque nationale,nouv. acq. lat. 456,Plin.,9,10,s. IX–s. X,France : St-Orens d’Auch,,1,Plin. B. 69
 paris-nouvacqlat692,PARIS,Bibliothèque nationale de France,nouv. acq. lat. 692,Dares,12,13,s. XII–s. XIII,Angleterre ?,,1,Dares C. 37.5
 paris-nouvacqlat707,PARIS,Bibliothèque nationale,nouv. acq. lat. 707,Verg.,12,13,s. XII–s. XIII,France,,1,Verg. C. 200
-paris-nouvaeqlat1611,PARIS,Bibliothèque nationale,nouv. aeq. lat. 1611,Cens.,9,9,s. IX,"France : Tours, St-Martin",,1,Cens. B. 5.5
-paris-nouyacqlat1613,PARIS,Bibliothèque nationale,nouy. acq. lat. 1613,Ser. Samm.,9,9,s. IX,France,,1,Ser. Samm. B. 25
 parma-parm2662,PARMA,Biblioteca Palatina,Parm. 2662,Verg.,12,12,s. XII,,,1,Verg. C. 206
 parma-parm2796,PARMA,Biblioteca Palatina,Parm. 2796,Cic.,11,11,s. XI,,,1,Cic. C. 461.3
 parma-parm2930,PARMA,Biblioteca Palatina,Parm. 2930,Ov.,13,13,s. XIII,,,1,Ov. C. 134
