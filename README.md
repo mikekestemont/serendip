@@ -44,9 +44,9 @@ never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,247** |
+| Manuscripts (reconstructed) | **3,223** |
 | Catalogue notices | **4,632** |
-| Composite codices (more than one author) | **522** |
+| Composite codices (more than one author) | **531** |
 | Chapters (57 authors + florilegia) | **58** |
 | Holding cities | **266** |
 | Destroyed / lost | **39** |
@@ -68,7 +68,7 @@ Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
 Fragmentarium, KBR, manuscripta.at, the IRHT's [Arca](https://arca.irht.cnrs.fr/)
 (some Arca reproductions cover only selected pages, and are marked so) and the
 holding library's own catalogue (Leiden, Milan Ambrosiana, Antwerp, Siena,
-Deventer): 1,454 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
+Deventer): 1,479 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
 **Hand corrections.** Reviewable tables in `data/authorities/`:
