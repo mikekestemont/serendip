@@ -21,6 +21,11 @@ ELEM_OCR = {
     "YIII":"VIII","YI II":"VIII",
     # T, J, L, Ï and 1 read for I; Y for V (Paris, checked against Biblissima 2026-12-04)
     "VT":"VI","VTI":"VII","VTL":"VII","IIJ":"III","II1":"III","VIÏÏ":"VIII","XXY":"XXV",
+    # read again with olmOCR, each checked against the page image (2026-12-05);
+    # only forms that cannot be another numeral or a shelfmark tail
+    "VIH":"VIII","VHI":"VIII","YHI":"VIII","VFFL":"VIII","YÏII":"VIII","VM":"VIII",
+    "XIH":"XIII","XM":"XIII","XNI":"XIII","NI":"III","NJ":"III","FFL":"III","I1I":"III",
+    "V1I":"VII","TV":"IV","Y1":"VI",
 }
 # part markers (flyleaf / binding fragment) — not element numbers, but still
 # stripped from the grouping key.

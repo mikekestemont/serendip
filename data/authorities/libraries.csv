@@ -97,7 +97,6 @@ ETON,Eton College,Eton College,6
 GENT,Bibliotheek der Rijksuniversiteit,Bibliotheek der Rijksuniversiteit,6
 STRASBOURG,Bibliothèque nationale et universitaire,Bibliothèque nationale et universitaire,6
 WROCLAW,Biblioteka Uniwersytecka,Biblioteka Uniwersytecka,6
-OXFORD,"Bodleian Library, Canon. Class","Bodleian Library, Canon. Class",6
 HEIDELBERG,"Universitâtsbibliothek, Palat","Universitätsbibliothek, Palat",6
 ROMA,Biblioteca Nazionale Centrale,Biblioteca Nazionale Centrale,6
 DÜSSELDORF,Universitäts- und Landesbibliothek,Universitäts- und Landesbibliothek,6
@@ -120,7 +119,7 @@ DESSAU,Stadtbibliothek,Stadtbibliothek,5
 NEW YORK,Pierpont Morgan Library,Pierpont Morgan Library,5
 NICE,Bibliothèque municipale,Bibliothèque municipale,5
 FIRENZE,Biblioteca Nazionale Centrale,Biblioteca Nazionale Centrale,5
-KRAKÓW,Biblioteka Jagiellonska,Biblioteka Jagiellonska,5
+KRAKÓW,Biblioteka Jagiellonska,Biblioteka Jagiellońska,5
 LEIDEN,Universiteitsbibliotheek,Universiteitsbibliotheek,5
 LUCCA,Biblioteca Statale,Biblioteca Statale,4
 ABERYSTWITH,National Library of Wales,National Library of Wales,4
@@ -130,6 +129,7 @@ FIRENZE,Bîblioteca Laurenziana,Biblioteca Laurenziana,4
 KASSEL,Landesbibliothek,Landesbibliothek,4
 PRAHA,Stâtni knihovna CSR,Státní knihovna ČSR,4
 SANKT FLORIAN,Stiftsbibliothek,Stiftsbibliothek,4
+OXFORD,"Bodleian Library, Canon. Class","Bodleian Library, Canon. Class",4
 VENEZIA,"Biblioteca Marciana, Cl. 10","Biblioteca Marciana, Cl. 10",4
 OXFORD,"Bodleian Library, Lat. class","Bodleian Library, Lat. class",4
 HEILIGENKREUZ,Stiîtsbibliothek,Stiftsbibliothek,4
@@ -163,7 +163,7 @@ ZWETTL,Stiftsbibliothek,Stiftsbibliothek,3
 DURHAM,Cathedral Library,Cathedral Library,3
 HEIDELBERG,Universitâtsbibliothek,Universitätsbibliothek,3
 NEW YORK,Columbia University,Columbia University,3
-LONDON,"British Library, Cotton Tib. B. y","British Library, Cotton Tib. B. y",3
+LONDON,"British Library, Cotton Tib. B. y",British Library,3
 PADOVA,Biblioteca Antoniana,Biblioteca Antoniana,3
 SANKT PAUL IM LAVANTTAL,Stiftsbibliothek,Stiftsbibliothek,3
 LINZ,Bundesstaatliche Studienbibliothek,Bundesstaatliche Studienbibliothek,3
@@ -211,6 +211,7 @@ WIEN,üsterreichische Nationalbibliothek,Österreichische Nationalbibliothek,2
 PAVIA,Biblioteca Universitaria,Biblioteca Universitaria,2
 DIJON,Bibliothèque municipale,Bibliothèque municipale,2
 ALBI,Bibliothèque municipale,Bibliothèque municipale,2
+OXFORD,"Bodleian Library, Canon. Class",Bodleian Library,2
 REIN,Stiftsbibliothek,Stiftsbibliothek,2
 MÜNCHEN,Bayerische Staatsbiblîothek,Bayerische Staatsbibliothek,2
 BASEL,Ôffentliche Bibliothek der Universitât,Öffentliche Bibliothek der Universität,2
@@ -250,6 +251,7 @@ DOLE,Bibliothèque municipale,Bibliothèque municipale,2
 DRAGUIGNAN,Bibliothèque municipale,Bibliothèque municipale,2
 ÉVREUX,Bibliothèque municipale,Bibliothèque municipale,2
 GÖTTWEIG,Stiftsbibliothek,Stiftsbibliothek,2
+KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen","Det kongelige Bibliotek, Fragmentsamlingen",2
 VENDÔME,Bibliothèque municipale,Bibliothèque municipale,2
 FRANKFURT AM MAIN,Stadt- und Universitâtsbibliothek,Stadt- und Universitätsbibliothek,2
 LEIPZIG,"Universitâtsbibliothek, Rep. I","Universitätsbibliothek, Rep. I",2
@@ -283,7 +285,7 @@ NEW YORK,Academy of Medecine,Academy of Medecine,1
 VATICAN,Urbinate lat.,Biblioteca Apostolica Vaticana,1
 ASSISI,Biblioteca Comunale,Biblioteca Comunale,1
 FIRENZE,Biblioteca Lauren zi ana,Biblioteca Laurenziana,1
-MODENA,Archiyio Capitolare,Archiyio Capitolare,1
+MODENA,Archiyio Capitolare,Archivio Capitolare,1
 WROCLAW,Bibliotheeka Uniwersytecka,Biblioteka Uniwersytecka,1
 AMSTERDAM,Universiteits-Bibliotheek,Universiteitsbibliotheek,1
 FIRENZE,Bibli oteca Laurenziana,Biblioteca Laurenziana,1
@@ -299,7 +301,7 @@ KÖLN,Erzbischôfliche Diôzesan- und Dombibliotliek,Erzbischöfliche Diözesan-
 MADRID,Biblioteea Nacional,Biblioteca Nacional,1
 LUCCA,Bîblioteca Statale,Biblioteca Statale,1
 AGEN,Bibliothèque municipale,Bibliothèque municipale,1
-ANN ARBOR,University ol Michigan,University ol Michigan,1
+ANN ARBOR,University ol Michigan,University of Michigan,1
 BARCELONA,Archivo de la Corona de Aragôn,Archivo de la Corona de Aragón,1
 BASEL,Offentliche Bibliothek der Universitât,Öffentliche Bibliothek der Universität,1
 BERGAMO,Biblioteca Comunale,Biblioteca Comunale,1
@@ -315,7 +317,7 @@ CREMONA,ArchiYio Storico Comunale,Archivio Storico Comunale,1
 DUBLIN,Trinity College,Trinity College,1
 DURHAM,Dean & Chapter Library,Dean & Chapter Library,1
 FELDKIRCH,Collegium Stella Matutina,Collegium Stella Matutina,1
-FERMO,Biblioteea Comunale,Biblioteea Comunale,1
+FERMO,Biblioteea Comunale,Biblioteca Comunale,1
 FIRENZE,Biblioteca Laureuziana,Biblioteca Laurenziana,1
 FIRENZE,Biblioteca Lanrenziana,Biblioteca Laurenziana,1
 FIRENZE,Biblîoteca Laurenziana,Biblioteca Laurenziana,1
@@ -334,8 +336,8 @@ LEEDS,"University Library, Brotherton Collection","University Library, Brotherto
 LEIDEN,"Bibliotheek der Rijksuniversiteit, Voss. lat. F. 70",Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Bibliotheek der Rikjsuniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Biblîotheek der Rijksuniversiteit,Bibliotheek der Rijksuniversiteit,1
-LENINGRAD,Gusudarstvennyi Ermitazli,Gusudarstvennyi Ermitazli,1
-LONDON,"British Library, Arundel 348-1","British Library, Arundel 348-1",1
+LENINGRAD,Gusudarstvennyi Ermitazli,Gusudarstvennyi Ermitazh,1
+LONDON,"British Library, Arundel 348-1",British Library,1
 LOUVAIN,Bibliothèque Universitaire,Bibliothèque Universitaire,1
 LYON,Bibliothèque de la Ville,Bibliothèque de la Ville,1
 MILANO,Biblioteca Nazionale Braidense,Biblioteca Nazionale Braidense,1
@@ -358,7 +360,7 @@ VENEZIA,"Biblioteca Marciana, Cl. 14","Biblioteca Marciana, Cl. 14",1
 WOLFENBÜTTEL,Herzog-August-Bibbothek,Herzog-August Bibliothek,1
 WORCESTER,"Cathedral Library, Add. 67","Cathedral Library, Add. 67",1
 KÖLN,Erzbischôfliche Diozesan-und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
-KÖLN,Erzbischôfliche Diôzesan-imd Dombibliothek,Erzbischöfliche Diözesan-imd Dombibliothek,1
+KÖLN,Erzbischôfliche Diôzesan-imd Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
 VATICAN,Borghese 57-11,Biblioteca Apostolica Vaticana,1
 VENEZIA,"Biblioteca Marciana, Cl. 11","Biblioteca Marciana, Cl. 11",1
 CAVA DEI TIRRENI,Biblioteca del Monastero della SS. Trinità,Biblioteca del Monastero della SS. Trinità,1
@@ -367,19 +369,19 @@ KÖLN,Erzbischëfliche Diozesan-und Dombibliothek,Erzbischöfliche Diözesan- un
 BERLIN,Deutsche Staatsbliothek,Deutsche Staatsbibliothek,1
 VENEZIA,"Biblioteca Marciana, Cl. 1","Biblioteca Marciana, Cl. 1",1
 LENINGRAD,"Publichnaïa Bibliotheka, Class","Publichnaïa Bibliotheka, Class",1
-DARMSTADT,Hessische Landcsbibliothek,Hessische Landcsbibliothek,1
+DARMSTADT,Hessische Landcsbibliothek,Hessische Landesbibliothek,1
 WÜRZBURG,"Universitâtsbibliothek, Fragmentensamml.","Universitätsbibliothek, Fragmentensamml.",1
 AUXERRE,Bibliothèque municipale,Bibliothèque municipale,1
 GLASGOW,Hunterian Museum,Hunterian Museum,1
 KÖLN,Erzbischôfliche Diozesan- und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
 FIRENZE,Biblioteca del Conte Baldeschi-Balleani,Biblioteca del Conte Baldeschi-Balleani,1
 MILANO,Biblioteca Âmbrosiana,Biblioteca Ambrosiana,1
-PELPLIN,Biblioteka Seminarinm Duchownego,Biblioteka Seminarinm Duchownego,1
+PELPLIN,Biblioteka Seminarinm Duchownego,Biblioteka Seminarium Duchownego,1
 KUES,St. Nikolaus-Hospital 52 (C. 14,St. Nikolaus-Hospital 52 (C. 14,1
-BRUXELLES,"Bibliothèque royale, IY.625","Bibliothèque royale, IY.625",1
+BRUXELLES,"Bibliothèque royale, IY.625",Bibliothèque royale,1
 ROMA,Bibüoteca Angelica,Biblioteca Angelica,1
 PRAHA,Stâtnî knihovna CSR,Státní knihovna ČSR,1
-REGENSBURG,Bisclibfliche Zentralbibliothek,Bisclibfliche Zentralbibliothek,1
+REGENSBURG,Bisclibfliche Zentralbibliothek,Bischöfliche Zentralbibliothek,1
 TORINO,Biblîoteca Nazionale,Biblioteca Nazionale,1
 WOLFENBÜTTEL,Ilerzog-August-Bibliotliek,Herzog-August Bibliothek,1
 AMSTERDAM,Uniyersiteitsbibliotheek,Universiteitsbibliotheek,1
@@ -392,14 +394,14 @@ FRANKFURT AM MAIN,"Stadt- und Uniyersitâtsbibliothek, Fragm. lat. I","Stadt- un
 GENT,Universiteitsbibliotheek,Universiteitsbibliotheek,1
 GÖTTINGEN,Niedersâchsische Staats- und U ni ver sitâtsbibliothek,Niedersächsische Staats- und Universitätsbibliothek,1
 IOWA CITY,State University Library,State University Library,1
-LEIPZIG,"Universitâtsbibliothek, Rep","Universitätsbibliothek, Rep",1
+LEIPZIG,"Universitâtsbibliothek, Rep",Universitätsbibliothek,1
 MÜNCHEN,Bayerische Staatsbibliothck,Bayerische Staatsbibliothek,1
 MÜNCHEN,Bayerisches Hauptstaatsarchiv,Bayerisches Hauptstaatsarchiv,1
 OXFORD,Queen’s College,Queen’s College,1
 PÉRIGUEUX,Bibliothèque municipale,Bibliothèque municipale,1
-PRAHA,‘Seminarium archiépiscopale’ (t),‘Seminarium archiépiscopale’ (t),1
+PRAHA,‘Seminarium archiépiscopale’ (t),‘Seminarium archiepiscopale’ (†),1
 SALZBURG,Archiv der Benediktinerinnen-Abtei Nonnberg,Archiv der Benediktinerinnen-Abtei Nonnberg,1
-SANKT GALLEN,Stiftsarchiy,Stiftsarchiy,1
+SANKT GALLEN,Stiftsarchiy,Stiftsarchiv,1
 STRASBOURG,Archives du Bas-Rhin,Archives du Bas-Rhin,1
 STUTTGART,"Württembergische Landesbibliothek, Poet","Württembergische Landesbibliothek, Poet",1
 VATICAN,Chigi H. V. 165,Biblioteca Apostolica Vaticana,1
@@ -409,7 +411,7 @@ BERN,Burgerbibiothek,Burgerbibliothek,1
 CAMBRIDGE,Fitzwilliam Museum,Fitzwilliam Museum,1
 LEIDEN,Bibliotheek der Ri j ksuniy ersiteit,Bibliotheek der Rijksuniversiteit,1
 SANKT PAUL IM LAVANTTAL,Bibliothek des Benediktinerstifts,Bibliothek des Benediktinerstifts,1
-WIEN,ÔsterreicMsclie Nationalbibliothek,ÔsterreicMsclie Nationalbibliothek,1
+WIEN,ÔsterreicMsclie Nationalbibliothek,Österreichische Nationalbibliothek,1
 WIEN,Üsterreichi sche Nationalbibliothek,Österreichische Nationalbibliothek,1
 WEINHEIM,Sammlung E. Fischer,Sammlung E. Fischer,1
 VERCELLI,Archivio Capitolare,Archivio Capitolare,1
@@ -419,11 +421,11 @@ BUDAPEST,Orszàgas Széchényi Konyvtâr,Országos Széchényi Könyvtár,1
 MILANO,Biblioteca Àmbrosiana,Biblioteca Ambrosiana,1
 OTTOBEUREN,Bibliothek der Benediktinerabtei,Bibliothek der Benediktinerabtei,1
 PAMPLONA,Iglesia Catedral,Iglesia Catedral,1
-ROMA,Biblioteca dell’Accademia Nazionale dei Lincei,Biblioteca delPAccademia nazionale dei Lincei,1
-SPLIT,"Archeoloskog Muzeja, Biblioteka","Archeoloskog Muzeja, Biblioteka",1
+ROMA,Biblioteca dell’Accademia Nazionale dei Lincei,Biblioteca dell’Accademia Nazionale dei Lincei,1
+SPLIT,"Archeoloskog Muzeja, Biblioteka","Archeološkog Muzeja, Biblioteka",1
 WIEN,Ôsterreiehische Nationalbibliothek,Österreichische Nationalbibliothek,1
 KÖLN,Erzbischofliche Diôzesan-und Dombibliothek,Erzbischöfliche Diözesan- und Dombibliothek,1
-KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingcn","Det kongelige Bibliotek, Fragmentsamlingcn",1
+KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingcn","Det kongelige Bibliotek, Fragmentsamlingen",1
 BONN,"Uniyersitâtsbibliothek, S 251","Universitätsbibliothek, S 251",1
 CAMBRIDGE,Gonyiüe & Caius College,Gonville & Caius College,1
 COLMAR,Archives du Haut-Rhin,Archives du Haut-Rhin,1
@@ -446,7 +448,7 @@ REGENSBURG,Fürstlich Thurn und Taxis’sches Archiv,Fürstlich Thurn und Taxis�
 FRANKFURT AM MAIN,Stadt- und Uni versitâtsbibli otii ek,Stadt- und Universitätsbibliothek,1
 GÖTTINGEN,Niedersâchische Staats- und Universitâtsbibliothek,Niedersächsische Staats- und Universitätsbibliothek,1
 HELSINKI,Helsingin yliopiston kirjasto,Helsingin yliopiston kirjasto,1
-ILFELD,"Klosterschule, 3 (= GENÈVE -C0L0GNY, Bibliothèque Bodmer","Klosterschule, 3 (= GENÈVE -C0L0GNY, Bibliothèque Bodmer",1
+ILFELD,"Klosterschule, 3 (= GENÈVE -C0L0GNY, Bibliothèque Bodmer",Klosterschule,1
 INNSBRUCK,Universitâtsbibliothck,Universitätsbibliothek,1
 LAUSANNE,Bibliothèque cantonale et universitaire,Bibliothèque cantonale et universitaire,1
 LEIDEN,Bibliotheek der Rijksnniyersiteit,Bibliotheek der Rijksuniversiteit,1
@@ -465,13 +467,13 @@ MÜNCHEN,Bayerische Staatsbîbliothek,Bayerische Staatsbibliothek,1
 BERLIN,Deusche Staatsbibliothek,Deutsche Staatsbibliothek,1
 VATICAN,Reg. lat.,Biblioteca Apostolica Vaticana,1
 LUCCA,Biblioteca Capitolare,Biblioteca Capitolare,1
-CAVA DEI TIRRENI,Archivio della Badîa della SS. Trinità,Archivio della Badîa della SS. Trinità,1
+CAVA DEI TIRRENI,Archivio della Badîa della SS. Trinità,Archivio della Badia della SS. Trinità,1
 HERRNSTEIN ÜBER SIEGBURG,Grâflich Nesselrode’sche Bibliothek,Gräflich Nesselrode’sche Bibliothek,1
 VATICAN,Ross,Biblioteca Apostolica Vaticana,1
 BASEL,Offentliche Bibliothek der Universitat,Öffentliche Bibliothek der Universität,1
 ANGERS,Bibliothèque munidpale,Bibliothèque municipale,1
 LEIDEN,Bibliotheek der Ri jksiini versit eit,Bibliotheek der Rijksuniversiteit,1
-PARIS,"Bibliothèque nationale, lat. 7900 A-I, n","Bibliothèque nationale, lat. 7900 A-I, n",1
+PARIS,"Bibliothèque nationale, lat. 7900 A-I, n",Bibliothèque nationale,1
 STUTTGART,"Württembergische Landesbibliothek, Theol. et philos","Württembergische Landesbibliothek, Theol. et philos",1
 WIEN,Osterreichische Nationalbibliotliek,Österreichische Nationalbibliothek,1
 ALBA IULIA,Bibliotheca Batthyaneum,Bibliotheca Batthyaneum,1
@@ -498,7 +500,6 @@ CHERBOURG,Bibliothèque municipale,Bibliothèque municipale,1
 FIRENZE,B'blîoteca Laurenziana,Biblioteca Laurenziana,1
 FIRENZE,BiMioteca Laurenziana,Biblioteca Laurenziana,1
 GRAZ,Universitatsbibliothek,Universitätsbibliothek,1
-KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen","Det kongelige Bibliotek, Fragmentsamlingen",1
 KUES,St. Nikolaus - Hospital,St. Nikolaus-Hospital,1
 LONDON,University of London Library,University of London Library,1
 OXFORD,St. John’s College,St. John’s College,1
@@ -518,20 +519,20 @@ SIENA,Biblioteca Conmnale degli Intronati,Biblioteca Comunale degli Intronati,1
 AUTUN,Bibliothèque municipale,Bibliothèque municipale,1
 BERLIN,Deustche Staatsbibliothek,Deutsche Staatsbibliothek,1
 CAVA DEI TIRRENI,Archivio della Badia della Santissima Trinità,Archivio della Badia della Santissima Trinità,1
-DARMSTADT,Hessische Landesbibliothek,Hessische Landcsbibliothek,1
+DARMSTADT,Hessische Landesbibliothek,Hessische Landesbibliothek,1
 FRANKFURT AN DER ODER,Kônigl. Friedrichs-Gymnasium,Königl. Friedrichs-Gymnasium,1
 GÖTTWEIG,Stiîtsbibliothek,Stiftsbibliothek,1
 MÜNSTER,"Uniyersitâtsbibliothek, Grosse Fragm.","Universitätsbibliothek, Grosse Fragm.",1
 NÎMES,Bibliothèque municipale,Bibliothèque municipale,1
 PARIS,Archives nationales,Archives nationales,1
 SAINT-MIHIEL,Bibliothèque municipale,Bibliothèque municipale,1
-TRIER,Bibliothek des Bischdflichen Priesterseminars,Bibliothek des Bischdflichen Priesterseminars,1
+TRIER,Bibliothek des Bischdflichen Priesterseminars,Bibliothek des Bischöflichen Priesterseminars,1
 BERLIN,Staatsbibliothek Preussischer Kultnrbesitz,Staatsbibliothek Preussischer Kulturbesitz,1
 HALLE,Universitâts-und Landesbibliothek Sachsen Anhalt,Universitäts- und Landesbibliothek Sachsen-Anhalt,1
 KØBENHAVN,Det kgl. Bibüotek,Det kgl. Bibliotek,1
 MADRID,Biblioteca National,Biblioteca Nacional,1
 PAVIA (?),Biblioteca privata,Biblioteca privata,1
-ROMA,"Biblioteca Vallicelliana, C.97","Biblioteca Vallicelliana, C.97",1
+ROMA,"Biblioteca Vallicelliana, C.97",Biblioteca Vallicelliana,1
 TORTOSA,Archivo Capitular de la Catedral,Archivo Capitular de la Catedral,1
 VATICAN,Chigi H. VI. 209,Biblioteca Apostolica Vaticana,1
 WORCESTER,Cathedral Library,Cathedral Library,1
@@ -540,15 +541,14 @@ SAN MARINO (Calif.),Huntington Library,Huntington Library,1
 FIRENZE (IESI),Biblioteca del Conte Baldeschi-Balleani,Biblioteca del Conte Baldeschi-Balleani,1
 ADMONT,Stiîtsbibliothek,Stiftsbibliothek,1
 BARCELONA,Biblioteca Central,Biblioteca Central,1
-BERLIN,"Deutsche Staatsbibliothek, Bibliothek des Obersten Gericlits der DDR","Deutsche Staatsbibliothek, Bibliothek des Obersten Gericlits der DDR",1
+BERLIN,"Deutsche Staatsbibliothek, Bibliothek des Obersten Gericlits der DDR","Deutsche Staatsbibliothek, Bibliothek des Obersten Gerichts der DDR",1
 DONAUESCHINGEN,Fürstlich Fürstenbergische Hofbibliothek,Fürstlich Fürstenbergische Hofbibliothek,1
 HALLE,Marienkirche,Marienkirche,1
 HEIDELBERG,Sammlung Gerhard Eis,Sammlung Gerhard Eis,1
-KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen","Det kongelige Bibliotek, Fragmentsamlingcn",1
 LYON,Bibliothèque de la ville,Bibliothèque de la Ville,1
 KASSEL,"Hessisches Staatsarchiv, Hr. 6","Hessisches Staatsarchiv, Hr. 6",1
 OXFORD,Brasenose College,Brasenose College,1
-ROMA,Biblioteca delPAccademia nazionale dei Lincei,Biblioteca delPAccademia nazionale dei Lincei,1
+ROMA,Biblioteca delPAccademia nazionale dei Lincei,Biblioteca dell’Accademia Nazionale dei Lincei,1
 VATICAN,Archivio di San Pietro H. 19,Biblioteca Apostolica Vaticana,1
 VATICAN,Vat. Iat,Biblioteca Apostolica Vaticana,1
 VORAU,Stiïtsbibliothek,Stiftsbibliothek,1
@@ -560,7 +560,7 @@ KØBENHAVN,Landsarkivet for Sjælland,Landsarkivet for Sjælland,1
 AUGSBURG,"Staats-, Kreis-und Stadtbibliothek","Staats-, Kreis- und Stadtbibliothek",1
 AUGSBURG,Universitâtsbibliothek,Universitätsbibliothek,1
 BASEL,Ôfïentliehe Bibliothek der Universitât,Öffentliche Bibliothek der Universität,1
-BONN,"Universitâtsbibliothek, 183 (251","Universitätsbibliothek, 183 (251",1
+BONN,"Universitâtsbibliothek, 183 (251",Universitätsbibliothek,1
 BUDAPEST,Orszâgos széchényi kônyvtar,Országos Széchényi Könyvtár,1
 DEVENTER,Stads- oî Athenaeumbibliotheek,Stads- of Athenaeumbibliotheek,1
 DONAUESCHINGEN,Fiirstlich Fürstenbergische Hoîbibliothek,Fürstlich Fürstenbergische Hofbibliothek,1
@@ -579,11 +579,11 @@ OXFORD,All Souls College,All Souls College,1
 PARIS,Bibliothèque Sainte -Geneviève,Bibliothèque Sainte-Geneviève,1
 POMMERSFELDEN,Grâflich Schônbornsche Bibliothek,Gräflich Schönbornsche Bibliothek,1
 PRAHA,Knihovna metropolitnî kapituli,Knihovna metropolitní kapituly,1
-ROMA,Biblioteca delPAccademia Nazionale dei Lincei,Biblioteca delPAccademia nazionale dei Lincei,1
+ROMA,Biblioteca delPAccademia Nazionale dei Lincei,Biblioteca dell’Accademia Nazionale dei Lincei,1
 SALZBURG,Stiftsbibliothek S. Peter,Stiftsbibliothek St. Peter,1
 SAN DOMENICO DI FIESOLE,Collection W. Humphrey,Collection W. Humphrey,1
 OSLO,The Schøyen Collection,The Schøyen Collection,1
-URBANA,"University ol Illinois, World Heritage Museum","University ol Illinois, World Heritage Museum",1
+URBANA,"University ol Illinois, World Heritage Museum","University of Illinois, World Heritage Museum",1
 VATICAN,Rossi 503,Biblioteca Apostolica Vaticana,1
 VATICAN,Vat. gr,Biblioteca Apostolica Vaticana,1
 VENEZIA,"Biblioteca Marciana, Cl. 12","Biblioteca Marciana, Cl. 12",1
@@ -594,7 +594,7 @@ WROCLAW,Biblioteka Universytecba,Biblioteka Uniwersytecka,1
 WÜRZBURG,Universitâtsbibliothck,Universitätsbibliothek,1
 BASEL,Ôflentliche Bibliothek der Universitât,Öffentliche Bibliothek der Universität,1
 BAYREUTH,Stadtbibliothek,Stadtbibliothek,1
-CHARTRES,"Bibliothèque municipale, 13-1 (f","Bibliothèque municipale, 13-1 (f",1
+CHARTRES,"Bibliothèque municipale, 13-1 (f",Bibliothèque municipale,1
 DARMSTADT,Hessische Landes-und Hochschulbibliothek,Hessische Landes- und Hochschulbibliothek,1
 INNSBRUCK,Universitâts-Bibliothek,Universitätsbibliothek,1
 VATICAN,Eeg. lat,Biblioteca Apostolica Vaticana,1
@@ -629,7 +629,7 @@ TARAZONA,Biblioteca Catedral,Biblioteca Catedral,1
 TRIER,Bibliothck des Priesterseminars,Bibliothek des Priesterseminars,1
 TORONTO,The Bergendal Collection,The Bergendal Collection,1
 KRAKÓW,Biblioteka Czartoryskich,Biblioteka Czartoryskich,1
-OLOMOUC,Statni oblastni archiv opava,Statni oblastni archiv opava,1
+OLOMOUC,Statni oblastni archiv opava,Státní oblastní archiv opava,1
 GOSLAR,Stadtarchiv,Stadtarchiv,1
 SANKT GALLEN,"Stiftsbibliothek, 1394",Stiftsbibliothek,1
 LONDON,Maggs Bros Ltd. [1980],Maggs Bros Ltd. [1980],1
@@ -639,31 +639,31 @@ PAVIA,"Archivio di Stato, Archiyio notarile di Pavia","Archivio di Stato, Archiv
 GANDERSHEIM,Ev.-luth. Stiftskirchengemeinde,Ev.-luth. Stiftskirchengemeinde,1
 BARCELONA,Biblioteca de Catalunya,Biblioteca de Catalunya,1
 BASEL,"Ôffentliche Bibliothek der Universitat, NI6","Öffentliche Bibliothek der Universität, NI6",1
-FREIBURG IM BREISGAU,Erzbischofliches Archiv,Erzbischofliches Archiv,1
-MILANO,Archivio Capitulare della Basilica di S. Ambrogio,Archivio Capitulare della Basilica di S. Ambrogio,1
+FREIBURG IM BREISGAU,Erzbischofliches Archiv,Erzbischöfliches Archiv,1
+MILANO,Archivio Capitulare della Basilica di S. Ambrogio,Archivio Capitolare della Basilica di S. Ambrogio,1
 DOUAI,"Bibliothèque municipale, 70","Bibliothèque municipale, 70",1
-GDANSK,Biblioteka Gdanska Polskiej Akademii Nauk,Biblioteka Gdanska Polskiej Akademii Nauk,1
+GDAŃSK,Biblioteka Gdanska Polskiej Akademii Nauk,Biblioteka Gdańska Polskiej Akademii Nauk,1
 HERZOGENBURG,Stiftsbibliothek,Stiftsbibliothek,1
 WÜRZBURG,Staatsarchiv,Staatsarchiv,1
-LEIDEN,Bibliotheek des Ryksnniversiteit,Bibliotheek des Ryksnniversiteit,1
+LEIDEN,Bibliotheek des Ryksnniversiteit,Bibliotheek der Rijksuniversiteit,1
 NEW HAVEN,Beinecke Rare Book and Manuscript,Beinecke Rare Book and Manuscript,1
 PISTOIA,Biblioteca Forteguerriana,Biblioteca Forteguerriana,1
 SHREWSBURY,Shrewsbury School,Shrewsbury School,1
-LEIDEN,Bibliotheek der Ryksaniversiteit,Bibliotheek des Ryksnniversiteit,1
+LEIDEN,Bibliotheek der Ryksaniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIDEN,BibUotheek der Ryksuniversiteit,Bibliotheek der Rijksuniversiteit,1
-LEIDEN,Bibliotheek der Ryksnniversiteit,Bibliotheek des Ryksnniversiteit,1
+LEIDEN,Bibliotheek der Ryksnniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Bibliotheek der Rüksuniversiteit,Bibliotheek der Rijksuniversiteit,1
 PADOVA,Biblioteca Capitolare,Biblioteca Capitolare,1
-WIEN,"Ôsterreichische Nationalbibliothek, 85-11 (II 213-214","Österreichische Nationalbibliothek, 85-11 (II 213-214",1
+WIEN,"Ôsterreichische Nationalbibliothek, 85-11 (II 213-214",Österreichische Nationalbibliothek,1
 LEIDEN,Bibliotheek der Rijksaniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIDEN,Bibliotheek der Ruksuniversiteit,Bibliotheek der Rijksuniversiteit,1
 LEIPZIG,Universitatsbibliothek,Universitätsbibliothek,1
 WIEN,Ósterreichische Nationalbibliothek,Österreichische Nationalbibliothek,1
-ROMA,Gasa madre dei Padri Maris ti,Gasa madre dei Padri Maris ti,1
+ROMA,Gasa madre dei Padri Maris ti,Casa madre dei Padri Maristi,1
 KRIVOKLÁT,Zámecká knihovna,Zámecká knihovna,1
 MÜNCHEN,Bayerische Staaatsbibliothek,Bayerische Staatsbibliothek,1
 PRAHA,Archiv prazkého hradu,Archiv prazkého hradu,1
-WOLFENBÜTTEL,Herzog August Bib lio the k,Herzog August Bib lio the k,1
+WOLFENBÜTTEL,Herzog August Bib lio the k,Herzog-August Bibliothek,1
 OXFORD,"All Souls College, 330","All Souls College, 330",1
 WOLFENBÜTTEL,Herzog August Bibtiothek,Herzog-August Bibliothek,1
 DURHAM,Duke University. Special Collections Library,Duke University. Special Collections Library,1
@@ -672,8 +672,8 @@ WOLFENBÜTTEL,Herzog August Bibl.,Herzog August Bibl.,1
 FRANKFURT AM MAIN,Stadtarchiv,Stadtarchiv,1
 GOTHA,Forschungs- und Landesbibl.,Forschungs- und Landesbibl.,1
 MILANO,Biblioteca dell'Istituto Lombardo di Scienze e Lettere,Biblioteca dell'Istituto Lombardo di Scienze e Lettere,1
-WIEN,Nachlass Hans Oellachers (f 1949),Nachlass Hans Oellachers (f 1949),1
-PIACENZA,Archhio Capitolare. Cassetta C. 48,Archhio Capitolare. Cassetta C. 48,1
+WIEN,Nachlass Hans Oellachers (f 1949),Nachlass Hans Oellachers († 1949),1
+PIACENZA,Archhio Capitolare. Cassetta C. 48,"Archivio Capitolare, Cassetta C. 48",1
 PIACENZA,Biblioteca Comunale « Passerini Landi »,Biblioteca Comunale « Passerini Landi »,1
 GÖTTINGEN,Diplomatischer Apparat der Universitat,Diplomatischer Apparat der Universität,1
 HANNOVER,Kestner-Mueeum,Kestner-Museum,1
@@ -711,5 +711,5 @@ PRAHA,Národní knihovna,Národní knihovna,1
 PAMPLONA,Biblioteca de la Catedral,Biblioteca de la Catedral,1
 HOLKHAM HALL,303,Library,1
 MÖNCHENGLADBACH,Münsterarchiv,Münsterarchiv,1
-NEW HAVEN,"Yale University Library, Beinecke Library, Marc Antoine Muret","Yale University Library, Beinecke Library, Marc Antoine Muret",1
+NEW HAVEN,"Yale University Library, Beinecke Library, Marc Antoine Muret","Yale University Library, Beinecke Library",1
 TOKYO,Takamiya Collection,Takamiya Collection,1

@@ -109,7 +109,7 @@ gratt-cyneg,Gratt.,Grattius,339,cyneg.,Cynegetica,2668,Cynegetica,https://www.tr
 homer-ilias,Homer.,Homerus Latinus,7377,Ilias,Ilias Latina,5982,Ilias Latina,https://www.trismegistos.org/authorwork/5982,,,,30,3
 hor-epist,Hor.,Horace,395,epist.,Epistulae,5639,Epistulae,https://www.trismegistos.org/authorwork/5639,Q1226213,893/5,,219,21
 hor-sat,Hor.,Horace,395,sat.,Sermones (Satirae),5641,Satirae,https://www.trismegistos.org/authorwork/5641,Q1226154,893/4,,214,19
-hor-ars,Hor.,Horace,395,ars,Ars poetica (Epistula ad Pisones),5636,Ars poetica,https://www.trismegistos.org/authorwork/5636,Q677997,893/6,,206,22
+hor-ars,Hor.,Horace,395,ars,Ars poetica (Epistula ad Pisones),5636,Ars poetica,https://www.trismegistos.org/authorwork/5636,Q677997,893/6,,205,21
 hor-carm,Hor.,Horace,395,carm.,Carmina,5637,Carmina,https://www.trismegistos.org/authorwork/5637,Q943884,893/1,,177,10
 hor-epod,Hor.,Horace,395,epod.,Epodon liber,5640,Epodi,https://www.trismegistos.org/authorwork/5640,Q3730710,893/3,,154,9
 hor-carm-saec,Hor.,Horace,395,carm. saec.,Carmen saeculare,5638,Carmen saeculare,https://www.trismegistos.org/authorwork/5638,Q1246446,893/2,,123,6
@@ -243,8 +243,8 @@ suet-de-uentis,Suet.,Suetonius,,de uentis,Versus de XII uentis,,,,,,,1,0
 tac-ann,Tac.,Tacitus,899,ann.,Annales,381,Annales,https://www.trismegistos.org/authorwork/381,Q564358,1351/5,,2,0
 tac-agr,Tac.,Tacitus,899,Agr.,De uita Iulii Agricolae,4409,Agricola,https://www.trismegistos.org/authorwork/4409,Q1244446,1351/1,,1,0
 tac-hist,Tac.,Tacitus,899,hist.,Historiae,494,Historiae,https://www.trismegistos.org/authorwork/494,Q1247073,1351/4,,1,0
-ter-andr,Ter.,Terence,906,Andr.,Andria,1022,Andria,https://www.trismegistos.org/authorwork/1022,Q1233645,134/1,,94,7
-ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,92,5
+ter-andr,Ter.,Terence,906,Andr.,Andria,1022,Andria,https://www.trismegistos.org/authorwork/1022,Q1233645,134/1,,93,6
+ter-eun,Ter.,Terence,906,Eun.,Eunuchus,5835,Eunuchus,https://www.trismegistos.org/authorwork/5835,Q1233598,134/3,,91,4
 ter-haut,Ter.,Terence,906,Haut.,Heauton timorumenos,1218,Heauton timoroumenos,https://www.trismegistos.org/authorwork/1218,Q678909,134/2,,85,3
 ter-ad,Ter.,Terence,906,Ad.,Adelphoe,5834,Adelphoe,https://www.trismegistos.org/authorwork/5834,Q355342,134/6,,79,4
 ter-hec,Ter.,Terence,906,Hec.,Hecyra,5836,Hecyra,https://www.trismegistos.org/authorwork/5836,Q545258,134/5,,78,3
@@ -258,7 +258,7 @@ varro-ling,Varro,Varro,953,ling.,De lingua Latina,486,De lingua Latina,https://w
 varro-prou,Varro,Varro,,prou.,Prouerbia (Ps.-Varro),,,,,,,2,0
 varro-rust,Varro,Varro,953,rust.,Res rusticae,5336,Res rusticae,https://www.trismegistos.org/authorwork/5336,,,,1,0
 verg-aen,Verg.,Virgil,958,Aen.,Aeneis,1078,Aeneis,https://www.trismegistos.org/authorwork/1078,Q60220,690/3,,280,21
-verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,187,13
+verg-georg,Verg.,Virgil,958,georg.,Georgica,1077,Georgica,https://www.trismegistos.org/authorwork/1077,Q674439,690/2,,186,13
 verg-ecl,Verg.,Virgil,958,ecl.,Eclogae (Bucolica),1042,Bucolica,https://www.trismegistos.org/authorwork/1042,Q546203,690/1,,165,15
 verg-moret,Verg.,Virgil,5098,moret.,Moretum,5965,Moretum,https://www.trismegistos.org/authorwork/5965,,,,26,0
 verg-culex,Verg.,Virgil,5098,culex,Culex,5962,Culex,https://www.trismegistos.org/authorwork/5962,,,,23,0

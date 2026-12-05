@@ -1868,7 +1868,7 @@
 ]
 },
 {
-"shelfmark": "Oxford, Bodleian Library, Canon. Class, lat. 279",
+"shelfmark": "Oxford, Bodleian Library, Canon. Class. lat. 279",
 "sigla": [
 "Plin. B. 49",
 "Cic. B. 722"
@@ -1879,7 +1879,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"oxford-lat279"
+"oxford-canonclasslat279"
 ]
 }
 ],
@@ -3292,7 +3292,7 @@
 }
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 31 (E.HI.22)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 31 (E.III.22)",
 "sigla": [
 "Dares B. 4"
 ],
@@ -3321,7 +3321,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 42 (M.Y.10)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 42 (M.V.10)",
 "sigla": [
 "Plin. B. 2"
 ],
@@ -3364,7 +3364,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 46 (M.Y.14)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 46 (M.V.14)",
 "sigla": [
 "Sen. B. 14"
 ],
@@ -3413,7 +3413,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 21 (M.Y.6)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 21 (M.V.6)",
 "sigla": [
 "Cic. C. 21"
 ],
@@ -3427,7 +3427,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 26 (M.V.l)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 26 (M.V.1)",
 "sigla": [
 "Cic. B. 24"
 ],
@@ -3455,7 +3455,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 31 (E.HI.22)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 31 (E.III.22)",
 "sigla": [
 "Flor. B. 1"
 ],
@@ -3483,7 +3483,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 34 (M.1V.8)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 34 (M.IV.8)",
 "sigla": [
 "Liv. B. 1"
 ],
@@ -3537,7 +3537,7 @@
 }
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 38 (M.Y.15)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 38 (M.V.15)",
 "sigla": [
 "Cic. C. 28"
 ],
@@ -3565,7 +3565,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 13 (M.IV.l)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 13 (M.IV.1)",
 "sigla": [
 "Cic. C. 19"
 ],
@@ -3613,7 +3613,7 @@
 ]
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 36 (M.IV.IO)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 36 (M.IV.10)",
 "sigla": [
 "Lucan. C. 4"
 ],
@@ -3824,7 +3824,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "London, British Library, Cotton Tib. B. y, Pars I",
+"shelfmark": "London, British Library, Cotton Tib. B. v, Pars I",
 "sigla": [
 "Cic. C. 607"
 ],
@@ -3834,7 +3834,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-parsi"
+"london-cottontibbvparsi"
 ]
 }
 ],
@@ -4840,7 +4840,7 @@
 }
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 4603-1 Y",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 4603",
 "sigla": [
 "Sall. C. 68"
 ],
@@ -4850,7 +4850,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm46031y"
+"munchen-clm4603"
 ]
 },
 {
@@ -6072,7 +6072,7 @@
 }
 },
 {
-"shelfmark": "Köln, Universitäts- und Stadtbibliothek, GB IIe 229a",
+"shelfmark": "Köln, Universitäts- und Stadtbibliothek, GB IIc 229a",
 "sigla": [
 "Sall. C. 46"
 ],
@@ -6168,7 +6168,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Brescia, Biblioteca Queriniana, B.n.6",
+"shelfmark": "Brescia, Biblioteca Queriniana, B.II.6",
 "sigla": [
 "Sen. B. 24"
 ],
@@ -6886,7 +6886,7 @@
 ]
 },
 {
-"shelfmark": "Cambridge, University Library, Fî.3.5",
+"shelfmark": "Cambridge, University Library, Ff.3.5",
 "sigla": [
 "Apul. C. 16"
 ],
@@ -7259,7 +7259,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "London, British Library, Cotton Tib. B. y, Pars I",
+"shelfmark": "London, British Library, Cotton Tib. B. v, Pars I",
 "sigla": [
 "Cic. C. 607"
 ],
@@ -7269,7 +7269,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-parsi"
+"london-cottontibbvparsi"
 ]
 },
 {
@@ -7887,7 +7887,7 @@
 ]
 },
 {
-"shelfmark": "Cambridge, Clare College, NM.9 (Kk.4.5)",
+"shelfmark": "Cambridge, Clare College, N’.1.9 (Kk.4.5)",
 "sigla": [
 "Iustin. C. 3"
 ],
@@ -8080,7 +8080,7 @@
 }
 },
 {
-"shelfmark": "Cambridge, Trinity College, 0.4.11 (1242)",
+"shelfmark": "Cambridge, Trinity College, O.4.11 (1242)",
 "sigla": [
 "Iuv. B. 18"
 ],
@@ -8856,7 +8856,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Chartres, Bibliothèque municipale, 13-1 (f, partiellement conservé)",
+"shelfmark": "Chartres, Bibliothèque municipale, 13",
 "sigla": [
 "Verg. Bc. 11"
 ],
@@ -8866,7 +8866,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"chartres-partiellementconserve"
+"chartres-13"
 ]
 },
 {
@@ -10585,7 +10585,7 @@
 "printed_page": 393
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 36 (M.IV.IO)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 36 (M.IV.10)",
 "sigla": [
 "Lucan. C. 4"
 ],
@@ -10994,7 +10994,7 @@
 ]
 },
 {
-"shelfmark": "Kraków, Biblioteka Jagiellonska, Berol. lat. 4° 404",
+"shelfmark": "Kraków, Biblioteka Jagiellońska, Berol. lat. 4° 404",
 "sigla": [
 "Cic. B. 45",
 "Cic. B. 194.5"
@@ -11678,7 +11678,7 @@
 }
 },
 {
-"shelfmark": "København, Det kongelige Bibliotek, Fragmentsamlingcn, Kapsel 19a-lX (2813-2814)",
+"shelfmark": "København, Det kongelige Bibliotek, Fragmentsamlingen, Kapsel 19a-IX (2813-2814)",
 "sigla": [
 "Liv. B. 7"
 ],
@@ -13088,7 +13088,7 @@
 ]
 },
 {
-"shelfmark": "Edinburgh, National Library, Ady. 18.5.12",
+"shelfmark": "Edinburgh, National Library, Adv. 18.5.12",
 "sigla": [
 "Stat. C. 22",
 "Verg. C. 43"
@@ -13717,7 +13717,7 @@
 ]
 },
 {
-"shelfmark": "Glasgow, University Library, Hunterian Mnseum T.4.2 (85)",
+"shelfmark": "Glasgow, University Library, Hunterian Museum T.4.2 (85)",
 "sigla": [
 "Hyg. C. 10.3"
 ],
@@ -14125,7 +14125,7 @@
 ]
 },
 {
-"shelfmark": "Luxembourg, Bibliothèque nationale, 4«369-IV a",
+"shelfmark": "Luxembourg, Bibliothèque nationale, 4° 369-IV a",
 "sigla": [
 "Ter. C. 50.5"
 ],
@@ -14141,7 +14141,7 @@
 "printed_page": 400
 },
 {
-"shelfmark": "Luxembourg, Bibliothèque nationale, 4«369",
+"shelfmark": "Luxembourg, Bibliothèque nationale, 4° 369",
 "sigla": [
 "Ov. C. 74"
 ],
@@ -14299,7 +14299,7 @@
 }
 },
 {
-"shelfmark": "Bruxelles, Bibliothèque royale, IY.625, fragm. 60",
+"shelfmark": "Bruxelles, Bibliothèque royale, IV.625, fragm. 60",
 "sigla": [
 "Gell. C. 6"
 ],
@@ -14309,7 +14309,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"bruxelles-fragm60"
+"bruxelles-iv625fragm60"
 ],
 "volume": "V",
 "printed_page": 401
@@ -15015,7 +15015,7 @@
 ]
 },
 {
-"shelfmark": "Cambridge, Clare College, NM.9 (Kk.4.5)",
+"shelfmark": "Cambridge, Clare College, N’.1.9 (Kk.4.5)",
 "sigla": [
 "Iustin. C. 3"
 ],
@@ -15161,9 +15161,7 @@
 "locus": "1. 24",
 "identified_as": "Rouen, Bibliothèque municipale, 0. 32 (1470)",
 "sigla": [],
-"ms_ids": [
-"rouen-0321470"
-]
+"ms_ids": []
 }
 ]
 }
@@ -15184,7 +15182,7 @@
 ]
 },
 {
-"shelfmark": "Rouen, Bibliothèque municipale, 0. 32 (1470)",
+"shelfmark": "Rouen, Bibliothèque municipale, O. 32 (1470)",
 "sigla": [
 "Cato Min. C. 47"
 ],
@@ -15725,7 +15723,7 @@
 ]
 },
 {
-"shelfmark": "Amsterdam, Universiteitsbibliotheek, XV.G.l (73)",
+"shelfmark": "Amsterdam, Universiteitsbibliotheek, XV.G.1 (73)",
 "sigla": [
 "Caes. B. 1"
 ],
@@ -17055,7 +17053,7 @@
 }
 },
 {
-"shelfmark": "Würzburg, Universitätsbibliothek, Fragmentensamml., s. e",
+"shelfmark": "Würzburg, Universitätsbibliothek, Fragmentensamml., s. c",
 "sigla": [
 "Curt. B. 17"
 ],
@@ -17089,7 +17087,7 @@
 ]
 },
 {
-"shelfmark": "Einsiedeln, Stiftsbibliothek, 266-1V",
+"shelfmark": "Einsiedeln, Stiftsbibliothek, 266",
 "sigla": [
 "Lucan. B. 29"
 ],
@@ -17211,7 +17209,7 @@
 "printed_page": 409
 },
 {
-"shelfmark": "Würzburg, Staatsarchiv, Manuskriptensammlung 176-",
+"shelfmark": "Würzburg, Staatsarchiv, Manuskriptensammlung 176",
 "sigla": [
 "Verg. Bc. 98"
 ],
@@ -18993,7 +18991,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Hereford, Cathedral Library, P.l.IV",
+"shelfmark": "Hereford, Cathedral Library, P.1.IV",
 "sigla": [
 "Cic. C. 178"
 ],
@@ -19205,7 +19203,7 @@
 ]
 },
 {
-"shelfmark": "Gotha, Forschungsbibliothek, Memb. H 119",
+"shelfmark": "Gotha, Forschungsbibliothek, Memb. II 119",
 "sigla": [
 "Sall. C. 40"
 ],
@@ -19308,7 +19306,7 @@
 ]
 },
 {
-"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 50.4 Aug. 4° (3532) -TO",
+"shelfmark": "Wolfenbüttel, Herzog-August Bibliothek, 50.4. Aug. 4° (3532)",
 "sigla": [
 "Hor. C. 238"
 ],
@@ -19318,7 +19316,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"wolfenbuttel-504aug43532to"
+"wolfenbuttel-504aug43532"
 ]
 },
 {
@@ -19414,7 +19412,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Wien, Österreichische Nationalbibliothek, 128",
+"shelfmark": "Wien, Österreichische Nationalbibliothek, 123",
 "sigla": [
 "Sen. C. 260"
 ],
@@ -19424,7 +19422,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"wien-128"
+"wien-123"
 ]
 }
 ],
@@ -19678,7 +19676,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Rouen, Bibliothèque municipale, 1.37 (931)",
+"shelfmark": "Rouen, Bibliothèque municipale, I.37 (931)",
 "sigla": [
 "Sen. C. 207"
 ],
@@ -19986,7 +19984,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Kremsmünster, Stiftsbibliothek, Fragm. m/154",
+"shelfmark": "Kremsmünster, Stiftsbibliothek, Fragm. III/154",
 "sigla": [
 "Verg. C. 76"
 ],
@@ -20245,7 +20243,7 @@
 }
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat. 10307 -R",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 10307",
 "sigla": [
 "Verg. B. 190"
 ],
@@ -23283,7 +23281,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Leipzig, Universitätsbibliothek, Rep. 1.4",
+"shelfmark": "Leipzig, Universitätsbibliothek, Rep. I.4",
 "sigla": [
 "Sall. C. 49"
 ],
@@ -23433,7 +23431,7 @@
 }
 },
 {
-"shelfmark": "Oxford, Bodleian Library, Rawlinson 0.139",
+"shelfmark": "Oxford, Bodleian Library, Rawlinson G.139",
 "sigla": [
 "Cic. C. 363"
 ],
@@ -23443,7 +23441,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"oxford-rawlinson0139"
+"oxford-rawlinsong139"
 ],
 "tome5": {
 "printed_page": 429,
@@ -24521,7 +24519,7 @@
 ]
 },
 {
-"shelfmark": "Wroclaw, Biblioteka Uniwersytecka, D3.F.19",
+"shelfmark": "Wroclaw, Biblioteka Uniwersytecka, III.F.19",
 "sigla": [
 "Apul. B. 94"
 ],
@@ -24531,7 +24529,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"wroclaw-d3f19"
+"wroclaw-iiif19"
 ]
 },
 {
@@ -24888,7 +24886,7 @@
 }
 },
 {
-"shelfmark": "Milano, Archivio Capitulare della Basilica di S. Ambrogio, ",
+"shelfmark": "Milano, Archivio Capitolare della Basilica di S. Ambrogio, M 15",
 "sigla": [
 "Plin. B. 38.5"
 ],
@@ -24898,7 +24896,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"milano"
+"milano-m15"
 ],
 "volume": "V",
 "printed_page": 433
@@ -25231,7 +25229,7 @@
 }
 },
 {
-"shelfmark": "Wien, Österreichische Nationalbibliothek, Series noya 107",
+"shelfmark": "Wien, Österreichische Nationalbibliothek, Series nova 107",
 "sigla": [
 "Ov. C. 183"
 ],
@@ -25459,7 +25457,7 @@
 ]
 },
 {
-"shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 68.2-L",
+"shelfmark": "Firenze, Biblioteca Laurenziana, Plut. 68.2",
 "sigla": [
 "Tac. C. 3"
 ],
@@ -25469,7 +25467,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"firenze-plut682l"
+"firenze-plut682"
 ]
 },
 {
@@ -25603,7 +25601,7 @@
 ]
 },
 {
-"shelfmark": "Monte Cassino, Biblioteca del Monumento Nazionale, 97 Y",
+"shelfmark": "Monte Cassino, Biblioteca del Monumento Nazionale, 97 V",
 "sigla": [
 "Apul. B. 88"
 ],
@@ -26512,7 +26510,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Praha, Státní knihovna ČSR, VH.A.16 (1224)",
+"shelfmark": "Praha, Státní knihovna ČSR, VII.A.16 (1224)",
 "sigla": [
 "Liv. B. 17"
 ],
@@ -26522,7 +26520,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"praha-vha161224"
+"praha-viia161224"
 ]
 },
 {
@@ -26765,7 +26763,7 @@
 ]
 },
 {
-"shelfmark": "København, Det kongelige Bibliotek, GL kgl. S. 2019 4°",
+"shelfmark": "København, Det kongelige Bibliotek, Gl. kgl. S. 2019 4°",
 "sigla": [
 "Lucan. C. 54"
 ],
@@ -28097,7 +28095,7 @@
 "printed_page": 441
 },
 {
-"shelfmark": "Leningrad, Biblioteka Akademii Nauk SSSR, O. No. l(XXAb/la)",
+"shelfmark": "Leningrad, Biblioteka Akademii Nauk SSSR, O. No. 1 (XXAb/1a)",
 "sigla": [
 "Cic. C. 224.5"
 ],
@@ -28129,7 +28127,7 @@
 "printed_page": 441
 },
 {
-"shelfmark": "London, British Library, Hailey 3072",
+"shelfmark": "London, British Library, Harley 3072",
 "sigla": [
 "Verg. Bc. 42.3"
 ],
@@ -28139,7 +28137,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-hailey3072"
+"london-harley3072"
 ],
 "volume": "V",
 "printed_page": 441
@@ -28680,7 +28678,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Sankt Gallen, Stiftsarchiy, Bücherdecken s. c",
+"shelfmark": "Sankt Gallen, Stiftsarchiv, Bücherdecken s. c",
 "sigla": [
 "Hor. C. 179"
 ],
@@ -30414,7 +30412,7 @@
 ]
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 11252",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14252",
 "sigla": [
 "Cic. B. 716"
 ],
@@ -30424,7 +30422,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm11252"
+"munchen-clm14252"
 ],
 "tome5": {
 "printed_page": 451,
@@ -30448,7 +30446,7 @@
 ]
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14685-11 + III",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14685-II + III",
 "sigla": [
 "Hor. C. 110"
 ],
@@ -30588,7 +30586,7 @@
 ]
 },
 {
-"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14015-Fl)G(d)",
+"shelfmark": "München, Bayerische Staatsbibliothek, Clm 14015",
 "sigla": [
 "Iuv. C. 66"
 ],
@@ -30598,7 +30596,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-clm14015flg"
+"munchen-clm14015"
 ]
 },
 {
@@ -31711,7 +31709,7 @@
 ],
 "holdings": [
 {
-"shelfmark": "Karlsruhe, Badische Landesbibliothek, Aug. CLXXXYl",
+"shelfmark": "Karlsruhe, Badische Landesbibliothek, Aug. CLXXXVI",
 "sigla": [
 "Verg. Bc. 29"
 ],
@@ -32001,7 +31999,7 @@
 ]
 },
 {
-"shelfmark": "Berlin, Deutsche Staatsbibliothek, Phili. 1832",
+"shelfmark": "Berlin, Deutsche Staatsbibliothek, Phill. 1832",
 "sigla": [
 "Germ. B. 4"
 ],
@@ -32226,7 +32224,7 @@
 "printed_page": 453
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 26 (M.V.l)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 26 (M.V.1)",
 "sigla": [
 "Cic. B. 24"
 ],
@@ -32488,7 +32486,7 @@
 "inventories": [],
 "holdings": [
 {
-"shelfmark": "Kraków, Biblioteka Jagiellonska, Berol. lat. 4° 687",
+"shelfmark": "Kraków, Biblioteka Jagiellońska, Berol. lat. 4° 687",
 "sigla": [
 "Apul. B. 58.5",
 "Apul. B. 51"
@@ -32746,7 +32744,7 @@
 }
 },
 {
-"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Eeg. lat 1504",
+"shelfmark": "Vatican, Biblioteca Apostolica Vaticana, Reg. lat 1504",
 "sigla": [
 "Vitr. B. 17"
 ],
@@ -32922,7 +32920,7 @@
 ]
 },
 {
-"shelfmark": "Zürich, Zentralbibliothek, Rheinan 127",
+"shelfmark": "Zürich, Zentralbibliothek, Rheinau 127",
 "sigla": [
 "Cic. C. 589",
 "Cic. C. 590"
@@ -34053,7 +34051,7 @@
 ]
 },
 {
-"shelfmark": "Urbana, University ol Illinois, World Heritage Museum, MCA. 11",
+"shelfmark": "Urbana, University of Illinois, World Heritage Museum, MCA. 11",
 "sigla": [
 "Verg. C. 229"
 ],
@@ -34611,7 +34609,7 @@
 "printed_page": 458
 },
 {
-"shelfmark": "Cambridge, Clare College, NM.9 (Kk.4.5)",
+"shelfmark": "Cambridge, Clare College, N’.1.9 (Kk.4.5)",
 "sigla": [
 "Iustin. C. 3"
 ],
@@ -34794,7 +34792,7 @@
 "identified_as": "Valenciennes, Bibliothèque municipale, 394",
 "sigla": [],
 "ms_ids": [
-"valenciennes-394377lii"
+"valenciennes-394377"
 ]
 },
 {
@@ -35098,7 +35096,7 @@
 "identified_as": "Valenciennes, Bibliothèque municipale, 394",
 "sigla": [],
 "ms_ids": [
-"valenciennes-394377lii"
+"valenciennes-394377"
 ]
 },
 {
@@ -35267,7 +35265,7 @@
 ]
 },
 {
-"shelfmark": "Valenciennes, Bibliothèque municipale, 394 (377)-lII",
+"shelfmark": "Valenciennes, Bibliothèque municipale, 394 (377)",
 "sigla": [
 "Verg. Bc. 80",
 "Stat. Bc. 13"
@@ -35278,8 +35276,8 @@
 ],
 "cf": false,
 "ms_ids": [
-"valenciennes-394377lii",
-"valenciennes-394377u"
+"valenciennes-394377",
+"valenciennes-394377lii"
 ]
 },
 {
@@ -37540,7 +37538,7 @@
 ]
 },
 {
-"shelfmark": "Hamburg, Staats- und Universitätsbibliothek, Serin. 52",
+"shelfmark": "Hamburg, Staats- und Universitätsbibliothek, Scrin. 52",
 "sigla": [
 "Verg. B. 69"
 ],
@@ -40744,7 +40742,7 @@
 ]
 },
 {
-"shelfmark": "Paris, Bibliothèque nationale, lat. 17177-XI.1V",
+"shelfmark": "Paris, Bibliothèque nationale, lat. 17177-XLIV",
 "sigla": [
 "Verg. B. 198"
 ],
@@ -41820,7 +41818,7 @@
 "printed_page": 473
 },
 {
-"shelfmark": "München, Stadtarchiv, Archiv des Historischen Vereins far",
+"shelfmark": "München, Stadtarchiv, Archiv des Historischen Vereins für Oberbayern, Kleemann 21 (Msc. 233)",
 "sigla": [
 "Cic. Cc. 22.5"
 ],
@@ -41830,7 +41828,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"munchen-archivdeshistorischenvereinsfar"
+"munchen-archivdeshistorischenvereinsfuroberbayernkleemann21msc233"
 ],
 "volume": "V",
 "printed_page": 473
@@ -42677,7 +42675,7 @@
 }
 },
 {
-"shelfmark": "Kraków, Biblioteka Jagiellonska, Berol. lat. 4° 404",
+"shelfmark": "Kraków, Biblioteka Jagiellońska, Berol. lat. 4° 404",
 "sigla": [
 "Cic. B. 194.5",
 "Cic. B. 45"
@@ -43329,7 +43327,7 @@
 "printed_page": 476
 },
 {
-"shelfmark": "Trier, Bibliothek des Bischdflichen Priesterseminars, R.III.61",
+"shelfmark": "Trier, Bibliothek des Bischöflichen Priesterseminars, R.III.61",
 "sigla": [
 "Sol. C. 91"
 ],
@@ -43568,7 +43566,7 @@
 ]
 },
 {
-"shelfmark": "Trier, Bibliothek des Bischdflichen Priesterseminars, R.III.61",
+"shelfmark": "Trier, Bibliothek des Bischöflichen Priesterseminars, R.III.61",
 "sigla": [
 "Sol. C. 91"
 ],
@@ -44263,7 +44261,7 @@
 ]
 },
 {
-"shelfmark": "Verona, Biblioteca Capitolare, CLXIH (150)",
+"shelfmark": "Verona, Biblioteca Capitolare, CLXIII (150)",
 "sigla": [
 "Cato Min. A. 2"
 ],
@@ -44794,7 +44792,7 @@
 ]
 },
 {
-"shelfmark": "Vorau, Stiftsbibliothek, 412-XIH",
+"shelfmark": "Vorau, Stiftsbibliothek, 412",
 "sigla": [
 "Publil. C. 19"
 ],
@@ -44804,7 +44802,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"vorau-412xih"
+"vorau-412"
 ]
 }
 ],
@@ -45606,7 +45604,7 @@
 ]
 },
 {
-"shelfmark": "London, British Library, Cotton Tib. B. y, Pars I",
+"shelfmark": "London, British Library, Cotton Tib. B. v, Pars I",
 "sigla": [
 "Cic. C. 607"
 ],
@@ -45616,7 +45614,7 @@
 ],
 "cf": false,
 "ms_ids": [
-"london-parsi"
+"london-cottontibbvparsi"
 ]
 },
 {
@@ -46497,7 +46495,7 @@
 },
 "holdings": [
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 42 (M.Y.10)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 42 (M.V.10)",
 "sigla": [
 "Plin. B. 2"
 ],
@@ -46513,7 +46511,7 @@
 "printed_page": 370
 },
 {
-"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 46 (M.Y.14)",
+"shelfmark": "Bamberg, Staatliche Bibliothek, Class. 46 (M.V.14)",
 "sigla": [
 "Sen. B. 14"
 ],
@@ -46900,7 +46898,7 @@
 "back_ref": null,
 "holdings": [
 {
-"shelfmark": "Leipzig, Universitätsbibliothek, Rep. 1.37",
+"shelfmark": "Leipzig, Universitätsbibliothek, Rep. I.37",
 "sigla": [
 "Ter. B. 42"
 ],
@@ -47249,7 +47247,7 @@
 "back_ref": null,
 "holdings": [
 {
-"shelfmark": "Ivrea, Biblioteca Capitolare, LUI",
+"shelfmark": "Ivrea, Biblioteca Capitolare, LIII",
 "sigla": [
 "Mart. C. 10"
 ],
@@ -48244,7 +48242,7 @@
 "printed_page": 473
 },
 {
-"shelfmark": "Cambridge, Trinity College, 0.4.11 (1242)",
+"shelfmark": "Cambridge, Trinity College, O.4.11 (1242)",
 "sigla": [
 "Iuv. B. 18"
 ],

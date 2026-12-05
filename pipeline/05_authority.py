@@ -141,6 +141,22 @@ LIB_OCR_FIX = [
     # found by the OCR pilot of 2026-12-04, checked against page images
     (r"\bde PArsenal\b", "de l’Arsenal"), (r"\bdei Monumento\b", "del Monumento"),
     (r"\bIlerzog\b", "Herzog"), (r"\bBibliot(?:li|b)ek\b|\bBibbothek\b", "Bibliothek"),
+    # found by the olmOCR re-read of every heading (2026-12-05), each checked
+    # against the page image
+    (r"\bUniversity ol\b", "University of"), (r"\bBiblioteea\b", "Biblioteca"),
+    (r"\bErmitazli\b", "Ermitazh"), (r"\bArchiyio\b|\bArchhio\b", "Archivio"),
+    (r"\bLandcsbibliothek\b", "Landesbibliothek"), (r"\bSeminarinm\b", "Seminarium"),
+    (r"\bBisclibfliche\b", "Bischöfliche"), (r"\bStiftsarchiy\b", "Stiftsarchiv"),
+    (r"\bÔsterreicMsclie\b", "Österreichische"), (r"\bFragmentsamlingcn\b", "Fragmentsamlingen"),
+    (r"\bArcheoloskog\b", "Archeološkog"), (r"\bBad[îï]a della\b", "Badia della"),
+    (r"\bBischdflichen\b", "Bischöflichen"), (r"\bGericlits\b", "Gerichts"),
+    (r"\bdel(?:P|l’|l')Accademia [Nn]azionale dei Lincei\b", "dell’Accademia Nazionale dei Lincei"),
+    (r"\bJagiellonska\b", "Jagiellońska"), (r"\bStatni oblastni archiv\b", "Státní oblastní archiv"),
+    (r"\bErzbischofliches\b", "Erzbischöfliches"), (r"\bArchivio Capitulare\b", "Archivio Capitolare"),
+    (r"\bR[yi]ks[na]niversiteit\b", "Rijksuniversiteit"),
+    (r"\bBibliotheek des Rijksuniversiteit\b", "Bibliotheek der Rijksuniversiteit"),   # printed 'des' (Cic. C. 204.5)
+    (r"^Gasa madre dei Padri Maris ti$", "Casa madre dei Padri Maristi"),
+    (r"\bBib lio the k\b", "Bibliothek"), (r"^Archivio Capitolare\. Cassetta\b", "Archivio Capitolare, Cassetta"),
 ]
 
 
@@ -419,7 +435,87 @@ def fix_shelf_ocr(sm):
     sm = re.sub(r"\bmise\. f\.", "misc. f.", sm)                             # Würzburg M. p. misc. f.
     sm = re.sub(r"^Sch[âa]ftlarn\b", "Schäftlarn", sm)
     sm = re.sub(r"^Diozesanbibl\.", "Diözesanbibl.", sm)
+    # headings re-read with olmOCR (2026-12-05); every rule below was checked
+    # against the page image of each notice it changes
+    sm = re.sub(r"\bPhili\.(?=\s*\d)", "Phill.", sm)                         # Berlin Phill.
+    sm = re.sub(r"\bA[nu]et\.(?=\s)", "Auct.", sm)                           # Bodleian Auct.
+    sm = re.sub(r"\bSerin\.(?=\s*\d)", "Scrin.", sm)                         # Hamburg Scrin.
+    sm = re.sub(r"\bPint\.(?=\s*\d)", "Plut.", sm)                           # Laurenziana Plut.
+    sm = re.sub(r"\bC(?:Im|lin)(?=\s*\d)", "Clm", sm)                        # München Clm
+    sm = re.sub(r"^G[LI]\.? kgl\. S\.", "Gl. kgl. S.", sm)                    # København Gl. kgl. S.
+    sm = re.sub(r"(?:(?<=\s)|^)([248])\s?(?:[»«®]|<>)\s?(?=\d)", r"\1° ", sm)  # 4«528, 4<> 369
+    sm = re.sub(r"(?<=\s)2®(?=\s)", "2°", sm)                                 # lat. 2® 35
+    sm = re.sub(r"\bRep\. 1\.(?=\d)", "Rep. I.", sm)                          # Leipzig Rep. I.
+    sm = re.sub(r"\bMemb\. (?:H|Il) (?=\d)", "Memb. II ", sm)                 # Gotha Memb. II
+    sm = re.sub(r"\bMemb\. 1 (?=\d)", "Memb. I ", sm)
+    sm = re.sub(r"^M H (?=\d)", "M II ", sm)                                   # Salzburg M II
+    sm = re.sub(r"(?<=\(M\.)1V(?=\.)", "IV", sm)                              # Bamberg (M.IV.8)
+    sm = re.sub(r"(?<=\.)IO\)", "10)", sm)
+    sm = re.sub(r"(?<=\([A-Z]\.)(?:m|HI)(?=\.\d)", "III", sm)                 # (E.III.22)
+    sm = re.sub(r"(?<=\.)l(?=[).\d]|\s\(|$)", "1", sm)                        # Gg.l.l0, P.l.IV, (M.V.l)
+    sm = re.sub(r"(?:(?<=[\s.])|^)I(?=\d)", "1", sm)                          # lat. I3582, A.III.I3
+    sm = re.sub(r"(?<=\d)O(?=\d)", "0", sm)                                   # Reg. lat 10O4
+    sm = re.sub(r"(?<=\.)Y(?=\.)", "V", sm)                                   # a.Y.4, (M.Y.6), I.Y.27
+    sm = re.sub(r"^Y(?=\.[A-Z]\.\d)", "V", sm)                                # Napoli V.A.12 bis
+    sm = re.sub(r"(?<=^[A-Z]\.)(?:H|1I)(?=\.\d)", "II", sm)                   # F.II.23, T.II.17, T.II.10
+    sm = re.sub(r"^MJII\.", "M.III.", sm)
+    sm = re.sub(r"^Âmplon\.", "Amplon.", sm)
+    sm = re.sub(r"^YHI\.", "VIII.", sm)                                       # Praha VIII.H.7
+    sm = re.sub(r"\bAdy\.(?=\s*\d)", "Adv.", sm)                              # Edinburgh Adv.
+    sm = re.sub(r"\bSeries noya\b", "Series nova", sm)
+    sm = re.sub(r"\bRheinan\b", "Rheinau", sm)
+    sm = re.sub(r"\bsnp$", "sup.", sm)
+    sm = re.sub(r"\binî\.", "inf.", sm)
+    sm = re.sub(r"\(coU\.", "(coll.", sm)
+    sm = re.sub(r"\bHailey\b", "Harley", sm)
+    sm = re.sub(r"^Barney\b", "Burney", sm)
+    sm = re.sub(r"^God\.(?=\s*\d)", "Cod.", sm)
+    sm = re.sub(r"\bGonv\.(?=\s*Soppr)", "Conv.", sm)
+    sm = re.sub(r"\bMnseum\b", "Museum", sm)
+    sm = re.sub(r"\bKupfersticbkabinett\b", "Kupferstichkabinett", sm)
+    sm = re.sub(r"\(Hasten (?=\d)", "(Kasten ", sm)
+    sm = re.sub(r"\bBartliol\.", "Barthol.", sm)
+    sm = re.sub(r"\bPMllipps\b", "Phillipps", sm)
+    sm = re.sub(r"^Relui\.", "Rehd.", sm)
+    sm = re.sub(r"\bHandschriîten\b", "Handschriften", sm)
+    sm = re.sub(r"\bmise\. o\.", "misc. o.", sm)
+    sm = re.sub(r"\bFragm\. m ?/", "Fragm. III/", sm)
+    sm = re.sub(r"\btorn\.(?=\s*[IVX])", "tom.", sm)
+    sm = re.sub(r"^(?:E|[RB] )eg\. lat\b", "Reg. lat", sm)
+    sm = re.sub(r"^F[îÎ]\.(?=\d)", "Ff.", sm)
+    sm = re.sub(r"(?<=\b[Cc]lass\. )C(?=\.\d)", "c", sm)                     # Lat. class. c.2
+    sm = re.sub(r"-lX\b", "-IX", sm)
+    sm = re.sub(r"^n\. a\. I\. (?=\d)", "n. a. l. ", sm)
+    sm = re.sub(r"\s+-$", "", sm)                                             # Metz '387 -'
+    sm = re.sub(r"^s\. e$", "s. c", sm)
+    sm = re.sub(r"-1 \+ IV$", "-I + IV", sm)                                  # Reg. lat 1560-I + IV
+    sm = re.sub(r"-11 \+ III$", "-II + III", sm)                              # Clm 14685-II + III
+    # single headings, as printed
+    for pat, rep_ in ONE_OFF_SHELF_FIX:
+        sm = re.sub(pat, rep_, sm)
     return sm
+
+
+# Shelfmarks misread in a way no general rule covers; each checked against the
+# page image of its notice (olmOCR re-read, 2026-12-05). Display only.
+ONE_OFF_SHELF_FIX = [
+    (r"^0\.1\.11$", "O.I.11"),                        # Modena, Apul. A. 2
+    (r"^0\. 32 \(1470\)$", "O. 32 (1470)"),           # Rouen, Cato Min. C. 47
+    (r"^0\.2\.24 \(1128\)$", "O.2.24 (1128)"),        # Trinity College, Cic. C. 624
+    (r"^0\.4\.11 \(1242\)$", "O.4.11 (1242)"),        # Trinity College, Iuv. B. 18
+    (r"^0\. No 3$", "O. N° 3"),                       # Leningrad, Verg. Cc. 39
+    (r"^Periz\. 0\. 4 a$", "Periz. O. 4 a"),          # Leiden, Quint. C. 13
+    (r"^97 Y$", "97 V"), (r"^CLXIH \(150\)$", "CLXIII (150)"), (r"^Cod\. A, 4, 45$", "Cod. Δ, 4, 45"),
+    (r"^Voss\. lat\. F\. 12 p$", "Voss. lat. F. 12 β"), (r"^De 183$", "Dc 183"), (r"^13I$", "131"),
+    (r"^338-m \(Msc\. 1321\)$", "338-III (Msc. 1321)"), (r"^NM\.9 \(Kk\.4\.5\)$", "N’.1.9 (Kk.4.5)"),
+    (r"^93d-REL\(d \+ î\) \(a\) -j-$", "93d-REL(d + f) (α) + 93c (β)"), (r"^135-FDG \(t\)$", "135-FDG(f) (†)"),
+    (r"^LUI$", "LIII"), (r"^Plut\. 89 inf\. 202do$", "Plut. 89 inf. 20²do"), (r"^GB IIe 229a$", "GB IIc 229a"),
+    (r"^B\.n\.6$", "B.II.6"), (r"^1\.37 \(931\)$", "I.37 (931)"), (r"^lat\. 580 \(a\.0\.9\.19\)$", "lat. 580 (α.0.9.19)"),
+    (r"^Roge Kirkes\b", "Køge Kirkes"), (r"^lat\. 17177-XI\.1V$", "lat. 17177-XLIV"),
+    (r"^J 73 a-Y a$", "J 73 a-V a"), (r"^Aug\. CLXXXYl$", "Aug. CLXXXVI"),
+    (r"^O\. No\. l\(XXAb/la\)$", "O. No. 1 (XXAb/1a)"), (r"^nouv\. acq\. lat\. 2389-$", "nouv. acq. lat. 2389-XXXI"),
+    (r"^168 Gad$", "168 Gud. lat."),
+]
 
 
 def main():

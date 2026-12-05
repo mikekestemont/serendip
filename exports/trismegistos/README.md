@@ -1,6 +1,6 @@
 # Serendip → Trismegistos export
 
-Generated 2026-12-04 from the Serendip build (Munk Olsen, *L'étude des auteurs
+Generated 2026-12-05 from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
 classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
@@ -10,15 +10,15 @@ catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 
 | File | Rows | One row per |
 |---|---|---|
-| `serendip_tm_witnesses.csv` | 8,145 | manuscript × author × work (× commentary) |
-| `serendip_tm_manuscripts.csv` | 3,247 | manuscript |
+| `serendip_tm_witnesses.csv` | 8,144 | manuscript × author × work (× commentary) |
+| `serendip_tm_manuscripts.csv` | 3,223 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
 | `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
-none), 225 / 283 works, 6,975 / 8,145 witness rows carry a
-`tm_authorwork_id`, and 2,937 / 3,247 manuscripts carry at least one.
+none), 225 / 283 works, 6,974 / 8,144 witness rows carry a
+`tm_authorwork_id`, and 2,918 / 3,223 manuscripts carry at least one.
 
 The two crosswalks also carry Wikidata links: 57 authors (through
 Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
@@ -29,13 +29,13 @@ our matches, not TM's.
 
 ## Witness rows
 
-- `relation`: `text` (7,339), `commentary` (555: a manuscript of
+- `relation`: `text` (7,338), `commentary` (555: a manuscript of
   accessus or commentary on the work, Munk Olsen's Ac/Bc/Cc), or
   `text (work not identified)` (251: the author is certain, the work was
   not resolved; `tm_author_id` is still given).
 - `excerpts`: `yes` when every contents row for the work is marked as excerpts,
   `no` when at least one is not, empty when the notice has no parsed contents
-  row for it (1,093 yes, 4,305 no, 1,941 unknown).
+  row for it (1,093 yes, 4,305 no, 1,940 unknown).
 - A manuscript with both the text and a commentary on it has two rows.
   `serendip_tm_works.csv` counts distinct manuscripts carrying the work in any
   form (`n_manuscripts`) and those carrying only a commentary on it.
@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,290 manuscripts; 1,454 with a IIIF manifest).
+  Biblissima QIDs (1,286 manuscripts; 1,450 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla

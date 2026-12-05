@@ -21,7 +21,7 @@ amiens-435,AMIENS,Bibliothèque municipale,435,Hor.,12,12,s. XII,"Nord de la Fra
 amsterdam-ia24a80,AMSTERDAM,Universiteitsbibliotheek,I. A. 24a (80),Iuv.,12,12,s. XII,,,1,Iuv. C. 2
 amsterdam-ic4777,AMSTERDAM,Universiteitsbibliotheek,I.C.47 (77),Cic.; Sen.,12,12,s. XII,France : ‘probablement Pontigny’ (Rouse & Rouse),,2,Cic. C. 7 Sen. C. 4
 amsterdam-id278,AMSTERDAM,Universiteitsbibliotheek,I.D.2 (78),Hor.; Iuv.; Pers.,10,13,s. X–s. XIII,France?,,3,Hor. C. 2 Iuv. C. 3 Pers. C. 1
-amsterdam-xvgl73,AMSTERDAM,Universiteitsbibliotheek,XV.G.l (73),Caes.,9,9,s. IX,France : 'probablement Fleury’ (Bischoff),,1,Caes. B. 1
+amsterdam-xvgl73,AMSTERDAM,Universiteitsbibliotheek,XV.G.1 (73),Caes.,9,9,s. IX,France : 'probablement Fleury’ (Bischoff),,1,Caes. B. 1
 angers-1898,ANGERS,Bibliothèque municipale,1898,Cic.,12,12,s. XII,France,,1,Cic. C. 9
 angers-195,ANGERS,Bibliothèque municipale,195,Cic.,11,11,s. XI,"France : 'Angers' (Vezin) [Prov. : Angers, St-Serge]",,1,Cic. C. 700
 angers-283274,ANGERS,Bibliothèque municipale,283 (274),Sen.,11,11,s. XI,"France : Angers, St-Serge",,1,Sen. C. 5
@@ -30,7 +30,7 @@ angers-298,ANGERS,Bibliothèque municipale,298,Cic.; Floril.; Hor.; Iuv.; Lucan.
 angers-309300,ANGERS,Bibliothèque municipale,309 (300),Sen.,12,12,s. XII,France,,1,Sen. C. 8
 angers-511,ANGERS,Bibliothèque municipale,511,Quint.,11,12,s. XI–s. XII,France,,1,Quint. C. 1
 angers-522502,ANGERS,Bibliothèque municipale,522 (502),Mart.; Ov.,9,10,s. IX–s. X,France,,2,Mart. C. 0.5 Ov. C. 0.5
-annarbor-195,ANN ARBOR,University ol Michigan,195,Cic.,12,12,s. XII,'Allemagne*,,1,Cic. C. 10
+annarbor-195,ANN ARBOR,University of Michigan,195,Cic.,12,12,s. XII,'Allemagne*,,1,Cic. C. 10
 annarbor-ms145,ANN ARBOR,University of Michigan Library,MS. 145,Sall.,11,11,s. XI,Italie ('probably North Italy’),,1,Sall. C. 5
 annarbor-ms164,ANN ARBOR,University of Michigan Library,Ms. 164,Iuv.,11,11,s. XI,'Italie*,,1,Iuv. C. 5
 annarbormi-specialcolllibrms159,ANN ARBOR (MI),University of Michigan,Special Coll. Libr. MS 159,Stat.,12,12,s. XII,‘Flandre’,,1,Stat. C. 0.5
@@ -63,30 +63,30 @@ baltimore-w21,BALTIMORE,Walters Art Gallery,W. 21,Iustin.; Sol.,12,12,s. XII,Fra
 baltimore-w73,BALTIMORE,Walters Art Gallery,W. 73,Plin.,12,13,s. XII–s. XIII,Angleterre (Bober),,1,Plin. C. 1
 baltimore-w734,BALTIMORE,Walters Art Gallery,W. 734 (561),Cic.; Germ.; Hyg.,12,12,s. XII,'Nord de lTtalie’ (Fitzgerald),,4,Cic. C. 18 Cic. C. 600 Germ. C. 2 Hyg. C. 2
 bamberg-class1miv16,BAMBERG,Staatliche Bibliothek,Class. 1 (M.IV.16),Apul.; Sen.,12,12,s. XII,Allemagne,,2,Apul. C. 11 Sen. C. 12
-bamberg-class13mivl,BAMBERG,Staatliche Bibliothek,Class. 13 (M.IV.l),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 19
+bamberg-class13mivl,BAMBERG,Staatliche Bibliothek,Class. 13 (M.IV.1),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 19
 bamberg-class14mv13,BAMBERG,Staatliche Bibliothek,Class. 14 (M.V.13),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 20
 bamberg-class18mv15,BAMBERG,Staatsbibliothek,Class. 18 (M.V.15),Plaut.,10,10,s. X,Italie,,1,Plaut. Bc. 1
-bamberg-class21my6,BAMBERG,Staatliche Bibliothek,Class. 21 (M.Y.6),Cic.,12,12,s. XII,France (Midi)?,,1,Cic. C. 21
+bamberg-class21my6,BAMBERG,Staatliche Bibliothek,Class. 21 (M.V.6),Cic.,12,12,s. XII,France (Midi)?,,1,Cic. C. 21
 bamberg-class22mv8,BAMBERG,Staatliche Bibliothek,Class. 22 (M.V.8),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 22
 bamberg-class24mv7,BAMBERG,Staatliche Bibliothek,Class. 24 (M.V.7),Cic.,11,11,s. XI,Allemagne,,1,Cic. Cc. 1
 bamberg-class25mv4,BAMBERG,Staatliche Bibliothek,Class. 25 (M.V.4),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 23
-bamberg-class26mvl,BAMBERG,Staatliche Bibliothek,Class. 26 (M.V.l),Cic.,10,10,s. X,Allemagne,,1,Cic. B. 24
+bamberg-class26mvl,BAMBERG,Staatliche Bibliothek,Class. 26 (M.V.1),Cic.,10,10,s. X,Allemagne,,1,Cic. B. 24
 bamberg-class27mv2,BAMBERG,Staatliche Bibliothek,Class. 27 (M.V.2),Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 25
 bamberg-class28mv5,BAMBERG,Staatliche Bibliothek,Class. 28 (M.V.5),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 26
 bamberg-class29mv3,BAMBERG,Staatliche Bibliothek,Class. 29 (M.V.3),Cic.; Sen.,10,10,s. X,Allemagne,,2,Cic. B. 27 Sen. B. 13
 bamberg-class30mv18,BAMBERG,Staatliche Bibliothek,Class. 30 (M.V.18),Ov.,9,9,s. IX,France : 'Reims’ (Bischofï),,1,Ov. C. 1
-bamberg-class31ehi22,BAMBERG,Staatliche Bibliothek,Class. 31 (E.HI.22),Dares; Flor.,10,10,s. X,Italie du Nord (Bischofï) ; Italie?,,2,Dares B. 4 Flor. B. 1
+bamberg-class31ehi22,BAMBERG,Staatliche Bibliothek,Class. 31 (E.III.22),Dares; Flor.,10,10,s. X,Italie du Nord (Bischofï) ; Italie?,,2,Dares B. 4 Flor. B. 1
 bamberg-class32miv7,BAMBERG,Staatliche Bibliothek,Class. 32 (M.IV.7),Hor.,11,11,s. XI,'France : Corbie’ (Keller & Holder)?,,1,Hor. C. 4
-bamberg-class34m1v8,BAMBERG,Staatliche Bibliothek,Class. 34 (M.1V.8),Liv.,9,9,s. IX,Italie,,1,Liv. B. 1
+bamberg-class34m1v8,BAMBERG,Staatliche Bibliothek,Class. 34 (M.IV.8),Liv.,9,9,s. IX,Italie,,1,Liv. B. 1
 bamberg-class35miv9,BAMBERG,Staatliche Bibliothek,Class. 35 (M.IV.9),Liv.,11,11,s. XI,Allemagne ; France,,2,Liv. C. 22 Liv. C. 31
 bamberg-class35a,BAMBERG,Staatliche Bibliothek,Class. 35 a,Liv.,,,,Italie,,1,Liv. A. 3
-bamberg-class36mivio,BAMBERG,Staatliche Bibliothek,Class. 36 (M.IV.IO),Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 4
-bamberg-class38my15,BAMBERG,Staatliche Bibliothek,Class. 38 (M.Y.15),Cic.,11,11,s. XI,Italie?,,1,Cic. C. 28
-bamberg-class42my10,BAMBERG,Staatliche Bibliothek,Class. 42 (M.Y.10),Plin.,9,9,s. IX,'La cour de Louis le Pieux’ (Bischofï),,1,Plin. B. 2
+bamberg-class36mivio,BAMBERG,Staatliche Bibliothek,Class. 36 (M.IV.10),Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 4
+bamberg-class38my15,BAMBERG,Staatliche Bibliothek,Class. 38 (M.V.15),Cic.,11,11,s. XI,Italie?,,1,Cic. C. 28
+bamberg-class42my10,BAMBERG,Staatliche Bibliothek,Class. 42 (M.V.10),Plin.,9,9,s. IX,'La cour de Louis le Pieux’ (Bischofï),,1,Plin. B. 2
 bamberg-class44miv13,BAMBERG,Staatliche Bibliothek,Class. 44 (M.IV.13),Quint.,10,10,s. X,Nord de l’Italie,,1,Quint. B. 2
 bamberg-class45miv14,BAMBERG,Staatliche Bibliothek,Class. 45 (M.IV.14),Quint.,10,10,s. X,France ; compléments : Italie (Bischoff),,1,Quint. B. 3
 bamberg-class45m,BAMBERG,Staatsbibliothek,Class. 45 m,Sen.,9,9,s. IX,Nord-est de la France,,1,Sen. B. 13.5
-bamberg-class46my14,BAMBERG,Staatliche Bibliothek,Class. 46 (M.Y.14),Sen.,9,9,s. IX,Copié probablement à la cour de Louis le Pieux,,1,Sen. B. 14
+bamberg-class46my14,BAMBERG,Staatliche Bibliothek,Class. 46 (M.V.14),Sen.,9,9,s. IX,Copié probablement à la cour de Louis le Pieux,,1,Sen. B. 14
 bamberg-class47miyll,BAMBERG,Staatliche Bibliothek,Class. 47 (M.IV.11),Stat.,11,11,s. XI,Ouest de l’Allemagne?,,1,Stat. C. 2
 bamberg-class55hjiv22,BAMBERG,Staatliche Bibliothek,Class. 55 (HJ.IV.22),Plin.,9,10,s. IX–s. X,Nord-est de la France (Bischofï),,1,Plin. B. 3
 bamberg-inctyphiii19,BAMBERG,Staatsbibliothek,Inc. typ. H III 19,Verg.,10,10,s. X,Allemagne ?,,1,Verg. B. 5.5
@@ -100,38 +100,38 @@ barcelona-ripoll59,BARCELONA,Archivo de la Corona de Aragón,Ripoll 59,Ser. Samm
 barcelona-ripoll83,BARCELONA,Archivo de la Corona de Aragón,Ripoll 83,Stat.,11,11,s. XI,'meridionalis’ (Aristoteles latinus),,1,Stat. C. 3
 basel-anivll,BASEL,Öffentliche Bibliothek der Universität,A. N. IV.11,Publil.; Sall.,11,11,s. XI,Allemagne,,2,Publil. C. 2 Sall. C. 8
 basel-aniy9,BASEL,Öffentliche Bibliothek der Universität,A. N. IV.9,Cic.,12,12,s. XII,Italie (ou Suisse)?,,1,Cic. C. 30
-basel-ai24a,BASEL,Öffentliche Bibliothek der Universität,A.λ.I.24 a,Lucan.,12,13,s. XII–s. XIII,Allemagne,,1,Lucan. Cc. 0.8
+basel-aii24a,BASEL,Öffentliche Bibliothek der Universität,A.λ.II.24 a,Lucan.,12,13,s. XII–s. XIII,Allemagne,,1,Lucan. Cc. 0.8
 basel-aniv18,BASEL,Öffentliche Bibliothek der Universität,AN IV 18,Germ.,9,9,s. IX,Allemagne,,1,Germ. B. 3
 basel-bx9,BASEL,Öffentliche Bibliothek der Universität,B. X.9,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 31
 basel-fiy32,BASEL,Öffentliche Bibliothek der Universität,F. IV.32,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 32
-basel-fh23,BASEL,Öffentliche Bibliothek der Universität,F.H.23,Verg.,10,11,s. X–s. XI,Italie?,,1,Verg. B. 6
 basel-fii22,BASEL,Öffentliche Bibliothek der Universität,F.II.22,Verg.,11,11,s. XI,Allemagne,,1,Verg. Cc. 1
+basel-fh23,BASEL,Öffentliche Bibliothek der Universität,F.II.23,Verg.,10,11,s. X–s. XI,Italie?,,1,Verg. B. 6
 basel-fiy26,BASEL,Öffentliche Bibliothek der Universität,F.IV.26,Hor.,12,12,s. XII,France?,,1,Hor. C. 5
 basel-nr29,BASEL,"Öffentliche Bibliothek der Universität, NI6",Nr. 29,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 4.5
 basel-nr53,BASEL,"Öffentliche Bibliothek der Universität, N.I.1",Nr. 53,Stat.,11,11,s. XI,‘France’,,1,Stat. C. 3.5
 bayreuth-fragmsc,BAYREUTH,Stadtbibliothek,Fragm. s. c,Verg.,9,9,s. IX,Nord-est de la France,,1,Verg. Bc. 2
-bergamo-coda445,BERGAMO,Biblioteca Comunale,"Cod. A, 4, 45",Cic.,12,13,s. XII–s. XIII,,,1,Cic. C. 33
+bergamo-coda445,BERGAMO,Biblioteca Comunale,"Cod. Δ, 4, 45",Cic.,12,13,s. XII–s. XIII,,,1,Cic. C. 33
 berlin-diezb25,BERLIN,Deutsche Staatsbibliothek,Diez B. 25,Ov.,12,12,s. XII,France?,,1,Ov. C. 2
 berlin-diezcoct11,BERLIN,Deutsche Staatsbibliothek,Diez C. oct. 11,Cic.,12,12,s. XII,,,1,Cic. C. 34
 berlin-diezcoct12,BERLIN,Deutsche Staatsbibliothek,Diez C. oct. 12,Cic.,12,12,s. XII,,,1,Cic. C. 35
 berlin-diezbsant66,BERLIN,Staatsbibliothek,Diez. B Sant. 66,Cato Min.,,,,,,1,Cato Min. A. 0.5
 berlin-fragm118,BERLIN,Deutsche Staatsbibliothek,Fragm. 118,Sol.,10,10,s. X,,,1,Sol. B. 4
-berlin-fragm14,BERLIN,"Deutsche Staatsbibliothek, Bibliothek des Obersten Gericlits der DDR",Fragm. 14,Ter.,11,11,s. XI,,,1,Ter. C. 4
+berlin-fragm14,BERLIN,"Deutsche Staatsbibliothek, Bibliothek des Obersten Gerichts der DDR",Fragm. 14,Ter.,11,11,s. XI,,,1,Ter. C. 4
 berlin-fragm84,BERLIN,Deutsche Staatsbibliothek,Fragm. 84,Cic.,10,10,s. X,Allemagne,,1,Cic. B. 36
 berlin-hamilton155,BERLIN,Deutsche Staatsbibliothek,Hamilton 155,Cic.,11,11,s. XI,Italie,,1,Cic. C. 37
 berlin-hamilton233,BERLIN,Deutsche Staatsbibliothek,Hamilton 233,Verg.,11,12,s. XI–s. XII,,,1,Verg. C. 6.5
 berlin-hamilton421,BERLIN,Deutsche Staatsbibliothek,Hamilton 421,Cic.,12,12,s. XII,'Italie’ (Boese)?,,1,Cic. C. 38
 berlin-hamilton471,BERLIN,Deutsche Staatsbibliothek,Hamilton 471,Ov.,11,11,s. XI,"Italie? ('la scrittura è con ogni probabilité italiana’, Munari)",,1,Ov. C. 3
 berlin-hamilton517,BERLIN,Deutsche Staatsbibliothek,Hamilton 517,Plin.,11,11,s. XI,France,,1,Plin. C. 4
-berlin-phili1732,BERLIN,Deutsche Staatsbibliothek,Phili. 1732,Cic.; Sen.,12,12,s. XII,France,,2,Cic. C. 39 Sen. C. 15
-berlin-phili1734,BERLIN,Deutsche Staatsbibliothek,Phili. 1734,Cic.,12,12,s. XII,France,,1,Cic. C. 701
-berlin-phili1794,BERLIN,Deutsche Staatsbibliothek,Phili. 1794,Calp. Sic.; Cic.; Petron.,12,12,s. XII,France : Ouest de la France? ; Nord de la France,,4,Calp. Sic. C. 1 Cic. C. 41 Cic. C. 42 Petron. C. 1
-berlin-phili1832,BERLIN,Deutsche Staatsbibliothek,Phili. 1832,Germ.; Verg.,9,9,s. IX,France : 'Reims’ (Bischoff),,2,Germ. B. 4 Verg. Bc. 3
+berlin-phili1732,BERLIN,Deutsche Staatsbibliothek,Phill. 1732,Cic.; Sen.,12,12,s. XII,France,,2,Cic. C. 39 Sen. C. 15
+berlin-phili1734,BERLIN,Deutsche Staatsbibliothek,Phill. 1734,Cic.,12,12,s. XII,France,,1,Cic. C. 701
 berlin-phill1787,BERLIN,Deutsche Staatsbibliothek,Phill. 1787,Cic.,10,10,s. X,France?,,1,Cic. B. 40
+berlin-phili1794,BERLIN,Deutsche Staatsbibliothek,Phill. 1794,Calp. Sic.; Cic.; Petron.,12,12,s. XII,France : Ouest de la France? ; Nord de la France,,4,Calp. Sic. C. 1 Cic. C. 41 Cic. C. 42 Petron. C. 1
 berlin-phill1810,BERLIN,Deutsche Staatsbibliothek,Phill. 1810,Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 43
 berlin-phill1811,BERLIN,Deutsche Staatsbibliothek,Phill. 1811,Cic.,12,12,s. XII,France,,1,Cic. C. 44
 berlin-phill1825,BERLIN,Deutsche Staatsbibliothek,Phill. 1825,Cic.,9,9,s. IX,France,,1,Cic. C. 680
 berlin-phill1831,BERLIN,Deutsche Staatsbibliothek,Phill. 1831,Cic.,9,9,s. IX,,,1,Cic. B. 622
+berlin-phili1832,BERLIN,Deutsche Staatsbibliothek,Phill. 1832,Germ.; Verg.,9,9,s. IX,France : 'Reims’ (Bischoff),,2,Germ. B. 4 Verg. Bc. 3
 berlin-phill1869,BERLIN,Deutsche Staatsbibliothek,Phill. 1869,Cic.,9,9,s. IX,,,1,Cic. B. 623
 berlin-phill1901,BERLIN,Deutsche Staatsbibliothek,Phill. 1901,Sall.,12,12,s. XII,Italie?,,1,Sall. C. 9
 berlin-phill1902,BERLIN,Deutsche Staatsbibliothek,Phill. 1902,Sall.,11,11,s. XI,Allemagne,,1,Sall. C. 10
@@ -149,8 +149,7 @@ berlin-lat2612,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 2° 612,Ma
 berlin-lat2641,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 2° 641,Cato Min.,10,10,s. X,Nord de l’Italie,,1,Cato Min. B. 1.5
 berlin-lat2817,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 2° 817,Sen.,12,12,s. XII,France,,1,Sen. C. 17
 berlin-lat4215,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 215,Verg.,10,11,s. X–s. XI,Allemagne,,1,Verg. B. 9
-berlin-lat4219,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 219,Verg.,12,13,s. XII–s. XIII,Italie?,,1,Verg. Cc. 5
-berlin-lat4219vhi,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 219-VHI,Hor.,12,13,s. XII–s. XIII,France?,,1,Hor. Cc. 1
+berlin-lat4219,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 219,Hor.; Verg.,12,13,s. XII–s. XIII,France? ; Italie?,,2,Hor. Cc. 1 Verg. Cc. 5
 berlin-lat4220,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 220,Cic.,12,12,s. XII,,,1,Cic. C. 49
 berlin-lat4228,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 228,Stat.,12,13,s. XII–s. XIII,France?,,2,Stat. Cc. 2 Stat. Cc. 3
 berlin-lat4269,BERLIN,Staatsbibliothek Preussischer Kulturbesitz,lat. 4° 269,Hor.,12,13,s. XII–s. XIII,,,1,Hor. C. 7
@@ -218,7 +217,7 @@ bern-474,BERN,Burgerbibliothek,474,Verg.,12,13,s. XII–s. XIII,France,,1,Verg. 
 bern-508,BERN,Burgerbibliothek,508,Hor.,11,12,s. XI–s. XII,France,,1,Hor. C. 17
 bern-511,BERN,Burgerbibliothek,511,Verg.,12,12,s. XII,France,,2,Verg. C. 17 Verg. C. 17.5
 bern-514,BERN,Burgerbibliothek,514,Cic.,11,12,s. XI–s. XII,France,,2,Cic. C. 57 Cic. C. 58
-bern-519xl,BERN,Burgerbibliothek,519-XL,Ov.,11,12,s. XI–s. XII,Allemagne?,,1,Ov. C. 8
+bern-519,BERN,Burgerbibliothek,519,Ov.,11,12,s. XI–s. XII,Allemagne?,,1,Ov. C. 8
 bern-521,BERN,Burgerbibliothek,521,Lucan.,12,12,s. XII,Allemagne (ouest?),,1,Lucan. C. 12
 bern-528,BERN,Burgerbibliothek,528,Stat.,12,12,s. XII,France,,1,Stat. C. 7
 bern-538,BERN,Burgerbibliothek,538,Iustin.,12,12,s. XII,France,,1,Iustin. C. 2
@@ -241,8 +240,7 @@ bern-756,BERN,Burgerbibliothek,756,Stat.,12,12,s. XII,France,,1,Stat. C. 8
 bern-87,BERN,Burgerbibliothek,87,Cens.,11,11,s. XI,"France : Luxeuil, St-Pierre",,1,Cens. C. 1
 bern-88,BERN,Burgerbibliothek,88,Germ.,11,11,s. XI,Nord de la France : 'St-Bertin’ (Homburger),,1,Germ. C. 5
 bern-a91,BERN,Burgerbibliothek,A 91,Iuv.; Lucan.; Stat.,9,11,s. IX–s. XI,France : 'Fleury-sur-Loire’ (McKinlay & Rand),,3,Iuv. B. 9 Lucan. C. 10 Stat. Bc. 4
-bern-a92,BERN,Burgerbibliothek,A 92,Cato Min.; Cic.; Hor.; Liv.; Sall.; Ser. Samm.,9,13,s. IX–s. XIII,France ; France? ; Italie?,,7,Cato Min. C. 3 Cato Min. B. 4 Cic. Cc. 3 Hor. C. 11 Liv. B. 41 Sall. C. 13 Ser. Samm. B. 2
-bern-a92xl,BERN,Burgerbibliothek,A 92 -XL,Hor.,12,12,s. XII,France,,1,Hor. Cc. 3
+bern-a92,BERN,Burgerbibliothek,A 92,Cato Min.; Cic.; Hor.; Liv.; Sall.; Ser. Samm.,9,13,s. IX–s. XIII,France ; France? ; Italie?,,8,Cato Min. C. 3 Cato Min. B. 4 Cic. Cc. 3 Hor. Cc. 3 Hor. C. 11 Liv. B. 41 Sall. C. 13 Ser. Samm. B. 2
 bern-a92xiy,BERN,Burgerbibliothek,A 92-XIV,Hor.,12,12,s. XII,France,,1,Hor. C. 10
 bern-a92xxx,BERN,Burgerbibliothek,A 92-XXX,Pers.,10,10,s. X,,,1,Pers. B. 4
 bern-aa90,BERN,Burgerbibliothek,AA 90,Cato Min.; Sen.,11,11,s. XI,France ; le,,2,Cato Min. C. 2 Sen. C. 18
@@ -251,10 +249,10 @@ bern-c219,BERN,Burgerbibliothek,C 219,Cic.,11,11,s. XI,Italie,,1,Cic. C. 52
 besancon-421,BESANÇON,Bibliothèque municipale,421,Cic.,12,12,s. XII,France?,,1,Cic. C. 61
 bologna-101,BOLOGNA,Collegio di Spagna,101,Sen.,12,12,s. XII,France,,1,Sen. C. 22.5
 bologna-136,BOLOGNA,Collegio di Spagna,136,Sall.,12,12,s. XII,Italie,,1,Sall. C. 14.5
+bonn-183251,BONN,Universitätsbibliothek,"183 (251, η + 251, oo)",Verg.,11,11,s. XI,Allemagne,,1,Verg. C. 21
 bonn-476mm,BONN,Universitätsbibliothek,476 mm,Iuv.,12,12,s. XII,,,1,Iuv. C. 10.5
 bonn-s186s476mm,BONN,Universitäts- und Landesbibliothek,S 186 (S 476; mm),Iuv.,10,10,s. X,,,1,Iuv. B. 10.5
 bonn-s218,BONN,Universitätsbibliothek,S. 218,Floril.; Gell.; Hor.; Iuv.; Lucr.; Ov.; Petron.; Ser. Samm.; Val. Max.; Verg.,11,11,s. XI,Allemagne : région rhénane,,10,Gell. C. 3 Hor. C. 20 Iuv. C. 10 Lucr. C. 2 Ov. C. 11 Petron. C. 3 Ser. Samm. C. 3 Val. Max. C. 3 Verg. C. 20 Floril. C. 5
-bonn-nf251,BONN,"Universitätsbibliothek, 183 (251",n -f-251,Verg.,11,11,s. XI,Allemagne,,1,Verg. C. 21
 bonn-z188,BONN,"Universitätsbibliothek, S 251",z (188),Lucan.,11,12,s. XI–s. XII,Allemagne,,1,Lucan. C. 14
 bonn-zz184,BONN,"Universitätsbibliothek, 241",zz (184),Hor.,11,11,s. XI,,,1,Hor. C. 21
 boquen-sc,BOQUEN,Bibliothèque de l’abbaye,s. c,Cic.,12,12,s. XII,Italie du Nord (M.-Th. d’Alverny),,1,Cic. C. 62
@@ -265,7 +263,7 @@ bremen-b106,BREMEN,Staatsbibliothek,b 106,Cic.,12,12,s. XII,Allemagne,,1,Cic. C.
 bremen-c43,BREMEN,Staatsbibliothek,c 43,Sen.,12,12,s. XII,Italie (ou Midi de la France)?,,1,Sen. C. 23
 bremen-c41,BREMEN,Staatsbibliothek,c. 41,Floril.; Gell.; Val. Max.,11,12,s. XI–s. XII,Ouest de l’Allemagne,,3,Gell. C. 4 Val. Max. C. 4 Floril. C. 6
 bremen-c42,BREMEN,Staats- und Universitätsbibliothek,c. 42,Sall.,12,12,s. XII,France?,,1,Sall. C. 16
-brescia-bn6,BRESCIA,Biblioteca Queriniana,B.n.6,Sen.,9,10,s. IX–s. X,"Nord de l’Italie : 'Bobbio’ (Cipolla, loc. cit.)",,1,Sen. B. 24
+brescia-bn6,BRESCIA,Biblioteca Queriniana,B.II.6,Sen.,9,10,s. IX–s. X,"Nord de l’Italie : 'Bobbio’ (Cipolla, loc. cit.)",,1,Sen. B. 24
 brugge-552,BRUGGE,Stadsbibliotheek,552,Cic.,12,12,s. XII,Nord de la France?,,1,Cic. C. 64
 bruxelles-1001210013,BRUXELLES,Bibliothèque royale,10012-10013,Manil.,11,11,s. XI,Ouest de l’Allemagne ou Belgique,,1,Manil. C. 1
 bruxelles-1001410017,BRUXELLES,Bibliothèque royale,10014-10017,Verg.,12,12,s. XII,Nord de la France,,1,Verg. C. 24
@@ -313,8 +311,7 @@ bruxelles-56495667,BRUXELLES,Bibliothèque royale,5649-5667,Ser. Samm.; Verg.,9,
 bruxelles-671,BRUXELLES,Bibliothèque des Bollandistes,671,Sen.,12,12,s. XII,France?,,1,Sen. C. 25
 bruxelles-88838894,BRUXELLES,Bibliothèque royale,8883-8894,Sol.,12,12,s. XII,Ouest de l’Allemagne ou Belgique,,1,Sol. Cc. 1
 bruxelles-93119319,BRUXELLES,Bibliothèque royale,9311-9319,Cic.,9,9,s. IX,Nord-est de la France (Bischoff),,1,Cic. B. 707
-bruxelles-95819595,BRUXELLES,Bibliothèque royale,9581-9595,Cic.,9,9,s. IX,"France (Rand, Survey, 1929, n° 176, p. 187-188 : 'Uncertain members of group IX : ... The…)",,1,Cic. B. 69
-bruxelles-95819595iu,BRUXELLES,Bibliothèque royale,9581-9595-IU,Sen.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Sen. B. 28
+bruxelles-95819595,BRUXELLES,Bibliothèque royale,9581-9595,Cic.; Sen.,9,9,s. IX,"France (Rand, Survey, 1929, n° 176, p. 187-188 : 'Uncertain members of group IX : ... The…) ; Nord-est de la France (Bischofï)",,2,Cic. B. 69 Sen. B. 28
 bruxelles-9705,BRUXELLES,Bibliothèque royale,9705,Ter.,11,11,s. XI,,,1,Ter. C. 7
 bruxelles-97769778,BRUXELLES,Bibliothèque royale,9776-9778,Hor.,11,11,s. XI,,,1,Hor. C. 22
 bruxelles-97999809,BRUXELLES,Bibliothèque royale,9799-9809,Mart.,12,12,s. XII,Ouest de l’Allemagne ou Belgique,,1,Mart. C. 4
@@ -324,8 +321,8 @@ bruxelles-99989999,BRUXELLES,Bibliothèque royale,9998-9999,Cic.,12,12,s. XII,No
 bruxelles-ii181,BRUXELLES,Bibliothèque royale,II 181,Ter.,12,12,s. XII,,,1,Ter. C. 8
 bruxelles-ii2208,BRUXELLES,Bibliothèque royale,II 2208,Sol.,12,12,s. XII,Nord-est de la France (Belgique?),,1,Sol. C. 8
 bruxelles-iv872,BRUXELLES,Bibliothèque royale,IV. 872,Pers.,10,11,s. X–s. XI,,,1,Pers. Bc. 2
+bruxelles-iv625fragm60,BRUXELLES,Bibliothèque royale,"IV.625, fragm. 60",Gell.,12,12,s. XII,,,1,Gell. C. 6
 bruxelles-resprecieuselpb1418,BRUXELLES,Bibliothèque de l’Université libre,Rés. précieuse LPB 1418,Stat.,12,13,s. XII–s. XIII,France ou Allemagne,,1,Stat. C. 11.5
-bruxelles-fragm60,BRUXELLES,"Bibliothèque royale, IY.625",fragm. 60,Gell.,12,12,s. XII,,,1,Gell. C. 6
 budapest-7,BUDAPEST,Országos Széchényi Könyvtár,7,Verg.,10,11,s. X–s. XI,Allemagne,,1,Verg. B. 29
 budapest-fragmsc,BUDAPEST,Országos Széchényi Könyvtár,Fragm. s. c,Iuv.,11,11,s. XI,,,1,Iuv. C. 14
 burgodeosma-7,BURGO DE OSMA,Archivo de la Catedral,7,Cic.,12,12,s. XII,'France*,,1,Cic. C. 77
@@ -335,14 +332,12 @@ cambrai-802710,CAMBRAI,Bibliothèque municipale,802 (710),Sen.,12,12,s. XII,Fran
 cambrai-943842,CAMBRAI,Bibliothèque municipale,943 (842),Cic.,9,9,s. IX,France (Bischoff),,1,Cic. B. 78
 cambrai-977875,CAMBRAI,Bibliothèque municipale,977 (875),Sen.,12,13,s. XII–s. XIII,France,,1,Sen. C. 33
 cambridge-01331057,CAMBRIDGE,Trinity College,0.1.33 (1057),Hor.,12,13,s. XII–s. XIII,Angleterre,,1,Hor. C. 29
-cambridge-02241128,CAMBRIDGE,Trinity College,0.2.24 (1128),Cic.,12,12,s. XII,,,1,Cic. C. 624
 cambridge-02311135,CAMBRIDGE,Trinity College,0.2.31 (1135),Cato Min.,10,11,s. X–s. XI,Angleterre : peut-être Christ Church à Cantorbéry,,1,Cato Min. B. 10
 cambridge-03311203,CAMBRIDGE,Trinity College,0.3.31 (1203),Sen.,12,13,s. XII–s. XIII,"Nord de la France ou Angleterre ; Nord de la France ou Angleterre, 'France’ (Fohlen) (même origine que Cambridge, Trinity…)",,2,Sen. C. 38 Sen. C. 38.5
 cambridge-03321204,CAMBRIDGE,Trinity College,0.3.32 (1204),Sen.,12,13,s. XII–s. XIII,"Nord de la France ou Angleterre (même origine que Cambridge, Trinity College, 0.3.31…)",,1,Sen. C. 39
 cambridge-03341206,CAMBRIDGE,Trinity College,0.3.34 (1206),Val. Max.,11,12,s. XI–s. XII,Nord de la France ou Angleterre (même origine que les mss 0.3.31 et 0.3.32…),,1,Val. Max. C. 6
 cambridge-03571229,CAMBRIDGE,Trinity College,0.3.57 (1229),Cato Min.; Hor.; Pers.,12,12,s. XII,Angleterre?,,3,Cato Min. C. 11 Hor. C. 30 Pers. C. 14
 cambridge-04101241,CAMBRIDGE,Trinity College,0.4.10. (1241 ),Iuv.; Ov.; Pers.; Verg.,10,10,s. X,'Angleterre’ (James),,4,Iuv. B. 17 Ov. B. 15.5 Pers. B. 15 Verg. B. 33
-cambridge-04111242,CAMBRIDGE,Trinity College,0.4.11 (1242),Iuv.,10,10,s. X,,,1,Iuv. B. 18
 cambridge-07401368,CAMBRIDGE,Trinity College,0.7.40 (1368),Sen.,12,13,s. XII–s. XIII,,,1,Sen. C. 40
 cambridge-0841379,CAMBRIDGE,Trinity College,0.8.4 (1379),Lucan.,12,12,s. XII,France ou Angleterre,,1,Lucan. Cc. 5
 cambridge-0861381,CAMBRIDGE,Trinity College,0.8.6 (1381),Cic.; Sall.,12,12,s. XII,France (ou Angleterre),,2,Cic. C. 81 Sall. C. 22
@@ -381,10 +376,10 @@ cambridge-b2042,CAMBRIDGE,St. John’s College,B.20 (42),Sen.,12,12,s. XII,Angle
 cambridge-d12,CAMBRIDGE,St. John’s College,D. 12,Stat.,11,11,s. XI,France ou Angleterre,,1,Stat. C. 16
 cambridge-dd1179,CAMBRIDGE,University Library,Dd.11.79,Sol.,12,13,s. XII–s. XIII,,,1,Sol. C. 12
 cambridge-ddivll,CAMBRIDGE,University Library,Dd.IV.11,Iustin.,12,13,s. XII–s. XIII,,,1,Iustin. C. 5
+cambridge-ff35,CAMBRIDGE,University Library,Ff.3.5,Apul.; Cic.; Floril.; Lucan.; Ov.; Petron.,12,12,s. XII,Angleterre ; Bury (Parker McLachlan),,6,Apul. C. 16 Cic. C. 681 Lucan. C. 23 Ov. C. 16 Petron. C. 4 Floril. C. 10
 cambridge-ff64,CAMBRIDGE,University Library,Ff.6.4,Ter.,12,12,s. XII,France ou Angleterre,,1,Ter. C. 11
-cambridge-ff35,CAMBRIDGE,University Library,Fî.3.5,Apul.; Cic.; Floril.; Lucan.; Ov.; Petron.,12,12,s. XII,Angleterre ; Bury (Parker McLachlan),,6,Apul. C. 16 Cic. C. 681 Lucan. C. 23 Ov. C. 16 Petron. C. 4 Floril. C. 10
+cambridge-ggll0,CAMBRIDGE,University Library,Gg.1.10,Cic.,12,12,s. XII,France (ou Angleterre),,1,Cic. C. 83.3
 cambridge-gg535,CAMBRIDGE,University Library,Gg.5.35,Cato Min.; Floril.; Hor.; Stat.; Verg.,11,11,s. XI,"Angleterre : peut-être Cantorbéry ; Angleterre : probablement Cantorbéry, St-Augustin",,5,Cato Min. C. 12 Hor. C. 32 Stat. C. 17 Verg. C. 35 Floril. C. 11
-cambridge-ggll0,CAMBRIDGE,University Library,Gg.l.l0,Cic.,12,12,s. XII,France (ou Angleterre),,1,Cic. C. 83.3
 cambridge-ii620,CAMBRIDGE,University Library,Ii.6.20,Sall.,12,13,s. XII–s. XIII,France,,1,Sall. C. 22.3
 cambridge-ii66,CAMBRIDGE,University Library,Ii.6.6,Cic.,12,12,s. XII,France?,,1,Cic. C. 83.5
 cambridge-kk323,CAMBRIDGE,University Library,Kk.3.23,Val. Max.,12,13,s. XII–s. XIII,France ou Angleterre,,1,Val. Max. C. 8
@@ -392,10 +387,12 @@ cambridge-kk524,CAMBRIDGE,University Library,Kk.5.24,Suet.,12,12,s. XII,Angleter
 cambridge-kk534,CAMBRIDGE,University Library,Kk.5.34,Verg.,10,10,s. X,Angleterre,,1,Verg. B. 36
 cambridge-kk625,CAMBRIDGE,University Library,Kk.6.25,Cic.,12,12,s. XII,Angleterre (ou France),,1,Cic. C. 83.7
 cambridge-mcclean165,CAMBRIDGE,Fitzwilliam Museum,McClean 165,Hyg.,12,12,s. XII,France ou Belgique,,1,Hyg. C. 6
+cambridge-mmll8,CAMBRIDGE,University Library,Mm.1.18,Sen.,12,12,s. XII,France?,,1,Sen. C. 42.5
 cambridge-mm529,CAMBRIDGE,University Library,Mm.5.29,Dares,12,12,s. XII,Angleterre,,1,Dares C. 8.5
-cambridge-mmll8,CAMBRIDGE,University Library,Mm.l.l8,Sen.,12,12,s. XII,France?,,1,Sen. C. 42.5
 cambridge-mslat199,CAMBRIDGE,"(Mass.), Harvard Coll. Libr.",Ms. lat. 199,Hor.,11,11,s. XI,Allemagne ?,,1,Hor. C. 33
-cambridge-nm9kk45,CAMBRIDGE,Clare College,NM.9 (Kk.4.5),Iustin.,12,12,s. XII,"Angleterre : 'Cantorbéry, Christchurch’ (James)",,1,Iustin. C. 3
+cambridge-nm9kk45,CAMBRIDGE,Clare College,N’.1.9 (Kk.4.5),Iustin.,12,12,s. XII,"Angleterre : 'Cantorbéry, Christchurch’ (James)",,1,Iustin. C. 3
+cambridge-02241128,CAMBRIDGE,Trinity College,O.2.24 (1128),Cic.,12,12,s. XII,,,1,Cic. C. 624
+cambridge-04111242,CAMBRIDGE,Trinity College,O.4.11 (1242),Iuv.,10,10,s. X,,,1,Iuv. B. 18
 cambridge-qg2976,CAMBRIDGE,Jesus College,Q.G.29 (76),Sen.,12,12,s. XII,France ou Angleterre,,1,Sen. C. 34
 cambridge-r1514939,CAMBRIDGE,Trinity College,R.15.14 (939),Cens.,10,10,s. X,Angleterre,,1,Cens. B. 2.5
 cambridge-r1532945,CAMBRIDGE,Trinity College,R.15.32 (945),Cic.; Hyg.,11,11,s. XI,"Angleterre : Winchester (le calendrier de Winchester, qui se trouve aux f. 7 r°-18 v°…)",,2,Cic. C. 603 Hyg. C. 7
@@ -422,6 +419,7 @@ charleville-67,CHARLEVILLE,Bibliothèque municipale,67,Cic.,12,12,s. XII,Nord de
 chartres-100,CHARTRES,Bibliothèque municipale,100,Apul.; Cic.,10,11,s. X–s. XI,,destroyed,2,Apul. B. 56 Cic. B. 88
 chartres-113,CHARTRES,Bibliothèque municipale,113,Apul.,9,9,s. IX,,destroyed,1,Apul. B. 101
 chartres-12,CHARTRES,Bibliothèque municipale,12,Verg.,11,11,s. XI,France?,,1,Verg. C. 37
+chartres-13,CHARTRES,Bibliothèque municipale,13,Verg.,9,9,s. IX,France,,1,Verg. Bc. 11
 chartres-216,CHARTRES,Bibliothèque municipale,216,Cic.,12,12,s. XII,,destroyed,1,Cic. C. 89
 chartres-31,CHARTRES,Bibliothèque municipale,31,Cic.,9,9,s. IX,Nord-est de la France (Bischoff),destroyed,1,Cic. B. 708
 chartres-497,CHARTRES,Bibliothèque municipale,497,Cic.,12,12,s. XII,France : Chartres ; le ms. a été copié sous la direction de Thierry de Chartres (t vers…),destroyed,1,Cic. C. 90
@@ -429,7 +427,6 @@ chartres-498,CHARTRES,Bibliothèque municipale,498,Apul.; Cic.; Colum.; Hyg.,12,
 chartres-71,CHARTRES,Bibliothèque municipale,71,Cic.,10,10,s. X,,destroyed,1,Cic. B. 86
 chartres-74,CHARTRES,Bibliothèque municipale,74,Apul.,10,10,s. X,,destroyed,1,Apul. B. 55
 chartres-99,CHARTRES,Bibliothèque municipale,99,Cic.,10,11,s. X–s. XI,,destroyed,1,Cic. B. 87
-chartres-partiellementconserve,CHARTRES,"Bibliothèque municipale, 13-1 (f",partiellement conservé),Verg.,9,9,s. IX,France,,1,Verg. Bc. 11
 cherbourg-21,CHERBOURG,Bibliothèque municipale,21,Sen.,12,12,s. XII,Nord de la France,,1,Sen. C. 47
 chur-fragmsc,CHUR,Bischöfliches Archiv,Fragm. s. c,Cic.,9,10,s. IX–s. X,,,1,Cic. B. 92
 chalonssurmarne-264,CHÂLONS-SUR-MARNE,Bibliothèque municipale,264,Sen.,12,13,s. XII–s. XIII,Est de la France?,,1,Sen. C. 44
@@ -442,8 +439,8 @@ darmstadt,DARMSTADT,Hessische Landes- und Hochschulbibliothek,,Dares; Dict.,11,1
 darmstadt-2241,DARMSTADT,Hessische Landes- und Hochschulbibliothek,2241,Verg.,12,12,s. XII,Allemagne (ouest?),,1,Verg. Cc. 12
 darmstadt-2283,DARMSTADT,Hessische Landes- und Hochschulbibliothek,2283,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 97
 darmstadt-3245,DARMSTADT,Hessische Landes- und Hochschulbibliothek,3245,Verg.,9,9,s. IX,Italie (Bischoff),,1,Verg. Bc. 13
-darmstadt-3255,DARMSTADT,Hessische Landcsbibliothek,3255,Curt.,10,10,s. X,,,1,Curt. B. 2
-darmstadt-737,DARMSTADT,Hessische Landcsbibliothek,737,Sol.,12,13,s. XII–s. XIII,Allemagne,,1,Sol. C. 14
+darmstadt-3255,DARMSTADT,Hessische Landesbibliothek,3255,Curt.,10,10,s. X,,,1,Curt. B. 2
+darmstadt-737,DARMSTADT,Hessische Landesbibliothek,737,Sol.,12,13,s. XII–s. XIII,Allemagne,,1,Sol. C. 14
 darmstadt-756,DARMSTADT,Hessische Landes- und Hochschulbibliothek,756,Cic.,12,12,s. XII,Allemagne : peut-être Trêves. St-Euchaire,,1,Cic. C. 96
 darmstadt-816,DARMSTADT,Universitäts- und Landesbibliothek,816,Lucan.; Ov.,12,13,s. XII–s. XIII,Allemagne ?,,2,Lucan. Cc. 5.5 Ov. Cc. 7.7
 dessau-fragmsc,DESSAU,Stadtbibliothek,Fragm. s. c,Stat.,11,11,s. XI,,,1,Stat. C. 19
@@ -470,14 +467,14 @@ douai-760,DOUAI,Bibliothèque municipale,760,Hor.,11,11,s. XI,Allemagne? [Prov. 
 douai-761,DOUAI,Bibliothèque municipale,761,Lucan.,11,12,s. XI–s. XII,Allemagne (ouest)?,,1,Lucan. C. 27
 douai-880,DOUAI,Bibliothèque municipale,880,Dares; Dict.,12,12,s. XII,"Nord de la France. D’après Hammer, art. cit., le",,2,Dares C. 9 Dict. C. 2
 douai-882,DOUAI,Bibliothèque municipale,882,Curt.; Dares; Dict.,12,12,s. XII,France. [Prov. : Marchiennes] ; Nord de la France,,3,Curt. C. 3 Dares C. 10 Dict. C. 3
-douai-tornii,DOUAI,"Bibliothèque municipale, 70",torn. II,Val. Fl.,12,12,s. XII,Nord-est de la France ou Belgique ? [Prov.,,1,Val. Fl. C. 0.5
+douai-tornii,DOUAI,"Bibliothèque municipale, 70",tom. II,Val. Fl.,12,12,s. XII,Nord-est de la France ou Belgique ? [Prov.,,1,Val. Fl. C. 0.5
 draguignan-15,DRAGUIGNAN,Bibliothèque municipale,15,Sen.,12,12,s. XII,France,,2,Sen. C. 54 Sen. C. 55
 dresden-a118rels,DRESDEN,Sächsische Landesbibliothek,A 118-REL(s +i),Verg.,11,11,s. XI,Allemagne?,,1,Verg. C. 41
 dresden-a167a,DRESDEN,Sächsische Landesbibliothek,A 167a,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 19
 dresden-dc124,DRESDEN,Sächsische Landesbibliothek,Dc 124,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 104
 dresden-dc153,DRESDEN,Sächsische Landesbibliothek,Dc 153,Iuv.,12,12,s. XII,"Allemagne : 'Trêves, St-Matthias’ (Manitius)",,1,Iuv. C. 21
+dresden-de183,DRESDEN,Sächsische Landesbibliothek,Dc 183,Cic.; Hyg.,9,9,s. IX,France (Bischoff),destroyed,2,Cic. B. 604 Hyg. B. 9
 dresden-dc137,DRESDEN,Sächsische Landesbibliothek,Dc. 137,Hor.,12,12,s. XII,"France? (‘Italie’, Cat.)",destroyed,1,Hor. C. 40
-dresden-de183,DRESDEN,Sächsische Landesbibliothek,De 183,Cic.; Hyg.,9,9,s. IX,France (Bischoff),destroyed,2,Cic. B. 604 Hyg. B. 9
 dresden-r52r,DRESDEN,Sächsische Landesbibliothek,R 52r,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 105
 dublin-927d336,DUBLIN,Trinity College,927 (D.3.36),Cic.,11,11,s. XI,France?,,1,Cic. C. 106
 durham-ciii18,DURHAM,Cathedral Library,C.III.18,Suet.,11,11,s. XI,,,1,Suet. C. 2
@@ -500,46 +497,44 @@ edinburgh-adv1831,EDINBURGH,National Library,Adv. 18.3.1,Mart.,9,9,s. IX,France 
 edinburgh-adv18412,EDINBURGH,National Library,Adv. 18.4.12,Hor.,11,12,s. XI–s. XII,Allemagne ou Nord de l’Italie,,2,Hor. C. 41 Hor. C. 41.1
 edinburgh-adv18413,EDINBURGH,National Library,Adv. 18.4.13,Verg.,12,12,s. XII,,,1,Verg. C. 42
 edinburgh-adv18510,EDINBURGH,National Library,Adv. 18.5.10,Hor.; Iuv.; Lucan.; Pers.; Verg.,12,12,s. XII,Allemagne,,5,Hor. Cc. 7 Iuv. Cc. 2 Lucan. Cc. 6 Pers. Cc. 3 Verg. Cc. 15
+edinburgh-adv18512,EDINBURGH,National Library,Adv. 18.5.12,Stat.; Verg.,12,13,s. XII–s. XIII,Angleterre ? ; France ou Angleterre,,2,Stat. C. 22 Verg. C. 43
 edinburgh-adv18513,EDINBURGH,National Library,Adv. 18.5.13,Ov.,12,12,s. XII,Ouest de la France,,1,Ov. C. 20
+edinburgh-ady18517,EDINBURGH,National Library,Adv. 18.5.17,Iuv.,11,11,s. XI,,,1,Iuv. C. 22
 edinburgh-adv18612,EDINBURGH,National Library,Adv. 18.6.12,Hor.; Pers.,11,12,s. XI–s. XII,Angleterre,,2,Hor. C. 42 Pers. C. 18
 edinburgh-adv18717,EDINBURGH,National Library,Adv. 18.7.17,Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 109
 edinburgh-adv1872,EDINBURGH,National Library,Adv. 18.7.2,Ter.,12,12,s. XII,France ou Angleterre,,1,Ter. C. 15
 edinburgh-adv1878,EDINBURGH,National Library,Adv. 18.7.8,Cic.; Sall.,11,12,s. XI–s. XII,Angleterre,,2,Cic. C. 108 Sall. C. 26
-edinburgh-adv18512,EDINBURGH,National Library,Ady. 18.5.12,Stat.; Verg.,12,13,s. XII–s. XIII,Angleterre ? ; France ou Angleterre,,2,Stat. C. 22 Verg. C. 43
-edinburgh-ady18517,EDINBURGH,National Library,Ady. 18.5.17,Iuv.,11,11,s. XI,,,1,Iuv. C. 22
 edinburgh-dbiv6,EDINBURGH,University Library,D.b.IV.6,Apul.; Cic.; Floril.,12,12,s. XII,Angleterre,,3,Apul. C. 17 Cic. C. 110 Floril. C. 15.5
 einsiedeln-172msc1128,EINSIEDELN,Stiftsbibliothek,172 (Msc. 1128),Ter.,10,10,s. X,Allemagne ou Suisse,,1,Ter. Bc. 2
 einsiedeln-262,EINSIEDELN,Stiftsbibliothek,262,Sen.,11,11,s. XI,'Bodenseegegend?’ (Bruckner),,1,Sen. C. 56
 einsiedeln-263,EINSIEDELN,Stiftsbibliothek,263,Cic.,10,10,s. X,,,1,Cic. B. 627
-einsiedeln-266,EINSIEDELN,Stiftsbibliothek,266-1V,Floril.; Lucan.; Ter.; Verg.,9,10,s. IX–s. X,Allemagne : 'von der Schrift her scheint Fulda môglich’ (Bischofï). [Prov. : Fulda],,4,Lucan. B. 29 Ter. B. 16 Verg. B. 45 Floril. B. 17
+einsiedeln-266,EINSIEDELN,Stiftsbibliothek,266,Floril.; Lucan.; Ter.; Verg.,9,10,s. IX–s. X,Allemagne : 'von der Schrift her scheint Fulda môglich’ (Bischofï). [Prov. : Fulda],,4,Lucan. B. 29 Ter. B. 16 Verg. B. 45 Floril. B. 17
 einsiedeln-303ms483,EINSIEDELN,Stiftsbibliothek,303 (Ms. 483),Sall.,11,12,s. XI–s. XII,Suisse,,1,Sall. C. 27
 einsiedeln-319,EINSIEDELN,Stiftsbibliothek,319,Cic.,10,10,s. X,,,1,Cic. B. 628
 einsiedeln-32,EINSIEDELN,Stiftsbibliothek,32,Floril.; Hor.; Iuv.; Lucan.; Mart.; Ov.; Pers.; Verg.,10,10,s. X,Allemagne ou Suisse,,8,Hor. B. 43 Iuv. B. 23 Lucan. B. 28 Mart. B. 8 Ov. B. 21 Pers. B. 19 Verg. B. 44 Floril. B. 16
 einsiedeln-324msc1154,EINSIEDELN,Stiftsbibliothek,324 (Msc. 1154),Cic.,10,10,s. X,'Italie’ (Bruckner),,1,Cic. B. 111
 einsiedeln-326,EINSIEDELN,Stiftsbibliothek,326,Mart.,10,10,s. X,Allemagne ou Suisse,,1,Mart. B. 9
-einsiedeln-338mmsc1321,EINSIEDELN,Stiftsbibliothek,338-m (Msc. 1321),Germ.,10,10,s. X,Allemagne ou Suisse,,1,Germ. B. 9
+einsiedeln-338mmsc1321,EINSIEDELN,Stiftsbibliothek,338-III (Msc. 1321),Germ.,10,10,s. X,Allemagne ou Suisse,,1,Germ. B. 9
 einsiedeln-34msc407,EINSIEDELN,Stiftsbibliothek,34 (Msc. 407),Iuv.,10,10,s. X,Suisse : Einsiedeln (Bruckner),,1,Iuv. B. 24
 einsiedeln-348msc315,EINSIEDELN,Stiftsbibliothek,348 (Msc. 315),Liv.,10,10,s. X,France (Bruckner),,1,Liv. B. 2
 einsiedeln-361ms695,EINSIEDELN,Stiftsbibliothek,361 (Ms. 695),Hor.,10,10,s. X,,,1,Hor. B. 44
 einsiedeln-362msc440,EINSIEDELN,Stiftsbibliothek,362 (Msc. 440),Ter.,10,10,s. X,Allemagne ou Suisse,,2,Ter. B. 17 Ter. B. 18
 einsiedeln-365,EINSIEDELN,Stiftsbibliothek,365,Curt.; Iuv.; Liv.; Verg.,10,12,s. X–s. XII,Allemagne ou Suisse ; France? ; Suisse-Italie,,4,Curt. B. 4 Iuv. Cc. 3 Liv. C. 3 Verg. Bc. 16
-einsiedeln-365ms220,EINSIEDELN,Stiftsbibliothek,365 (Ms. 220),Pers.; Verg.,9,11,s. IX–s. XI,France (Bischofï),,2,Pers. C. 20 Verg. B. 47
-einsiedeln-385msc220,EINSIEDELN,Stiftsbibliothek,385 (Msc. 220),Verg.,9,9,s. IX,Allemagne?,,1,Verg. B. 46
+einsiedeln-365ms220,EINSIEDELN,Stiftsbibliothek,365 (Msc. 220),Pers.; Verg.,9,11,s. IX–s. XI,Allemagne? ; France (Bischofï),,3,Pers. C. 20 Verg. B. 46 Verg. B. 47
 einsiedeln-fragm1,EINSIEDELN,"Stiftsbibliothek, 1099 (44)",Fragm. 1,Cic.,,,,,,1,Cic. B. 111.6
 einsiedeln-fragmsc,EINSIEDELN,Stiftsbibliothek,Fragm. s. c,Cic.,9,9,s. IX,Ouest de la France (Bischoff),,1,Cic. B. 111.5
 engelberg-154,ENGELBERG,Stiftsbibliothek,154,Cic.,12,12,s. XII,Suisse : 'Engelberg’ (Bruckner),,1,Cic. C. 112
 engelberg-35,ENGELBERG,Stiftsbibliothek,35,Iustin.,12,12,s. XII,"Suisse : Engelberg ; le ms. est dédié à Berchtold, abbé de 1178 à 1197",,1,Iustin. C. 6
 engelberg-67,ENGELBERG,Stiftsbibliothek,67,Sol.,12,13,s. XII–s. XIII,Suisse : Engelberg ; le ms. a été copié sous l’abbé Henri (1197-1223),,1,Sol. C. 15
 engelberg-fragmsc,ENGELBERG,Stiftsbibliothek,Fragm. s. c,Cic.,9,9,s. IX,Italie,,1,Cic. B. 112.5
+erfurt-amplon1220,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 12° 20,Homer.,12,12,s. XII,,,1,Homer. C. 4
 erfurt-amplon21,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 2° 1,Ov.,12,12,s. XII,Allemagne?,,1,Ov. C. 22
-erfurt-amplon29a,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 2° 9 a,Ter.,11,12,s. XI–s. XII,"France? ('Italie’, Schum)",,2,Ter. C. 19 Ter. C. 20
-erfurt-amplon29avih,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 2° 9 a-VIH,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 23
+erfurt-amplon29a,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 2° 9 a,Ov.; Ter.,11,12,s. XI–s. XII,"Allemagne ; France? ('Italie’, Schum)",,3,Ov. C. 23 Ter. C. 19 Ter. C. 20
 erfurt-amplon43,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 4° 3,Sen.,12,12,s. XII,Allemagne,,1,Sen. C. 57
+erfurt-amplon48,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 4° 8,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 113
 erfurt-amplon49,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. 4° 9,Verg.,12,12,s. XII,Allemagne?,,1,Verg. Cc. 17
 erfurt-amplonf9a,ERFURT,Wissenschaftliche Allgemeinbibliothek,Amplon. f° 9 a,Lucan.; Verg.,11,11,s. XI,Allemagne ; Allemagne?,,2,Lucan. C. 30 Verg. C. 48
 erfurt-fragmlat69,ERFURT,Bistumsarchiv,Fragm. lat. 69,Liv.,10,10,s. X,Nord de la France ou Belgique,,1,Liv. B. 3.5
-erfurt-amplon1220vhi,ERFURT,Wissenschaftliche Allgemeinbibliothek,Âmplon. 12° 20-VHI,Homer.,12,12,s. XII,,,1,Homer. C. 4
-erfurt-amplon48,ERFURT,Wissenschaftliche Allgemeinbibliothek,Âmplon. 4° 8,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 113
 erlangen-191,ERLANGEN,Universitätsbibliothek,191,Cic.,12,12,s. XII,France?,,1,Cic. C. 114
 erlangen-380,ERLANGEN,Universitätsbibliothek,380,Cic.,10,10,s. X,France : Aurillac?,,1,Cic. B. 115
 erlangen-382,ERLANGEN,Universitätsbibliothek,382,Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 116
@@ -551,15 +546,14 @@ erlangen-390,ERLANGEN,Universitätsbibliothek,390,Sall.,12,12,s. XII,Italie,,1,S
 erlangen-391,ERLANGEN,Universitätsbibliothek,391,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 21
 erlangen-392,ERLANGEN,Universitätsbibliothek,392,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 22
 erlangen-393,ERLANGEN,Universitätsbibliothek,393,Verg.,12,12,s. XII,Allemagne,,3,Verg. C. 49 Verg. C. 50 Verg. C. 51
-erlangen-395,ERLANGEN,Universitätsbibliothek,395,Floril.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Ser. Samm.; Stat.; Verg.,12,12,s. XII,Allemagne,,9,Hor. C. 46 Iuv. C. 26 Lucan. C. 32 Ov. C. 24 Pers. C. 21 Ser. Samm. C. 9 Stat. C. 23 Verg. C. 52 Floril. C. 18
-erlangen-396,ERLANGEN,Universitätsbibliothek,396,Homer.,12,12,s. XII,,,1,Homer. C. 5
+erlangen-395,ERLANGEN,Universitätsbibliothek,395,Floril.; Homer.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Ser. Samm.; Stat.; Verg.,12,12,s. XII,Allemagne,,10,Homer. C. 5 Hor. C. 46 Iuv. C. 26 Lucan. C. 32 Ov. C. 24 Pers. C. 21 Ser. Samm. C. 9 Stat. C. 23 Verg. C. 52 Floril. C. 18
 erlangen-420,ERLANGEN,Universitätsbibliothek,420,Dares,12,12,s. XII,Allemagne,,1,Dares C. 10.5
 erlangen-426,ERLANGEN,Universitätsbibliothek,426,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 117.5
 erlangen-761,ERLANGEN,Universitätsbibliothek,"76, 1",Cato Min.; Cic.; Floril.; Germ.; Hor.; Iuv.; Lucan.; Lucr.; Mart.; Ov.; Pers.; Ser. Samm.; Stat.; Verg.,12,12,s. XII,Allemagne,,14,Cato Min. C. 14.3 Cic. C. 604.5 Germ. C. 9.5 Hor. C. 44.5 Iuv. C. 24.5 Lucan. C. 30.5 Lucr. C. 4.5 Mart. C. 9.5 Ov. C. 23.5 Pers. C. 20.5 Ser. Samm. C. 8.5 Stat. C. 22.5 Verg. C. 48.5 Floril. C. 17.5
 escorial-liii10,ESCORIAL,Real Biblioteca,L.III.10,Sall.,11,11,s. XI,Italie,,1,Sall. C. 29
 escorial-liil13,ESCORIAL,Real Biblioteca,L.III.13,Cic.,11,11,s. XI,Italie?,,1,Cic. C. 120
+escorial-mjii11,ESCORIAL,Real Biblioteca,M.III.11,Sall.,11,12,s. XI–s. XII,"Sud de la France? ('Italie5, Pabôn)",,1,Sall. C. 30
 escorial-miii14,ESCORIAL,Real Biblioteca,M.III.14,Ov.,9,9,s. IX,Ouest de la France,,1,Ov. B. 24.5
-escorial-mjii11,ESCORIAL,Real Biblioteca,MJII.11,Sall.,11,12,s. XI–s. XII,"Sud de la France? ('Italie5, Pabôn)",,1,Sall. C. 30
 escorial-niii23,ESCORIAL,Real Biblioteca,N.III.23,Cic.,12,12,s. XII,France?,,1,Cic. C. 121
 escorial-oiii17,ESCORIAL,Real Biblioteca,O.III.17,Hor.,12,12,s. XII,Italie,,1,Hor. C. 47
 escorial-oiii24,ESCORIAL,Real Biblioteca,O.III.24,Hor.,12,12,s. XII,Italie ou Espagne,,1,Hor. C. 48
@@ -568,12 +562,11 @@ escorial-oiii9,ESCORIAL,Real Biblioteca,O.III.9,Frontin.,12,13,s. XII–s. XIII,
 escorial-qill,ESCORIAL,Real Biblioteca,Q.I.11,Cic.; Sen.; Sol.,12,12,s. XII,France,,4,Cic. C. 121.5 Cic. C. 708.5 Sen. C. 57.5 Sol. C. 16
 escorial-rii9,ESCORIAL,Real Biblioteca,R.II.9,Dares,12,12,s. XII,France,,1,Dares C. 11
 escorial-riii4,ESCORIAL,Real Biblioteca,R.III.4,Prop.; Verg.,12,12,s. XII,France (Normandie?),,2,Prop. C. 1 Verg. C. 53
-escorial-siii23,ESCORIAL,Real Biblioteca,S.III.23,Ter.,12,12,s. XII,Espagne?,,1,Ter. Cc. 3
+escorial-siii23,ESCORIAL,Real Biblioteca,S.III.23,Ter.,11,12,s. XI–s. XII,Espagne ; Espagne?,,2,Ter. Cc. 3 Ter. C. 23
 escorial-siii5,ESCORIAL,Real Biblioteca,S.III.5,Cic.,12,12,s. XII,France,,1,Cic. C. 122
 escorial-sjii5,ESCORIAL,Real Biblioteca,S.III.5,Cic.,12,13,s. XII–s. XIII,France?,,1,Cic. C. 121.7
-escorial-siji23,ESCORIAL,Real Biblioteca,S.IJI.23,Ter.,11,11,s. XI,Espagne,,1,Ter. C. 23
-escorial-t1i10,ESCORIAL,Real Biblioteca,T.1I.10,Verg.,10,11,s. X–s. XI,Italie,,1,Verg. Bc. 18
-escorial-th17,ESCORIAL,Real Biblioteca,T.H.17,Verg.,9,9,s. IX,Italie,,1,Verg. Bc. 19
+escorial-t1i10,ESCORIAL,Real Biblioteca,T.II.10,Verg.,10,11,s. X–s. XI,Italie,,1,Verg. Bc. 18
+escorial-th17,ESCORIAL,Real Biblioteca,T.II.17,Verg.,9,9,s. IX,Italie,,1,Verg. Bc. 19
 escorial-eiy24,ESCORIAL,Real Biblioteca,e.IV.24,Cic.,12,12,s. XII,Sud de la France (ou Espagne)?,,1,Cic. C. 118
 escorial-fiii19,ESCORIAL,Real Biblioteca,f.III.19,Vitr.,9,9,s. IX,France : 'Soissons’ (Bischofï),,1,Vitr. B. 4
 escorial-fiv18,ESCORIAL,Real Biblioteca,f.IV.18,Cic.,12,13,s. XII–s. XIII,France?,,1,Cic. C. 119
@@ -585,7 +578,7 @@ eton-90,ETON,Eton College,90,Cic.,12,13,s. XII–s. XIII,Angleterre,,1,Cic. C. 1
 evora-sc,EVORA,Biblioteca e Arquivo Distrital,s. c,Verg.,10,11,s. X–s. XI,Italie?,,1,Verg. B. 53.5
 exeter-3507,EXETER,Cathedral Library,3507,Cic.,10,10,s. X,,,1,Cic. B. 629
 feldkirch-sc,FELDKIRCH,Collegium Stella Matutina,s. c,Cic.,11,12,s. XI–s. XII,,,1,Cic. C. 124
-fermo-16,FERMO,Biblioteea Comunale,16,Cic.,10,10,s. X,,,1,Cic. B. 125
+fermo-16,FERMO,Biblioteca Comunale,16,Cic.,10,10,s. X,,,1,Cic. B. 125
 firenze-1224,FIRENZE,Biblioteca Riccardiana,1224,Hor.,12,13,s. XII–s. XIII,,,1,Hor. C. 63
 firenze-139,FIRENZE,Biblioteca Riccardiana,139,Cic.,12,12,s. XII,France?,,1,Cic. C. 162
 firenze-3912,FIRENZE,Biblioteca Riccardiana,3912,Cic.,11,11,s. XI,,,1,Cic. Cc. 9
@@ -617,20 +610,16 @@ firenze-ashburnham26,FIRENZE,Biblioteca Laurenziana,Ashburnham 26,Sol.,11,11,s. 
 firenze-ashburnham33,FIRENZE,Biblioteca Laurenziana,Ashburnham 33,Caes.,10,10,s. X,France,,1,Caes. B. 2
 firenze-ashburnham76,FIRENZE,Biblioteca Laurenziana,Ashburnham 76,Ov.,12,13,s. XII–s. XIII,France?,,1,Ov. C. 28
 firenze-ashburnham98,FIRENZE,Biblioteca Laurenziana,Ashburnham 98,Plin. Min.,9,9,s. IX,France,,1,Plin. Min. B. 3
+firenze-gonvsoppr18,FIRENZE,Biblioteca Laurenziana,Conv. Soppr. 18,Cic.,12,12,s. XII,France,,1,Cic. C. 129.3
 firenze-conysoppr444,FIRENZE,Biblioteca Laurenziana,Conv. Soppr. 444,Cic.,12,12,s. XII,Italie,,1,Cic. C. 129.5
 firenze-conysoppr510,FIRENZE,Biblioteca Laurenziana,Conv. Soppr. 510,Ter.,11,11,s. XI,Italie,,1,Ter. C. 24
 firenze-convsopprg2453,FIRENZE,Biblioteca Nazionale Centrale,Conv. Soppr. G.2.453,Cic.,12,12,s. XII,Italie?,,1,Cic. C. 161.5
-firenze-convsoppressiiy27,FIRENZE,Biblioteca Nazionale Centrale,Conv. Soppressi I.Y.27,Sen.,12,12,s. XII,France?,,1,Sen. C. 72
+firenze-convsoppressiiy27,FIRENZE,Biblioteca Nazionale Centrale,Conv. Soppressi I.V.27,Sen.,12,12,s. XII,France?,,1,Sen. C. 72
 firenze-gaddi90sup25,FIRENZE,Biblioteca Laurenziana,Gaddi 90 sup. 25,Cic.; Floril.; Lucan.; Ov.; Petron.,12,12,s. XII,France,,5,Cic. C. 681.5 Lucan. C. 42 Ov. C. 34 Petron. C. 5 Floril. C. 21
-firenze-gonvsoppr18,FIRENZE,Biblioteca Laurenziana,Gonv. Soppr. 18,Cic.,12,12,s. XII,France,,1,Cic. C. 129.3
 firenze-ix39,FIRENZE,"Biblioteca Nazionale Centrale, Conventi Soppressi I",IX.39,Apul.,12,13,s. XII–s. XIII,,,2,Apul. C. 22 Apul. C. 23
 firenze-maglvi175,FIRENZE,Biblioteca Nazionale Centrale,Magl. VI. 175,Cic.,12,12,s. XII,Italie,,1,Cic. C. 161.6
 firenze-maglvii1018,FIRENZE,Biblioteca Nazionale Centrale,Magl. VII.1018,Verg.,12,13,s. XII–s. XIII,Italie,,1,Verg. C. 62.3
 firenze-palat108,FIRENZE,Biblioteca Nazionale Centrale,Palat. 108,Stat.,10,10,s. X,Italie?,,1,Stat. B. 33
-firenze-pint3412,FIRENZE,Biblioteca Laurenziana,Pint. 34.12,Hor.,12,12,s. XII,Italie,,1,Hor. C. 53.9
-firenze-pint3414,FIRENZE,Biblioteca Laurenziana,Pint. 34.14,Hor.,12,12,s. XII,Italie,,1,Hor. C. 54.1
-firenze-pint357,FIRENZE,Biblioteca Laurenziana,Pint. 35.7,Lucan.,12,13,s. XII–s. XIII,France,,1,Lucan. C. 34.9
-firenze-plut454,FIRENZE,Biblioteca Laurenziana,Pint. 45.4,Sen.; Ser. Samm.,12,13,s. XII–s. XIII,France,,2,Sen. C. 64.5 Ser. Samm. C. 64.5
 firenze-plut1639,FIRENZE,Biblioteca Laurenziana,Plut. 16.39,Cic.,9,9,s. IX,,,1,Cic. B. 630
 firenze-plut165,FIRENZE,Biblioteca Laurenziana,Plut. 16.5,Floril.; Homer.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Ser. Samm.; Stat.; Verg.,12,12,s. XII,Ouest de l’Allemagne,,10,Homer. C. 6 Hor. C. 50 Iuv. C. 27 Lucan. C. 34 Ov. C. 29 Pers. C. 22 Ser. Samm. C. 10 Stat. C. 26 Verg. C. 55 Floril. C. 19
 firenze-plut2048,FIRENZE,Biblioteca Laurenziana,Plut. 20.48,Floril.; Sol.; Suet.; Val. Max.,12,12,s. XII,"Ouest de l’Allemagne ('France’, Quadri)",,4,Sol. C. 20 Suet. C. 3 Val. Max. C. 10 Floril. C. 20
@@ -640,7 +629,9 @@ firenze-plut2930,FIRENZE,Biblioteca Laurenziana,Plut. 29.30,Hyg.,12,13,s. XII–
 firenze-plut2932,FIRENZE,Biblioteca Laurenziana,Plut. 29.32,Stat.,9,9,s. IX,"'Umkreis des Hofes, z. T. von gleicher Hand wie Bruxelles II 2572’ (Bischoff)",,1,Stat. B. 27
 firenze-plut3013,FIRENZE,Biblioteca Laurenziana,Plut. 30.13,Vitr.,12,13,s. XII–s. XIII,France?,,1,Vitr. C. 5
 firenze-plut341,FIRENZE,Biblioteca Laurenziana,Plut. 34.1,Hor.,10,10,s. X,France?,,1,Hor. B. 51
+firenze-pint3412,FIRENZE,Biblioteca Laurenziana,Plut. 34.12,Hor.,12,12,s. XII,Italie,,1,Hor. C. 53.9
 firenze-plut3413,FIRENZE,Biblioteca Laurenziana,Plut. 34.13,Hor.,12,12,s. XII,France?,,1,Hor. C. 54
+firenze-pint3414,FIRENZE,Biblioteca Laurenziana,Plut. 34.14,Hor.,12,12,s. XII,Italie,,1,Hor. C. 54.1
 firenze-plut3421,FIRENZE,Biblioteca Laurenziana,Plut. 34.21,Pers.,11,12,s. XI–s. XII,France?,,1,Pers. C. 23
 firenze-plut3429,FIRENZE,Biblioteca Laurenziana,Plut. 34.29,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 28
 firenze-plut3439,FIRENZE,Biblioteca Laurenziana,Plut. 34.39,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 29
@@ -656,6 +647,7 @@ firenze-plut3517,FIRENZE,Biblioteca Laurenziana,Plut. 35.17,Lucan.,12,12,s. XII,
 firenze-plut3520,FIRENZE,Biblioteca Laurenziana,Plut. 35.20,Lucan.,12,13,s. XII–s. XIII,France ou Italie,,1,Lucan. C. 39.5
 firenze-plut3521,FIRENZE,Biblioteca Laurenziana,Plut. 35.21,Lucan.,12,12,s. XII,France,,1,Lucan. C. 40
 firenze-plut3523,FIRENZE,Biblioteca Laurenziana,Plut. 35.23,Lucan.,12,12,s. XII,Italie,,1,Lucan. C. 41
+firenze-pint357,FIRENZE,Biblioteca Laurenziana,Plut. 35.7,Lucan.,12,13,s. XII–s. XIII,France,,1,Lucan. C. 34.9
 firenze-plut358,FIRENZE,Biblioteca Laurenziana,Plut. 35.8,Lucan.,12,12,s. XII,France (ou Italie)?,,1,Lucan. C. 35
 firenze-plut3610,FIRENZE,Biblioteca Laurenziana,Plut. 36.10,Ov.,12,12,s. XII,Italie,,1,Ov. C. 29.8
 firenze-plut3612,FIRENZE,Biblioteca Laurenziana,Plut. 36.12,Ov.,11,12,s. XI–s. XII,Allemagne,,1,Ov. C. 30
@@ -683,6 +675,7 @@ firenze-plut4524,FIRENZE,Biblioteca Laurenziana,Plut. 45.24,Sen.,12,12,s. XII,Fr
 firenze-plut4525,FIRENZE,Biblioteca Laurenziana,Plut. 45.25,Sen.,12,12,s. XII,France,,1,Sen. C. 66
 firenze-plut4526,FIRENZE,Biblioteca Laurenziana,Plut. 45.26,Sen.; Ser. Samm.,12,12,s. XII,France,,2,Sen. C. 66.1 Ser. Samm. C. 66.1
 firenze-plut453,FIRENZE,Biblioteca Laurenziana,Plut. 45.3,Verg.,11,11,s. XI,Allemagne?,,1,Verg. Cc. 21
+firenze-plut454,FIRENZE,Biblioteca Laurenziana,Plut. 45.4,Sen.; Ser. Samm.,12,13,s. XII–s. XIII,France,,2,Sen. C. 64.5 Ser. Samm. C. 64.5
 firenze-plut467,FIRENZE,Biblioteca Laurenziana,Plut. 46.7,Quint.,10,11,s. X–s. XI,Allemagne (ouest),,1,Quint. B. 9
 firenze-plut4736,FIRENZE,Biblioteca Laurenziana,Plut. 47.36,Plin. Min.,9,9,s. IX,"Allemagne : 'Fulda’ (Bischoff), ‘probablement Corvey’",,1,Plin. Min. B. 4
 firenze-plut499,FIRENZE,Biblioteca Laurenziana,Plut. 49.9,Cic.,9,9,s. IX,"'Rheinland’ (Bischoff, Lorsch im Spiegel seiner Hss, 1974, p. 94 et p. 79 n. 8…)",,1,Cic. B. 131
@@ -713,8 +706,7 @@ firenze-plut6621,FIRENZE,Biblioteca Laurenziana,Plut. 66.21,Iustin.,11,11,s. XI,
 firenze-plut6639,FIRENZE,Biblioteca Laurenziana,Plut. 66.39,Cato Min.; Publil.; Suet.,12,12,s. XII,France,,3,Cato Min. C. 14.5 Publil. C. 5 Suet. C. 5
 firenze-plut6640,FIRENZE,Biblioteca Laurenziana,Plut. 66.40,Dares; Iuv.; Ov.,9,9,s. IX,Italie du Sud (écriture bénéventaine),,3,Dares B. 12 Iuv. B. 32 Ov. B. 33
 firenze-plut681,FIRENZE,Biblioteca Laurenziana,Plut. 68.1,Tac.,9,9,s. IX,"Allemagne : 'Fulda’ (Bischofï), 'probablement Corvey’ (Lehmann, Corveyer Studien…)",,1,Tac. B. 2
-firenze-plut682,FIRENZE,Biblioteca Laurenziana,Plut. 68.2,Apul.,11,11,s. XI,Italie du Sud (écriture bénéventaine) : probablement Mont-Cassin,,1,Apul. C. 3
-firenze-plut682l,FIRENZE,Biblioteca Laurenziana,Plut. 68.2-L,Tac.,11,11,s. XI,Sud de F Italie (écriture bénéventaire) : probablement Mont-Cassin,,1,Tac. C. 3
+firenze-plut682,FIRENZE,Biblioteca Laurenziana,Plut. 68.2,Apul.; Tac.,11,11,s. XI,Italie du Sud (écriture bénéventaine) : probablement Mont-Cassin ; Sud de F Italie (écriture bénéventaire) : probablement Mont-Cassin,,2,Apul. C. 3 Tac. C. 3
 firenze-plut6824,FIRENZE,Biblioteca Laurenziana,Plut. 68.24,Dares; Homer.; Pers.,11,11,s. XI,,,3,Dares C. 13 Homer. C. 7 Pers. C. 26
 firenze-plut686,FIRENZE,Biblioteca Laurenziana,Plut. 68.6,Caes.,12,13,s. XII–s. XIII,Italie du Sud (écriture bénéventaine…),,1,Caes. C. 3
 firenze-plut687,FIRENZE,Biblioteca Laurenziana,Plut. 68.7,Caes.; Suet.,12,12,s. XII,France?,,2,Caes. C. 4 Suet. C. 6
@@ -731,7 +723,7 @@ firenze-plut776,FIRENZE,Biblioteca Laurenziana,Plut. 77.6,Cic.,12,12,s. XII,Fran
 firenze-plut777,FIRENZE,Biblioteca Laurenziana,Plut. 77.7,Cic.,12,12,s. XII,Italie,,1,Cic. C. 148.5
 firenze-plut778,FIRENZE,Biblioteca Laurenziana,Plut. 77.8,Cic.,12,12,s. XII,France?,,1,Cic. C. 148.6
 firenze-plut821a,FIRENZE,Biblioteca Laurenziana,Plut. 82.1 (A) + Plut. 82.2 (B),Plin.,12,13,s. XII–s. XIII,France? Enlumineur,,1,Plin. C. 12
-firenze-plut89ini202do,FIRENZE,Biblioteca Laurenziana,Plut. 89 inî. 202do,Sall.,12,12,s. XII,Italie,,1,Sall. C. 37
+firenze-plut89ini202do,FIRENZE,Biblioteca Laurenziana,Plut. 89 inf. 20²do,Sall.,12,12,s. XII,Italie,,1,Sall. C. 37
 firenze-plut90sup79,FIRENZE,Biblioteca Lauren zi an a,Plut. 90 sup. 79,Cic.,12,12,s. XII,France?,,1,Cic. C. 149
 firenze-rossicassigoli360,FIRENZE,Biblioteca Nazionale Centrale,Rossi-Cassigoli 360,Cic.,12,12,s. XII,,,1,Cic. C. 161.7
 firenze-sanmarco166,FIRENZE,Biblioteca Laurenziana,San Marco 166,Cic.,12,12,s. XII,Italie,,1,Cic. C. 150
@@ -783,15 +775,15 @@ frankfurtammain-fragmlati50,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek
 frankfurtammain-fragmlati55,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,Fragm. lat. I 55,Verg.,10,10,s. X,,,1,Verg. Bc. 24.5
 frankfurtammain-fragmlati39,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,Fragm. lat. I. 39,Hor.,11,11,s. XI,,,1,Hor. C. 65.5
 frankfurtammain-fragmlatviii26,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,Fragm. lat. VIII 26,Lucan.,12,12,s. XII,,,1,Lucan. Cc. 6.5
-frankfurtammain-sbartliol110,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,S. Bartliol. 110,Ov.,12,12,s. XII,France,,1,Ov. C. 41
+frankfurtammain-sbartliol110,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,S. Barthol. 110,Ov.,12,12,s. XII,France,,1,Ov. C. 41
 frankfurtammain-latqu40,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,lat. qu. 40,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 64
 frankfurtammain-qu71,FRANKFURT AM MAIN,Stadt- und Universitätsbibliothek,qu. 71,Sol.,9,9,s. IX,France (Bischofï),,1,Sol. B. 23
 frankfurtanderoder-18,FRANKFURT AN DER ODER,Königl. Friedrichs-Gymnasium,[18],Sol.,12,12,s. XII,,destroyed,1,Sol. C. 24
 freiburgimbreisgau-381,FREIBURG IM BREISGAU,Universitätsbibliothek,381,Cic.; Ov.; Sall.,12,12,s. XII,Allemagne?,,3,Cic. Cc. 9.5 Ov. Cc. 8 Sall. Cc. 1.5
 freiburgimbreisgau-fragm54,FREIBURG IM BREISGAU,Universitätsbibliothek,Fragm. 54,Cic.,11,11,s. XI,,,1,Cic. C. 163.5
-freiburgimbreisgau-hs35,FREIBURG IM BREISGAU,Erzbischofliches Archiv,Hs. 35,Plin.,11,11,s. XI,'wohl Lotharingien' (Hagenmaier),,1,Plin. B. 13.5
+freiburgimbreisgau-hs35,FREIBURG IM BREISGAU,Erzbischöfliches Archiv,Hs. 35,Plin.,11,11,s. XI,'wohl Lotharingien' (Hagenmaier),,1,Plin. B. 13.5
 gandersheim-fragmsc,GANDERSHEIM,Ev.-luth. Stiftskirchengemeinde,Fragm. s. c,Verg.,9,9,s. IX,Allemagne?,,1,Verg. Bc. 24.8
-gdansk-mar,GDANSK,Biblioteka Gdanska Polskiej Akademii Nauk,Mar,Verg.,11,11,s. XI,,,1,Verg. C. 62.7
+gdansk-marq35fdgd,GDAŃSK,Biblioteka Gdańska Polskiej Akademii Nauk,Mar. Q. 35-FDG(d + f) (α) + Mar. F. 266-FDG(d + f) (β),Verg.,11,11,s. XI,,,1,Verg. C. 62.7
 genova-eviii19,GENOVA,Biblioteca Universitaria,E.VIII.19,Cic.,12,12,s. XII,Italie,,1,Cic. C. 166
 gent-1504,GENT,Bibliotheek der Rijksuniversiteit,1504,Lucan.,12,12,s. XII,France (Midi?),,1,Lucan. C. 48
 gent-1663,GENT,Universiteitsbibliotheek,1663,Hor.,12,12,s. XII,,,1,Hor. C. 68
@@ -817,28 +809,28 @@ genevecologny-88,GENÈVE-COLOGNY,Bibliothèque Bodmer,88,Hor.,11,11,s. XI,'Franc
 genevecologny-89,GENÈVE-COLOGNY,Bibliothèque Bodmer,89,Hor.,12,12,s. XII,France,,1,Hor. C. 67
 giessen-79,GIESSEN,Universitätsbibliothek,79,Iustin.,9,9,s. IX,,,1,Iustin. B. 10
 giessen-nf505,GIESSEN,Universitätsbibliothek,NF 505,Pers.,10,10,s. X,,,1,Pers. B. 28.5
-glasgow-hunterianmnseumt4285,GLASGOW,University Library,Hunterian Mnseum T.4.2 (85),Hyg.,12,12,s. XII,"Angleterre : Durham, cathédrale (calendrier à l’usage de Durham aux f. 3 r°-8 v°)",,1,Hyg. C. 10.3
 glasgow-hunterianmuseums217,GLASGOW,University Library,Hunterian Museum S.2.17,Verg.,12,13,s. XII–s. XIII,Allemagne,,1,Verg. C. 65
+glasgow-hunterianmnseumt4285,GLASGOW,University Library,Hunterian Museum T.4.2 (85),Hyg.,12,12,s. XII,"Angleterre : Durham, cathédrale (calendrier à l’usage de Durham aux f. 3 r°-8 v°)",,1,Hyg. C. 10.3
 glasgow-hunterianmuseumu68290,GLASGOW,University Library,Hunterian Museum U.6.8. (290),Verg.,9,10,s. IX–s. X,Suisse : 'St-Gall’ (Bischoff),,1,Verg. Bc. 25
 glasgow-t41194,GLASGOW,Hunterian Museum,T.4.11 (94),Dares,12,13,s. XII–s. XIII,,,1,Dares C. 15
 glasgow-u518278,GLASGOW,"University Library, Hunterian Museum",U.5.18 (278),Cic.,12,12,s. XII,France ou Angleterre,,1,Cic. C. 169
-goslar-1609hasten22,GOSLAR,Kulturhistorische Sammlung der Familie Adam,1609 (Hasten 22),Liv.,9,9,s. IX,France : région de la Loire,,1,Liv. B. 24.5
-goslar-handschriitenabteilungfragmsc,GOSLAR,Stadtarchiv,Handschriîten-Abteilung Fragm. s. c,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 29.5
+goslar-1609hasten22,GOSLAR,Kulturhistorische Sammlung der Familie Adam,1609 (Kasten 22),Liv.,9,9,s. IX,France : région de la Loire,,1,Liv. B. 24.5
+goslar-handschriitenabteilungfragmsc,GOSLAR,Stadtarchiv,Handschriften-Abteilung Fragm. s. c,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 29.5
 gotha-membii97,GOTHA,Forschungsbibliothek,Memb II 97,Ter.,12,12,s. XII,Allemagne?,,1,Ter. C. 30
-gotha-memb1129,GOTHA,Forschungs- und Landesbibl.,Memb. 1 129,Stat.,10,10,s. X,Allemagne?,,1,Stat. B. 36.5
-gotha-membh119,GOTHA,Forschungsbibliothek,Memb. H 119,Sall.,12,12,s. XII,Allemagne (ou Italie)?,,1,Sall. C. 40
-gotha-membh123,GOTHA,Forschungsbibliothek,Memb. H 123,Cic.,12,13,s. XII–s. XIII,Allemagne,,1,Cic. C. 171
 gotha-membi101,GOTHA,Forschungsbibliothek,Memb. I 101,Frontin.,9,9,s. IX,Allemagne : 'Fulda’ (Bischofï),,1,Frontin. B. 3
+gotha-memb1129,GOTHA,Forschungs- und Landesbibl.,Memb. I 129,Stat.,10,10,s. X,Allemagne?,,1,Stat. B. 36.5
 gotha-membi146,GOTHA,Forschungsbibliothek,Memb. I 146,Verg.,12,12,s. XII,Allemagne,,1,Verg. Cc. 26
 gotha-membii117,GOTHA,Forschungsbibliothek,Memb. II 117,Cic.,12,13,s. XII–s. XIII,Allemagne,,1,Cic. C. 170
+gotha-membh119,GOTHA,Forschungsbibliothek,Memb. II 119,Sall.,12,12,s. XII,Allemagne (ou Italie)?,,1,Sall. C. 40
+gotha-membh123,GOTHA,Forschungsbibliothek,Memb. II 123,Cic.,12,13,s. XII–s. XIII,Allemagne,,1,Cic. C. 171
+gotha-membil198,GOTHA,Forschungsbibliothek,Memb. II 198,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 172
 gotha-membii199,GOTHA,Forschungsbibliothek,Memb. II 199,Lucan.,12,13,s. XII–s. XIII,"Allemagne? [Prov. : Hildesheim, St-Gotthard]",,1,Lucan. C. 49
 gotha-membii56,GOTHA,Forschungsbibliothek,Memb. II 56,Verg.,12,13,s. XII–s. XIII,France?,,1,Verg. C. 66
-gotha-membil198,GOTHA,Forschungsbibliothek,Memb. Il 198,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 172
 graz-1495,GRAZ,Universitätsbibliothek,1495,Stat.,12,12,s. XII,Autriche?,,1,Stat. Cc. 6
 graz-1703123,GRAZ,Universitätsbibliothek,1703/123,Cic.,10,10,s. X,,,1,Cic. B. 176
 graz-795,GRAZ,Universitätsbibliothek,795,Sen.,12,12,s. XII,,,1,Sen. C. 77
 graz-fragm6,GRAZ,"Steiermärkisches Landesarchiv, 1814",Fragm. 6,Verg.,9,9,s. IX,'France?’ (Bischofï),,1,Verg. B. 68
-gorlitz-aiiii3,GÖRLITZ,Oberlausitzische Bibliothek,A.III.I3,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 39.5
+gorlitz-aiiii3,GÖRLITZ,Oberlausitzische Bibliothek,A.III.13,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 39.5
 gottingen-2philol143,GÖTTINGEN,Niedersächsische Staats- und Universitätsbibliothek,2° Philol. 143,Iuv.,10,10,s. X,,,1,Iuv. B. 38
 gottingen-4philol125g,GÖTTINGEN,Niedersächsische Staats- und Universitätsbibliothek,4° Philol. 125g,Hor.,10,10,s. X,,,1,Hor. B. 69
 gottingen-8philol115,GÖTTINGEN,Niedersächsische Staats- und Universitätsbibliothek,8° Philol. 115,Cic.,12,12,s. XII,France,,1,Cic. C. 173
@@ -849,11 +841,11 @@ gottweig-11155,GÖTTWEIG,Stiftsbibliothek,111 (55),Sol.,12,12,s. XII,Autriche,,1
 gottweig-321,GÖTTWEIG,Stiftsbibliothek,321,Verg.,12,12,s. XII,,,1,Verg. C. 67
 gottweig-50106,GÖTTWEIG,Stiftsbibliothek,50 (106),Sen.,12,12,s. XII,Autriche,,1,Sen. C. 75
 halle-65,HALLE,Marienkirche,65,Ter.,11,11,s. XI,Allemagne,,1,Ter. C. 31
-halle-93dreld,HALLE,Universitäts- und Landesbibliothek Sachsen-Anhalt,93d-REL(d + î) (a) -j-,Lucan.,11,11,s. XI,Allemagne?,,1,Lucan. C. 50
+halle-93dreld,HALLE,Universitäts- und Landesbibliothek Sachsen-Anhalt,93d-REL(d + f) (α) + 93c (β),Lucan.,11,11,s. XI,Allemagne?,,1,Lucan. C. 50
 halle-fragm86,HALLE,Universitäts- und Landesbibliothek Sachsen-Anhalt,Fragm. 86,Stat.,10,11,s. X–s. XI,,,1,Stat. B. 38
 halle-yg21,HALLE,Universitäts- und Landesbibliothek Sachsen-Anhalt,Yg 21,Hor.,11,11,s. XI,Italie? ('Espagne’ : Keller & Holder),,1,Hor. C. 70
-hamburg-serin52,HAMBURG,Staats- und Universitätsbibliothek,Serin. 52,Ov.; Ter.; Verg.,9,9,s. IX,"France : 'Paris oder Umgegend’ (Brandis), 'probablement St-Germain-des-Prés’ (Bischofï…)",,3,Ov. B. 45 Ter. Bc. 4 Verg. B. 69
-hamburg-serin80,HAMBURG,Staats- und Universitätsbibliothek,Serin. 80,Verg.,12,12,s. XII,Allemagne?,,1,Verg. C. 70
+hamburg-serin52,HAMBURG,Staats- und Universitätsbibliothek,Scrin. 52,Ov.; Ter.; Verg.,9,9,s. IX,"France : 'Paris oder Umgegend’ (Brandis), 'probablement St-Germain-des-Prés’ (Bischofï…)",,3,Ov. B. 45 Ter. Bc. 4 Verg. B. 69
+hamburg-serin80,HAMBURG,Staats- und Universitätsbibliothek,Scrin. 80,Verg.,12,12,s. XII,Allemagne?,,1,Verg. C. 70
 hannover-3927,HANNOVER,Kestner-Museum,3927,Cato Min.; Cic.; Floril.; Germ.; Hor.; Iuv.; Lucan.; Lucr.; Mart.; Ov.; Pers.; Sall.; Ser. Samm.; Stat.; Verg.,12,12,s. XII,"Hamersleben, St-Pancrace. –",,16,Cato Min. C. 14.7 Cato Min. C. 15.7 Cic. C. 604.7 Germ. C. 9.7 Hor. C. 70.4 Iuv. C. 39.5 Lucan. C. 50.5 Lucr. C. 4.7 Mart. C. 9.7 Ov. C. 45.3 Pers. C. 28.7 Sall. C. 40.5 Ser. Samm. C. 10.5 Stat. C. 38.5 Verg. C. 70.5 Floril. C. 22.5
 hannover-3936,HANNOVER,Kestner-Museum,3936,Hor.,12,13,s. XII–s. XIII,Allemagne?,,1,Hor. C. 70.5
 hannover-msiv394,HANNOVER,Niedersächsische Landesbibliothek,Ms. IV 394,Hyg.,12,12,s. XII,Allemagne,,1,Hyg. C. 10.5
@@ -871,24 +863,23 @@ heiligenkreuz-213,HEILIGENKREUZ,Stiftsbibliothek,213,Sen.,12,13,s. XII–s. XIII
 heiligenkreuz-227,HEILIGENKREUZ,Stiftsbibliothek,227,Floril.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Verg.,12,12,s. XII,Allemagne ou Autriche,,7,Hor. C. 71 Iuv. C. 40 Lucan. C. 51 Ov. C. 46 Pers. C. 29 Verg. C. 71 Floril. C. 23
 heiligenkreuz-228,HEILIGENKREUZ,Stiftsbibliothek,228,Cic.; Sall.,12,12,s. XII,Autriche,,2,Cic. C. 177 Sall. C. 41
 helsinki-ss,HELSINKI,Helsingin yliopiston kirjasto,s. s,Ov.,12,12,s. XII,Nord de l’Allemagne,,1,Ov. C. 47
-hereford-pliv,HEREFORD,Cathedral Library,P.l.IV,Cic.,12,12,s. XII,Angleterre (ou Normandie),,1,Cic. C. 178
+hereford-pliv,HEREFORD,Cathedral Library,P.1.IV,Cic.,12,12,s. XII,Angleterre (ou Normandie),,1,Cic. C. 178
 herrnsteinubersiegburg-192,HERRNSTEIN ÜBER SIEGBURG,Gräflich Nesselrode’sche Bibliothek,192,Plin.; Ser. Samm.,11,11,s. XI,Allemagne,destroyed,2,Plin. C. 15 Ser. Samm. C. 11
 herzogenburg-38,HERZOGENBURG,Stiftsbibliothek,38,Verg.,9,9,s. IX,Nord-Est de la France,,1,Verg. Bc. 26.5
 hildesheim-625a,HILDESHEIM,Dombibliothek,625 a,Cic.,12,12,s. XII,Allemagne ; Allemagne?,,2,Cic. C. 178.2 Cic. C. 178.3
 hildesheim-660,HILDESHEIM,Dombibliothek,660,Cic.; Ov.,11,13,s. XI–s. XIII,Allemagne ; Allemagne?,,2,Cic. Cc. 10.5 Ov. C. 47.5
 hildesheim-j70,HILDESHEIM,Dombibliothek,J 70,Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 178.5
-hildesheim-j73a,HILDESHEIM,Dombibliothek,J 73 a,Iustin.; Sall.; Verg.,12,13,s. XII–s. XIII,Allemagne ; Allemagne?,,3,Iustin. C. 10.5 Sall. C. 41.5 Verg. C. 71.5
-hildesheim-j73avffl,HILDESHEIM,Dombibliothek,J 73 a-Vffl,Ov.,12,13,s. XII–s. XIII,,,1,Ov. C. 47.6
-hildesheim-j73aya,HILDESHEIM,Dombibliothek,J 73 a-Y a,Iuv.,11,11,s. XI,Allemagne?,,1,Iuv. C. 40.5
+hildesheim-j73a,HILDESHEIM,Dombibliothek,J 73 a,Iustin.; Ov.; Sall.; Verg.,12,13,s. XII–s. XIII,Allemagne ; Allemagne?,,4,Iustin. C. 10.5 Ov. C. 47.6 Sall. C. 41.5 Verg. C. 71.5
+hildesheim-j73aya,HILDESHEIM,Dombibliothek,J 73 a-V a,Iuv.,11,11,s. XI,Allemagne?,,1,Iuv. C. 40.5
 holkhamhall-303,HOLKHAM HALL,Library,303,Verg.,11,12,s. XI–s. XII,Italie,,1,Verg. C. 71.7
-ilfeld-123,ILFELD,"Klosterschule, 3 (= GENÈVE -C0L0GNY, Bibliothèque Bodmer",123),Ov.,11,11,s. XI,Allemagne?,,1,Ov. C. 48
+ilfeld-3genevecolognybibliothequebodmer123,ILFELD,Klosterschule,"3 (= GENÈVE-COLOGNY, Bibliothèque Bodmer, 123)",Ov.,11,11,s. XI,Allemagne?,,1,Ov. C. 48
 innsbruck-frg70,INNSBRUCK,Universitätsbibliothek,Frg. 70,Verg.,10,10,s. X,,,1,Verg. Bc. 27
 innsbruck-frgb7,INNSBRUCK,Universitätsbibliothek,Frg. B.7,Ov.,12,12,s. XII,,,1,Ov. C. 49
 iowacity-4,IOWA CITY,State University Library,4,Hor.,11,12,s. XI–s. XII,,,1,Hor. C. 72
-ivrea-lui,IVREA,Biblioteca Capitolare,LUI,Mart.,11,11,s. XI,Italie,,1,Mart. C. 10
+ivrea-lui,IVREA,Biblioteca Capitolare,LIII,Mart.,11,11,s. XI,Italie,,1,Mart. C. 10
 jena-bose45,JENA,Universitätsbibliothek,Bose 4° 5,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 179
 jena-bose83,JENA,Universitätsbibliothek,Bose 8° 3,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 49.5
-karlsruhe-augclxxxyl,KARLSRUHE,Badische Landesbibliothek,Aug. CLXXXYl,Verg.,9,9,s. IX,"'Bodensee* (Bischofï, cit. Murgia)",,1,Verg. Bc. 29
+karlsruhe-augclxxxyl,KARLSRUHE,Badische Landesbibliothek,Aug. CLXXXVI,Verg.,9,9,s. IX,"'Bodensee* (Bischofï, cit. Murgia)",,1,Verg. Bc. 29
 karlsruhe-augcxvi,KARLSRUHE,Badische Landesbibliothek,Aug. CXVI,Verg.,,,,Allemagne,,1,Verg. Bc. 28
 karlsruhe-carlsr442,KARLSRUHE,Badische Landesbibliothek,Carlsr. 442,Cato Min.,10,11,s. X–s. XI,,,1,Cato Min. B. 15
 karlsruhe-fraug109,KARLSRUHE,Badische Landesbibliothek,Fr. Aug. 109,Cic.,9,9,s. IX,Allemagne ou Suisse,,1,Cic. B. 180
@@ -907,14 +898,14 @@ koblenz-701nr75932,KOBLENZ,Landeshauptarchiv,"701, Nr. 759, 32",Hor.,10,10,s. X,
 koblenz-best701nr75913,KOBLENZ,Landeshauptarchiv,"Best. 701 Nr. 759, 13",Verg.,9,9,s. IX,Ouest de l'Allemagne (?)',,2,Verg. B. 75.3 Verg. B. 227.3
 koblenz-best701nr75912,KOBLENZ,Landeshauptarchiv,"Best. 701, Nr. 759, 12",Lucan.,12,12,s. XII,,,1,Lucan. C. 58.3
 krakow-1876,KRAKÓW,Biblioteka Czartoryskich,1876,Stat.,12,12,s. XII,France?,,1,Stat. C. 41.5
-krakow-2685,KRAKÓW,Biblioteka Jagiellonska,2685,Lucan.,11,11,s. XI,,,1,Lucan. C. 58.5
-krakow-berollat4257,KRAKÓW,Biblioteka Jagiellonska,Berol. lat. 4° 257,Verg.,9,9,s. IX,Allemagne ?,,1,Verg. B. 75.5
-krakow-berollat4404,KRAKÓW,Biblioteka Jagiellonska,Berol. lat. 4° 404,Cic.; Sen.,9,9,s. IX,"France : Tours, St-Martin (Rand, 1934)",,4,Cic. B. 45 Cic. B. 194.5 Sen. B. 16 Sen. B. 82.5
-krakow-berollat4687,KRAKÓW,Biblioteka Jagiellonska,Berol. lat. 4° 687,Apul.,9,9,s. IX,,,2,Apul. B. 51 Apul. B. 58.5
+krakow-2685,KRAKÓW,Biblioteka Jagiellońska,2685,Lucan.,11,11,s. XI,,,1,Lucan. C. 58.5
+krakow-berollat4257,KRAKÓW,Biblioteka Jagiellońska,Berol. lat. 4° 257,Verg.,9,9,s. IX,Allemagne ?,,1,Verg. B. 75.5
+krakow-berollat4404,KRAKÓW,Biblioteka Jagiellońska,Berol. lat. 4° 404,Cic.; Sen.,9,9,s. IX,"France : Tours, St-Martin (Rand, 1934)",,4,Cic. B. 45 Cic. B. 194.5 Sen. B. 16 Sen. B. 82.5
+krakow-berollat4687,KRAKÓW,Biblioteka Jagiellońska,Berol. lat. 4° 687,Apul.,9,9,s. IX,,,2,Apul. B. 51 Apul. B. 58.5
 krakow-rkps899,KRAKÓW,Archivum Narodwe,rkps 899,Cic.; Ov.,10,10,s. X,,,2,Cic. Bc. 12.5 Ov. B. 55.1
 kremsmunster-cc305,KREMSMÜNSTER,Stiftsbibliothek,CC 305,Ov.,12,13,s. XII–s. XIII,'Italie?’ (Fill),,1,Ov. C. 54.5
+kremsmunster-fragmm154,KREMSMÜNSTER,Stiftsbibliothek,Fragm. III/154,Verg.,11,12,s. XI–s. XII,Autriche?,,1,Verg. C. 76
 kremsmunster-fragmill156,KREMSMÜNSTER,Stiftsbibliothek,Fragm. III/156,Verg.,12,12,s. XII,Autriche,,1,Verg. Cc. 31
-kremsmunster-fragmm154,KREMSMÜNSTER,Stiftsbibliothek,Fragm. m/154,Verg.,11,12,s. XI–s. XII,Autriche?,,1,Verg. C. 76
 krivoklat-id31,KRIVOKLÁT,Zámecká knihovna,I d 31,Pers.,10,10,s. X,"France (Lieftinck, cit. Prazâk)",,1,Pers. B. 31.5
 krivoklat-id27,KRIVOKLÁT,Zámecká knihovna,I.d.27,Hor.,12,12,s. XII,Italie ou Midi de la France,,1,Hor. C. 74.8
 kues-171,KUES,St. Nikolaus-Hospital,171,Apul.,12,12,s. XII,Allemagne,,1,Apul. C. 58.7
@@ -929,53 +920,51 @@ koln-dombibl17,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 17,S
 koln-dombibl186,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 186,Cic.,9,9,s. IX,Allemagne? (l’addition aux f. 71 v°-74 r° semble en tout cas d’une main allemande). -,,2,Cic. C. 192 Cic. B. 631
 koln-dombibl191,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 191,Cic.,11,11,s. XI,Allemagne,,1,Cic. C. 193
 koln-dombibl194,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 194,Iuv.; Pers.,11,11,s. XI,Allemagne,,2,Iuv. C. 43 Pers. C. 31
-koln-dombibl197,KÖLN,Erzbischöfliche Diözesan-imd Dombibliothek,Dombibl. 197,Cic.,12,12,s. XII,Allemagne,,1,Cic. Cc. 12
+koln-dombibl197,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 197,Cic.,12,12,s. XII,Allemagne,,1,Cic. Cc. 12
 koln-dombibl198,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 198,Cic.,10,11,s. X–s. XI,Allemagne,,2,Cic. B. 194 Cic. B. 194.1
 koln-dombibl199,KÖLN,Erzbischöfliche Diözesan- und Dombibliothek,Dombibl. 199,Iuv.; Lucan.; Pers.,12,12,s. XII,France ou Allemagne,,3,Iuv. Cc. 4 Lucan. Cc. 8 Pers. Cc. 4
 koln-fragma7,KÖLN,Historisches Archiv der Stadt,Fragm. A 7,Verg.,12,12,s. XII,France ?,,1,Verg. C. 75.3
-koln-gbiie229a,KÖLN,Universitäts- und Stadtbibliothek,GB IIe 229a,Sall.,11,11,s. XI,Ouest de l’Allemagne,,1,Sall. C. 46
-koln-handschriftenfrag,KÖLN,Historisches Archiv der Stadt,Handschriftenfrag-,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 74.7
+koln-gbiie229a,KÖLN,Universitäts- und Stadtbibliothek,GB IIc 229a,Sall.,11,11,s. XI,Ouest de l’Allemagne,,1,Sall. C. 46
 koln-handschriftenfragma3,KÖLN,Historisches Archiv der Stadt,Handschriftenfragm. A 3,Ter.,11,11,s. XI,Allemagne?,,1,Ter. C. 33.5
+koln-handschriftenfragmentea4a5,KÖLN,Historisches Archiv der Stadt,Handschriftenfragmente A4-A5,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 74.7
 koln-hsw209,KÖLN,Historisches Archiv der Stadt,Hs. W 209,Plin.,11,11,s. XI,Allemagne,,1,Plin. C. 17
 kbenhavn-fabricius252,KØBENHAVN,Det kgl. Bibliotek,Fabricius 25 2°,Sall.,11,11,s. XI,France?,,1,Sall. C. 42
 kbenhavn-fabricius818,KØBENHAVN,Det kongelige Bibliotek,Fabricius 81 8°,Floril.; Iuv.; Mart.; Ov.; Suet.; Verg.,12,12,s. XII,Ouest de l’Allemagne? ('Die Schrift spricht mehr für das Gebiet des lüttiscben Sprengels…),,6,Iuv. C. 41 Mart. C. 11 Ov. C. 50 Suet. C. 7 Verg. C. 73 Floril. C. 24
 kbenhavn-fabricius838,KØBENHAVN,Det kgl. Bibliotek,Fabricius 83 8°,Lucan.; Sall.,12,12,s. XII,Allemagne,,2,Lucan. C. 53 Sall. C. 43
 kbenhavn-fragmenter213182,KØBENHAVN,Det kongelige Bibliotek,Fragmenter 21/3182,Curt.,12,12,s. XII,France?,,1,Curt. C. 7
-kbenhavn-glkgls20084,KØBENHAVN,Det kongelige Bibliotek,GL kgl. S. 2008 4°,Ov.,12,12,s. XII,Italie,,1,Ov. C. 51
-kbenhavn-glkgls20194,KØBENHAVN,Det kongelige Bibliotek,GL kgl. S. 2019 4°,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 54
-kbenhavn-glkgls20214,KØBENHAVN,Det kongelige Bibliotek,GL kgl. S. 2021 4°,Lucan.,12,12,s. XII,Italie (au moins pour le ms. primitif),,1,Lucan. C. 55
-kbenhavn-glkgls20324,KØBENHAVN,Det kgl. Bibliotek,GL kgl. S. 2032 4°,Iuv.,12,12,s. XII,Italie?,,1,Iuv. C. 42
 kbenhavn-glkgls21564,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl S. 2156 4°,Sall.,12,12,s. XII,Italie,,1,Sall. C. 44
 kbenhavn-glkgls19054,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 1905 4°,Cic.,12,12,s. XII,"Allemagne? [Prov. : Neumünster, diocèse de Lübeck]",,1,Cic. C. 184
-kbenhavn-glkgls19094e,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 1909 4e,Cic.,12,12,s. XII,Italie,,1,Cic. C. 185
+kbenhavn-glkgls19094,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 1909 4°,Cic.,12,12,s. XII,Italie,,1,Cic. C. 185
 kbenhavn-glkgls19954,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 1995 4°,Ter.,12,12,s. XII,Allemagne?,,1,Ter. Cc. 5
 kbenhavn-glkgls19984,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 1998 4°,Cic.,12,12,s. XII,Italie,,1,Cic. C. 186
 kbenhavn-glkgls19994,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 1999 4°,Cic.,12,12,s. XII,Italie,,1,Cic. C. 187
 kbenhavn-glkgls20004,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2000 4°,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 188
 kbenhavn-glkgls20064,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2006 4°,Verg.,12,12,s. XII,Italie?,,1,Verg. C. 74
+kbenhavn-glkgls20084,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2008 4°,Ov.,12,12,s. XII,Italie,,1,Ov. C. 51
 kbenhavn-glkgls20114,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2011 4°,Ov.,12,13,s. XII–s. XIII,France?,,1,Ov. C. 52
 kbenhavn-glkgls20144,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2014 4°,Ov.,12,12,s. XII,France?,,1,Ov. C. 53
-kbenhavn-glkgls20154e,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2015 4e,Cic.,12,12,s. XII,France?,,1,Cic. Cc. 11
-kbenhavn-glkgls20154,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2015 4°,Ov.,12,12,s. XII,,,1,Ov. Cc. 9
+kbenhavn-glkgls20154,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2015 4°,Cic.; Ov.,12,12,s. XII,France?,,2,Cic. Cc. 11 Ov. Cc. 9
+kbenhavn-glkgls20194,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2019 4°,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 54
+kbenhavn-glkgls20214,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2021 4°,Lucan.,12,12,s. XII,Italie (au moins pour le ms. primitif),,1,Lucan. C. 55
 kbenhavn-glkgls20224,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2022 4°,Lucan.,12,12,s. XII,Italie?,,1,Lucan. C. 56
 kbenhavn-glkgls20234,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2023 4°,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 57
-kbenhavn-glkgls20244e,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2024 4e,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 58
+kbenhavn-glkgls20244,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2024 4°,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 58
 kbenhavn-glkgls20264,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2026 4°,Stat.,12,12,s. XII,France?,,1,Stat. C. 40
-kbenhavn-glkgls20274e,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2027 4e,Stat.,12,12,s. XII,Allemagne,,1,Stat. C. 41
-kbenhavn-glkgls20274,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2027 4°,Iuv.,12,12,s. XII,,,1,Iuv. C. 41.5
+kbenhavn-glkgls20274,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2027 4°,Iuv.; Stat.,12,12,s. XII,Allemagne,,2,Iuv. C. 41.5 Stat. C. 41
 kbenhavn-glkgls20284,KØBENHAVN,Det kongelige Bibliotek,Gl. kgl. S. 2028 4°,Pers.,11,11,s. XI,Ouest de l’Allemagne,,1,Pers. C. 30
+kbenhavn-glkgls20324,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 2032 4°,Iuv.,12,12,s. XII,Italie?,,1,Iuv. C. 42
 kbenhavn-glkgls35438,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 3543 8°,Cic.; Quint.; Sen.; Sol.,12,12,s. XII,Allemagne,,4,Cic. C. 189 Quint. C. 11 Sen. C. 82 Sol. C. 29
 kbenhavn-glkgls35608,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 3560 8°,Sall.,12,12,s. XII,Nord de l’Allemagne : Neumunster,,1,Sall. C. 45
 kbenhavn-glkgls4442,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 444 2°,Sol.,10,10,s. X,,,1,Sol. B. 28
 kbenhavn-glkgls450fol,KØBENHAVN,Det kgl. Bibliotek,Gl. kgl. S. 450 fol,Iustin.,12,12,s. XII,France,,1,Iustin. C. 11
 kbenhavn-kapsel11a1622,KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen",Kapsel 11 a (1622),Sen.,12,12,s. XII,Allemagne ?,,1,Sen. C. 81
-kbenhavn-kapsel19alx28132814,KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingcn",Kapsel 19a-lX (2813-2814),Liv.,9,9,s. IX,"France : Corbie, St-Pierre",,1,Liv. B. 7
-kbenhavn-kapsel2131843185,KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingcn",Kapsel 21 (3184-3185),Ter.,11,11,s. XI,Allemagne?,,1,Ter. C. 33
+kbenhavn-kapsel19alx28132814,KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen",Kapsel 19a-IX (2813-2814),Liv.,9,9,s. IX,"France : Corbie, St-Pierre",,1,Liv. B. 7
+kbenhavn-kapsel2131843185,KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen",Kapsel 21 (3184-3185),Ter.,11,11,s. XI,Allemagne?,,1,Ter. C. 33
+kbenhavn-rogekirkesregnskab16691670,KØBENHAVN,Landsarkivet for Sjælland,Køge Kirkes Regnskab 1669-1670,Val. Max.,12,13,s. XII–s. XIII,Allemagne?,,1,Val. Max. C. 13
 kbenhavn-nykgls1198,KØBENHAVN,Det kgl. Bibliotek,Ny kgl. S. 119 8°,Cic.,12,12,s. XII,Italie,,1,Cic. C. 190
 kbenhavn-nykgls214b4,KØBENHAVN,Det kgl. Bibliotek,Ny kgl. S. 214b 4°,Cic.,12,12,s. XII,Italie,,1,Cic. C. 191
 kbenhavn-nykgls32504,KØBENHAVN,Det kgl. Bibliotek,Ny kgl. S. 3250 4°,Iustin.,11,12,s. XI–s. XII,,,1,Iustin. C. 12
 kbenhavn-nykgls562,KØBENHAVN,Det kongelige Bibliotek,Ny kgl. S. 56 2°,Ov.,11,11,s. XI,"Allemagne. [Prov. : Spire, cathédrale",,1,Ov. C. 54
-kbenhavn-rogekirkesregnskab16691670,KØBENHAVN,Landsarkivet for Sjælland,Roge Kirkes Regnskab 1669-1670,Val. Max.,12,13,s. XII–s. XIII,Allemagne?,,1,Val. Max. C. 13
 kbenhavn-rostgard1602iii5078,KØBENHAVN,Det kongelige Bibliotek,Rostgard 160 2°-III (5078),Plin.,12,12,s. XII,Nord de la France,,1,Plin. C. 16
 kbenhavn-thott3128,KØBENHAVN,Det kongelige Bibliotek,Thott 312 8°,Verg.,12,12,s. XII,France?,,1,Verg. C. 75
 lamballe-3,LAMBALLE,Bibliothèque municipale,3,Cic.,12,12,s. XII,France. [Prov. : St-Aubin-des-Bois],,1,Cic. C. 196
@@ -1036,20 +1025,20 @@ leiden-bpl137d,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 137 D,Homer.; Ov.
 leiden-bpl157,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 157,Cic.,12,12,s. XII,France,,1,Cic. C. 200.5
 leiden-bpl1586,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 1586,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 82.2
 leiden-bpl191a,LEIDEN,Universiteitsbibliotheek,B.P.L. 191 A,Lucan.; Stat.,12,12,s. XII,France ou ‘Pays-Bas’ ?,,2,Lucan. Cc. 8.5 Stat. Cc. 6.3
-leiden-bpl193,LEIDEN,Bibliotheek des Ryksnniversiteit,B.P.L. 193,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 47.5
+leiden-bpl193,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 193,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 47.5
 leiden-bpl2585,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 2585,Stat.,12,12,s. XII,France (Midi?),,1,Stat. C. 43.7
 leiden-bpl3001,LEIDEN,Universiteitsbibliotheek,B.P.L. 3001,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 55.7
 leiden-bpl38d,LEIDEN,Universiteitsbibliotheek,B.P.L. 38 D,Caes.,12,13,s. XII–s. XIII,France,,1,Caes. C. 6.5
 leiden-bpl68,LEIDEN,Bibliotheek der Rijksuniversiteit,B.P.L. 68,Sol.,12,13,s. XII–s. XIII,France (Normandie?) ou Angleterre,,1,Sol. C. 29.8
 leiden-burmannq1,LEIDEN,Bibliotheek der Rijksuniversiteit,Burmann Q. 1,Lucan.,11,11,s. XI,Est de la France ou ouest de l’Allemagne,,1,Lucan. C. 60
-leiden-burmannq2,LEIDEN,Bibliotheek des Ryksnniversiteit,Burmann Q. 2,Lucan.,12,12,s. XII,France,,1,Lucan. C. 60.1
+leiden-burmannq2,LEIDEN,Bibliotheek der Rijksuniversiteit,Burmann Q. 2,Lucan.,12,12,s. XII,France,,1,Lucan. C. 60.1
 leiden-gronov1,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 1,Liv.,12,12,s. XII,Allemagne,,1,Liv. C. 9
 leiden-gronov108,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 108,Apul.,12,12,s. XII,France,,1,Apul. C. 23.5
 leiden-gronov143,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 143,Stat.,12,13,s. XII–s. XIII,Allemagne,,1,Stat. Cc. 6.5
 leiden-gronov15,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 15,Hor.,11,12,s. XI–s. XII,Italie,,1,Hor. C. 80
 leiden-gronov21,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 21,Cic.; Gell.; Hyg.,12,12,s. XII,France,,3,Cic. C. 203 Gell. C. 10 Hyg. C. 12
 leiden-gronoy22,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 22,Cic.,12,12,s. XII,,,1,Cic. C. 204
-leiden-gronov36,LEIDEN,Bibliotheek des Ryksnniversiteit,Gronov. 36,Cic.,12,13,s. XII–s. XIII,France ou Allemagne,,1,Cic. C. 204.5
+leiden-gronov36,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 36,Cic.,12,13,s. XII–s. XIII,France ou Allemagne,,1,Cic. C. 204.5
 leiden-gronov67,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 67,Stat.,12,12,s. XII,Allemagne,,1,Stat. C. 43.8
 leiden-gronoy70,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 70,Stat.,11,11,s. XI,Allemagne,,1,Stat. C. 44
 leiden-gronov79,LEIDEN,Bibliotheek der Rijksuniversiteit,Gronov. 79,Stat.,12,13,s. XII–s. XIII,Nord de la France ou Belgique. [Prov. : Affligem],,1,Stat. C. 44.5
@@ -1065,7 +1054,7 @@ leiden-lips44,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 44,Cic.,12,12,s. XI
 leiden-lips46,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 46,Sen.,12,13,s. XII–s. XIII,France,,1,Sen. C. 86.5
 leiden-lips49,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 49,Sen.,12,12,s. XII,France ou Angleterre,,1,Sen. C. 87
 leiden-lips7,LEIDEN,Bibliotheek der Rijksuniversiteit,Lips. 7,Plin.,9,9,s. IX,"France? (‘unter Mitarbeit eines Schreibers aus Luxeuil’, Bischofï)",,1,Plin. B. 22
-leiden-periz04a,LEIDEN,Bibliotheek der Rijksuniversiteit,Periz. 0. 4 a,Quint.,12,12,s. XII,France,,1,Quint. C. 13
+leiden-periz04a,LEIDEN,Bibliotheek der Rijksuniversiteit,Periz. O. 4 a,Quint.,12,12,s. XII,France,,1,Quint. C. 13
 leiden-perizq3,LEIDEN,Bibliotheek der Rijksuniversiteit,Periz. Q. 3,Iuv.,12,12,s. XII,France,,1,Iuv. C. 47
 leiden-ruknken13,LEIDEN,Bibliotheek der Rijksuniversiteit,Ruhnken 13,Apul.,12,12,s. XII,France,,1,Apul. C. 23.6
 leiden-yosslatf1,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 1,Plin.,12,12,s. XII,France,,1,Plin. C. 23
@@ -1073,7 +1062,7 @@ leiden-vosslatf104,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 104,Ci
 leiden-yosslatf107,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 107,Vitr.,10,10,s. X,Ouest de l’Allemagne ou Belgique (De Meyïer),,1,Vitr. B. 8
 leiden-vosslatf112,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 112,Gell.,10,10,s. X,France : 'ager Carnotenus?’ (De Meyïer),,1,Gell. B. 12
 leiden-vosslatf113,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 113,Dares,9,9,s. IX,"France : Tours, St-Martin (Rand)",,1,Dares B. 18
-leiden-vosslatf12p,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 12 p,Cic.,9,9,s. IX,"France : ‘Auxerre’ (Bischoff, cit. De Meyïer) ou ‘Fleury’ (De Meyïer)",,1,Cic. B. 207
+leiden-vosslatf12p,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 12 β,Cic.,9,9,s. IX,"France : ‘Auxerre’ (Bischoff, cit. De Meyïer) ou ‘Fleury’ (De Meyïer)",,1,Cic. B. 207
 leiden-vosslatf121,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 121,Cic.,12,12,s. XII,'prov. incerta’ (De Meyïer),,1,Cic. C. 605
 leiden-vosslatf18,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 18,Iustin.,12,12,s. XII,Angleterre (De Meyïer),,1,Iustin. C. 15
 leiden-vosslatf24,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. F. 24,Cic.,9,10,s. IX–s. X,'Ouest de la France’,,1,Cic. B. 711
@@ -1132,8 +1121,7 @@ leiden-yosslatq21,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 21,Hor.
 leiden-vosslatq29,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 29,Sol.,11,11,s. XI,'France?’ (De Meyïer),,1,Sol. C. 31
 leiden-vosslatq30,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 30,Plaut.,11,11,s. XI,'France?’ (De Meyïer),,1,Plaut. C. 5
 leiden-yosslatq32,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 32,Iustin.,9,9,s. IX,France : Fleury (Bischoff) ; f. 42 v° : « Americus .II. » (probablement de la main du…),,1,Iustin. B. 17
-leiden-vosslatq33,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 33,Cato Min.; Cic.; Hor.; Lucan.; Ser. Samm.,10,10,s. X,"France (Bischoff, cit. De Meyïer) ; Suisse : 'St-Gall’ (De Meyïer)",,5,Cato Min. B. 17 Cic. B. 214 Hor. Bc. 8 Lucan. B. 63 Ser. Samm. B. 12
-leiden-vosslatq33i1i,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 33-I1I,Pers.,10,10,s. X,'France?’ (De Meyïer),,1,Pers. B. 38
+leiden-vosslatq33,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 33,Cato Min.; Cic.; Hor.; Lucan.; Pers.; Ser. Samm.,10,10,s. X,"'France?’ (De Meyïer) ; France (Bischoff, cit. De Meyïer) ; Suisse : 'St-Gall’ (De Meyïer)",,6,Cato Min. B. 17 Cic. B. 214 Hor. Bc. 8 Lucan. B. 63 Pers. B. 38 Ser. Samm. B. 12
 leiden-vosslatq34tomi,LEIDEN,Bibliotheek der Rijksuniversiteit,"Voss. lat. Q. 34, tom. I",Ter.,11,11,s. XI,France,,1,Ter. Cc. 7
 leiden-vosslatq34tomii,LEIDEN,Bibliotheek der Rijksuniversiteit,"Voss. lat. Q. 34, tom. II",Ter.,10,10,s. X,'France?.’ (De Meyïer),,1,Ter. B. 39
 leiden-vosslatq36,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 36,Ter.,11,11,s. XI,France : 'Fleury-sur-Loire’,,1,Ter. Cc. 8
@@ -1158,7 +1146,6 @@ leiden-vosslatq9,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 9,Apul.,
 leiden-yosslatq92,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 92,Hyg.,12,12,s. XII,France : 'Gallia meridionalis?’ (De Meyïer),,1,Hyg. C. 13
 leiden-vosslatq94,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 94,Lucr.,9,9,s. IX,Nord de la France : 'Corbie?’ (De Meyïer),,1,Lucr. B. 6
 leiden-vosslatq98,LEIDEN,Bibliotheek der Rijksuniversiteit,Voss. lat. Q. 98,Plin. Min.,9,9,s. IX,France : 'Tours’ (De Meyïer)?,,1,Plin. Min. B. 7
-leipzig-138,LEIPZIG,"Universitätsbibliothek, Rep",1.38,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 85
 leipzig-10a,LEIPZIG,"Universitätsbibliothek, Rep. I",10 a,Lucan.,11,11,s. XI,Allemagne,,1,Lucan. C. 69
 leipzig-1252,LEIPZIG,"Universitätsbibliothek, Rep. I",12 (52),Stat.,11,11,s. XI,Allemagne (ouest?),,1,Stat. C. 46
 leipzig-12a53,LEIPZIG,"Universitätsbibliothek, Rep. I",12 a (53),Stat.,10,10,s. X,Allemagne,,1,Stat. B. 47
@@ -1167,26 +1154,27 @@ leipzig-1607,LEIPZIG,Universitätsbibliothek,1607,Sall.; Sen.; Stat.; Verg.,9,13
 leipzig-3518,LEIPZIG,Universitätsbibliothek,3518,Dares,12,12,s. XII,Nord de la France (ou Angleterre) ?,,1,Dares C. 18.3
 leipzig-4,LEIPZIG,"Universitätsbibliothek, Rep. I",4,Lucan.,11,11,s. XI,,,1,Lucan. C. 68
 leipzig-76,LEIPZIG,"Universitätsbibliothek, Rep. I",76,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 70
-leipzig-rep110al,LEIPZIG,Universitätsbibliothek,Rep. 1.10 a-L,Lucan.,11,11,s. XI,Allemagne,,1,Lucan. Cc. 9
-leipzig-rep136b,LEIPZIG,Universitätsbibliothek,Rep. 1.36 b,Verg.,10,10,s. X,Allemagne,,1,Verg. Bc. 38
-leipzig-rep137,LEIPZIG,Universitätsbibliothek,Rep. 1.37,Ter.,10,10,s. X,Allemagne?,,1,Ter. B. 42
-leipzig-rep14,LEIPZIG,Universitätsbibliothek,Rep. 1.4,Hor.; Sall.,11,11,s. XI,Allemagne,,2,Hor. C. 83 Sall. C. 49
-leipzig-rep16,LEIPZIG,Universitätsbibliothek,Rep. 1.6,Hor.,11,11,s. XI,France ou Allemagne,,1,Hor. C. 84
-leipzig-rep174,LEIPZIG,Universitätsbibliothek,Rep. 1.74,Mart.; Ov.; Verg.,9,9,s. IX,France,,3,Mart. B. 16 Ov. B. 60 Verg. B. 89
 leipzig-repi47,LEIPZIG,Universitätsbibliothek,Rep. I 47,Sen.,12,12,s. XII,Allemagne,,2,Sen. C. 91.5 Sen. C. 91.6
 leipzig-repi36c,LEIPZIG,Universitätsbibliothek,Rep. I. 36 c,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 88.5
 leipzig-repi36d,LEIPZIG,Universitätsbibliothek,Rep. I. 36 d,Verg.,12,12,s. XII,Italie,,1,Verg. C. 88.6
-leningrad-0no3,LENINGRAD,Biblioteka Akademii Nauk SSSR,0. No 3,Verg.,12,12,s. XII,'Allemagne’ (Kisseleva),,1,Verg. Cc. 39
+leipzig-repi10a,LEIPZIG,Universitätsbibliothek,Rep. I.10 a,Lucan.,11,11,s. XI,Allemagne,,1,Lucan. Cc. 9
+leipzig-rep136b,LEIPZIG,Universitätsbibliothek,Rep. I.36 b,Verg.,10,10,s. X,Allemagne,,1,Verg. Bc. 38
+leipzig-rep137,LEIPZIG,Universitätsbibliothek,Rep. I.37,Ter.,10,10,s. X,Allemagne?,,1,Ter. B. 42
+leipzig-repi38,LEIPZIG,Universitätsbibliothek,Rep. I.38,Hor.,11,11,s. XI,Allemagne,,1,Hor. C. 85
+leipzig-rep14,LEIPZIG,Universitätsbibliothek,Rep. I.4,Hor.; Sall.,11,11,s. XI,Allemagne,,2,Hor. C. 83 Sall. C. 49
+leipzig-rep16,LEIPZIG,Universitätsbibliothek,Rep. I.6,Hor.,11,11,s. XI,France ou Allemagne,,1,Hor. C. 84
+leipzig-rep174,LEIPZIG,Universitätsbibliothek,Rep. I.74,Mart.; Ov.; Verg.,9,9,s. IX,France,,3,Mart. B. 16 Ov. B. 60 Verg. B. 89
 leningrad-cllatfvn18,LENINGRAD,Publichnaïa Biblioteka,Cl. lat. F. v. N 18,Verg.,9,9,s. IX,France : 'Corbie?5,,1,Verg. B. 91
 leningrad-cllatovn4,LENINGRAD,Publichnaïa Biblioteka,Cl. lat. O. v. N 4,Hor.,12,12,s. XII,Allemagne?,,1,Hor. C. 85.5
 leningrad-cllatqvn4,LENINGRAD,Publichnaïa Biblioteka,Cl. lat. Q. v. N 4,Cic.,12,12,s. XII,France (Midi?),,1,Cic. C. 226.5
 leningrad-fvclass8,LENINGRAD,Publichnaïa Biblioteka,F. v. class. 8,Cic.,9,9,s. IX,France : ‘Corbie’ (Dobiaâ-Roidestvenskaïa)?,,1,Cic. B. 226
 leningrad-latfvxivn1,LENINGRAD,Publichnaïa Biblioteka,Lat. F. v. XIV N 1,Verg.,,,,France : Corbie,,1,Verg. A. 1.5
-leningrad-onolxxabla,LENINGRAD,Biblioteka Akademii Nauk SSSR,O. No. l(XXAb/la),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 224.5
+leningrad-onolxxabla,LENINGRAD,Biblioteka Akademii Nauk SSSR,O. No. 1 (XXAb/1a),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 224.5
+leningrad-0no3,LENINGRAD,Biblioteka Akademii Nauk SSSR,O. N° 3,Verg.,12,12,s. XII,'Allemagne’ (Kisseleva),,1,Verg. Cc. 39
 leningrad-qviv5,LENINGRAD,Publichnaïa Biblioteka,Q. v. IV. 5,Iustin.,9,9,s. IX,Italie : 'Vérone’ (Bischofï),,1,Iustin. B. 19
 leningrad-qvclass10,LENINGRAD,Publichnaïa Biblioteka,Q. v. class. 10,Cic.,12,12,s. XII,,,1,Cic. C. 227
 leningrad-latfvi,LENINGRAD,"Publichnaïa Bibliotheka, Class",lat. F.v.I,Colum.,9,9,s. IX,France : Gorbie,,1,Colum. B. 3
-leningrad-sc,LENINGRAD,Gusudarstvennyi Ermitazli,s. c,Cic.,,,,,,1,Cic. C. 225
+leningrad-sc,LENINGRAD,Gusudarstvennyi Ermitazh,s. c,Cic.,,,,,,1,Cic. C. 225
 leon-fragm1,LEON,Catedral,Fragm. 1,Sall.,12,12,s. XII,,lost,1,Sall. C. 51
 leon-fragm2,LEON,Archivo de la Catedral,Fragm. 2,Hor.,12,12,s. XII,,,1,Hor. C. 86
 leon-fragm3,LEON,Archivo de la Catedral,Fragm. 3,Ter.,12,12,s. XII,Espagne (écriture visigothique),,1,Ter. C. 43
@@ -1246,11 +1234,12 @@ london-addit70929,LONDON,British Library,Addit. 70929,Sen.,12,12,s. XII,France o
 london-addit8928,LONDON,British Library,Addit. 8928,Apul.,10,10,s. X,Italie,,1,Apul. B. 85
 london-arundel166,LONDON,British Library,Arundel 166,Cels.; Plin.,9,9,s. IX,'France?’ (Bischoff),,2,Cels. B. 3 Plin. B. 30
 london-arundel234,LONDON,British Library,Arundel 234,Sall.,12,12,s. XII,Italie,,1,Sall. C. 54
+london-arundel348iiietiii,LONDON,British Library,"Arundel 348-I, II et III",Cic.,12,12,s. XII,France (en tout cas pour 1f II et 1[ III),,1,Cic. C. 235
 london-arundel389,LONDON,British Library,Arundel 389,Stat.,12,12,s. XII,France ou Angleterre,,1,Stat. C. 48.5
 london-arundel98,LONDON,British Library,Arundel 98,Plin.,12,12,s. XII,Angleterre,,1,Plin. C. 29
 london-arundel348,LONDON,British Library,Arundel 348,Cic.,12,12,s. XII,,,1,Cic. Cc. 14.5
-london-barney179,LONDON,British Library,Barney 179,Hor.,12,12,s. XII,France : Midi ?,,1,Hor. C. 86.7
 london-burney161,LONDON,British Library,Burney 161,Cic.,12,12,s. XII,Italie,,1,Cic. C. 235.5
+london-barney179,LONDON,British Library,Burney 179,Hor.,12,12,s. XII,France : Midi ?,,1,Hor. C. 86.7
 london-burney216,LONDON,British Library,Burney 216,Dares,12,12,s. XII,Angleterre ou Nord de la France,,1,Dares C. 19
 london-burney220,LONDON,British Library,Burney 220,Ov.,12,12,s. XII,France ou Angleterre,,1,Ov. C. 64
 london-burney256,LONDON,British Library,Burney 256,Sol.,12,12,s. XII,Allemagne,,1,Sol. C. 34
@@ -1259,6 +1248,7 @@ london-burney273,LONDON,British Library,Burney 273,Verg.,12,12,s. XII,France ou 
 london-burney357,LONDON,British Library,Burney 357,Floril.; Hor.; Iuv.; Lucan.; Lucr.; Mart.; Ov.; Stat.; Verg.,12,13,s. XII–s. XIII,Angleterre,,9,Hor. C. 87 Iuv. C. 54 Lucan. C. 75 Lucr. C. 7 Mart. C. 17 Ov. C. 65 Stat. C. 50 Verg. C. 95 Floril. C. 28
 london-cottoncleopatradi,LONDON,British Library,Cotton Cleopatra D. i,Sol.; Vitr.,11,12,s. XI–s. XII,Angleterre? ; France ou Angleterre,,2,Sol. C. 36 Vitr. C. 10
 london-cottonfaustci,LONDON,British Library,Cotton Faust. C. i,Cic.,12,12,s. XII,Angleterre?,,1,Cic. C. 236
+london-cottontibbvparsi,LONDON,British Library,"Cotton Tib. B. v, Pars I",Cic.; Hyg.; Plin.,11,11,s. XI,Angleterre : Cantorbéry ou plus probablement Winchester,,3,Cic. C. 607 Hyg. C. 16 Plin. C. 31
 london-cottontibci,LONDON,British Library,Cotton Tib. C. i,Cic.; Hyg.; Plin.,12,12,s. XII,Angleterre : Peterborough,,3,Cic. C. 608 Hyg. C. 17 Plin. C. 32
 london-cottontitusdxxiy,LONDON,British Library,Cotton Titus D. xxiv,Floril.; Iuv.; Ov.; Verg.,12,13,s. XII–s. XIII,Angleterre,,4,Iuv. C. 55 Ov. C. 66 Verg. C. 96 Floril. C. 29
 london-cottonyespbxxv,LONDON,British Library,Cotton Vesp. B. xxv,Dares; Sol.,12,12,s. XII,Angleterre,,2,Dares C. 20 Sol. C. 35
@@ -1271,7 +1261,6 @@ london-egerton3323vil,LONDON,British Library,Egerton 3323-VII,Hor.,12,12,s. XII,
 london-egerton654,LONDON,British Library,Egerton 654,Cic.; Sen.,12,12,s. XII,Angleterre,,2,Cic. C. 237 Sen. C. 97
 london-egerton818,LONDON,British Library,Egerton 818,Sol.,12,12,s. XII,Italie,,1,Sol. C. 37
 london-egerton879,LONDON,British Library,Egerton 879,Sen.,12,12,s. XII,Angleterre ou France,,1,Sen. C. 98
-london-hailey3072,LONDON,British Library,Hailey 3072,Verg.,9,9,s. IX,France,,1,Verg. Bc. 42.3
 london-harley2493,LONDON,British Library,Harley 2493,Liv.,12,13,s. XII–s. XIII,Italie,,1,Liv. C. 25
 london-harley2506,LONDON,British Library,Harley 2506,Cic.; Hyg.; Plin.,10,11,s. X–s. XI,"France : 'Fleury’ (Van De Vyver, Les œuvres inédites d’Abbon de Fleury : RB 47, 1935, p.…)",,3,Cic. B. 610 Hyg. B. 19 Plin. B. 34
 london-harley2510,LONDON,British Library,Harley 2510,Cic.,12,12,s. XII,Italie,,1,Cic. C. 238
@@ -1298,6 +1287,7 @@ london-harley2668,LONDON,British Library,Harley 2668,Verg.,12,12,s. XII,Allemagn
 london-harley2670,LONDON,British Library,Harley 2670,Ter.,11,11,s. XI,Allemagne?,,1,Ter. C. 45
 london-harley2672,LONDON,British Library,Harley 2672,Liv.,10,10,s. X,Allemagne,,1,Liv. B. 10
 london-harley2682,LONDON,British Library,Harley 2682,Cic.; Sall.,11,11,s. XI,"Allemagne. [Prov. : Cologne, cathédrale]",,2,Cic. C. 245 Sall. C. 58
+london-harley2688,LONDON,British Library,Harley 2688,Hor.,10,10,s. X,,,1,Hor. B. 89
 london-harley2700,LONDON,British Library,Harley 2700,Mart.,12,12,s. XII,France ?,,1,Mart. C. 17.5
 london-harley2716,LONDON,British Library,Harley 2716,Cic.; Sall.,10,10,s. X,Allemagne (Ouest?),,2,Cic. B. 246 Sall. B. 59
 london-harley2720,LONDON,British Library,Harley 2720,Stat.,12,13,s. XII–s. XIII,,,1,Stat. C. 54
@@ -1315,14 +1305,12 @@ london-harley2770,LONDON,British Library,Harley 2770,Verg.,12,12,s. XII,Allemagn
 london-harley2772,LONDON,British Library,Harley 2772,Iuv.; Verg.,11,11,s. XI,Allemagne,,3,Iuv. Cc. 5 Iuv. C. 57 Verg. C. 102
 london-harley2773,LONDON,British Library,Harley 2773,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 248
 london-harley2782,LONDON,British Library,Harley 2782,Verg.,9,9,s. IX,Nord-est de la France : 'probablement Arras’ (Bischoff),,1,Verg. Bc. 42
-london-harley2g88,LONDON,British Library,Harley 2G88,Hor.,10,10,s. X,,,1,Hor. B. 89
-london-harley3072l,LONDON,British Library,Harley 3072-L,Verg.,10,11,s. X–s. XI,,,1,Verg. B. 103
+london-harley3072,LONDON,British Library,Harley 3072,Verg.,9,11,s. IX–s. XI,France,,2,Verg. Bc. 42.3 Verg. B. 103
 london-harley3091,LONDON,British Library,Harley 3091,Cic.,10,10,s. X,,,1,Cic. B. 635
 london-harley3509,LONDON,British Library,Harley 3509,Cic.,12,12,s. XII,France ou Angleterre,,1,Cic. C. 249
 london-harley3534,LONDON,British Library,Harley 3534,Hor.,12,12,s. XII,France?,,1,Hor. C. 92
 london-harley3826,LONDON,British Library,Harley 3826,Iuv.; Liv.,10,10,s. X,Angleterre ; Angleterre : ‘Abingdon ?’,,2,Iuv. Bc. 5.5 Liv. Bc. 5.5
-london-harley3859,LONDON,British Library,Harley 3859,Cic.; Sall.; Sol.,12,12,s. XII,France?,,3,Cic. C. 250 Sall. C. 60 Sol. C. 39
-london-harley3859yhi,LONDON,British Library,Harley 3859-YHI,Vitr.,12,12,s. XII,France?,,1,Vitr. C. 12
+london-harley3859,LONDON,British Library,Harley 3859,Cic.; Sall.; Sol.; Vitr.,12,12,s. XII,France?,,4,Cic. C. 250 Sall. C. 60 Sol. C. 39 Vitr. C. 12
 london-harley4927,LONDON,British Library,Harley 4927,Cic.; Sall.,12,12,s. XII,France?,,2,Cic. C. 251 Sall. C. 61
 london-harley4986,LONDON,British Library,Harley 4986,Apul.,11,12,s. XI–s. XII,Allemagne,,1,Apul. C. 86
 london-harley5204,LONDON,British Library,Harley 5204,Cic.,12,12,s. XII,Italie,,1,Cic. C. 252
@@ -1333,9 +1321,7 @@ london-harley5792,LONDON,British Library,Harley 5792,Cic.,,,,Italie,,1,Cic. A. 4
 london-harley647,LONDON,British Library,Harley 647,Cic.; Hyg.; Plin.,9,9,s. IX,Probablement la Lotharingie (Bischofî),,3,Cic. B. 609 Hyg. B. 18 Plin. B. 33
 london-harley6502,LONDON,British Library,Harley 6502,Lucan.,12,13,s. XII–s. XIII,France ou Angleterre,,1,Lucan. Cc. 10
 london-harley989,LONDON,British Library,Harley 989,Sen.,12,12,s. XII,Angleterre?,,1,Sen. C. 99
-london-iietiii,LONDON,"British Library, Arundel 348-1",II et III,Cic.,12,12,s. XII,France (en tout cas pour 1f II et 1[ III),,1,Cic. C. 235
 london-ms8301,LONDON,University of London Library,MS. 830/1,Sen.,12,12,s. XII,France ou Angleterre,,1,Sen. C. 104
-london-parsi,LONDON,"British Library, Cotton Tib. B. y",Pars I,Cic.; Hyg.; Plin.,11,11,s. XI,Angleterre : Cantorbéry ou plus probablement Winchester,,3,Cic. C. 607 Hyg. C. 16 Plin. C. 31
 london-petyt51110,LONDON,Inner Temple Library,Petyt 511.10,Cic.,12,12,s. XII,Angleterre?,,1,Cic. C. 260.5
 london-royal12ciy,LONDON,British Library,Royal 12 C. iv,Hyg.,12,12,s. XII,Angleterre,,1,Hyg. C. 20
 london-royal12exx,LONDON,British Library,Royal 12 E. xx,Plin.,12,12,s. XII,Angleterre?,,1,Plin. C. 35
@@ -1384,8 +1370,8 @@ lund-fragmsc-stat-c-56,LUND,Universitetsbiblioteket,Fragm. s. c,Stat.,12,12,s. X
 luxembourg-138,LUXEMBOURG,Bibliothèque nationale,138,Plin.,12,12,s. XII,Est de la France? [Prov. : Orval],,1,Plin. C. 36
 luxembourg-27,LUXEMBOURG,Bibliothèque nationale,27,Verg.,12,12,s. XII,Est de la France ou ouest de l’Allemagne. [Prov. : Orval],,1,Verg. C. 108
 luxembourg-354,LUXEMBOURG,Bibliothèque nationale,354,Sall.,12,12,s. XII,Allemagne?,,1,Sall. C. 63
-luxembourg-4369,LUXEMBOURG,Bibliothèque nationale,4«369,Hor.; Ov.,11,12,s. XI–s. XII,Allemagne,,2,Hor. C. 95 Ov. C. 74
-luxembourg-4369iya,LUXEMBOURG,Bibliothèque nationale,4«369-IV a,Ter.,12,12,s. XII,,,2,Ter. C. 50 Ter. C. 50.5
+luxembourg-4369,LUXEMBOURG,Bibliothèque nationale,4° 369,Hor.; Ov.,11,12,s. XI–s. XII,Allemagne,,2,Hor. C. 95 Ov. C. 74
+luxembourg-4369iya,LUXEMBOURG,Bibliothèque nationale,4° 369-IV a,Ter.,12,12,s. XII,,,2,Ter. C. 50 Ter. C. 50.5
 luxembourg-axxix1254axxix35c,LUXEMBOURG,Archives nationales,A-XXIX-1254 (A-XXIX-35c),Hor.,11,11,s. XI,,,1,Hor. C. 94.5
 lyon-16799,LYON,Bibliothèque de la Ville,167 (99),Cic.,12,12,s. XII,,,1,Cic. C. 268
 lyon-788,LYON,Bibliothèque de la Ville,788,Ter.,9,9,s. IX,France : 'probablement région de Paris’ (Bischofï),,1,Ter. B. 51
@@ -1421,16 +1407,15 @@ melk-fragmsc-verg-c-113-1,MELK,Stiftsbibliothek,Fragm. s. c,Verg.,12,12,s. XII,A
 melk-fragmsc-verg-c-113-2,MELK,Stiftsbibliothek,Fragm. s. c,Verg.,12,12,s. XII,,,1,Verg. C. 113.2
 melk-fragmsc-verg-c-113-3,MELK,Stiftsbibliothek,Fragm. s. c,Verg.,12,13,s. XII–s. XIII,,,1,Verg. C. 113.3
 merseburg-114,MERSEBURG,Stiftsbibliothek,114,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 113.5
-metz-135fdg,METZ,Bibliothèque municipale,135-FDG (t),Lucan.,10,10,s. X,,destroyed,1,Lucan. B. 79
+metz-135fdg,METZ,Bibliothèque municipale,135-FDG(f) (†),Lucan.,10,10,s. X,,destroyed,1,Lucan. B. 79
 metz-292,METZ,Bibliothèque municipale,292,Verg.,10,10,s. X,France : 'Gallia septentrionalis’ ( Editio Havardiana),destroyed,1,Verg. Bc. 42.7
 metz-300,METZ,Bibliothèque municipale,300,Sen.,12,12,s. XII,Est de la France,,1,Sen. C. 106
 metz-322,METZ,Bibliothèque municipale,322,Sall.,10,10,s. X,,destroyed,1,Sall. B. 63.5
 metz-377,METZ,Bibliothèque municipale,377,Sen.,11,11,s. XI,,destroyed,1,Sen. C. 107
-metz-387,METZ,Bibliothèque municipale,387 -,Cic.,12,12,s. XII,,destroyed,1,Cic. C. 272
+metz-387,METZ,Bibliothèque municipale,387,Cic.,12,12,s. XII,,destroyed,1,Cic. C. 272
 metz-500,METZ,Bibliothèque municipale,500,Cic.; Sall.; Sen.; Verg.,10,11,s. X–s. XI,,destroyed,4,Cic. C. 272.5 Sall. C. 64 Sen. B. 108 Verg. Bc. 42.8
 metz-518,METZ,Bibliothèque municipale,518,Lucan.,12,12,s. XII,"Italie? [Prov. : Metz, cathédrale]",,1,Lucan. C. 80
 michaelbeuren-mancart68fdgd,MICHAELBEUREN,Stiftsbibliothek,Man. Cart. 68-FDG (d + f),Lucan.,12,12,s. XII,,,1,Lucan. C. 80.5
-milano,MILANO,Archivio Capitulare della Basilica di S. Ambrogio,,Plin.,9,9,s. IX,Nord de l'Italie ?,,1,Plin. B. 38.5
 milano-769,MILANO,Biblioteca Trivulziana,769,Cic.,12,12,s. XII,,,1,Cic. C. 287
 milano-a177inf,MILANO,Biblioteca Ambrosiana,A 177 inf,Cic.,12,13,s. XII–s. XIII,Italie ?,,1,Cic. C. 272.8
 milano-a79inf,MILANO,Biblioteca Ambrosiana,A 79 inf,Verg.,12,12,s. XII,Italie,,1,Verg. C. 114
@@ -1446,7 +1431,7 @@ milano-cimelio2,MILANO,Biblioteca Ambrosiana,Cimelio 2,Iuv.,,,,Italie?,,1,Iuv. A
 milano-d12inf,MILANO,Biblioteca Ambrosiana,D 12 inf,Hor.,12,12,s. XII,Italie,,1,Hor. C. 97
 milano-e151sup,MILANO,Biblioteca Ambrosiana,E 151 sup,Sol.,12,13,s. XII–s. XIII,Italie,,1,Sol. C. 48
 milano-e153sup,MILANO,Biblioteca Ambrosiana,E 153 sup,Quint.,9,9,s. IX,Nord de l’Italie (Bischofî),,1,Quint. B. 20
-milano-e52snp,MILANO,Biblioteca Ambrosiana,E 52 snp,Hor.,12,12,s. XII,'Italie du Nord (?)’ (Cipriani),,1,Hor. C. 99
+milano-e52snp,MILANO,Biblioteca Ambrosiana,E 52 sup.,Hor.,12,12,s. XII,'Italie du Nord (?)’ (Cipriani),,1,Hor. C. 99
 milano-e59sup,MILANO,Biblioteca Ambrosiana,E 59 sup,Cic.,12,12,s. XII,France,,1,Cic. C. 277
 milano-e69inf,MILANO,Biblioteca Ambrosiana,E 69 inf,Cic.,12,12,s. XII,France?,,1,Cic. C. 274
 milano-e7sup,MILANO,Biblioteca Ambrosiana,E 7 sup,Cic.,12,12,s. XII,Antioche (main apparemment italienne),,1,Cic. C. 276
@@ -1457,7 +1442,7 @@ milano-f42sup,MILANO,Biblioteca Ambrosiana,F 42 sup,Cic.,12,12,s. XII,Midi de la
 milano-f75sup,MILANO,Biblioteca Ambrosiana,F 75 sup,Cic.,12,13,s. XII–s. XIII,Italie,,1,Cic. C. 279
 milano-f83sup,MILANO,Biblioteca Ambrosiana,F 83 sup,Lucan.,12,12,s. XII,France,,1,Lucan. C. 81
 milano-fondo,MILANO,Biblioteca dell'Istituto Lombardo di Scienze e Lettere,Fondo,Stat.,10,11,s. X–s. XI,,,2,Stat. B. 57.5 Stat. B. 98
-milano-g130ini,MILANO,Biblioteca Ambrosiana,G 130 inî.,Ter.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine) : type de Bari,,1,Ter. C. 54
+milano-g130ini,MILANO,Biblioteca Ambrosiana,G 130 inf.,Ter.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine) : type de Bari,,1,Ter. C. 54
 milano-h115sup,MILANO,Biblioteca Ambrosiana,H 115 sup,Verg.,12,12,s. XII,Italie,,1,Verg. C. 116
 milano-h140inf,MILANO,Biblioteca Ambrosiana,H 140 inf,Cic.,12,12,s. XII,Italie,,1,Cic. C. 275
 milano-h178inf,MILANO,Biblioteca Ambrosiana,H 178 inf,Verg.,12,12,s. XII,France?,,1,Verg. C. 115
@@ -1468,6 +1453,7 @@ milano-i257inf,MILANO,Biblioteca Ambrosiana,I 257 inf,Plaut.,12,12,s. XII,Nord d
 milano-i72inf,MILANO,Biblioteca Ambrosiana,I 72 inf,Hor.,12,12,s. XII,France,,1,Hor. C. 98
 milano-l85sup,MILANO,Biblioteca Ambrosiana,L 85 sup,Colum.,9,9,s. IX,Allemagne : Fulda,,1,Colum. B. 4
 milano-m12sup,MILANO,Biblioteca Ambrosiana,M 12 sup.,Hyg.,9,9,s. IX,France?,,1,Hyg. B. 21
+milano-m15,MILANO,Archivio Capitolare della Basilica di S. Ambrogio,M 15,Plin.,9,9,s. IX,Nord de l'Italie ?,,1,Plin. B. 38.5
 milano-m58sup,MILANO,Biblioteca Ambrosiana,M 58 sup,Cic.,11,11,s. XI,Italie,,1,Cic. C. 281
 milano-m9sup,MILANO,Biblioteca Ambrosiana,M 9 sup.,Hor.,12,13,s. XII–s. XIII,France?,,1,Hor. C. 100
 milano-n181sup,MILANO,Biblioteca Ambrosiana,N 181 sup,Cic.; Ov.,12,12,s. XII,Italie,,2,Cic. C. 282 Ov. C. 77
@@ -1482,23 +1468,23 @@ milano-s53sup,MILANO,Biblioteca Ambrosiana,S 53 sup,Iuv.,12,12,s. XII,,,1,Iuv. C
 milano-t56sup,MILANO,Biblioteca Ambrosiana,T 56 sup.,Cic.; Sall.,12,12,s. XII,,,2,Cic. C. 285 Sall. C. 65
 milano-trotti351,MILANO,Biblioteca Ambrosiana,Trotti 351,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 82
 milano-sc,MILANO,Biblioteca Trivulziana,s. c.,Lucan.,12,12,s. XII,,lost,1,Lucan. C. 83
-modena-0111,MODENA,Archiyio Capitolare,0.1.11,Apul.,8,9,s. VIII–s. IX,Italie,,1,Apul. A. 2
+modena-0111,MODENA,Archivio Capitolare,O.I.11,Apul.,8,9,s. VIII–s. IX,Italie,,1,Apul. A. 2
 modena-lat1240l0228,MODENA,Biblioteca Estense e Universitaria,lat. 1240 (L.02.28),Cic.,12,12,s. XII,France?,,1,Cic. C. 287.5
-modena-lat580a0919,MODENA,Biblioteca Estense,lat. 580 (a.0.9.19),Ser. Samm.,12,12,s. XII,Italie,,1,Ser. Samm. C. 13
+modena-lat580a0919,MODENA,Biblioteca Estense,lat. 580 (α.0.9.19),Ser. Samm.,12,12,s. XII,Italie,,1,Ser. Samm. C. 13
 mons-223224,MONS,Bibliothèque de l’Université,223/224,Lucan.,12,12,s. XII,Nord de la France? [Prov. : Bonne-Espérance],,1,Lucan. C. 84
 mons-48102,MONS,Bibliothèque de l’Université,48/102,Sen.,12,12,s. XII,Nord-est de la France,,1,Sen. C. 111
 montecassino-3kk,MONTE CASSINO,Biblioteca del Monumento Nazionale,3 KK,Cic.,9,9,s. IX,,,1,Cic. B. 638
 montecassino-316f,MONTE CASSINO,Biblioteca del Monumento Nazionale,316 F,Cic.,9,9,s. IX,Italie (Bischoff),,1,Cic. B. 712
 montecassino-361p,MONTE CASSINO,Biblioteca del Monumento Nazionale,361 P,Cic.; Frontin.; Varro,12,12,s. XII,"Italie du Sud : Mont-Cassin (le texte, en écriture carolingienne, est copié en grande…) ; Italie?",,4,Cic. C. 288 Cic. C. 713 Frontin. C. 1 Varro C. 2
 montecassino-384ll,MONTE CASSINO,Biblioteca del Monumento Nazionale,384 LL,Floril.; Liv.; Lucan.; Plin.; Sol.; Verg.,9,10,s. IX–s. X,Sud de l’Italie (écriture bénéventaine),,6,Liv. B. 57 Lucan. B. 85 Plin. B. 39 Sol. B. 49 Verg. B. 117 Floril. B. 30
-montecassino-391tl,MONTE CASSINO,Biblioteca del Monumento Nazionale,391 T-L,Sol.,11,13,s. XI–s. XIII,Sud de l’Italie (écriture bénéventaine),,2,Sol. C. 50 Sol. C. 51
+montecassino-391t,MONTE CASSINO,Biblioteca del Monumento Nazionale,391 T,Sol.,11,13,s. XI–s. XIII,Sud de l’Italie (écriture bénéventaine),,2,Sol. C. 50 Sol. C. 51
 montecassino-474p,MONTE CASSINO,Biblioteca del Monumento Nazionale,474 P,Lucan.,12,12,s. XII,France?,,1,Lucan. C. 86
 montecassino-476p,MONTE CASSINO,Biblioteca del Monumento Nazionale,476 P,Lucan.,12,12,s. XII,Italie?,,1,Lucan. C. 87
 montecassino-477p,MONTE CASSINO,Biblioteca del Monumento Nazionale,477 P,Lucan.,12,12,s. XII,,,1,Lucan. C. 88
 montecassino-485p,MONTE CASSINO,Biblioteca del Monumento Nazionale,485 P,Stat.,12,12,s. XII,France?,,1,Stat. C. 58
 montecassino-500p,MONTE CASSINO,Biblioteca del Monumento Nazionale,500 P,Lucan.,12,12,s. XII,,,1,Lucan. C. 89
 montecassino-580t,MONTE CASSINO,Biblioteca del Monumento Nazionale,580 T,Floril.; Verg.,11,11,s. XI,Sud de l’Italie (copié en partie en écriture bénéventaine…),,2,Verg. C. 118 Floril. C. 31
-montecassino-97y,MONTE CASSINO,Biblioteca del Monumento Nazionale,97 Y,Apul.,10,10,s. X,Italie du Sud (écriture bénéventaine) : probablement Mont-Cassin,,1,Apul. B. 88
+montecassino-97y,MONTE CASSINO,Biblioteca del Monumento Nazionale,97 V,Apul.,10,10,s. X,Italie du Sud (écriture bénéventaine) : probablement Mont-Cassin,,1,Apul. B. 88
 montecassino-compactionesxv,MONTE CASSINO,Biblioteca del Monumento Nazionale,Compactiones XV,Verg.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine) : type de Bari,,1,Verg. C. 119
 montpellier-113,MONTPELLIER,Faculté de médecine,113,Lucan.,,,,"France : 'deutlichin Schrifttyp von Orléans’ (Bischofï cit. Gotofï), probablement Autun…",,1,Lucan. B. 90
 montpellier-117,MONTPELLIER,Faculté de médecine,117,Suet.,12,12,s. XII,France : Clairvaux?,,1,Suet. C. 11
@@ -1522,7 +1508,7 @@ montpellier-336,MONTPELLIER,Faculté de médecine,336,Quint.,11,11,s. XI,Est de 
 montpellier-35,MONTPELLIER,Faculté de médecine,35,Sen.,12,12,s. XII,"France ( MDF VI, 1968, p. xii-xm : 'très cistercien d’aspect - peut-être Pontigny5)",,1,Sen. C. 112
 montpellier-358,MONTPELLIER,Faculté de médecine,358,Verg.,9,9,s. IX,"France : 'région de Lyon’ (Holtz, Jeudy)",,1,Verg. Bc. 44
 montpellier-360,MONTPELLIER,Faculté de médecine,360,Sall.,10,10,s. X,France. [Prov. : Pontigny],,1,Sall. B. 66
-montpellier-362r,MONTPELLIER,Faculté de médecine,362 -R,Lucan.,9,9,s. IX,France (Bischofï),,1,Lucan. B. 92
+montpellier-362,MONTPELLIER,Faculté de médecine,362,Lucan.,9,9,s. IX,France (Bischofï),,1,Lucan. B. 92
 montpellier-384,MONTPELLIER,Faculté de médecine,384,Cato Min.,12,12,s. XII,France,,1,Cato Min. C. 25
 montpellier-416,MONTPELLIER,Faculté de médecine,416,Cic.,10,10,s. X,France?,,1,Cic. B. 715
 montpellier-425,MONTPELLIER,Faculté de médecine,425,Hor.,11,11,s. XI,France,,1,Hor. C. 104
@@ -1537,20 +1523,18 @@ monchengladbach-hs39,MÖNCHENGLADBACH,Münsterarchiv,Hs 39,Verg.,9,9,s. IX,Allem
 munchen-19481,MÜNCHEN,Bayerische Staatsbibliothek,19481,Stat.,12,12,s. XII,Italie,,1,Stat. C. 64
 munchen-2122,MÜNCHEN,Universitätsbibliothek,2° 122,Verg.,11,11,s. XI,,,1,Verg. C. 147
 munchen-235,MÜNCHEN,Universitätsbibliothek,2° 35,Verg.,11,11,s. XI,,,1,Verg. C. 147.9
-munchen-4528,MÜNCHEN,Universitätsbibliothek,4«528,Cic.,10,11,s. X–s. XI,L’est de la France ou l’ouest de l’Allemagne,,1,Cic. B. 338
-munchen-4941,MÜNCHEN,Universitätsbibliothek,4«941,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. Cc. 17
-munchen-archivdeshistorischenvereinsfar,MÜNCHEN,Stadtarchiv,Archiv des Historischen Vereins far,Cic.,11,11,s. XI,Allemagne : Tegernsee; le fragment pourrait correspondre à un,,1,Cic. Cc. 22.5
-munchen-cim292141,MÜNCHEN,Bayerische Staatsbibliothek,CIm 29214 (1,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 57
-munchen-clin384,MÜNCHEN,Bayerische Staatsbibliothek,Clin 384,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 79
-munchen-clm11252,MÜNCHEN,Bayerische Staatsbibliothek,Clm 11252,Cic.,9,9,s. IX,"Allemagne : Ratisbonne, St-Emmeran (Bischoff)",,1,Cic. B. 716
-munchen-clm11308,MÜNCHEN,Bayerische Staatsbibliothek,Clm 11308,Sen.,12,13,s. XII–s. XIII,France,,1,Sen. Cc. 1.5
+munchen-4528,MÜNCHEN,Universitätsbibliothek,4° 528,Cic.,10,11,s. X–s. XI,L’est de la France ou l’ouest de l’Allemagne,,1,Cic. B. 338
+munchen-4941,MÜNCHEN,Universitätsbibliothek,4° 941,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. Cc. 17
+munchen-archivdeshistorischenvereinsfuroberbayernkleemann21msc233,MÜNCHEN,Stadtarchiv,"Archiv des Historischen Vereins für Oberbayern, Kleemann 21 (Msc. 233)",Cic.,11,11,s. XI,Allemagne : Tegernsee; le fragment pourrait correspondre à un,,1,Cic. Cc. 22.5
+munchen-clm11306,MÜNCHEN,Bayerische Staatsbibliothek,Clm 11306,Sen.,12,13,s. XII–s. XIII,France,,1,Sen. Cc. 1.5
 munchen-clm12694fdgd,MÜNCHEN,Bayerische Staatsbibliothek,Clm 12694-FDG (d + f),Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 96.5
 munchen-clm13084,MÜNCHEN,Bayerische Staatsbibliothek,Clm 13084,Cens.; Hyg.,9,9,s. IX,Allemagne : 'peut-être Freising’ (Bischoff) ; Allemagne : Fresing ; l’élément a probablement été copié par le scribe « Waltherus »,,2,Cens. B. 4.5 Hyg. B. 23
 munchen-clm13091,MÜNCHEN,Bayerische Staatsbibliothek,Clm 13091,Lucan.,12,12,s. XII,Sud de l’Allemagne,,1,Lucan. C. 97
 munchen-clm13095,MÜNCHEN,Bayerische Staatsbibliothek,Clm 13095,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 302
 munchen-clm13581,MÜNCHEN,Bayerische Staatsbibliothek,Clm 13581,Cato Min.,9,9,s. IX,France : probablement Tours,,1,Cato Min. B. 26
-munchen-clm14015flg,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14015-Fl)G(d),Iuv.,12,12,s. XII,Allemagne,,1,Iuv. C. 66
+munchen-clm14015,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14015,Iuv.,12,12,s. XII,Allemagne,,1,Iuv. C. 66
 munchen-clm14100,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14100,Hor.,12,12,s. XII,,,1,Hor. C. 108
+munchen-clm14252,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14252,Cic.,9,9,s. IX,"Allemagne : Ratisbonne, St-Emmeran (Bischoff)",,1,Cic. B. 716
 munchen-clm14272,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14272,Cic.,11,11,s. XI,"France : le ms. a été copié, en grande partie, par le moine Hartwic de St-Emmeran, en… ; et",,2,Cic. C. 303 Cic. C. 304
 munchen-clm14388,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14388,Cic.,9,9,s. IX,Allemagne : probablement le nord-ouest de l’Allemagne (Bischoff),,1,Cic. B. 717
 munchen-clm14420,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14420,Hor.; Stat.; Ter.; Verg.,10,13,s. X–s. XIII,"Allemagne ; Nord de lTtalie : probablement Brescia, SS. Faustin et Jovite : la couche inf. des f.…",,4,Hor. Cc. 12.5 Stat. Cc. 8 Ter. Bc. 9 Verg. C. 123
@@ -1570,7 +1554,7 @@ munchen-clm14619,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14619,Cic.,12,12,s. XI
 munchen-clm14632,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14632,Sol.,12,12,s. XII,Sud de l’Allemagne : 'Ratisbonne?’ (Klemm),,1,Sol. C. 57
 munchen-clm14641,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14641,Plin. Min.,,,,Allemagne : * Fulda’,,1,Plin. Min. B. 8
 munchen-clm14685,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14685,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 73
-munchen-clm1468511,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14685-11 + III,Hor.,11,11,s. XI,Allemagne du Sud,,1,Hor. C. 110
+munchen-clm1468511,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14685-II + III,Hor.,11,11,s. XI,Allemagne du Sud,,1,Hor. C. 110
 munchen-clm14693,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14693,Hor.,12,12,s. XII,Allemagne,,1,Hor. C. 111
 munchen-clm14714,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14714,Cic.; Sall.; Sol.,11,12,s. XI–s. XII,Allemagne,,3,Cic. C. 310 Sall. C. 74 Sol. C. 58
 munchen-clm14731,MÜNCHEN,Bayerische Staatsbibliothek,Clm 14731,Sen.,12,12,s. XII,Sud de l’Allemagne : 'Ratisbonne’ (Klemm),,1,Sen. C. 120
@@ -1606,8 +1590,7 @@ munchen-clm19463,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19463,Homer.,12,12,s. 
 munchen-clm19471,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19471,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 316
 munchen-clm19472,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19472,Cic.; Sall.,12,12,s. XII,Allemagne ; Sud de l’Allemagne,,3,Cic. C. 317 Sall. C. 75 Sall. C. 76
 munchen-clm19473,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19473,Cic.; Ov.,12,12,s. XII,Allemagne,,2,Cic. C. 318 Ov. Cc. 15
-munchen-clm19474,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19474,Cato Min.; Cic.; Ov.; Pers.; Sall.,12,12,s. XII,Allemagne ; Sud de l’Allemagne,,7,Cato Min. Cc. 4 Cic. Cc. 16 Cic. C. 319 Ov. Cc. 16 Ov. Cc. 17 Pers. Cc. 12 Sall. C. 77
-munchen-clm19474ni,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19474-ni,Homer.,12,12,s. XII,,,1,Homer. Cc. 1
+munchen-clm19474,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19474,Cato Min.; Cic.; Homer.; Ov.; Pers.; Sall.,12,12,s. XII,Allemagne ; Sud de l’Allemagne,,8,Cato Min. Cc. 4 Cic. Cc. 16 Cic. C. 319 Homer. Cc. 1 Ov. Cc. 16 Ov. Cc. 17 Pers. Cc. 12 Sall. C. 77
 munchen-clm19475,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19475,Cato Min.; Cic.; Homer.; Hor.; Lucan.; Ov.,12,12,s. XII,Allemagne,,6,Cato Min. Cc. 5 Cic. Cc. 17 Homer. Cc. 2 Hor. Cc. 14 Lucan. Cc. 14 Ov. Cc. 18
 munchen-clm19476,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19476,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 86
 munchen-clm19477,MÜNCHEN,Bayerische Staatsbibliothek,Clm 19477,Pers.,11,12,s. XI–s. XII,Allemagne,,3,Pers. Cc. 13 Pers. C. 49 Pers. C. 50
@@ -1679,6 +1662,7 @@ munchen-clm292121,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29212 (1,Stat.,12,13,
 munchen-clm292123,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29212 (3,Stat.,12,13,s. XII–s. XIII,,,1,Stat. C. 66.5
 munchen-clm292125,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29212 (5,Stat.,12,12,s. XII,Allemagne,,1,Stat. C. 67
 munchen-clm292126,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29212 (6,Stat.,12,12,s. XII,,,1,Stat. C. 68
+munchen-cim292141,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29214 (1,Ter.,12,12,s. XII,Allemagne,,1,Ter. C. 57
 munchen-clm292143,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29214 (3,Ter.,11,11,s. XI,"Italie (Bischofî, cit. Riou)",,1,Ter. Cc. 12
 munchen-clm292161,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29216 (1,Verg.,11,11,s. XI,,,1,Verg. C. 131
 munchen-clm2921610,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29216 (10,Verg.,9,9,s. IX,,,1,Verg. B. 138
@@ -1735,14 +1719,15 @@ munchen-clm292281,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29228 (1,Sen.,12,13,s
 munchen-clm299302,MÜNCHEN,Bayerische Staatsbibliothek,Clm 29930 (2,Ov.; Stat.,12,12,s. XII,Allemagne,,2,Ov. C. 96 Stat. C. 65
 munchen-clm305,MÜNCHEN,Bayerische Staatsbibliothek,Clm 305,Dares; Verg.,11,12,s. XI–s. XII,Allemagne ; Allemagne : 'probablement Prüfening’ (Schmitz),,2,Dares C. 28 Verg. C. 121
 munchen-clm312,MÜNCHEN,Bayerische Staatsbibliothek,Clm 312,Stat.,12,12,s. XII,Allemagne,,1,Stat. C. 60
-munchen-clm33013,MÜNCHEN,Bayerische Staatsbibliothek,Clm 330-13,Pers.,10,10,s. X,Allemagne,,1,Pers. B. 44
+munchen-clm330,MÜNCHEN,Bayerische Staatsbibliothek,Clm 330,Pers.,10,10,s. X,Allemagne,,1,Pers. B. 44
 munchen-clm375,MÜNCHEN,Bayerische Staatsbibliothek,Clm 375,Hor.,12,12,s. XII,Allemagne : 'Augsbourg’ (Bischoff),,1,Hor. C. 106
+munchen-clin384,MÜNCHEN,Bayerische Staatsbibliothek,Clm 384,Ov.,12,12,s. XII,Allemagne,,1,Ov. C. 79
 munchen-clm407,MÜNCHEN,Bayerische Staatsbibliothek,Clm 407,Cic.,12,12,s. XII,France?,,1,Cic. C. 292
 munchen-clm408,MÜNCHEN,Bayerische Staatsbibliothek,Clm 408,Iuv.,11,11,s. XI,Allemagne,,1,Iuv. C. 64
 munchen-clm4409,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4409,Ov.,11,11,s. XI,Sud de l’Allemagne,,1,Ov. C. 79.5
 munchen-clm4559,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4559,Sall.,11,11,s. XI,Sud de l’Allemagne,,1,Sall. C. 67
 munchen-clm4593,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4593,Lucan.,12,12,s. XII,Sud de l’Allemagne,,1,Lucan. C. 95
-munchen-clm46031y,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4603-1 Y,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 68
+munchen-clm4603,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4603,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 68
 munchen-clm4612,MÜNCHEN,Bayerische Staatsbibliothek,Clm 461 2,Cic.; Ov.,12,13,s. XII–s. XIII,Allemagne,,2,Cic. C. 294 Ov. C. 80
 munchen-clm4610,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4610,Lucan.; Ov.,11,12,s. XI–s. XII,Allemagne ; Sud de l’Allemagne,,2,Lucan. Cc. 12 Ov. Cc. 10
 munchen-clm4611,MÜNCHEN,Bayerische Staatsbibliothek,Clm 4611,Cic.; Sall.; Sol.,12,12,s. XII,Allemagne,,3,Cic. C. 293 Sall. C. 69 Sol. C. 55
@@ -1808,12 +1793,12 @@ napoli-ivf45,NAPOLI,Biblioteca Nazionale,IV.F.45,Iuv.,11,11,s. XI,,,1,Iuv. C. 76
 napoli-va1,NAPOLI,Biblioteca Nazionale,V A 1,Plin.,12,12,s. XII,France ?,,1,Plin. C. 46.8
 napoli-vall,NAPOLI,Biblioteca Nazionale,V.A.11,Cic.,12,12,s. XII,Italie,,1,Cic. C. 343
 napoli-va12,NAPOLI,Biblioteca Nazionale,V.A.12,Cic.,12,12,s. XII,Sud de la France ou Italie,,1,Cic. C. 344
+napoli-ya12bis,NAPOLI,Biblioteca Nazionale,V.A.12 bis,Cic.,12,12,s. XII,Sud de la France?,,1,Cic. C. 344.5
 napoli-vb12,NAPOLI,Biblioteca Nazionale,V.B.12,Cic.,12,12,s. XII,Allemagne?,,1,Cic. C. 345
 napoli-yindoblat25,NAPOLI,Biblioteca Nazionale,Vindob. lat. 25,Sen.,12,12,s. XII,"Italie ['Padoue, Ste-Justine’ (Pagnin, loc. cit.), mais selon G. Billanovich, 'Pagnin…",,1,Sen. C. 128.5
 napoli-yindoblat33,NAPOLI,Biblioteca Nazionale,Vindob. lat. 33,Liv.,12,12,s. XII,Italie,,2,Liv. C. 12 Liv. C. 28
 napoli-vindoblat5,NAPOLI,Biblioteca Nazionale,Vindob. lat. 5,Verg.,10,10,s. X,Sud de l’Italie (écriture bénéventaine),,1,Verg. B. 150
 napoli-vindoblat6,NAPOLI,Biblioteca Nazionale,Vindob. lat. 6,Verg.,10,10,s. X,Sud de l’Italie (écriture bénéventaine),,1,Verg. B. 151
-napoli-ya12bis,NAPOLI,Biblioteca Nazionale,Y.A.12 bis,Cic.,12,12,s. XII,Sud de la France?,,1,Cic. C. 344.5
 newhaven,NEW HAVEN,Beinecke Rare Book and Manuscript,,Cic.,12,12,s. XII,France,,1,Cic. Cc. 23.5
 newhaven-450marston33,NEW HAVEN,Yale University Library,450 (Marston 33),Iuv.,12,12,s. XII,Midi de la France ou Italie,,1,Iuv. C. 77
 newhaven-beineckelibr,NEW HAVEN,Yale University Library,Beinecke Libr,Iustin.,12,12,s. XII,Angleterre,,1,Iustin. C. 20.5
@@ -1822,10 +1807,10 @@ newhaven-beineckelibraryms673,NEW HAVEN,Yale University Library,Beinecke Library
 newhaven-beineckems332,NEW HAVEN,Yale University Library,Beinecke Ms 332,Lucan.,12,13,s. XII–s. XIII,France?,,1,Lucan. C. 106
 newhaven-ms1057,NEW HAVEN,"Yale University Library, Beinecke Library",MS. 1057,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 345.3
 newhaven-ms673,NEW HAVEN,"Yale University Library, Beinecke Library",MS 673,Lucan.,12,12,s. XII,,,1,Lucan. C. 106.5
+newhaven-marcantoinemuretvariorumlectionumlibriviiivenise1559,NEW HAVEN,"Yale University Library, Beinecke Library","Marc Antoine Muret, Variorum lectionum libri VIII. Venise, 1559",Verg.,12,12,s. XII,‘apparently Italy’,,1,Verg. C. 152.7
 newhaven-marston45,NEW HAVEN,Yale University Library,Marston 45,Sen.,12,12,s. XII,France,,1,Sen. C. 129
 newhaven-marston47,NEW HAVEN,Yale University Library,Marston 47,Ov.,12,13,s. XII–s. XIII,"France? (Nord de l’ltalie5, Census ; 'Italie5, Catalogue Robinson)",,1,Ov. C. 99
 newhaven-n76,NEW HAVEN,"Yale University Library, Beinecke MS. 482, box 5",N° 76,Verg.,12,12,s. XII,Allemagne ?,,1,Verg. C. 152
-newhaven-variorum,NEW HAVEN,"Yale University Library, Beinecke Library, Marc Antoine Muret",Variorum,Verg.,12,12,s. XII,‘apparently Italy’,,1,Verg. C. 152.7
 newyork-1,NEW YORK,Academy of Medecine,1,Apic.,9,9,s. IX,Allemagne : 'Fulda’ (Bischofî),,1,Apic. B. 1
 newyork-lodge8,NEW YORK,Columbia University,Lodge 8,Sall.,12,13,s. XII–s. XIII,Italie,,1,Sall. C. 94
 newyork-m404,NEW YORK,Pierpont Morgan Library,M. 404,Hor.,11,11,s. XI,Italie,,1,Hor. C. 124
@@ -1835,15 +1820,15 @@ newyork-ma906,NEW YORK,Pierpont Morgan Library,M. A. 906,Phaedr.,10,10,s. X,Fran
 newyork-plimptoncoll103,NEW YORK,Columbia University,Plimpton Coll. 103,Cic.,11,11,s. XI,Italie,,1,Cic. Cc. 24
 newyork-plimptoncoll121,NEW YORK,Columbia University,Plimpton Coll. 121,Stat.,11,12,s. XI–s. XII,‘Probably France’ (Census)?,,1,Stat. C. 71
 newyork-plimptoncollection122,NEW YORK,Columbia University Library,Plimpton Collection 122,Stat.,12,12,s. XII,France,,1,Stat. C. 71.1
-newyork-pmllipps9352,NEW YORK,Pierpont Morgan Library,[PMllipps 9352],Ov.,12,13,s. XII–s. XIII,France ?,,1,Ov. C. 100
+newyork-pmllipps9352,NEW YORK,Pierpont Morgan Library,[Phillipps 9352],Ov.,12,13,s. XII–s. XIII,France ?,,1,Ov. C. 100
 nice-92,NICE,Bibliothèque municipale,92,Floril.; Iustin.; Sol.; Suet.; Val. Max.,12,12,s. XII,France,,5,Iustin. C. 21 Sol. C. 64 Suet. C. 13 Val. Max. C. 20 Floril. C. 34
 nimes-52,NÎMES,Bibliothèque municipale,52,Sol.,12,13,s. XII–s. XIII,France,,1,Sol. C. 65
 nurnberg-ebnerlatqu36,NÜRNBERG,Melanchton Gymnasium,Ebner. lat. qu. 36,Pers.,11,11,s. XI,Allemagne,,1,Pers. Cc. 14.5
 nurnberg-ebnerlatqu7,NÜRNBERG,Melanchton Gymnasium,Ebner. lat. qu. 7,Pers.,10,10,s. X,,,1,Pers. B. 56
 nurnberg-inc1020582p2,NÜRNBERG,Germanisches Nationalmuseum,Inc. 10205/82 P. 2,Verg.,11,11,s. XI,"Constance, cathédrale",,1,Verg. Cc. 51.5
-nurnberg-kupfersticbkabinettkapsel536289,NÜRNBERG,Germanisches Nationalmuseum,Kupfersticbkabinett Kapsel 536/289,Cic.,11,11,s. XI,,,1,Cic. C. 345.5
+nurnberg-kupfersticbkabinettkapsel536289,NÜRNBERG,Germanisches Nationalmuseum,Kupferstichkabinett Kapsel 536/289,Cic.,11,11,s. XI,,,1,Cic. C. 345.5
 oberkaufungen-sc,OBERKAUFUNGEN,Archiv des Ritterschaftlichen Stifts Kaufungen,s.c,Cic.,10,11,s. X–s. XI,,,1,Cic. B. 345.7
-olomouc-co360,OLOMOUC,Statni oblastni archiv opava,Co 360,Stat.,10,12,s. X–s. XII,,,1,Stat. C. 71.5
+olomouc-co360,OLOMOUC,Státní oblastní archiv opava,Co 360,Stat.,10,12,s. X–s. XII,,,1,Stat. C. 71.5
 orleans-267,ORLÉANS,Bibliothèque municipale,267,Cic.,10,10,s. X,France : probablement Fleury-sur-Loire,,1,Cic. B. 346
 orleans-273,ORLÉANS,Bibliothèque municipale,273,Sall.,12,12,s. XII,France,,1,Sall. C. 95
 orleans-295,ORLÉANS,Bibliothèque municipale,295,Cato Min.; Verg.,9,9,s. IX,"France : 'Reims’ (Bischoff, cit. Passalacqua), 'Fleury’ (De Meyïer)",,2,Cato Min. B. 28 Verg. Bc. 52
@@ -1872,20 +1857,20 @@ oxford-81,OXFORD,Corpus Christi College,81,Iustin.,12,12,s. XII,France ou Anglet
 oxford-82,OXFORD,All Souls College,82,Caes.; Curt.; Verg.,12,12,s. XII,Angleterre ; France,,3,Caes. C. 12 Curt. C. 10 Verg. C. 163
 oxford-addc140,OXFORD,Bodleian Library,Add. C. 140,Iuv.,11,11,s. XI,Italie,,1,Iuv. C. 79
 oxford-addc144,OXFORD,Bodleian Library,Add. C.144,Cic.; Publil.,11,11,s. XI,Italie (influence bénéventaine),,2,Cic. C. 718 Publil. C. 8
-oxford-anetf116,OXFORD,Bodleian Library,Anet. F.1.16,Verg.,10,11,s. X–s. XI,Allemagne,,1,Verg. B. 153
-oxford-anetf29,OXFORD,Bodleian Library,Anet. F.2.9,Lucan.,12,12,s. XII,"‘Italie?’ (Pâcht & Alexander), type méridional",,1,Lucan. C. 108
 oxford-archseldenb16,OXFORD,Bodleian Library,Arch. Selden B. 16,Cato; Dares; Iustin.,12,12,s. XII,Angleterre : Malmesbury ; le ms. est copié en partie par Guillaume de Malmesbury (f. 1 r°-…),,3,Cato C. 2 Dares C. 31 Iustin. C. 22
 oxford-archseldenb36,OXFORD,Bodleian Library,Arch. Selden B.36,Quint.,12,13,s. XII–s. XIII,'Angleterre* (Catalogue ),,1,Quint. C. 25
 oxford-ashmole1431,OXFORD,Bodleian Library,Ashmole 1431,Apul.,11,11,s. XI,"Angleterre : 'Cantorbéry, St-Augustin’ (Pâcht & Alexander)",,1,Apul. C. 89
 oxford-auctd413,OXFORD,Bodleian Library,Auct. D.4.13,Cic.,12,12,s. XII,'France?’ (Barker-Benfield),,1,Cic. C. 348.5
 oxford-auctf314,OXFORD,Bodleian Library,Auct. F. 3.14,Hyg.,12,12,s. XII,Angleterre : Malmesbury (la table du contenu et quelques corrections et additions sont de…),,1,Hyg. C. 24
 oxford-auctf115,OXFORD,Bodleian Library,Auct. F.1.15,Pers.,11,11,s. XI,"Angleterre : 'Cantorbéry, St-Augustin’ (Pâcht & Alexander)",,1,Pers. C. 57
+oxford-anetf116,OXFORD,Bodleian Library,Auct. F.1.16,Verg.,10,11,s. X–s. XI,Allemagne,,1,Verg. B. 153
 oxford-auctf19,OXFORD,Bodleian Library,Auct. F.1.9,Cic.,12,12,s. XII,Angleterre,,1,Cic. C. 349
 oxford-auctf213,OXFORD,Bodleian Library,Auct. F.2.13,Ter.,12,12,s. XII,Angleterre : 'St-Albans’ (Pàcht & Alexander),,1,Ter. C. 59
 oxford-auctf214,OXFORD,Bodleian Library,Auct. F.2.14,Homer.; Ov.; Pers.; Stat.,11,11,s. XI,Angleterre : 'Sherborne?’ (Pâcht & Alexander),,4,Homer. C. 14 Ov. C. 101 Pers. C. 58 Stat. C. 72
 oxford-auctf220,OXFORD,Bodleian Library,Auct. F.2.20,Cic.,11,11,s. XI,Angleterre (Pâcht & Alexander),,1,Cic. C. 350
 oxford-auctf26,OXFORD,Bodleian Library,Auct. F.2.6,Verg.,12,12,s. XII,France?,,1,Verg. C. 154
 oxford-auctf28,OXFORD,Bodleian Library,Auct. F.2.8,Verg.,9,9,s. IX,"France : 'St-Germain-des-Prés?’ (Bischofî, cit. Pâcht & Alexander)",,1,Verg. B. 155
+oxford-anetf29,OXFORD,Bodleian Library,Auct. F.2.9,Lucan.,12,12,s. XII,"‘Italie?’ (Pâcht & Alexander), type méridional",,1,Lucan. C. 108
 oxford-auctf37,OXFORD,Bodleian Library,Auct. F.3.7,Sol.,12,12,s. XII,'France?’ (Summary Catalogue),,1,Sol. C. 66
 oxford-auctf422,OXFORD,Bodleian Library,Auct. F.4.22,Verg.,12,12,s. XII,'France?’ (Pâcht & Alexander),,1,Verg. C. 156
 oxford-auctf427,OXFORD,Bodleian Library,Auct. F.4.27,Ov.,12,13,s. XII–s. XIII,France?,,1,Ov. Cc. 22
@@ -1898,14 +1883,15 @@ oxford-auctt227,OXFORD,Bodleian Library,Auct. T. 2.27,Cic.,10,10,s. X,France (P�
 oxford-auctt124,OXFORD,Bodleian Library,Auct. T.1.24,Liv.,11,11,s. XI,Est de la France (Pâcht & Alexander),,1,Liv. C. 13
 oxford-auctt125,OXFORD,Bodleian Library,Auct. T.1.25,Verg.,11,11,s. XI,France,,1,Verg. Cc. 53
 oxford-auctt127,OXFORD,Bodleian Library,Auct. T.1.27,Plin.,12,12,s. XII,"'Région mosane’ (Hunt, Pâcht & Alexander)",,1,Plin. C. 48
+oxford-auett221,OXFORD,Bodleian Library,Auct. T.2.21,Cic.,11,11,s. XI,,,1,Cic. Cc. 25
 oxford-auctt228,OXFORD,Bodleian Library,Auct. T.2.28,Sol.,9,10,s. IX–s. X,France : Fleury-sur-Loire,,1,Sol. B. 67
-oxford-auett221,OXFORD,Bodleian Library,Auet. T.2.21,Cic.,11,11,s. XI,,,1,Cic. Cc. 25
 oxford-barlow35,OXFORD,Bodleian Library,Barlow 35,Cic.,10,10,s. X,'Continental scribes’ (Ker),,1,Cic. B. 720
 oxford-barlow40,OXFORD,Bodleian Library,Barlow 40,Cic.,12,12,s. XII,"'Italie du Nord ou Midi de la France’ (Pâcht & Alexander), plutôt la France (F. Avril)",,1,Cic. C. 353
 oxford-bodl579,OXFORD,Bodleian Library,Bodl. 579,Apul.,10,10,s. X,"Angleterre, Glastonbury",,1,Apul. B. 104
 oxford-bodl633,OXFORD,Bodleian Library,Bodl. 633,Cato Min.; Cic.; Floril.; Gell.; Hor.; Iuv.; Lucan.; Ov.; Quint.; Sen.; Val. Max.,12,12,s. XII,France ou Angleterre,,11,Cato Min. C. 29 Cic. C. 354 Gell. C. 14 Hor. C. 125 Iuv. C. 80 Lucan. C. 109 Ov. C. 104 Quint. C. 26 Sen. C. 130 Val. Max. C. 21 Floril. C. 35
 oxford-bodl807,OXFORD,Bodleian Library,Bodl. 807,Ov.,12,13,s. XII–s. XIII,Angleterre?,,1,Ov. Cc. 22.5
 oxford-bodley186,OXFORD,Bodleian Library,Bodley 186,Cic.,12,13,s. XII–s. XIII,Angleterre,,1,Cic. C. 721
+oxford-canonclasslat279,OXFORD,Bodleian Library,Canon. Class. lat. 279,Cic.; Plin.,9,10,s. IX–s. X,France : 'peut-être Auxerre’ (Survival) ; France : 'probablement Auxerre’ [Survival),,2,Cic. B. 722 Plin. B. 49
 oxford-depd569,OXFORD,Bodleian Library,Dep. d. 569,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 109.5
 oxford-digby37,OXFORD,Bodleian Library,Digby 37,Cic.,12,12,s. XII,,,1,Cic. C. 356
 oxford-digby5,OXFORD,Bodleian Library,Digby 5,Sen.,12,12,s. XII,Angleterre?,,1,Sen. C. 131
@@ -1913,8 +1899,7 @@ oxford-douce198,OXFORD,Bodleian Library,Douce 198,Cens.,12,12,s. XII,France,,1,C
 oxford-dorville170,OXFORD,Bodleian Library,D’ Orville 170,Ov.,12,13,s. XII–s. XIII,,,1,Ov. C. 105
 oxford-dorville101,OXFORD,Bodleian Library,D’Orville 101,Verg.,12,12,s. XII,France,,1,Verg. C. 158
 oxford-dorville145,OXFORD,Bodleian Library,D’Orville 145,Hyg.; Sen.,11,11,s. XI,,,2,Hyg. C. 26 Sen. C. 132
-oxford-dorville158,OXFORD,Bodleian Library,D’Orville 158,Publil.,11,11,s. XI,,,1,Publil. C. 9
-oxford-dorville168,OXFORD,Bodleian Library,D’Orville 168,Hor.,11,11,s. XI,Région mosane,,1,Hor. C. 126
+oxford-dorville158,OXFORD,Bodleian Library,D’Orville 158,Hor.; Publil.,11,11,s. XI,Région mosane,,2,Hor. C. 126 Publil. C. 9
 oxford-dorville175,OXFORD,Bodleian Library,D’Orville 175,Lucan.,12,12,s. XII,Nord de l’Italie?,,1,Lucan. C. 110
 oxford-dorville77,OXFORD,Bodleian Library,D’Orville 77,Cic.; Sall.,11,11,s. XI,Allemagne du Sud (le ms. a la même origine et la même justification que D’Orville 95…),,2,Cic. C. 357 Sall. C. 96
 oxford-dorville95,OXFORD,Bodleian Library,D’Orville 95,Hyg.; Plin.,11,11,s. XI,Allemagne du Sud. Le ms. a la même origine et la même justification que D’Orville 77,,2,Hyg. C. 25 Plin. B. 50
@@ -1925,7 +1910,7 @@ oxford-holkhammise34,OXFORD,Bodleian Library,Holkham Misc. 34,Caes.; Mart.,12,12
 oxford-holkhammise35,OXFORD,Bodleian Library,Holkham Misc. 35,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 159
 oxford-lat15,OXFORD,Magdalene College,Lat. 15,Hor.,12,12,s. XII,Angleterre,,1,Hor. C. 127.5
 oxford-lat27,OXFORD,Lincoln College,Lat. 27,Cic.; Stat.,12,13,s. XII–s. XIII,Angleterre (Alexander & Temple),,2,Cic. C. 366 Stat. C. 73
-oxford-latclassc2,OXFORD,Bodleian Library,Lat. class. C.2,Hor.; Ov.; Verg.,10,12,s. X–s. XII,Angleterxe ; France ; France?,,5,Hor. C. 127 Ov. C. 106 Verg. C. 160 Verg. B. 161 Verg. B. 162
+oxford-latclassc2,OXFORD,Bodleian Library,Lat. class. c.2,Hor.; Ov.; Verg.,10,12,s. X–s. XII,Angleterxe ; France ; France?,,5,Hor. C. 127 Ov. C. 106 Verg. C. 160 Verg. B. 161 Verg. B. 162
 oxford-laudlat67,OXFORD,Bodleian Library,Laud. Lat. 67,Lucan.,12,12,s. XII,Angleterre : St-Albans (Thomson),,1,Lucan. Cc. 18.5
 oxford-laudmise233,OXFORD,Bodleian Library,Laud. Misc. 233,Floril.; Hor.; Ov.; Verg.,12,12,s. XII,Angleterre : 'Bury-St-Edmunds’ (Parker McLachlan),,4,Hor. C. 127.3 Ov. C. 106.5 Verg. C. 162.3 Floril. C. 35.5
 oxford-laudmise280,OXFORD,Bodleian Library,Laud. Misc. 280,Sen.,12,12,s. XII,'Allemagne’ (Barker-Benfield)?,,1,Sen. C. 133.5
@@ -1938,12 +1923,11 @@ oxford-laudlat47,OXFORD,Bodleian Library,Laud. lat. 47,Sen.,12,12,s. XII,Allemag
 oxford-laudlat49,OXFORD,Bodleian Library,Laud. lat. 49,Cic.,11,11,s. XI,Allemagne du Sud,,1,Cic. C. 360
 oxford-laudlat76,OXFORD,Bodleian Library,Laud. lat. 76,Ter.,12,12,s. XII,France,,1,Ter. C. 61
 oxford-rawlg129,OXFORD,Bodleian Library,Rawl. G. 129,Verg.,12,12,s. XII,France?,,1,Verg. C. 156.4
-oxford-rawlinson0139,OXFORD,Bodleian Library,Rawlinson 0.139,Cic.,12,12,s. XII,Angleterre : Malmesbury (notes de la main de Guillaume de Malmesbury),,1,Cic. C. 363
 oxford-rawlinsonc23512096,OXFORD,Bodleian Library,Rawlinson C. 235 (12096),Ser. Samm.,12,12,s. XII,‘Angleterre’ (Barker-Benfield),,1,Ser. Samm. C. 13.5
 oxford-rawlinsong109,OXFORD,Bodleian Library,Rawlinson G. 109,Ov.,12,13,s. XII–s. XIII,,,1,Ov. C. 107
 oxford-rawlinsong29,OXFORD,Bodleian Library,Rawlinson G. 29,Cic.; Sen.,12,13,s. XII–s. XIII,'Nord de la France?’ (Pâcht & Alexander) ; Nord de la France,,2,Cic. C. 361 Sen. C. 136
 oxford-rawlinsong57,OXFORD,Bodleian Library,Rawlinson G. 57,Cato Min.; Homer.,11,11,s. XI,Angleterre. Le ms. a la même origine et présente la même justification que Rawlinson G.…,,2,Cato Min. C. 30 Homer. C. 15
-oxford-rawlinsong139,OXFORD,Bodleian Library,Rawlinson G.139,Gell.; Quint.,12,12,s. XII,,,2,Gell. C. 15 Quint. C. 27
+oxford-rawlinsong139,OXFORD,Bodleian Library,Rawlinson G.139,Cic.; Gell.; Quint.,12,12,s. XII,Angleterre : Malmesbury (notes de la main de Guillaume de Malmesbury),,3,Cic. C. 363 Gell. C. 15 Quint. C. 27
 oxford-rawlinsong43,OXFORD,Bodleian Library,Rawlinson G.43,Cic.; Sall.,11,12,s. XI–s. XII,'Sud de la France?’ (Pàcht & Alexander…),,2,Cic. C. 362 Sall. C. 97
 oxford-rawlinsong44,OXFORD,Bodleian Library,Rawlinson G.44,Sall.,11,11,s. XI,"Flandres (Pâcht & Alexander). [Prov. : Gand, St-Pierre]",,1,Sall. C. 98
 oxford-rawlinsong45,OXFORD,Bodleian Library,Rawlinson G.45,Sol.,12,13,s. XII–s. XIII,'Flandres ou France’ (Pâcht & Alexander),,1,Sol. C. 68
@@ -1953,7 +1937,6 @@ oxford-woodb3,OXFORD,Bodleian Library,Wood B. 3,Iuv.,11,11,s. XI,'Italie* (Madan
 oxford-d39,OXFORD,"Bodleian Library, Lat. class",d. 39,Gell.; Suet.,12,12,s. XII,Angleterre (Ker),,2,Gell. C. 13 Suet. C. 14
 oxford-lat100,OXFORD,Lincoln College,lat. 100,Frontin.,12,12,s. XII,Angleterre ; le ms. est copié en partie par Guillaume de Malmesbury (env. 1090-1143),,1,Frontin. C. 7
 oxford-lat201,OXFORD,"Bodleian Library, Canon. Class",lat. 201,Cic.,12,12,s. XII,France? ; ‘Italie’ (Dickey),,2,Cic. Cc. 26 Cic. C. 355
-oxford-lat279,OXFORD,"Bodleian Library, Canon. Class",lat. 279,Cic.; Plin.,9,10,s. IX–s. X,France : 'peut-être Auxerre’ (Survival) ; France : 'probablement Auxerre’ [Survival),,2,Cic. B. 722 Plin. B. 49
 oxford-lat37,OXFORD,"Bodleian Library, Canon. Class",lat. 37,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 81
 oxford-lat41,OXFORD,"Bodleian Library, Canon. Class",lat. 41,Iuv.,11,12,s. XI–s. XII,Italie du Sud (écriture bénéventaire…),,1,Iuv. C. 82
 oxford-lat50,OXFORD,"Bodleian Library, Canon. Class",lat. 50,Verg.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine) : type de Bari,,1,Verg. C. 157
@@ -1975,13 +1958,12 @@ paris-776575,PARIS,Bibliothèque Mazarine,776 (575),Sen.,12,12,s. XII,France,,1,
 paris-821,PARIS,Bibliothèque de l’Arsenal,821,Sen.,11,12,s. XI–s. XII,"France. [Prov. : Paris, St-Victor]",,1,Sen. C. 141
 paris-912,PARIS,Bibliothèque de l’Arsenal,912,Cic.,11,11,s. XI,France,,1,Cic. C. 370
 paris-abxix1730,PARIS,Archives nationales,AB XIX 1730,Sol.,12,12,s. XII,France,,1,Sol. C. 70
-paris-iiietiv,PARIS,"Bibliothèque nationale, lat. 7900 A-I, n",III et IV,Quint.,9,10,s. IX–s. X,,,1,Quint. B. 36
 paris-orne,PARIS,"Archives nationales, AB XIX 1734 (4/2",Orne),Sen.,12,13,s. XII–s. XIII,Nord de la France,,1,Sen. C. 140
 paris-lat8674,PARIS,Bibliothèque nationale,la t. 8674,Stat.,10,10,s. X,"France ('peut-être du nord-est de la France', Riou)",,1,Stat. C. 91.5
 paris-lat10195,PARIS,Bibliothèque nationale,lat. 10195,Cic.; Sall.,10,10,s. X,Allemagne : 'Echternach’ (Schroeder),,2,Cic. B. 430 Sall. B. 115
 paris-lat10277,PARIS,Bibliothèque nationale,lat. 10277,Vitr.,9,9,s. IX,"France : Corbie, St-Pierre",,1,Vitr. B. 14
 paris-lat10304,PARIS,Bibliothèque nationale,lat. 10304,Ter.,10,11,s. X–s. XI,France,,1,Ter. B. 77
-paris-lat10307,PARIS,Bibliothèque nationale,lat. 10307 -R,Dares; Sall.; Verg.,9,9,s. IX,"L’est de la France, probablement la Lorraine (Bischolf, cit. Contreni)",,3,Dares B. 36 Sall. B. 116 Verg. B. 190
+paris-lat10307,PARIS,Bibliothèque nationale,lat. 10307,Dares; Sall.; Verg.,9,9,s. IX,"L’est de la France, probablement la Lorraine (Bischolf, cit. Contreni)",,3,Dares B. 36 Sall. B. 116 Verg. B. 190
 paris-lat10308,PARIS,Bibliothèque nationale,lat. 10308,Verg.,11,11,s. XI,Sud de l’Italie : 'Naples?’ (Manuscrits enluminés ),,1,Verg. C. 191
 paris-lat10310,PARIS,Bibliothèque nationale,lat. 10310,Hor.,9,9,s. IX,"France. [Prov. : Autun, cathédrale]",,1,Hor. B. 155
 paris-lat10314,PARIS,Bibliothèque nationale,lat. 10314,Lucan.,9,9,s. IX,"'wohl linksrheinisch, zwischen West und Ost’ (Bischofï)",,1,Lucan. B. 137
@@ -2040,8 +2022,7 @@ paris-lat15143,PARIS,Bibliothèque nationale,lat. 15143,Hor.,12,12,s. XII,France
 paris-lat15146,PARIS,Bibliothèque nationale de France,lat. 15146,Lucan.,12,12,s. XII,"France. [Prov. Paris, St-Victor, ex-libris, s. xiv, au f. 162v°]",,1,Lucan. C. 141.5
 paris-lat15147,PARIS,Bibliothèque nationale,lat. 15147,Lucan.,12,13,s. XII–s. XIII,,,1,Lucan. Cc. 23
 paris-lat15170,PARIS,Bibliothèque nationale,lat. 15170,Cic.,12,12,s. XII,France,,1,Cic. C. 445
-paris-lat15172,PARIS,Bibliothèque nationale,lat. 15172,Cens.; Floril.; Plaut.; Publil.; Quint.,12,13,s. XII–s. XIII,France,,5,Cens. C. 5 Plaut. C. 11 Publil. C. 11 Quint. C. 39 Floril. C. 48
-paris-lat15173,PARIS,Bibliothèque nationale,lat. 15173,Sen.,12,13,s. XII–s. XIII,,,1,Sen. C. 194
+paris-lat15172,PARIS,Bibliothèque nationale,lat. 15172,Cens.; Floril.; Plaut.; Publil.; Quint.; Sen.,12,13,s. XII–s. XIII,France,,6,Cens. C. 5 Plaut. C. 11 Publil. C. 11 Quint. C. 39 Sen. C. 194 Floril. C. 48
 paris-lat152,PARIS,Bibliothèque nationale,lat. 152,Mela,12,12,s. XII,France,,1,Mela C. 2
 paris-lat15425,PARIS,Bibliothèque nationale,lat. 15425,Iustin.; Sen.,12,12,s. XII,France,,2,Iustin. C. 32 Sen. C. 195
 paris-lat15685,PARIS,Bibliothèque nationale,lat. 15685,Cic.,12,12,s. XII,Italie : 'Nord?’ (Manuscrits enluminés),,1,Cic. C. 446
@@ -2059,7 +2040,7 @@ paris-lat16689,PARIS,Bibliothèque nationale,lat. 16689,Hor.,11,11,s. XI,Allemag
 paris-lat16690,PARIS,Bibliothèque nationale,lat. 16690,Hor.,12,12,s. XII,Allemagne,,1,Hor. C. 161
 paris-lat16699,PARIS,Bibliothèque nationale,lat. 16699,Floril.; Iuv.; Lucan.; Ov.; Pers.; Verg.,12,13,s. XII–s. XIII,Nord de la France,,6,Iuv. C. 109 Lucan. C. 142 Ov. C. 130 Pers. C. 76 Verg. C. 197 Floril. C. 49
 paris-lat16849,PARIS,Bibliothèque nationale,lat. 16849,Sen.,12,12,s. XII,France,,1,Sen. C. 197
-paris-lat17177xl1v,PARIS,Bibliothèque nationale,lat. 17177-XI.1V,Verg.,10,11,s. X–s. XI,,,1,Verg. B. 198
+paris-lat17177xl1v,PARIS,Bibliothèque nationale,lat. 17177-XLIV,Verg.,10,11,s. X–s. XI,,,1,Verg. B. 198
 paris-lat17543,PARIS,Bibliothèque nationale,lat. 17543,Sol.,12,13,s. XII–s. XIII,France,,1,Sol. C. 84
 paris-lat17569,PARIS,Bibliothèque nationale,lat. 17569,Sol.,12,12,s. XII,France,,1,Sol. C. 85
 paris-lat17812,PARIS,Bibliothèque nationale,lat. 17812,Cic.; Dares,12,12,s. XII,France : 'Mont-Saint-Michel’ (F. Avril) ; France : ‘Mont-Saint-Michel’ (F. Avril),,3,Cic. C. 450 Cic. C. 451 Dares C. 37
@@ -2080,13 +2061,13 @@ paris-lat1919,PARIS,Bibliothèque nationale,lat. 1919,Sen.,12,12,s. XII,France,,
 paris-lat1928,PARIS,Bibliothèque nationale,lat. 1928,Cic.; Floril.; Germ.; Hor.; Iuv.; Lucan.; Lucr.; Mart.; Ov.; Ser. Samm.; Stat.; Verg.,11,11,s. XI,Nord de la France,,12,Cic. C. 611 Germ. C. 12 Hor. C. 130 Iuv. C. 86 Lucan. C. 111 Lucr. C. 8 Mart. C. 22 Ov. C. 108 Ser. Samm. C. 14 Stat. C. 75 Verg. C. 164 Floril. C. 36
 paris-lat1984,PARIS,Bibliothèque nationale,lat. 1984,Sen.,11,11,s. XI,Midi de la France,,1,Sen. C. 148
 paris-lat2109,PARIS,Bibliothèque nationale,lat. 2109,Ter.,9,9,s. IX,"France; le ms. a été copié sous la direction de Lothaire, moine de St-Amand-en-Pévèle (f…)",,1,Ter. B. 63
-paris-lat212,PARIS,Bibliothèque nationale,lat. 212,Cic.,9,9,s. IX,Nord-est de la France (Bischofî),,1,Cic. B. 723
 paris-lat2183,PARIS,Bibliothèque nationale,lat. 2183,Cic.,11,11,s. XI,France : 'aspect angevin’ (Vezin),,1,Cic. C. 725
 paris-lat2287,PARIS,Bibliothèque nationale,lat. 2287,Sen.,12,12,s. XII,Nord de la France : 'St-Amand’ (Manuscrits à peintures),,1,Sen. C. 149
 paris-lat2335,PARIS,Bibliothèque nationale,lat. 2335,Cic.,11,13,s. XI–s. XIII,Allemagne ; France?,,3,Cic. C. 372 Cic. C. 373 Cic. C. 374
 paris-lat2341,PARIS,Bibliothèque nationale,lat. 2341,Cic.,9,9,s. IX,"France. [Prov. Le Puy, chapitre]",,2,Cic. B. 640 Cic. B. 726
 paris-lat2359,PARIS,Bibliothèque nationale,lat. 2359,Sen.,12,12,s. XII,France,,1,Sen. C. 150
 paris-lat2389,PARIS,Bibliothèque nationale,lat. 2389,Plin.,12,12,s. XII,Nord de la France,,1,Plin. C. 53
+paris-lat242,PARIS,Bibliothèque nationale,lat. 242,Cic.,9,9,s. IX,Nord-est de la France (Bischofî),,1,Cic. B. 723
 paris-lat2450,PARIS,Bibliothèque nationale,lat. 2450,Cic.,11,11,s. XI,France,,1,Cic. Cc. 27
 paris-lat2659,PARIS,Bibliothèque nationale,lat. 2659,Cato Min.,10,10,s. X,France,,1,Cato Min. B. 31
 paris-lat2676,PARIS,Bibliothèque nationale,lat. 2676,Sen.,9,9,s. IX,France :'région de la Loire?’ (Bischofï),,1,Sen. B. 151
@@ -2262,7 +2243,7 @@ paris-lat7836,PARIS,Bibliothèque nationale,lat. 7836,Sen.,12,12,s. XII,Sud-oues
 paris-lat7886,PARIS,Bibliothèque nationale,lat. 7886,Germ.,9,9,s. IX,France : Corbie,,1,Germ. B. 14
 paris-lat7899,PARIS,Bibliothèque nationale,lat. 7899,Ter.,9,9,s. IX,France,,1,Ter. B. 66
 paris-lat7900,PARIS,Bibliothèque nationale,lat. 7900,Ter.,9,9,s. IX,France : 'Corbie’,,1,Ter. B. 67
-paris-lat7900a,PARIS,Bibliothèque nationale,lat. 7900 A,Hor.; Iuv.; Lucan.; Ter.,9,10,s. IX–s. X,"Italie du Nord : 'région de Milan’ (Bischofï, cit. Glauche, Schullektüre, 1970, p. 36) ; Italie du Nord : région de Milan (Bischofï, cit. Glauche, Schullektüre, 1970, p. 36) ; Nord de l’Italie : 'région de Milan’ (Bischofï)",,4,Hor. B. 135 Iuv. B. 96 Lucan. B. 119 Ter. B. 68
+paris-lat7900a,PARIS,Bibliothèque nationale,lat. 7900 A,Hor.; Iuv.; Lucan.; Quint.; Ter.,9,10,s. IX–s. X,"Italie du Nord : 'région de Milan’ (Bischofï, cit. Glauche, Schullektüre, 1970, p. 36) ; Italie du Nord : région de Milan (Bischofï, cit. Glauche, Schullektüre, 1970, p. 36) ; Nord de l’Italie : 'région de Milan’ (Bischofï)",,5,Hor. B. 135 Iuv. B. 96 Lucan. B. 119 Quint. B. 36 Ter. B. 68
 paris-lat7901,PARIS,Bibliothèque nationale,lat. 7901,Ter.,11,11,s. XI,France (sud-ouest?),,1,Ter. C. 69
 paris-lat7902,PARIS,Bibliothèque nationale,lat. 7902,Ter.,11,11,s. XI,"France ('peut-être Fleury’, Wilmart?)",,1,Ter. C. 70
 paris-lat7903,PARIS,Bibliothèque nationale,lat. 7903,Ter.,11,11,s. XI,"France (‘peut-être Fleury’, Jones & Morey)",,1,Ter. C. 71
@@ -2391,7 +2372,7 @@ paris-nouvacqlat1626,PARIS,Bibliothèque nationale,nouv. acq. lat. 1626,Lucan.,9
 paris-nouvacqlat1627,PARIS,Bibliothèque nationale,nouv. acq. lat. 1627,Stat.; Verg.,11,11,s. XI,"Italie? [Prov. : Tours, St-Martin]",,2,Stat. C. 96 Verg. C. 202.5
 paris-nouvacqlat1907,PARIS,Bibliothèque nationale,nouv. acq. lat. 1907,Cic.; Floril.; Lucan.; Petron.; Verg.,9,11,s. IX–s. XI,France ; France?,,6,Cic. B. 683 Lucan. B. 145 Lucan. B. 146 Petron. B. 12 Verg. B. 203 Floril. B. 51
 paris-nouvacqlat2059,PARIS,Bibliothèque nationale,nouv. acq. lat. 2059,Verg.,11,11,s. XI,Ouest de l’Allemagne?,,1,Verg. C. 204
-paris-nouvacqlat2389,PARIS,Bibliothèque nationale,nouv. acq. lat. 2389-,Cic.,11,11,s. XI,France,,1,Cic. C. 460.5
+paris-nouvacqlat2389,PARIS,Bibliothèque nationale,nouv. acq. lat. 2389-XXXI,Cic.,11,11,s. XI,France,,1,Cic. C. 460.5
 paris-nouvacqlat2442,PARIS,Bibliothèque nationale,nouv. acq. lat. 2442,Ter.,12,12,s. XII,France,,1,Ter. C. 82
 paris-nouvacqlat456,PARIS,Bibliothèque nationale,nouv. acq. lat. 456,Plin.,9,10,s. IX–s. X,France : St-Orens d’Auch,,1,Plin. B. 69
 paris-nouvacqlat692,PARIS,Bibliothèque nationale de France,nouv. acq. lat. 692,Dares,12,13,s. XII–s. XIII,Angleterre ?,,1,Dares C. 37.5
@@ -2410,16 +2391,14 @@ pelplin-2574,PELPLIN,Biblioteka Seminarium Duchownego,2574,Caes.; Flor.,12,12,s.
 perugia-f45,PERUGIA,Biblioteca Comunale Augusta,F 45,Sall.,12,12,s. XII,Italie,,1,Sall. C. 120
 perugia-g74485,PERUGIA,Biblioteca Comunale « Augusta »,G. 74 (485),Lucan.,12,13,s. XII–s. XIII,Italie,,1,Lucan. C. 146.5
 piacenza-126,PIACENZA,Biblioteca Comunale « Passerini Landi »,126,Ter.,12,12,s. XII,Italie,,1,Ter. C. 83.6
-piacenza-fr24,PIACENZA,Archhio Capitolare. Cassetta C. 48,Fr. 24,Ter.,12,12,s. XII,Italie. –,,1,Ter. C. 83.5
+piacenza-fr24,PIACENZA,"Archivio Capitolare, Cassetta C. 48",Fr. 24,Ter.,12,12,s. XII,Italie. –,,1,Ter. C. 83.5
 piacenza-fr4,PIACENZA,"Archivio Capitolare, Cassetta C. 48",Fr. 4,Sall.; Stat.,12,12,s. XII,Italie,,2,Sall. Cc. 6.5 Stat. Cc. 12.5
 piacenza-fr42,PIACENZA,"Archivio Capitolare, Cassetta C. 48",Fr. 42,Lucan.,12,12,s. XII,Italie,,1,Lucan. Cc. 23.5
-piacenza-fr51,PIACENZA,"Biblioteca Capitolare, Cassetta C. 48",Fr. 51,Homer.; Lucan.; Pers.,12,12,s. XII,Italie,,3,Homer. Cc. 2.5 Lucan. Cc. 23.6 Pers. Cc. 15.5
-piacenza-fi51,PIACENZA,"Archivio Capitolare, Cassetta C. 48",Fï. 51,Ter.,12,12,s. XII,,,1,Ter. Cc. 23.5
+piacenza-fr51,PIACENZA,"Biblioteca Capitolare, Cassetta C. 48",Fr. 51,Homer.; Hor.; Lucan.; Pers.; Ter.,12,12,s. XII,Italie,,5,Homer. Cc. 2.5 Hor. Cc. 21.7 Lucan. Cc. 23.6 Pers. Cc. 15.5 Ter. Cc. 23.5
 piacenza-fr45,PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48",fr. 45,Hor.,12,12,s. XII,Italie,,1,Hor. Cc. 21.4
 piacenza-fr50,PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48",fr. 50,Hor.,12,12,s. XII,Italie,,1,Hor. Cc. 21.6
 piacenza-fr15,PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48",fr. 15,Cic.,12,12,s. XII,Italie,,1,Cic. C. 461.5
 piacenza-fr48,PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48",fr. 48,Hor.,12,12,s. XII,Italie,,1,Hor. Cc. 21.5
-piacenza-r51,PIACENZA,"Archivio Capitolare, Cassetta C. 48",¥r. 51,Hor.,12,12,s. XII,,,1,Hor. Cc. 21.7
 pistoia-a30,PISTOIA,Biblioteca Comunale Forteguerriana,A 30,Lucan.,12,13,s. XII–s. XIII,Allemagne ?,,1,Lucan. C. 146.7
 pistoia-a3125,PISTOIA,Biblioteca Forteguerriana,A 31 (25),Hor.,12,12,s. XII,Italie ?,,1,Hor. C. 167.5
 pistoia-a36,PISTOIA,Biblioteca Comunale Forteguerriana,A 36,Iuv.,12,12,s. XII,Italie ?,,1,Iuv. C. 109.7
@@ -2427,12 +2406,11 @@ pommersfelden-1332693,POMMERSFELDEN,Gräflich Schönbornsche Bibliothek,133 (269
 pommersfelden-292756,POMMERSFELDEN,Gräflich Schönbornsche Bibliothek,29 (2756),Cic.,11,12,s. XI–s. XII,"Allemagne : 'Erfurt, St-Pierre’ (Wirtgen)",,1,Cic. C. 462
 poppi-23,POPPI,Biblioteca Comunale Rilliana,23,Hor.,12,12,s. XII,Italie,,1,Hor. C. 168
 poppi-39,POPPI,Biblioteca Comunale Rilliana,39,Cic.; Gell.,12,12,s. XII,,,2,Cic. C. 463 Gell. C. 19
-praha,PRAHA,‘Seminarium archiépiscopale’ (t),,Hor.,12,12,s. XII,Allemagne,,1,Hor. C. 169
+praha,PRAHA,‘Seminarium archiepiscopale’ (†),,Hor.,12,12,s. XII,Allemagne,,1,Hor. C. 169
 praha-1334l86,PRAHA,Knihovna metropolitní kapituly,1334 (L. 86),Verg.,11,11,s. XI,Italie?,,1,Verg. C. 210
 praha-ive10690,PRAHA,Státní knihovna ČSR,IV.E.10 (690),Cic.,12,13,s. XII–s. XIII,,,1,Cic. C. 464
 praha-llvi,PRAHA,Archiv prazkého hradu,L. LVI,Iuv.,12,12,s. XII,France,,1,Iuv. C. 109.8
-praha-vha161224,PRAHA,Státní knihovna ČSR,VH.A.16 (1224),Liv.,10,10,s. X,Sud de l’Italie (écriture bénéventaine) ; le ms. a peut-être été copié dans la région de…,,1,Liv. B. 17
-praha-viia161224,PRAHA,Státní knihovna ČSR,VII.A.16 (1224),Caes.,12,12,s. XII,,,1,Caes. C. 22
+praha-viia161224,PRAHA,Státní knihovna ČSR,VII.A.16 (1224),Caes.; Liv.,10,12,s. X–s. XII,Sud de l’Italie (écriture bénéventaine) ; le ms. a peut-être été copié dans la région de…,,2,Caes. C. 22 Liv. B. 17
 praha-vhihll1629,PRAHA,Státní knihovna ČSR,VIII.H.11 (1629),Stat.,12,12,s. XII,Allemagne?,,1,Stat. C. 99
 praha-yiiih161634,PRAHA,Státní knihovna ČSR,VIII.H.16 (1634),Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 465
 praha-yiiih311649,PRAHA,Státní knihovna ČSR,VIII.H.31 (1649),Stat.,12,12,s. XII,France?,,1,Stat. C. 100
@@ -2447,7 +2425,7 @@ princeton-gencoll59,PRINCETON,University Library,Gen. Coll. 59,Lucan.,12,12,s. X
 perigueux-1,PÉRIGUEUX,Bibliothèque municipale,1,Hor.,11,11,s. XI,Midi de la France,,1,Hor. C. 167
 ravenna-100,RAVENNA,Biblioteca Comunale Classense,100,Lucan.,12,13,s. XII–s. XIII,"France ('Gallia cisalpina5, Tremoli)",,1,Lucan. C. 149
 ravenna-261,RAVENNA,Biblioteca Comunale Classense,261,Cic.,12,12,s. XII,France,,1,Cic. C. 467
-regensburg-fondsproske,REGENSBURG,Bisclibfliche Zentralbibliothek,Fonds Proske,Homer.,10,11,s. X–s. XI,Allemagne,destroyed,1,Homer. B. 17
+regensburg-fondsproske,REGENSBURG,Bischöfliche Zentralbibliothek,Fonds Proske,Homer.,10,11,s. X–s. XI,Allemagne,destroyed,1,Homer. B. 17
 regensburg-sc,REGENSBURG,Fürstlich Thurn und Taxis’sches Archiv,s. c,Mart.,9,9,s. IX,France : région de la Loire,,1,Mart. B. 32.5
 reims-1263,REIMS,Bibliothèque municipale,1263,Lucan.,12,12,s. XII,France,,1,Lucan. C. 150
 reims-1264,REIMS,Bibliothèque municipale,1264,Lucan.,12,12,s. XII,Italie?,,1,Lucan. C. 151
@@ -2470,29 +2448,29 @@ roma-537,ROMA,Biblioteca Casanatense,537,Hor.,12,13,s. XII–s. XIII,France? ; I
 roma-641biv18,ROMA,Biblioteca Casanatense,641 (B.IV.18),Sen.,9,9,s. IX,Sud de l’Italie (écriture bénéventaine) : Mont-Cassin (pour les f. 1-81),,1,Sen. B. 204.5
 roma-b41,ROMA,Biblioteca Vallicelliana,B. 41,Sen.,12,12,s. XII,Italie,,1,Sen. C. 206
 roma-b58,ROMA,Biblioteca Vallicelliana,B. 58,Hor.,11,11,s. XI,Italie,,1,Hor. Cc. 22
-roma-b61l,ROMA,Biblioteca Vallicelliana,B. 61 -L,Lucan.,12,12,s. XII,Italie,,1,Lucan. C. 153
+roma-b61,ROMA,Biblioteca Vallicelliana,B. 61,Lucan.,12,12,s. XII,Italie,,1,Lucan. C. 153
 roma-b45,ROMA,Biblioteca Vallicelliana,B.45,Caes.,12,12,s. XII,Italie (influence bénéventaine…),,1,Caes. C. 23
 roma-c67,ROMA,Biblioteca Vallicelliana,C. 67,Floril.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Stat.; Verg.,12,12,s. XII,Italie,,9,Hor. C. 172 Hor. C. 173 Iuv. C. 111 Lucan. C. 154 Ov. C. 137 Pers. C. 78 Stat. C. 102 Verg. C. 214 Floril. C. 53
+roma-c971,ROMA,Biblioteca Vallicelliana,"C.97, 1°",Stat.,12,12,s. XII,Allemagne?,,1,Stat. C. 103
 roma-f25,ROMA,Biblioteca Vallicelliana,F. 25,Ov.,12,12,s. XII,Italie,,1,Ov. C. 138
-roma-ie,ROMA,"Biblioteca Vallicelliana, C.97",Ie,Stat.,12,12,s. XII,Allemagne?,,1,Stat. C. 103
-roma-rossi101,ROMA,Biblioteca delPAccademia nazionale dei Lincei,Rossi 101,Iuv.,11,11,s. XI,Italie?,,1,Iuv. C. 110
-roma-rossi121,ROMA,Biblioteca delPAccademia nazionale dei Lincei,Rossi 121,Verg.,11,11,s. XI,Italie,,1,Verg. C. 212
-roma-rossi314,ROMA,Biblioteca delPAccademia nazionale dei Lincei,Rossi 314,Ter.,12,12,s. XII,Nord de l’Italie?,,1,Ter. C. 84
+roma-rossi101,ROMA,Biblioteca dell’Accademia Nazionale dei Lincei,Rossi 101,Iuv.,11,11,s. XI,Italie?,,1,Iuv. C. 110
+roma-rossi121,ROMA,Biblioteca dell’Accademia Nazionale dei Lincei,Rossi 121,Verg.,11,11,s. XI,Italie,,1,Verg. C. 212
+roma-rossi314,ROMA,Biblioteca dell’Accademia Nazionale dei Lincei,Rossi 314,Ter.,12,12,s. XII,Nord de l’Italie?,,1,Ter. C. 84
 roma-spantaleo3114,ROMA,Biblioteca Nazionale Centrale,S. Pantaleo 31 /14,Verg.,12,12,s. XII,France?,,1,Verg. C. 213
 roma-sess171352,ROMA,Biblioteca Nazionale Centrale,Sess. 17/1352,Iustin.; Sol.,11,11,s. XI,Italie,,2,Iustin. C. 34 Sol. C. 87
 roma-sess431369,ROMA,Biblioteca Nazionale Centrale,Sess. 43 /1369,Liv.; Sen.,12,13,s. XII–s. XIII,France? ; Italie,,2,Liv. C. 18 Sen. C. 205
 roma-vittem1630,ROMA,Biblioteca Nazionale Centrale,Vitt. Em. 1630,Cic.,11,12,s. XI–s. XII,Italic ; Italie du Sud (f. 1 r°-37 v° copiés en écriture bénéventaine : type de Bari),,2,Cic. C. 126 Cic. C. 459.5
 roma-vittem1631,ROMA,Biblioteca Nazionale,Vitt. Em. 1631,Dict.; Tac.,9,9,s. IX,France (Bischoff) ; France (Bischolï),,4,Dict. B. 4 Dict. B. 8.5 Tac. B. 1 Tac. B. 4
 roma-yittemail1410,ROMA,Biblioteca Nazionale,Vitt. Eman. 1410,Lucan.,12,13,s. XII–s. XIII,France,,1,Lucan. C. 152
-roma-sn,ROMA,Gasa madre dei Padri Maris ti,s.n,Apul.,,,,France : 'Lyon ?'. —,,1,Apul. A. 0
+roma-sn,ROMA,Casa madre dei Padri Maristi,s.n,Apul.,,,,France : 'Lyon ?'. —,,1,Apul. A. 0
 rostock-fragmsc,ROSTOCK,Universitätsbibliothek,Fragm. s. c,Sall.,12,13,s. XII–s. XIII,Allemagne,,1,Sall. C. 122.3
 rostock-msphilol27,ROSTOCK,Universitätsbibliothek,Ms. philol. 27,Sall.,11,11,s. XI,Allemagne,,1,Sall. C. 122.5
-rouen-0321470,ROUEN,Bibliothèque municipale,0. 32 (1470),Cato Min.; Sall.; Verg.,11,11,s. XI,Nord de la France (f. 150 r°-172 r012 en écriture bénéventaine…),,3,Cato Min. C. 47 Sall. C. 123 Verg. C. 215
 rouen-0181040,ROUEN,Bibliothèque municipale,0.18 (1040),Apul.; Cic.,12,13,s. XII–s. XIII,France : Normandie,,3,Apul. C. 41 Cic. C. 470 Cic. C. 471
 rouen-0341421,ROUEN,Bibliothèque municipale,0.34 (1421),Sol.,12,13,s. XII–s. XIII,France : Normandie,,1,Sol. C. 88
-rouen-137931,ROUEN,Bibliothèque municipale,1.37 (931),Sen.,12,12,s. XII,Nord de la France,,1,Sen. C. 207
 rouen-a29226,ROUEN,Bibliothèque municipale,A. 292 (26),Cic.,9,9,s. IX,,,1,Cic. B. 645
 rouen-a4124,ROUEN,Bibliothèque municipale,A. 41 (24),Hor.,12,12,s. XII,,,1,Hor. C. 174
+rouen-137931,ROUEN,Bibliothèque municipale,I.37 (931),Sen.,12,12,s. XII,Nord de la France,,1,Sen. C. 207
+rouen-0321470,ROUEN,Bibliothèque municipale,O. 32 (1470),Cato Min.; Sall.; Verg.,11,11,s. XI,Nord de la France (f. 150 r°-172 r012 en écriture bénéventaine…),,3,Cato Min. C. 47 Sall. C. 123 Verg. C. 215
 rouen-o551407,ROUEN,Bibliothèque municipale,O. 55 (1407),Ter.,11,12,s. XI–s. XII,France,,1,Ter. C. 86
 saintclaude-2,SAINT-CLAUDE,Bibliothèque municipale,2,Cato Min.; Dares; Homer.; Hor.,11,11,s. XI,France,,4,Cato Min. C. 48 Dares C. 39 Homer. C. 18 Hor. C. 175
 saintclaude-5,SAINT-CLAUDE,Bibliothèque municipale,5,Verg.,12,12,s. XII,France. [Prov. : St-Claude],,1,Verg. C. 216
@@ -2502,11 +2480,11 @@ saintomer-8,SAINT-OMER,Bibliothèque municipale,8,Cato Min.; Cic.; Floril.; Hor.
 salzburg-2163,SALZBURG,Salzburg Museum,2163,Sol.,9,9,s. IX,Salzbourg,,1,Sol. C. 89.5
 salzburg-fragm13,SALZBURG,Stift Nonnberg,Fragm. 13,Hor.,11,11,s. XI,,,1,Hor. C. 177.7
 salzburg-fragmsc,SALZBURG,Archiv der Benediktinerinnen-Abtei Nonnberg,Fragm. s. c,Hor.,10,10,s. X,,,1,Hor. B. 177
-salzburg-mh282,SALZBURG,Universitätsbibliothek,M H 282,Ter.,10,11,s. X–s. XI,Allemagne?,,1,Ter. B. 88
-salzburg-mh298,SALZBURG,Universitätsbibliothek,M H 298,Iuv.,10,10,s. X,'Sud de l’Allemagne’ (Forstner),,1,Iuv. B. 113
+salzburg-mh282,SALZBURG,Universitätsbibliothek,M II 282,Ter.,10,11,s. X–s. XI,Allemagne?,,1,Ter. B. 88
+salzburg-mh298,SALZBURG,Universitätsbibliothek,M II 298,Iuv.,10,10,s. X,'Sud de l’Allemagne’ (Forstner),,1,Iuv. B. 113
 salzburg-axii2510,SALZBURG,Stiftsbibliothek St. Peter,a XII 25 /10,Verg.,9,9,s. IX,Allemagne,,1,Verg. B. 218
+salzburg-ay4,SALZBURG,Stiftsbibliothek St. Peter,a.V.4,Ov.; Sall.,12,12,s. XII,Autriche,,2,Ov. Cc. 27 Sall. Cc. 7
 salzburg-avi42,SALZBURG,Stiftsbibliothek St. Peter,a.VI.42,Sen.,12,12,s. XII,Autriche?,,1,Sen. C. 208
-salzburg-ay4,SALZBURG,Stiftsbibliothek St. Peter,a.Y.4,Ov.; Sall.,12,12,s. XII,Autriche,,2,Ov. Cc. 27 Sall. Cc. 7
 sandomenicodifiesole,SAN DOMENICO DI FIESOLE,Collection W. Humphrey,,Verg.,9,9,s. IX,France,,1,Verg. B. 219
 sanfrancisco-sc,SAN FRANCISCO,B. M. Rosenthal Collection,s. c,Verg.,11,11,s. XI,Allemagne,,1,Verg. Cc. 73
 sanfrancisco-sc-verg-cc-74,SAN FRANCISCO,B. M. Rosenthal Collection,s. c,Verg.,11,11,s. XI,,,1,Verg. Cc. 74
@@ -2559,7 +2537,7 @@ sanktgallen-877,SANKT GALLEN,Stiftsbibliothek,877,Cato Min.,9,9,s. IX,Suisse : S
 sanktgallen-878,SANKT GALLEN,Stiftsbibliothek,878,Cic.; Colum.; Hor.; Sen.,9,9,s. IX,Allemagne et Suisse : le ms. a été copié en grande partie par Walahfrid Strabon…,,4,Cic. B. 650 Colum. B. 7 Hor. B. 182 Sen. B. 213
 sanktgallen-897,SANKT GALLEN,Stiftsbibliothek,897,Sen.,12,12,s. XII,Suisse : 'St-Gall’ (Bruckner),,1,Sen. C. 214
 sanktgallen-899,SANKT GALLEN,Stiftsbibliothek,899,Floril.; Mart.; Ov.; Ter.; Verg.,9,10,s. IX–s. X,"Suisse, probablement St-Gall : le ms. a été copié en partie sur Sankt Galien…",,5,Mart. B. 34 Ov. B. 147 Ter. B. 89 Verg. B. 222 Floril. B. 56
-sanktgallen-bucherdeckensc,SANKT GALLEN,Stiftsarchiy,Bücherdecken s. c,Hor.,11,11,s. XI,Suisse : 'Pfâvers’ (Bruckner),,1,Hor. C. 179
+sanktgallen-bucherdeckensc,SANKT GALLEN,Stiftsarchiv,Bücherdecken s. c,Hor.,11,11,s. XI,Suisse : 'Pfâvers’ (Bruckner),,1,Hor. C. 179
 sanktgallen-tomip9194,SANKT GALLEN,"Stiftsbibliothek, 1396",tom. I [p. 91-94],Ter.,,,,Allemagne ou Suisse,,1,Ter. Cc. 18
 sanktpaulimlavanttal,SANKT PAUL IM LAVANTTAL,126/3 (XXVI.1.21)-II,,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 127.5
 sanktpaulimlavanttal-161,SANKT PAUL IM LAVANTTAL,Bibliothek des Benediktinerstifts,16/1,Hyg.,10,10,s. X,Allemagne,,1,Hyg. B. 31
@@ -2574,19 +2552,19 @@ sevilla-5615,SEVILLA,Biblioteca Colombina,5-6-15,Cic.,12,12,s. XII,Allemagne (ou
 sevilla-7310,SEVILLA,Biblioteca Colombina,7-3-10,Cic.,12,12,s. XII,France,,1,Cic. C. 482
 shrewsbury-37,SHREWSBURY,Shrewsbury School,37,Iuv.,12,12,s. XII,'Angleterre',,1,Iuv. C. 115.3
 siena-fv8,SIENA,Biblioteca Comunale degli Intronati,F.V.8,Ser. Samm.,9,9,s. IX,,,1,Ser. Samm. B. 28
+soest-god24,SOEST,Wissenschaftliche Bibliothek,Cod. 24,Cic.,12,13,s. XII–s. XIII,'Nord de la France',,1,Cic. Cc. 33.2
 soest-fragm27,SOEST,Wissenschaftliche Bibliothek,Fragm. 27,Hor.,10,10,s. X,Allemagne ('Westfalen oder Niederrhein'),,1,Hor. B. 184.5
-soest-god24,SOEST,Wissenschaftliche Bibliothek,God. 24,Cic.,12,13,s. XII–s. XIII,'Nord de la France',,1,Cic. Cc. 33.2
 soissons-123,SOISSONS,Bibliothèque municipale,123,Sen.,12,12,s. XII,France,,1,Sen. C. 215
 southportconn-lot25,SOUTHPORT (Conn.),"Laurence Witten Rare Books, [1980",lot 25],Iuv.,12,12,s. XII,'Nord de la France’,,1,Iuv. C. 115.5
-split-sc,SPLIT,"Archeoloskog Muzeja, Biblioteka",s. c,Iuv.,11,11,s. XI,,,1,Iuv. C. 116
+split-sc,SPLIT,"Archeološkog Muzeja, Biblioteka",s. c,Iuv.,11,11,s. XI,,,1,Iuv. C. 116
 strasbourg-14,STRASBOURG,Bibliothèque nationale et universitaire,14,Dares; Dict.,11,11,s. XI,Allemagne,,2,Dares C. 41 Dict. C. 11
 strasbourg-326,STRASBOURG,Bibliothèque nationale et universitaire,326,Cic.; Germ.; Plin.,10,11,s. X–s. XI,"France : 'Angoulême’ (Porcher, cit. Wickersheimer)",,3,Cic. B. 651 Germ. B. 15 Plin. B. 72
 strasbourg-3762,STRASBOURG,Bibliothèque nationale et universitaire,3762,Caes.,11,11,s. XI,,,1,Caes. C. 24
 strasbourg-fragm,STRASBOURG,Archives du Bas-Rhin,Fragm,Hor.,12,12,s. XII,,,1,Hor. C. 185
-stuttgart-coddonaueschin-verg-c-224-5,STUTTGART,Württembergische Landesbibliothek,Cod. Donaueschin-,Verg.,11,11,s. XI,Allemagne?,,2,Verg. C. 38 Verg. C. 224.5
+stuttgart-coddonaueschingenaii15ii713,STUTTGART,Württembergische Landesbibliothek,Cod. Donaueschingen A.II.15 (II 713),Verg.,11,11,s. XI,Allemagne?,,2,Verg. C. 38 Verg. C. 224.5
 stuttgart-fragm2,STUTTGART,Württembergische Landesbibliothek,Fragm. 2,Ter.,12,12,s. XII,,,1,Ter. C. 91
 stuttgart-hbi2,STUTTGART,Württembergische Landesbibliothek,H.B. I 2,Stat.,11,12,s. XI–s. XII,‘Allemagne’,,1,Stat. C. 104.5
-stuttgart-coddonaueschin,STUTTGART,Württembergische Landesbibliothek,cod. Donaueschin-,Ter.,12,12,s. XII,Allemagne,,2,Ter. C. 12 Ter. C. 90.5
+stuttgart-coddonaueschingenaii20ii603,STUTTGART,Württembergische Landesbibliothek,cod. Donaueschingen A.II.20 (II 603),Ter.,12,12,s. XII,Allemagne,,2,Ter. C. 12 Ter. C. 90.5
 stuttgart-etphilfol47,STUTTGART,"Württembergische Landesbibliothek, Poet",et phil. fol. 47,Hor.,12,12,s. XII,,,1,Hor. C. 186
 stuttgart-oct68,STUTTGART,"Württembergische Landesbibliothek, Theol. et philos",oct. 68,Quint.,12,12,s. XII,Allemagne. [Prov. : Zwiefalten],,1,Quint. C. 42
 selestat-10,SÉLESTAT,Bibliothèque municipale,10,Hor.,10,10,s. X,Allemagne,,1,Hor. B. 184
@@ -2603,7 +2581,7 @@ torino-dyi34,TORINO,Biblioteca Nazionale Universitaria,D.VI.34,Lucan.,12,12,s. X
 torino-ev20fdgd,TORINO,Biblioteca Nazionale,E.V.20-FDG(d + f),Homer.,11,11,s. XI,'France?5 (Brovarone). [Prov. : Staffarda],,1,Homer. C. 19
 torino-iyi2partiellementconserve,TORINO,Biblioteca Nazionale,I.VI.2 (partiellement conservé),Hor.,11,12,s. XI–s. XII,,,1,Hor. C. 187
 torino-kiv3,TORINO,Biblioteca Nazionale,K.IV.3,Apul.,11,11,s. XI,Italie du Sud (écriture b éné vent aine),destroyed,1,Apul. C. 92
-torino-k2iil,TORINO,Biblioteca Nazionale Universitaria,K2.II.l,Lucan.,12,12,s. XII,,,1,Lucan. C. 162
+torino-k2iil,TORINO,Biblioteca Nazionale Universitaria,K2.II.1,Lucan.,12,12,s. XII,,,1,Lucan. C. 162
 torino-varia55,TORINO,Biblioteca del Re,Varia 55,Cic.,12,12,s. XII,'Italie* (Pellegrin),,1,Cic. C. 484
 toronto-ms75,TORONTO,The Bergendal Collection,MS 75,Ser. Samm.,12,12,s. XII,France,,1,Ser. Samm. C. 28.5
 tortosa-100,TORTOSA,Biblioteca Catedralicia,100,Hor.,11,11,s. XI,,,1,Hor. C. 188
@@ -2644,7 +2622,7 @@ trier-fragmsc-verg-c-227-5,TRIER,Stadtbibliothek,Fragm. s. c,Verg.,11,11,s. XI,A
 trier-fragmscaus34720198,TRIER,Stadtbibliothek,Fragm. s. c. [aus 347 /2019 8°],Verg.,10,11,s. X–s. XI,,,1,Verg. Bc. 79.5
 trier-fragmsc,TRIER,Stadtbibliothek,Fragm. s.c,Ov.,10,10,s. X,,,1,Ov. B. 157
 trier-nr6,TRIER,"Bistumsarchiv, Abt. 95",Nr. 6,Cic.,12,12,s. XII,'Allemagne’ (Barker-Benfield),,1,Cic. C. 485.7
-trier-riii61,TRIER,Bibliothek des Bischdflichen Priesterseminars,R.III.61,Sol.,11,11,s. XI,Ouest de l’Allemagne,,1,Sol. C. 91
+trier-riii61,TRIER,Bibliothek des Bischöflichen Priesterseminars,R.III.61,Sol.,11,11,s. XI,Ouest de l’Allemagne,,1,Sol. C. 91
 trier-sc,TRIER,Stadtbibliothek,s. c,Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 165
 trier-tomi,TRIER,"Stadtbibliothek, 2209 (2328)",tom. I,Hor.,11,11,s. XI,"Trêves, St-Maximin (Hoffmann)",,1,Hor. C. 189.3
 troyes-1171,TROYES,Bibliothèque municipale,1171,Ter.,11,11,s. XI,France?,,1,Ter. C. 94.5
@@ -2667,7 +2645,7 @@ uppsala-c928,UPPSALA,Universitetsbiblioteket,C. 928,Cic.,12,12,s. XII,'France ou
 uppsala-c908,UPPSALA,Universitetsbiblioteket,C.908,Liv.,10,10,s. X,"Nord-est de la France : 'St-Amand?’ (Bischoff), 'Niederrhein’ (Lehmann)",,1,Liv. B. 19
 uppsala-c934,UPPSALA,Universitetsbiblioteket,C.934,Sall.,12,12,s. XII,Nord de l’ Italie,,1,Sall. C. 131
 urbana-mca10,URBANA,University of Illinois Library,MCA 10,Sall.,10,10,s. X,Italie,,1,Sall. C. 132
-urbana-mca11,URBANA,"University ol Illinois, World Heritage Museum",MCA. 11,Verg.,11,11,s. XI,Italie : 'etwa Rom5 (Bischoff),,1,Verg. C. 229
+urbana-mca11,URBANA,"University of Illinois, World Heritage Museum",MCA. 11,Verg.,11,11,s. XI,Italie : 'etwa Rom5 (Bischoff),,1,Verg. C. 229
 utrecht-811,UTRECHT,Bibliotheek der Universiteit,811,Cic.,12,13,s. XII–s. XIII,,,1,Cic. C. 494
 valenciennes-174,VALENCIENNES,Bibliothèque municipale,174 (166),Cic.; Gell.,9,9,s. IX,Nord de la France (Bischoff),,2,Cic. B. 652 Gell. B. 22
 valenciennes-178,VALENCIENNES,Bibliothèque municipale,178,Verg.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Verg. B. 230
@@ -2675,7 +2653,7 @@ valenciennes-181,VALENCIENNES,Bibliothèque municipale,181 (173),Floril.; Sen.,1
 valenciennes-220,VALENCIENNES,Bibliothèque municipale,220,Verg.,12,12,s. XII,Ouest de l’Allemagne?,,1,Verg. C. 230.5
 valenciennes-337,VALENCIENNES,Bibliothèque municipale,337,Hyg.,10,10,s. X,Nord de la France,,1,Hyg. B. 32
 valenciennes-384368,VALENCIENNES,Bibliothèque municipale,384 (368),Cens.,9,9,s. IX,Nord-Est de la France,,1,Cens. B. 6.5
-valenciennes-394377u,VALENCIENNES,Bibliothèque municipale,394 (377) -U,Stat.,9,9,s. IX,Nord-est de la France,,1,Stat. Bc. 13
+valenciennes-394377,VALENCIENNES,Bibliothèque municipale,394 (377),Stat.,9,9,s. IX,Nord-est de la France,,1,Stat. Bc. 13
 valenciennes-394377lii,VALENCIENNES,Bibliothèque municipale,394 (377)-lII,Verg.,9,9,s. IX,Nord-est de la France (Bischoff),,1,Verg. Bc. 80
 valenciennes-395,VALENCIENNES,Bibliothèque municipale,395,Hor.,9,9,s. IX,France : 'St-Amand’ (Bischoff),,1,Hor. Bc. 24
 valenciennes-405387,VALENCIENNES,Bibliothèque municipale,405 (387),Mart.,9,9,s. IX,'Allemagne?’ (Bischofî),,1,Mart. B. 36
@@ -2693,7 +2671,6 @@ valenciennes-970711,VALENCIENNES,Bibliothèque municipale,970 (711),Pers.,11,12,
 vatican-archiviodisanpietroh19,VATICAN,Biblioteca Apostolica Vaticana,Archivio di San Pietro H. 19,Ter.,10,11,s. X–s. XI,France ; le ms. a été copié par « lterius » pour une abbaye dédiée à St-Pierre (peut-être…),,1,Ter. B. 96
 vatican-archiviodisanpietroh25,VATICAN,Biblioteca Apostolica Vaticana,Archivio di San Pietro H. 25,Cic.,9,9,s. IX,'Italie* (Bischoff),,1,Cic. B. 496
 vatican-archiviodisanpietroh36,VATICAN,Biblioteca Apostolica Vaticana,Archivio di San Pietro H. 36,Pers.,9,9,s. IX,France : 'Midi de la France?’ (Bischofî),,1,Pers. B. 85
-vatican-beglat1751,VATICAN,Biblioteca Apostolica Vaticana,B eg. lat 1751,Cic.,12,12,s. XII,Italie,,1,Cic. C. 527
 vatican-barblat105,VATICAN,Biblioteca Apostolica Vaticana,Barb. lat 105,Iuv.,12,12,s. XII,Italie,,1,Iuv. C. 121
 vatican-barblat160,VATICAN,Biblioteca Apostolica Vaticana,Barb. lat 160,Apul.; Ser. Samm.,11,11,s. XI,Italie du Sud (l’élément est copié en partie en écriture bénéventaine) : peut-être les… ; Sud de l’Italie (l’élément est copié en partie en écriture bénéventaine) : peut-être les…,,2,Apul. C. 93 Ser. Samm. C. 29
 vatican-barblat20,VATICAN,Biblioteca Apostolica Vaticana,Barb. lat 20,Cic.; Quint.,12,12,s. XII,France,,3,Cic. C. 497 Cic. C. 498 Quint. C. 43
@@ -2711,7 +2688,6 @@ vatican-chigihv165,VATICAN,Biblioteca Apostolica Vaticana,Chigi H. V. 165,Hor.,1
 vatican-chigihvi179,VATICAN,Biblioteca Apostolica Vaticana,Chigi H. VI. 179,Cic.,11,12,s. XI–s. XII,Italie,,1,Cic. C. 503
 vatican-chigihvi209,VATICAN,Biblioteca Apostolica Vaticana,Chigi H. VI. 209,Stat.,12,12,s. XII,France?,,1,Stat. C. 110
 vatican-chigihvi178,VATICAN,Biblioteca Apostolica Vaticana,Chigi H.VI.178,Caes.,12,12,s. XII,France,,1,Caes. C. 27
-vatican-eeglat1504,VATICAN,Biblioteca Apostolica Vaticana,Eeg. lat 1504,Vitr.,10,11,s. X–s. XI,"France : 'Reims, St-Thierry’ (Bischofï, cit. MCLBV). [Prov. : Reims…",,1,Vitr. B. 17
 vatican-ottoblat1031,VATICAN,Biblioteca Apostolica Vaticana,Ottob. lat 1031,Iuv.; Sen.; Ter.,11,11,s. XI,Allemagne,,3,Iuv. Cc. 10 Sen. C. 224 Ter. C. 97
 vatican-ottoblat1210,VATICAN,Biblioteca Apostolica Vaticana,Ottob. lat 1210,Lucan.,11,12,s. XI–s. XII,"Espagne ; les f. a 41 r°-124 v° sont copiés en écriture visigothique, le reste du ms. en…",,1,Lucan. C. 169
 vatican-ottoblat1354,VATICAN,Biblioteca Apostolica Vaticana,Ottob. lat 1354,Floril.; Hor.; Iuv.; Lucan.; Ov.; Pers.; Sen.; Stat.; Verg.,11,11,s. XI,Italie,,9,Hor. C. 195 Iuv. C. 122 Lucan. C. 170 Ov. C. 159 Pers. C. 86 Sen. C. 225 Stat. C. 111 Verg. C. 232 Floril. C. 62
@@ -2756,7 +2732,7 @@ vatican-palatlat1577,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1577,Pli
 vatican-palatlat1588,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1588,Cens.; Cic.,9,9,s. IX,Allemagne : Lorsch (Bischoff),,2,Cens. B. 7 Cic. Bc. 36
 vatican-palatlat1620,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1620,Ter.,12,12,s. XII,Italie ou Allemagne,,1,Ter. C. 99
 vatican-palatlat1631,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1631,Verg.,11,11,s. XI,Allemagne ; Probablement l’Italie,,2,Verg. A. 6 Verg. C. 236.5
-vatican-palatlat1645l,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1645-L,Verg.,12,13,s. XII–s. XIII,Allemagne,,1,Verg. Cc. 82
+vatican-palatlat1645,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1645,Verg.,12,13,s. XII–s. XIII,Allemagne,,1,Verg. Cc. 82
 vatican-palatlat1646,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1646,Verg.,11,11,s. XI,Allemagne,,1,Verg. Cc. 83
 vatican-palatlat1655,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1655,Hor.,12,13,s. XII–s. XIII,Allemagne,,1,Hor. C. 199
 vatican-palatlat1657,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 1657,Hor.,12,12,s. XII,,,1,Hor. C. 200
@@ -2785,9 +2761,7 @@ vatican-palatlat920,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 920,Sen.,
 vatican-palatlat927,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 927,Iustin.,12,12,s. XII,"Italie : Vérone (Giuliano) ; au f. 3 r°, il y a un poème sur le",,1,Iustin. C. 37
 vatican-palatlat957,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 957,Apul.; Cic.; Floril.; Gell.; Plin. Min.; Sen.,12,12,s. XII,France,,6,Apul. C. 35 Cic. C. 509 Gell. C. 23 Plin. Min. C. 11 Sen. C. 229 Floril. C. 64
 vatican-palatlat973,VATICAN,Biblioteca Apostolica Vaticana,Palat. lat. 973,Caes.,9,9,s. IX,Nord-est de la France (Bischofï),,1,Caes. B. 33
-vatican-reglat1634,VATICAN,Biblioteca Apostolica Vaticana,R eg. lat 1634,Lucan.,11,12,s. XI–s. XII,France,,1,Lucan. C. 181
-vatican-reglat598vih,VATICAN,Biblioteca Apostolica Vaticana,R eg. lat 598-YÏII,Floril.; Hor.; Iuv.; Pers.; Verg.,9,9,s. IX,"France ; d’après Bignami-Odier, le florilège au f. 42 r° aurait été copié par Florus de…",,5,Hor. B. 203 Iuv. B. 126 Pers. B. 90 Verg. B. 239 Floril. B. 67
-vatican-reglat10o4,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 10O4,Plin.,12,12,s. XII,France (Midi?),,1,Plin. C. 78
+vatican-reglat10o4,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1004,Plin.,12,12,s. XII,France (Midi?),,1,Plin. C. 78
 vatican-reglat119,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 119,Cic.; Floril.; Sen.,12,12,s. XII,France,,3,Cic. C. 517 Sen. C. 235 Floril. C. 65
 vatican-reglat1207,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1207,Hyg.,11,11,s. XI,Allemagne? ('France?5 : Pellegrin dans MCLBV),,1,Hyg. C. 35
 vatican-reglat123,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 123,Cic.; Hyg.; Plin.,11,11,s. XI,"Espagne, peut-être Ripoll",,3,Cic. C. 655 Hyg. C. 34 Plin. C. 76
@@ -2807,6 +2781,7 @@ vatican-reglat1439,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1439,Cic.,12,
 vatican-reglat147,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 147,Sen.,12,12,s. XII,France,,1,Sen. C. 236
 vatican-reglat1484,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1484,Verg.,9,9,s. IX,France : 'Tours’ (Rand),,1,Verg. Bc. 86
 vatican-reglat1495,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1495,Verg.,10,11,s. X–s. XI,Est de la France ; Ouest de l’Allemagne?,,2,Verg. B. 241 Verg. C. 242
+vatican-eeglat1504,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1504,Vitr.,10,11,s. X–s. XI,"France : 'Reims, St-Thierry’ (Bischofï, cit. MCLBV). [Prov. : Reims…",,1,Vitr. B. 17
 vatican-reglat1529,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1529,Sen.,9,9,s. IX,Nord de l’Italie,,1,Sen. B. 244
 vatican-reglat1535,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1535,Hor.,9,9,s. IX,"France : Auxerre (Bischoff, cit. Leonardi et Pellegrin)",,1,Hor. B. 206
 vatican-reglat1536,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1536,Verg.,12,12,s. XII,France,,1,Verg. C. 243
@@ -2815,7 +2790,7 @@ vatican-reglat1544,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1544,Sen.,12,
 vatican-reglat1547,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1547,Cic.,12,12,s. XII,France,,1,Cic. C. 524
 vatican-reglat1554,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1554,Lucan.,12,12,s. XII,Italie?,,1,Lucan. C. 180
 vatican-reglat1560,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1560,Cato Min.; Pers.,10,10,s. X,France ; France : 'peut-être Fleury-sur-Loire ou St-Germain d’Auxerre’,,3,Cato Min. Bc. 7 Pers. Bc. 19 Pers. B. 93
-vatican-reglat15601,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1560-1 + IV,Cato Min.,10,10,s. X,France,,1,Cato Min. B. 63
+vatican-reglat15601,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1560-I + IV,Cato Min.,10,10,s. X,France,,1,Cato Min. B. 63
 vatican-reglat1561,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1561,Cato,12,12,s. XII,France,,1,Cato C. 5
 vatican-reglat1562,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1562,Pers.,10,10,s. X,"Allemagne ('Suisse, peut-être St-Gall’, Pellegrin dans MCLBV)",,1,Pers. B. 94
 vatican-reglat1563,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1563,Verg.,12,12,s. XII,France?,,1,Verg. C. 244
@@ -2826,6 +2801,7 @@ vatican-reglat1587,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1587,Cic.; Fl
 vatican-reglat1595,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1595,Hor.; Lucan.,11,14,s. XI–s. XIV,France,,2,Hor. C. 207 Lucan. Cc. 25
 vatican-reglat1616,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1616,Phaedr.,9,10,s. IX–s. X,France,,1,Phaedr. B. 2
 vatican-reglat1625,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1625,Apul.; Verg.,9,13,s. IX–s. XIII,France ; France : ‘peut-être Fleury-sur-Loire’ (Pellegrin dans MCLBV) ; Italie?,,5,Apul. C. 42 Verg. Bc. 87 Verg. Bc. 88 Verg. Bc. 89 Verg. B. 245
+vatican-reglat1634,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1634,Lucan.,11,12,s. XI–s. XII,France,,1,Lucan. C. 181
 vatican-reglat1646,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1646,Gell.,,,,France,,1,Gell. C. 25
 vatican-reglat1658,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1658,Sol.,12,12,s. XII,"Allemagne ('France’, MCLBV)",,1,Sol. C. 93
 vatican-reglat166,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 166,Cato Min.,11,11,s. XI,France : 'probablement Fleury-sur-Loire’ (Pellegrin dans MCLBV),,1,Cato Min. C. 56
@@ -2841,6 +2817,7 @@ vatican-reglat1703,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1703,Hor.,9,9
 vatican-reglat1709,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1709,Ov.,11,11,s. XI,France,,1,Ov. C. 167
 vatican-reglat1719,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1719,Cato Min.; Verg.,10,11,s. X–s. XI,France,,2,Cato Min. B. 65 Verg. B. 249
 vatican-reglat1729,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1729,Hor.,12,13,s. XII–s. XIII,Midi de la France?,,1,Hor. C. 213
+vatican-beglat1751,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1751,Cic.,12,12,s. XII,Italie,,1,Cic. C. 527
 vatican-reglat1757,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1757,Hor.,12,12,s. XII,France?,,1,Hor. C. 214
 vatican-reglat1762,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1762,Cens.; Cic.; Floril.; Publil.; Sall.,9,9,s. IX,"France : Corbie, St-Pierre ; le Collectaneum a été compilé et copié par Hadoard, custos…",,5,Cens. B. 7.5 Cic. B. 528 Publil. B. 18 Sall. B. 146 Floril. B. 70
 vatican-reglat1780,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 1780,Hor.,12,13,s. XII–s. XIII,France?,,1,Hor. C. 215
@@ -2869,6 +2846,7 @@ vatican-reglat411,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 411,Cic.,9,9,s
 vatican-reglat479,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 479,Cato Min.,9,9,s. IX,France,,1,Cato Min. B. 59
 vatican-reglat571,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 571,Sall.,11,12,s. XI–s. XII,France?,,1,Sall. C. 141
 vatican-reglat597,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 597,Gell.,9,9,s. IX,France : 'Auxerre* (Survie),,1,Gell. B. 24
+vatican-reglat598,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 598,Floril.; Hor.; Iuv.; Pers.; Verg.,9,9,s. IX,"France ; d’après Bignami-Odier, le florilège au f. 42 r° aurait été copié par Florus de…",,5,Hor. B. 203 Iuv. B. 126 Pers. B. 90 Verg. B. 239 Floril. B. 67
 vatican-reglat686,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 686,Sall.,12,12,s. XII,'Flandre’ [MCLBV),,1,Sall. C. 142
 vatican-reglat762,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 762,Liv.,,,,"France : Tours, St-Martin",,1,Liv. A. 2
 vatican-reglat814,VATICAN,Biblioteca Apostolica Vaticana,Reg. lat 814,Sall.,11,12,s. XI–s. XII,"Allemagne? ('France’, MCLBV)",,1,Sall. C. 143
@@ -2906,6 +2884,7 @@ vatican-vatlat1511,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1511,Verg.,9,
 vatican-vatlat1512,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1512,Verg.,,,,France : Luxeuil,,1,Verg. Ac. 4
 vatican-vatlat1546,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1546,Cic.,11,12,s. XI–s. XII,Italie,,1,Cic. C. 530
 vatican-vatlat1547,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1547,Cic.,12,12,s. XII,Italie,,1,Cic. C. 531
+vatican-vatlati548,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1548,Cic.,12,12,s. XII,Italie,,1,Cic. C. 532
 vatican-vatlat1570,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1570,Verg.,9,10,s. IX–s. X,France : Flavigny,,1,Verg. B. 256
 vatican-vatlat1573,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1573,Verg.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine),,1,Verg. C. 257
 vatican-vatlat1574,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 1574,Verg.,12,12,s. XII,Allemagne ou Italie,,1,Verg. C. 258
@@ -3031,7 +3010,6 @@ vatican-vatlat645,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 645,Plin.,9,9,
 vatican-vatlat6828,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 6828,Verg.,12,12,s. XII,France (ou Italie)?,,1,Verg. C. 267
 vatican-vatlat8591,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 8591,Cic.,11,11,s. XI,,,1,Cic. C. 550
 vatican-vatlat9991,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat 9991,Cic.; Ov.; Sall.; Verg.,12,12,s. XII,Allemagne ; France?,,4,Cic. C. 551 Ov. C. 179 Sall. C. 160 Verg. C. 268
-vatican-vatlati548,VATICAN,Biblioteca Apostolica Vaticana,Vat. lat I548,Cic.,12,12,s. XII,Italie,,1,Cic. C. 532
 vendome-127,VENDÔME,Bibliothèque municipale,127,Sen.,11,11,s. XI,France,,1,Sen. C. 253
 vendome-132,VENDÔME,Bibliothèque municipale,132,Sen.,12,12,s. XII,France,,1,Sen. C. 254
 venezia-zl270coll1573,VENEZIA,Biblioteca Marciana,Z. L. 270 (coll. 1573),Sen.,9,9,s. IX,"Ouest de l’Allemagne ou l’est de la France ('zwischen Ost und West’, Bischofï) ; gloses…",,1,Sen. B. 255
@@ -3046,29 +3024,29 @@ venezia-n103coll3364,VENEZIA,"Biblioteca Marciana, Cl. 10",n° 103 (coll. 3364),
 venezia-n1153306,VENEZIA,"Biblioteca Marciana, Cl. 10",n° 115 (3306),Sol.; Verg.,9,10,s. IX–s. X,Italie?,,2,Sol. B. 97 Verg. Bc. 95
 venezia-n148coll4512,VENEZIA,"Biblioteca Marciana, Cl. 12",n° 148 (coll. 4512),Verg.,12,12,s. XII,,,1,Verg. C. 271
 venezia-n198coll3251,VENEZIA,"Biblioteca Marciana, Cl. 10",n° 198 (coll. 3251),Dares,11,12,s. XI–s. XII,Italie,,1,Dares C. 45
-venezia-n239coll2768,VENEZIA,"Biblioteca Marciana, Cl. 6",n° 239 (coll. 2768),Cic.,12,12,s. XII,France,,1,Cic. C. 555
+venezia-n239coll2758,VENEZIA,"Biblioteca Marciana, Cl. 6",n° 239 (coll. 2758),Cic.,12,12,s. XII,France,,1,Cic. C. 555
 vercelli-177,VERCELLI,Archivio Capitolare,177,Iustin.,10,10,s. X,Italie : 'Vercelli?’ (Rühl),,1,Iustin. B. 38
 vercelli-ccxiv214,VERCELLI,Biblioteca Capitolare,CCXIV (214),Cens.,10,10,s. X,Italie ?,,1,Cens. B. 8.5
-verona-clxih150,VERONA,Biblioteca Capitolare,CLXIH (150),Cato Min.,,,,"Italie : Vérone (Bischoff, Panorama der Handschriftenüberlieferung, 1965, p. 249, n. 126)",,1,Cato Min. A. 2
-verona-clxxd,VERONA,Biblioteca Capitolare,CLXXD,Verg.,12,13,s. XII–s. XIII,Italie,,1,Verg. C. 271.5
+verona-clxih150,VERONA,Biblioteca Capitolare,CLXIII (150),Cato Min.,,,,"Italie : Vérone (Bischoff, Panorama der Handschriftenüberlieferung, 1965, p. 249, n. 126)",,1,Cato Min. A. 2
+verona-clxxia,VERONA,Biblioteca Capitolare,CLXXIª,Verg.,12,13,s. XII–s. XIII,Italie,,1,Verg. C. 271.5
 vic-197,VIC,Archivo Capitular,197,Verg.,11,11,s. XI,Espagne?,,1,Verg. C. 272
 vorau-170,VORAU,Stiftsbibliothek,170,Sen.,12,12,s. XII,Autriche : 'Seckau?’ (Fank),,1,Sen. C. 257
 vorau-189,VORAU,Stiftsbibliothek,189,Lucan.,12,12,s. XII,Autriche (Buberl dans Beschreibendes Verzeichnis),,1,Lucan. C. 193
 vorau-277,VORAU,Stiftsbibliothek,277,Cic.; Sen.; Sol.,12,12,s. XII,"Autriche : le ms. a été copié probablement à Seckau ou à Salzbourg, à la commande de",,3,Cic. C. 558 Sen. C. 258 Sol. C. 98
 vorau-33,VORAU,Stiftsbibliothek,33,Cato Min.; Cic.; Floril.; Hor.; Iuv.; Lucan.; Ov.; Sen.; Ter.; Verg.,12,12,s. XII,"Autriche ; d’après Fank, l’élément aurait été copié par Bernard Ier, prévôt de Vorau…",,10,Cato Min. C. 67 Cic. C. 557 Hor. C. 232 Iuv. C. 140 Lucan. C. 192 Ov. C. 182 Sen. C. 256 Ter. C. 108 Verg. C. 273 Floril. C. 73
-vorau-412xih,VORAU,Stiftsbibliothek,412-XIH,Publil.,12,12,s. XII,Autriche ; Autriche?,,2,Publil. C. 19 Publil. C. 20
+vorau-412,VORAU,Stiftsbibliothek,412,Publil.,12,12,s. XII,Autriche ; Autriche?,,2,Publil. C. 19 Publil. C. 20
 waidhofenanderthaya-invnr,WAIDHOFEN AN DER THAYA,Stadtarchiv,Inv.-Nr,Verg.,11,11,s. XI,France ?,,1,Verg. C. 273.5
 weimar-q94,WEIMAR,Herzogin Anna Amalia Bibliothek,Q. 94,Cic.,12,12,s. XII,France,,1,Cic. C. 558.5
 weimar-q95,WEIMAR,Herzogin Anna Amalia Bibliothek,Q. 95,Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 161.5
 weinheim-sc,WEINHEIM,Sammlung E. Fischer,s. c.,Iustin.,8,8,s. VIII,Angleterre : probablement la Northumbrie,lost,1,Iustin. A. 1
-wien,WIEN,Nachlass Hans Oellachers (f 1949),,Stat.,10,11,s. X–s. XI,"Autriche. [Prov. : Salzbourg, St-Pierre ?]",,1,Stat. Cc. 16
+wien,WIEN,Nachlass Hans Oellachers († 1949),,Stat.,10,11,s. X–s. XI,"Autriche. [Prov. : Salzbourg, St-Pierre ?]",,1,Stat. Cc. 16
 wien-1a,WIEN,Österreichische Nationalbibliothek,1 a,Plin.,,,,Italie : probablement le sud de l’Italie,,1,Plin. A. 6
 wien-1019,WIEN,Österreichische Nationalbibliothek,1019,Sen.; Sol.,12,12,s. XII,Angleterre : 'peut-être Cantorbéry d’après l’écriture et les couleurs des rubriques’ (Har¬…),,2,Sen. C. 267 Sol. C. 100
 wien-107,WIEN,Österreichische Nationalbibliothek,107,Iuv.; Lucr.,9,9,s. IX,"Plutôt le nord de l’Italie (Bischoff) (Bischoff, Lorsch im Spiegel seiner Hss., 1974, p.…)",,2,Iuv. B. 141 Lucr. B. 15
 wien-116,WIEN,Österreichische Nationalbibliothek,116,Cic.,10,10,s. X,Allemagne ou Autriche,,1,Cic. B. 560
+wien-123,WIEN,Österreichische Nationalbibliothek,123,Sen.,12,12,s. XII,Allemagne,,1,Sen. C. 260
 wien-12525,WIEN,Österreichische Nationalbibliothek,12525,Cic.,9,9,s. IX,'Italie?’ (Bischoff pour p),,1,Cic. B. 572
 wien-12600,WIEN,Österreichische Nationalbibliothek,12600,Plin.,12,12,s. XII,"Allemagne : 'Prüfening’, en partie copié sous la direction de Wolfger de Prüfening (avant…)",,1,Plin. C. 83
-wien-128,WIEN,Österreichische Nationalbibliothek,128,Sen.,12,12,s. XII,Allemagne,,1,Sen. C. 260
 wien-130,WIEN,Österreichische Nationalbibliothek,130,Lucan.,12,13,s. XII–s. XIII,Ouest de l’Allemagne?,,1,Lucan. Cc. 26
 wien-131,WIEN,Österreichische Nationalbibliothek,131,Iuv.; Pers.,10,10,s. X,'Région rhénane : peut-être Leichenau’ (Hermann),,2,Iuv. B. 142 Pers. B. 101
 wien-134,WIEN,Österreichische Nationalbibliothek,134,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 275
@@ -3116,11 +3094,10 @@ wien-311,WIEN,Österreichische Nationalbibliothek,311,Apul.,12,12,s. XII,,,1,Apu
 wien-387,WIEN,Österreichische Nationalbibliothek,387,Plin.,9,9,s. IX,Autriche : Salzbourg,,1,Plin. B. 82
 wien-492,WIEN,Österreichische Nationalbibliothek,492,Curt.,10,10,s. X,,,1,Curt. B. 15
 wien-51,WIEN,Österreichische Nationalbibliothek,51,Cens.; Cic.; Hyg.,12,12,s. XII,Allemagne du Sud,,3,Cens. C. 9 Cic. C. 559 Hyg. C. 37
-wien-645,WIEN,"Österreichische Nationalbibliothek, 85-11 (II 213-214",645-,Ter.,,,,,,1,Ter. C. 198
 wien-751,WIEN,Österreichische Nationalbibliothek,751,Sen.,10,10,s. X,Allemagne : 'Ouest de l’Allemagne’ (Hermann dans Beschreibendes Verzeichnis)…,,1,Sen. B. 264
 wien-806,WIEN,Österreichische Nationalbibliothek,806,Ter.; Verg.,11,12,s. XI–s. XII,Allemagne ; Allemagne ou Autriche,,2,Ter. C. 110.5 Verg. C. 276.5
 wien-81,WIEN,Österreichische Nationalbibliothek,81*,Verg.,10,10,s. X,Allemagne ou Autriche,,1,Verg. B. 274
-wien-85,WIEN,Österreichische Nationalbibliothek,85,Pers.; Ter.,11,11,s. XI,Allemagne : 'Südwestdeutsche Arbeit St. Gallener und Reichenauer Arbeiten verwandt’,,2,Pers. C. 100 Ter. C. 109
+wien-85,WIEN,Österreichische Nationalbibliothek,85,Pers.; Ter.,11,11,s. XI,Allemagne : 'Südwestdeutsche Arbeit St. Gallener und Reichenauer Arbeiten verwandt’,,3,Pers. C. 100 Ter. C. 109 Ter. C. 198
 wien-885,WIEN,Österreichische Nationalbibliothek,885,Cato Min.; Ov.,12,13,s. XII–s. XIII,Autriche,,2,Cato Min. C. 67.5 Ov. C. 182.5
 wien-89,WIEN,Österreichische Nationalbibliothek,89,Cic.,9,9,s. IX,Autriche : 'probablement Salzbourg’ (Hermann),,1,Cic. B. 738
 wien-891,WIEN,Österreichische Nationalbibliothek,891,Sol.,10,10,s. X,Italie : 'Aquilée’ (Hermann),,1,Sol. B. 99
@@ -3130,11 +3107,11 @@ wien-967,WIEN,Österreichische Nationalbibliothek,967,Sen.,12,13,s. XII–s. XII
 wien-969,WIEN,Österreichische Nationalbibliothek,969,Cato Min.; Sen.,9,9,s. IX,'Ouest de l’Allemagne’ (Bischofï),,2,Cato Min. B. 68 Sen. B. 266
 wien-sernova9364,WIEN,Österreichische Nationalbibliothek,Ser. nova 9364,Cic.,11,11,s. XI,'Sud de l'Allemagne ou Autriche',,1,Cic. C. 572.5
 wien-sernova9365,WIEN,Österreichische Nationalbibliothek,Ser. nova 9365,Cic.,12,12,s. XII,'Sud de l'Allemagne ou Autriche',,1,Cic. C. 572.6
+wien-seriesnoya107,WIEN,Österreichische Nationalbibliothek,Series nova 107,Ov.,11,11,s. XI,Allemagne ou Autriche. [Prov. : Mondsee],,1,Ov. C. 183
 wien-seriesnova229,WIEN,Österreichische Nationalbibliothek,Series nova 229,Sall.,12,12,s. XII,Italie?,,1,Sall. C. 164
 wien-seriesnova366,WIEN,Österreichische Nationalbibliothek,Series nova 366,Ter.,11,11,s. XI,,,1,Ter. C. 111
 wien-seriesnova367,WIEN,Österreichische Nationalbibliothek,Series nova 367,Ter.,12,12,s. XII,Allemagne ou Autriche,,1,Ter. C. 112
-wien-seriesnoya107,WIEN,Österreichische Nationalbibliothek,Series noya 107,Ov.,11,11,s. XI,Allemagne ou Autriche. [Prov. : Mondsee],,1,Ov. C. 183
-wien-seriesnoya4647,WIEN,Österreichische Nationalbibliothek,Series noya 4647,Hor.,11,11,s. XI,,,1,Hor. C. 237
+wien-seriesnoya4647,WIEN,Österreichische Nationalbibliothek,Series nova 4647,Hor.,11,11,s. XI,,,1,Hor. C. 237
 wolfenbuttel-103aug42997,WOLFENBÜTTEL,Herzog-August Bibliothek,10.3. Aug. 4° (2997),Cic.,10,10,s. X,Allemagne?,,1,Cic. B. 739
 wolfenbuttel-126aug43017,WOLFENBÜTTEL,Herzog-August Bibliothek,12.6. Aug. 4° (3017),Sen.,12,12,s. XII,Allemagne,,1,Sen. C. 269
 wolfenbuttel-132gudlat4436,WOLFENBÜTTEL,Herzog-August Bibliothek,132 Gud. lat. (4436),Vitr.,9,9,s. IX,"Allemagne : Corvey? (en partie copié par un scribe de Corbie, Bischofï, cit. Leonardi)",,2,Vitr. B. 21 Vitr. Bc. 21
@@ -3173,8 +3150,7 @@ wolfenbuttel-4048415novi,WOLFENBÜTTEL,Herzog-August Bibliothek,404.8.4 (15) Nov
 wolfenbuttel-411aug22501,WOLFENBÜTTEL,Herzog-August Bibliothek,41.1. Aug. 2° (2501),Lucan.,11,12,s. XI–s. XII,Allemagne,,1,Lucan. C. 198
 wolfenbuttel-43helmst48,WOLFENBÜTTEL,Herzog-August Bibliothek,43 Helmst. (48),Liv.,12,12,s. XII,Allemagne,,1,Liv. C. 21
 wolfenbuttel-490helmst527,WOLFENBÜTTEL,Herzog-August Bibliothek,490 Helmst. (527),Lucan.,12,12,s. XII,Allemagne,,1,Lucan. C. 197
-wolfenbuttel-504aug43532to,WOLFENBÜTTEL,Herzog-August Bibliothek,50.4 Aug. 4° (3532) -TO,Hor.,12,12,s. XII,Allemagne?,,1,Hor. C. 238
-wolfenbuttel-504aug43532,WOLFENBÜTTEL,Herzog-August Bibliothek,50.4. Aug. 4° (3532),Sall.,12,12,s. XII,Allemagne,,1,Sall. C. 165
+wolfenbuttel-504aug43532,WOLFENBÜTTEL,Herzog-August Bibliothek,50.4. Aug. 4° (3532),Hor.; Sall.,12,12,s. XII,Allemagne ; Allemagne?,,2,Hor. C. 238 Sall. C. 165
 wolfenbuttel-5112aug43552,WOLFENBÜTTEL,Herzog-August Bibliothek,51.12.Aug. 4°(3552),Cic.; Sall.,12,12,s. XII,Allemagne,,2,Cic. C. 574 Sall. C. 166
 wolfenbuttel-625aug43661,WOLFENBÜTTEL,Herzog-August Bibliothek,52.5 Aug. 4° (3561),Lucan.,11,11,s. XI,Sud de l’Italie (écriture bénéventaine),,1,Lucan. C. 199
 wolfenbuttel-54gudlat4358,WOLFENBÜTTEL,Herzog-August Bibliothek,54 Gud. lat. (4358),Stat.,11,11,s. XI,Allemagne?,,1,Stat. C. 125
@@ -3192,26 +3168,26 @@ wolfenbuttel-9novi,WOLFENBÜTTEL,"Herzog-August Bibliothek, 404.1 (1",9) Novi,Ov
 wolfenbuttel-91weissenburg,WOLFENBÜTTEL,Herzog-August Bibliothek,91 Weissenburg,Verg.,9,9,s. IX,Allemagne,,1,Verg. B. 279
 worcester-q8,WORCESTER,Cathedral Library,Q. 8,Stat.,10,11,s. X–s. XI,Angleterre,,1,Stat. B. 128
 worcester-n22,WORCESTER,"Cathedral Library, Add. 67",n. 22,Cic.,12,12,s. XII,,,1,Cic. C. 579
-wroclaw-d3f19,WROCLAW,Biblioteka Uniwersytecka,D3.F.19,Apul.,9,9,s. IX,"Est de la France ou ouest de l’Allemagne : probablement Metz (Bischofï, cit. Beccaria)",,1,Apul. B. 94
+wroclaw-iiif19,WROCLAW,Biblioteka Uniwersytecka,III.F.19,Apul.,9,9,s. IX,"Est de la France ou ouest de l’Allemagne : probablement Metz (Bischofï, cit. Beccaria)",,1,Apul. B. 94
 wroclaw-ivqll,WROCLAW,Biblioteka Uniwersytecka,IV.Q.11,Hyg.,12,12,s. XII,France (Viré),,1,Hyg. C. 40
 wroclaw-r69,WROCLAW,Biblioteka Uniwersytecka,R. 69,Cic.,12,12,s. XII,Allemagne,,1,Cic. C. 580
 wroclaw-rehd104,WROCLAW,Biblioteka Uniwersytecka,Rehd. 104,Lucan.,11,12,s. XI–s. XII,France?,,2,Lucan. C. 201 Lucan. C. 202
 wroclaw-rehd135,WROCLAW,Biblioteka Uniwersytecka,Rehd. 135,Dares; Verg.,12,12,s. XII,Allemagne ?,,2,Dares C. 47 Verg. C. 283.5
+wroclaw-relui136,WROCLAW,Biblioteka Uniwersytecka,Rehd. 136,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 284
 wroclaw-rehd140,WROCLAW,Biblioteka Uniwersytecka,Rehd. 140,Hor.,12,13,s. XII–s. XIII,,destroyed,1,Hor. Cc. 28
 wroclaw-rehd436,WROCLAW,Biblioteka Uniwersytecka,Rehd. 436,Cic.,12,12,s. XII,Allemagne (ou Autriche),,1,Cic. C. 580.5
-wroclaw-relui136,WROCLAW,Biblioteka Uniwersytecka,Relui. 136,Verg.,12,12,s. XII,Allemagne,,1,Verg. C. 284
 wurzburg-fragmsc,WÜRZBURG,Universitätsbibliothek,Fragm. s. c.,Cic.,11,11,s. XI,Wurtzbourg (Hoffmann),,1,Cic. C. 585
 wurzburg-mpmisef1,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 1,Cic.,10,10,s. X,Suisse : peut-être St-Gall (Bischofî),,1,Cic. B. 581
 wurzburg-mpmisef2,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 2,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischofî & Hoffmann)",,1,Cic. B. 582
 wurzburg-mpmisef27,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 27,Lucan.,11,11,s. XI,,,1,Lucan. C. 203
 wurzburg-mpmisef3,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 3,Cic.,9,9,s. IX,"Allemagne : Wurtzbourg, cathédrale (Bischoff & Hoffmann)",,1,Cic. B. 583
 wurzburg-mpmisef37,WÜRZBURG,Universitätsbibliothek,M. p. misc. f. 37,Cic.,12,12,s. XII,'Allemagne?' (Thurn),,1,Cic. C. 583.5
-wurzburg-mpmiseo1,WÜRZBURG,Universitätsbibliothek,M. p. mise. o. 1,Verg.,,,,Allemagne?,,1,Verg. B. 285
+wurzburg-mpmiseo1,WÜRZBURG,Universitätsbibliothek,M. p. misc. o. 1,Verg.,,,,Allemagne?,,1,Verg. B. 285
 wurzburg-mpthf185,WÜRZBURG,Universitätsbibliothek,M. p. th. f. 185,Cic.,9,9,s. IX,France (Bischoff),,1,Cic. B. 584
 wurzburg-mpthq16,WÜRZBURG,Universitätsbibliothek,M. p. th. q. 16,Sen.,11,12,s. XI–s. XII,Allemagne,,1,Sen. C. 272
-wurzburg-mpthql7,WÜRZBURG,Universitätsbibliothek,M.p.th.q.l7,Stat.,11,11,s. XI,,destroyed,1,Stat. Cc. 17
-wurzburg-manuskriptensammlung176,WÜRZBURG,Staatsarchiv,Manuskriptensammlung 176-,Verg.,9,9,s. IX,Fulda,,1,Verg. Bc. 98
-wurzburg-se,WÜRZBURG,"Universitätsbibliothek, Fragmentensamml.",s. e,Curt.,9,9,s. IX,Allemagne : Fulda,,1,Curt. B. 17
+wurzburg-mpthql7,WÜRZBURG,Universitätsbibliothek,M.p.th.q.17,Stat.,11,11,s. XI,,destroyed,1,Stat. Cc. 17
+wurzburg-manuskriptensammlung176,WÜRZBURG,Staatsarchiv,Manuskriptensammlung 176,Verg.,9,9,s. IX,Fulda,,1,Verg. Bc. 98
+wurzburg-se,WÜRZBURG,"Universitätsbibliothek, Fragmentensamml.",s. c,Curt.,9,9,s. IX,Allemagne : Fulda,,1,Curt. B. 17
 york-xvim6,YORK,Minster Library,XVI.M.6,Cic.,12,12,s. XII,Angleterre?,,1,Cic. C. 586
 york-xvim7,YORK,Minster Library,XVI.M.7,Cic.,12,12,s. XII,Angleterre,,1,Cic. Cc. 42
 york-xyin4,YORK,Minster Library,XVI.N.4,Cic.,12,12,s. XII,Angleterre?,,1,Cic. C. 586.5
@@ -3230,8 +3206,8 @@ zurich-c58,ZÜRICH,Zentralbibliothek,C.58,Cato Min.; Floril.; Hor.; Ov.; Pers.,1
 zurich-carc122,ZÜRICH,Zentralbibliothek,Car. C. 122,Plin.,10,10,s. X,Sud de l’Allemagne ou Suisse,,1,Plin. B. 85
 zurich-carc143a,ZÜRICH,Zentralbibliothek,Car. C. 143 a,Sall.,11,11,s. XI,Allemagne ou Suisse,,1,Sall. C. 170
 zurich-carc154,ZÜRICH,Zentralbibliothek,Car. C. 154,Hor.,10,10,s. X,,,2,Hor. B. 241 Hor. B. 242
-zurich-rheinan127,ZÜRICH,Zentralbibliothek,Rheinan 127,Cic.,11,12,s. XI–s. XII,,,2,Cic. C. 589 Cic. C. 590
 zurich-rheinau126,ZÜRICH,Zentralbibliothek,Rheinau 126,Cic.,12,12,s. XII,Suisse ou Italie,,1,Cic. C. 588
+zurich-rheinan127,ZÜRICH,Zentralbibliothek,Rheinau 127,Cic.,11,12,s. XI–s. XII,,,2,Cic. C. 589 Cic. C. 590
 zurich-rheinau46,ZÜRICH,Zentralbibliothek,Rheinau 46,Ov.,12,12,s. XII,Allemagne ou Suisse,,1,Ov. C. 189
 zurich-rheinau53,ZÜRICH,Zentralbibliothek,Rheinau 53,Ov.; Stat.,12,12,s. XII,Allemagne ou Suisse,,2,Ov. Cc. 32 Stat. C. 130
 zurich-rheinau76,ZÜRICH,Zentralbibliothek,Rheinau 76,Hor.,12,12,s. XII,Allemagne,,1,Hor. Cc. 29
@@ -3239,7 +3215,7 @@ zurich-rheinau86,ZÜRICH,Zentralbibliothek,Rheinau 86,Sall.,12,12,s. XII,Allemag
 zurich-rheinau95,ZÜRICH,Zentralbibliothek,Rheinau 95,Curt.; Sen.,10,10,s. X,Allemagne-Suisse,,2,Curt. B. 18 Sen. B. 274
 zurich-zxiv14,ZÜRICH,Zentralbibliothek,Z.XIV.14,Dict.,9,9,s. IX,France : 'Tours’ (Bischoff),,1,Dict. B. 12
 epinal-74,ÉPINAL,Bibliothèque municipale,74,Cato Min.,10,10,s. X,France. [Prov. : Moyenmoutier],,1,Cato Min. B. 14
-evreux-lat54l,ÉVREUX,Bibliothèque municipale,lat. 54-L,Sen.,12,13,s. XII–s. XIII,France. [Prov. : Lyre],,1,Sen. C. 60
+evreux-lat54,ÉVREUX,Bibliothèque municipale,lat. 54,Sen.,12,13,s. XII–s. XIII,France. [Prov. : Lyre],,1,Sen. C. 60
 evreux-lat9,ÉVREUX,Bibliothèque municipale,lat. 9,Sen.,12,12,s. XII,France,,1,Sen. C. 59
 sgravenhage-10b9,’s-GRAVENHAGE,Museum Meermanno-Westreenianum,10 B 9,Iuv.,10,10,s. X,,,1,Iuv. B. 39
 sgravenhage-10d23,’s-GRAVENHAGE,Museum Meermanno-Westreenianum,10 D 23,Cic.,12,12,s. XII,'France’ (Vermeeren & Dekker),,1,Cic. C. 175
