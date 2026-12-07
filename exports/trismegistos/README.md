@@ -1,6 +1,6 @@
 # Serendip → Trismegistos export
 
-Generated 2026-12-05 from the Serendip build (Munk Olsen, *L'étude des auteurs
+Generated 2026-12-07 from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
 classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
@@ -51,7 +51,7 @@ our matches, not TM's.
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,288 manuscripts; 1,479 with a IIIF manifest).
+  Biblissima QIDs (1,288 manuscripts; 1,481 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
