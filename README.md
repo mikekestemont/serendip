@@ -83,7 +83,11 @@ reviewers' corrections, provenances to add and known data errors, for future
 campaigns.
 
 **Trismegistos export.** `exports/trismegistos/` holds a CSV export (witnesses,
-manuscripts, works, authors) keyed on TM ids, with its own README.
+manuscripts, works, authors) keyed on TM ids, with its own README. TM's own
+verdicts on Serendip's TM links are kept in `data/authorities/tm_review.csv`
+and applied by `pipeline/build_works_crosswalk.py`;
+`exports/trismegistos/serendip_authors_not_covered.csv` lists the authors Munk
+Olsen is known to leave out, with their TM author ids.
 
 ## Repository layout
 

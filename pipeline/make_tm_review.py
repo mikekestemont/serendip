@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
 Review sheet for Trismegistos: every link Serendip makes to a TM id, one row
-each, with empty columns for TM's verdict. Rows are grouped by kind and, within
+each, with columns for TM's verdict. Rows are grouped by kind and, within
 a kind, ordered by the number of manuscripts concerned, so the links that
 matter most come first.
 
   author        Munk Olsen author chapter -> TM author
   work          Munk Olsen work -> TM authorwork
-  work_unlinked Munk Olsen work without a TM authorwork (suggest one?)
+  work_unlinked Munk Olsen work without a TM authorwork
   book          manuscript -> TM number of the LDAB book (via CLA and ELMSS)
+
+TM's answers (data/authorities/tm_review.csv, 2026-12-08) are
+carried into the verdict columns and named in how_matched.
 
 Output: exports/trismegistos/serendip_tm_review.csv
 Run:    python3 -I make_tm_review.py      (after 06_assemble.py)
@@ -32,6 +35,7 @@ def load(name):
 def main():
     authors, works, mss = load("authors.json"), load("works.json"), load("manuscripts.json")
     note = {r["abbr"]: r["note"] for r in csv.DictReader(open(os.path.join(AUTH, "tm_authors.csv"), encoding="utf-8"))}
+    review = {r["serendip_id"]: r for r in csv.DictReader(open(os.path.join(AUTH, "tm_review.csv"), encoding="utf-8"))}
     rows = []
     for a in sorted(authors, key=lambda a: -a["n_manuscripts"]):
         rows.append({"kind": "author", "serendip_id": a["abbr"], "author": a["common"],
@@ -63,6 +67,22 @@ def main():
                      "serendip_label": f'{m["city"].title()}, {m["library"]}, {m["shelfmark"]}',
                      "tm_id": r["id"], "tm_label": r["label"], "tm_url": r["url"], "n_manuscripts": 1,
                      "how_matched": r["method"], "serendip_url": f'{SITE}/manuscript/{m["id"]}.html'})
+    for r in rows:
+        t = review.get(r["serendip_id"])
+        if not t or r["kind"] == "book":
+            continue
+        who = f'{t["reviewer"]}, {t["date"]}'
+        r["how_matched"] = {
+            "supplied": f"authorwork supplied by TM ({who})",
+            "corrected": f"corrected by TM ({who})",
+            "confirmed": f"confirmed by TM ({who})",
+            "no_tm_entry": f"no TM entry, by TM's choice ({who})",
+            "queried": f"TM's id queried, not applied ({who})",
+        }[t["decision"]]
+        if t["decision"] in ("supplied", "corrected") and r["tm_id"] and not r["tm_label"]:
+            r["how_matched"] += "; TM title and author pending TM's next export"
+        r["tm_correct_id"] = t["tm_id"] or ("0" if t["decision"] == "no_tm_entry" else "")
+        r["tm_comment"] = t["note"]
     with open(OUT, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS)
         w.writeheader()

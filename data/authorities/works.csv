@@ -1,41 +1,41 @@
 author_abbr,key,title,aliases,tm_author_id,tm_work_id,tm_title,work_y1,work_y2,genre
 Apic.,de re coquin.,De re coquinaria,,4860,5977,De re coquinaria,1,99,culinary
-Apic.,exc. Vin.,Excerpta a Vinidario,,,,,,,
-Apul.,herm.,Peri hermeneias,,,,,,,
+Apic.,exc. Vin.,Excerpta a Vinidario,,8190,15143,Apici excerpta,400,499,culinary
+Apul.,herm.,Peri hermeneias,,732,24175,De interpretatione,200,499,philosophy
 Apul.,Socr.,De deo Socratis,,97,5511,De deo Socratico,125,180,philosophy
 Apul.,Plat.,De Platone et eius dogmate,,97,5512,De dogmate Platonis,125,180,philosophy
 Apul.,mund.,De mundo,,97,11290,De mundo,125,180,philosophy
-Apul.,Ascl.,Asclepius (Ps.-Apuleius),Asci.,,,,,,
-Apul.,herb.,Herbarius (De herbarum medicaminibus),,,,,,,
-Apul.,sphaer.,Ratio sphaerae,,,,,,,
+Apul.,Ascl.,Asclepius (Ps.-Apuleius),Asci.,732,5510,Asclepius,200,399,philosophy
+Apul.,herb.,Herbarius (De herbarum medicaminibus),,732,1227,De herbarum virtutibus,375,499,"medicine, botany"
+Apul.,sphaer.,Ratio sphaerae,,,33227,,,,
 Apul.,apol.,Apologia,,97,5509,Apologia,158,158,rhetoric
 Apul.,met.,Metamorphoseon libri XI,,97,5514,Metamorphoses,125,180,novel
 Apul.,flor.,Florida,,97,5513,Florida,125,180,rhetoric
-Apul.,de fato,De fato,,,,,,,
-Apul.,de abla,Liber de ablatione (De simplicibus),,,,,,,
-Apul.,rem. salut.,De remediis salutaribus,,,,,,,
+Apul.,de fato,De fato,,,33229,,,,
+Apul.,de abla,Liber de ablatione (De simplicibus),,,33228,,,,
+Apul.,rem. salut.,De remediis salutaribus,,,32978,,,,
 Caes.,Gall.,De bello Gallico,Rail.|Grail.|Call.,168,4494,De bello Gallico,-58,-52,history
 Caes.,ciu.,De bello ciuili,,168,91,Bellum civile,-48,-44,history
-Caes.,Alex.,De bello Alexandrino,,,,,,,
-Caes.,Afr.,De bello Africano,,,,,,,
-Caes.,Hisp.,De bello Hispaniensi,,,,,,,
-Caes.,cosmogr.,Cosmographia Iulii Caesaris,,,,,,,
+Caes.,Alex.,De bello Alexandrino,,10434,90,Bellum Alexandrinum,-48,-44,history
+Caes.,Afr.,De bello Africano,,10434,4496,Bellum Africanum,-45,-44,history
+Caes.,Hisp.,De bello Hispaniensi,,10434,4495,Bellum Hispaniense,-46,-44,history
+Caes.,cosmogr.,Cosmographia Iulii Caesaris,,459,217,Cosmographia,300,499,geography
 Calp. Flacc.,declam.,Declamationes,dedam.,4829,6338,Declamationes,75,150,rhetoric
 Calp. Sic.,ecl.,Eclogae,,4897,5859,Eclogae,50,299,poetry bucolic
-Calp. Sic.,Nemes. ecl.,Eclogae (attrib. Nemesianus),,,,,,,
-Cato,sentent.,Sententiae (Dicta Catonis),,,,,,,
+Calp. Sic.,Nemes. ecl.,Eclogae (attrib. Nemesianus),,4897,5859,Eclogae,50,299,poetry bucolic
+Cato,sentent.,Sententiae (Dicta Catonis),,,33230,,,,
 Cato,orig.,Origines,,4908,5566,Origines,-234,-149,history
 Cato,agr.,De agricultura,,4908,5860,De agricultura,-160,-160,agriculture
-Cato Min.,dist.,Disticha Catonis,,174,2486,Distycha,200,399,sententiae
-Cato Min.,prol.,Prologus (Epistula),,174,2486,Distycha,200,399,sententiae
-Cato Min.,breu. sent.,Breues sententiae,,174,2486,Distycha,200,399,sententiae
-Cato Min.,monost.,Monosticha,,,,,,,
+Cato Min.,dist.,Disticha Catonis,,1933,2486,Distycha,200,399,sententiae
+Cato Min.,prol.,Prologus (Epistula),,1933,2486,Distycha,200,399,sententiae
+Cato Min.,breu. sent.,Breues sententiae,,,33230,,,,
+Cato Min.,monost.,Monosticha,,,32914,,,,
 Catull.,carm.,Carmina,,175,2227,Carmina,-62,-54,poetry
 Cels.,med.,De medicina,,1938,5369,De medicina,-25,47,medicine
-Cels.,prohoem.,Prohoemium,,,,,,,
+Cels.,prohoem.,Prohoemium,,1938,5369,De medicina,-25,47,medicine
 Cels.,epist. Calist.,Epistula ad C. Iulium Callistum,,,,,,,
 Cens.,de die natali,De die natali,,176,95,De die natali,238,238,grammar
-Cens.,Fragmenta,Fragmenta (De accentibus),,,,,,,
+Cens.,Fragmenta,Fragmenta (De accentibus),,176,21188,De accentibus,200,275,grammar
 Cic.,inu.,De inuentione,,187,5577,De inventione,-90,-70,rhetoric
 Cic.,rhet. Her.,Rhetorica ad Herennium,,7379,5986,Rhetorica ad Herennium,-85,-80,rhetoric
 Cic.,somn.,Somnium Scipionis,,187,5597,Somnium Scipionis,-54,-51,philosophy
@@ -47,9 +47,9 @@ Cic.,Cato,Cato maior de senectute,,187,5595,De senectute,-44,-44,philosophy
 Cic.,off.,De officiis,,187,109,De officiis,-44,-44,philosophy
 Cic.,Arat.,Aratea,Arat. exc.,187,6061,Aratea,-89,-85,poetry
 Cic.,part.,Partitiones oratoriae,,187,5587,Partitiones oratoriae,-54,-47,rhetoric
-Cic.,synon.,Synonyma (Ps.-Cicero),,,,,,,
+Cic.,synon.,Synonyma (Ps.-Cicero),,738,2796,Synonyma Ciceronis,300,799,lexicography
 Cic.,parad.,Paradoxa Stoicorum,,187,6063,Paradoxa stoicorum,-46,-43,paradoxography
-Cic.,diff.,Differentiae (Ps.-Cicero),,,,,,,
+Cic.,diff.,Differentiae (Ps.-Cicero),,,33293,,,,
 Cic.,Phil.,In M. Antonium orationes Philippicae,,187,110,Philippicae,-44,-43,rhetoric
 Cic.,Catil.,In L. Catilinam orationes,Catii.,187,668,In Catilinam,-63,-63,rhetoric
 Cic.,Tim.,Timaeus,,187,6065,Timaeus,-45,-45,philosophy
@@ -77,8 +77,8 @@ Cic.,ac.,Academica,ac. I|ac. II,187,101,Academica,-46,-43,philosophy
 Cic.,opt. gen.,De optimo genere oratorum,,187,6062,De optimo genere oratorum,-51,-46,rhetoric
 Cic.,Arch.,Pro A. Licinio Archia,,187,111,Pro Archia poeta,-62,-62,rhetoric
 Cic.,Mil.,Pro T. Annio Milone,,187,5583,Pro Milone,-52,-52,rhetoric
-Cic.,exil.,Oratio pridie quam in exilium iret (spuria),exii.,,,,,,
-Cic.,epist. ad Oct.,Epistula ad Octauianum (spuria),,,,,,,
+Cic.,exil.,Oratio pridie quam in exilium iret (spuria),exii.,,33294,,,,
+Cic.,epist. ad Oct.,Epistula ad Octauianum (spuria),,,33295,,,,
 Cic.,Manil.,Pro lege Manilia (De imperio Cn. Pompei),Manii.,187,1429,De imperio Gnaei Pompei,-66,-66,rhetoric
 Cic.,Caecin.,Pro A. Caecina,,187,1590,Pro Caecina,-71,-69,rhetoric
 Cic.,Cluent.,Pro A. Cluentio Habito,,187,1461,Pro Cluentio,-66,-66,rhetoric
@@ -88,14 +88,14 @@ Cic.,Sull.,Pro P. Sulla,,187,5598,Pro Sulla,-62,-62,rhetoric
 Cic.,Flacc.,Pro L. Valerio Flacco,,187,1534,Pro Flacco,-59,-59,rhetoric
 Cic.,Verr.,In Verrem,Verr. II|Yerr. II|Yerr.,187,1506,In Verrem,-70,-70,rhetoric
 Cic.,leg. agr.,De lege agraria,,187,5579,De lege agraria,-63,-63,rhetoric
-Cic.,Q. Cic. pet.,Commentariolum petitionis (Q. Cicero),,,,,,,
+Cic.,Q. Cic. pet.,Commentariolum petitionis (Q. Cicero),,4913,5978,Commentariolum petitionis,-65,-64,epistolography
 Cic.,Vatin.,In P. Vatinium testem interrogatio,Yatin.,187,5601,In Vatinium,-56,-56,rhetoric
 Cic.,Brut.,Brutus,,187,440,Brutus,-46,-46,philosophy
 Cic.,diu. in Caec.,Diuinatio in Q. Caecilium,,187,670,Divinatio in Quintum Caecilium,-70,-70,rhetoric
 Colum.,de re rust.,De re rustica,,199,471,De re rustica,4,70,"agriculture, poetry"
 Curt.,hist. Alex.,Historiae Alexandri Magni,Mst. Alex.,209,124,Historiae Alexandri Magni,1,75,history
 Dares,exc. Troiae,De excidio Troiae historia,,216,2737,De excidio Troiae historia (Latin),400,499,history
-Dares,epist.,Epistula (Ps.-Cornelius Nepos),,,,,,,
+Dares,epist.,Epistula (Ps.-Cornelius Nepos),,216,2737,De excidio Troiae historia (Latin),400,499,history
 Dict.,ephem.,Ephemeris belli Troiani,,231,5281,Ephemeris belli Troiani,66,199,"novel, history"
 Dict.,prol.,Prologus / Epistula,,,,,,,
 Flor.,epit.,Epitoma de Tito Liuio (Historia Romana),,319,158,Historia Romana,100,130,history
@@ -104,7 +104,7 @@ Frontin.,strat.,Strategemata,,322,160,Strategemata,50,99,engineering
 Frontin.,aq.,De aquae ductu urbis Romae,,322,5618,De aquae ductu urbis Romae,50,99,engineering
 Gell.,noct. Att.,Noctes Atticae,,139,484,Noctes Atticae,177,177,grammar
 Germ.,phaen.,Aratea (Phaenomena),,2425,5622,Aratea,-15,19,"poetry epigram, poetry comedy, rhetoric"
-Germ.,fragm.,Fragmenta,îragm.,,,,,,
+Germ.,fragm.,Fragmenta,îragm.,,33231,,,,
 Gratt.,cyneg.,Cynegetica,,339,2668,Cynegetica,-63,14,poetry
 Homer.,Ilias,Ilias Latina,Dias|Hias|Bias|Rias,7377,5982,Ilias Latina,60,70,poetry epic
 Hor.,carm.,Carmina,,395,5637,Carmina,-65,-8,poetry
@@ -115,8 +115,8 @@ Hor.,epod.,Epodon liber,,395,5640,Epodi,-65,-8,poetry
 Hor.,carm. saec.,Carmen saeculare,,395,5638,Carmen saeculare,-65,-8,poetry
 Hyg.,astr.,De astronomia,,399,582,De astronomica,-64,17,astronomy
 Iustin.,epit.,Epitoma Historiarum Philippicarum,,1060,218,Historiae Philippicae,200,299,history
-Iustin.,praef.,Praefatio,,,,,,,
-Iustin.,Pomp. Trog. prol.,Prologi (Pompeius Trogus),Trog. Pomp. prol.,,,,,,
+Iustin.,praef.,Praefatio,,1060,218,Historiae Philippicae,200,299,history
+Iustin.,Pomp. Trog. prol.,Prologi (Pompeius Trogus),Trog. Pomp. prol.,1060,218,Historiae Philippicae,200,299,history
 Iuv.,sat.,Saturae,,469,524,Saturae,100,140,poetry satire
 Liv.,hist.,Ab urbe condita,,521,236,Ab urbe condita,-19,14,"history, grammar"
 Liv.,perioch.,Periochae,,6955,12385,Periochae of Livius,300,399,history
@@ -127,8 +127,8 @@ Lucr.,rer. nat.,De rerum natura,,529,838,De rerum natura,-100,-50,"philosophy, p
 Manil.,astr.,Astronomica,,4989,6027,Astronomica,-25,50,"astrology, poetry"
 Mart.,lib. spect.,Liber spectaculorum,,559,5691,Spectacula,81,81,poetry
 Mart.,epigr.,Epigrammata,,559,2793,Epigrammata,86,103,poetry epigram
-Mart.,xen.,Xenia,,,,,,,
-Mart.,apoph.,Apophoreta,,,,,,,
+Mart.,xen.,Xenia,,,32777,,,,
+Mart.,apoph.,Apophoreta,,,32778,,,,
 Mela,chorogr.,Chorographia (De situ orbis),,706,311,De chorographia,43,44,geography
 Nemes.,cyn.,Cynegetica,,4818,5694,Cynegetica,200,299,poetry
 Nemes.,ecl.,Eclogae,,4818,5695,Eclogae,200,299,poetry
@@ -143,16 +143,16 @@ Ov.,hal.,Halieutica,,614,2526,Halieutica,8,18,poetry
 Ov.,Ib.,Ibis,,614,481,Ibis,8,18,poetry
 Ov.,medic.,Medicamina faciei femineae,medie.,614,5705,Medicamina faciei,-20,-20,poetry
 Ov.,met.,Metamorphoses,,614,3564,Metamorphoses,1,8,poetry
-Ov.,mir. mund.,De mirabilibus mundi (Ps.-Ovid),,,,,,,
+Ov.,mir. mund.,De mirabilibus mundi (Ps.-Ovid),,,33232,,,,
 Ov.,nux,Nux,,614,11332,Nux,-43,18,poetry
 Ov.,Pont.,Epistulae ex Ponto,,614,1273,Ex Ponto,12,18,poetry epistolography
-Ov.,pulex,De pulice (Ps.-Ovid),,,,,,,
+Ov.,pulex,De pulice (Ps.-Ovid),,,33233,,,,
 Ov.,rem.,Remedia amoris,,614,5706,Remedia amoris,-1,8,poetry
 Ov.,trist.,Tristia,,614,470,Tristia,8,18,poetry
 Pers.,sat.,Saturae,,646,2144,Saturae,34,62,poetry satire
-Pers.,chol.,Choliambi,,,,,,,
+Pers.,chol.,Choliambi,,,33226,,,,
 Pers.,Prob. uita Pers.,Vita Persii (Probus),,718,24275,Vita Persii,20,105,"grammar, biography, law"
-Pers.,Ps. Cornvt. comm. sat.,Commentum Cornuti in Persium,,,,,,,
+Pers.,Ps. Cornvt. comm. sat.,Commentum Cornuti in Persium,,,32799,,,,
 Petron.,sat.,Satyricon,,648,4413,Satyricon,54,66,poetry
 Phaedr.,fab.,Fabulae,îab.,4839,6040,Fabulae,-199,399,fable
 Plaut.,Amph.,Amphitruo,Ampli.,695,5721,Amphitruo,-205,-184,poetry comedy
@@ -178,8 +178,8 @@ Plaut.,Truc.,Truculentus,True.,695,6059,Truculentus,-205,-184,poetry comedy
 Plaut.,Vid.,Vidularia,Tid.,695,6060,Vidularia,-205,-184,poetry comedy
 Plaut.,Quer.,Querolus (Aulularia),,6121,10674,Querolus,350,425,poetry comedy
 Plin.,hist. nat.,Naturalis historia,hist|nat.,697,286,Naturalis historia,77,77,"encyclopedia, grammar"
-Plin.,epist.,Epistula ad Vespasianum (praefatio),,,,,,,
-Plin.,exc. Ebor.,Excerpta Eboracensia,exe. Ebor.,,,,,,
+Plin.,epist.,Epistula ad Vespasianum (praefatio),,697,286,Naturalis historia,77,77,"encyclopedia, grammar"
+Plin.,exc. Ebor.,Excerpta Eboracensia,exe. Ebor.,697,286,Naturalis historia,77,77,"encyclopedia, grammar"
 Plin.,med.,Medicina Plinii,,9630,21165,Medicina Plinii,175,250,medicine
 Plin.,rem. salut.,De remediis salutaribus,,,,,,,
 Plin. Min.,epist.,Epistulae,,696,1314,Epistulae,61,113,epistolography
@@ -212,11 +212,11 @@ Sen.,tranquill.,De tranquillitate animi,,1102,5819,De tranquillitate animi,41,65
 Sen.,uita beata,De uita beata,,1102,11346,De vita beata,41,65,philosophy
 Sen.,epist. Luc.,Epistulae ad Lucilium,epist. Lue.,1102,4509,Epistulae morales,41,65,epistolography
 Sen.,epist. Paul.,Epistulae Senecae ad Paulum et Pauli ad Senecam (Ps.-Seneca),,8540,19288,Correspondence between Paulus and Seneca,300,380,epistolography
-Sen.,mon.,Monita (Ps.-Seneca),,,,,,,
+Sen.,mon.,Monita (Ps.-Seneca),,,32807,,,,
 Sen.,mor.,De moribus (Ps.-Seneca),,791,2773,De moribus,500,699,
 Sen.,nat.,Naturales quaestiones,,1102,456,Naturales quaestiones,60,65,philosophy
-Sen.,paup.,De paupertate (excerpts from the Epistulae),,,,,,,
-Sen.,prou.,Prouerbia (Ps.-Seneca),,,,,,,
+Sen.,paup.,De paupertate (excerpts from the Epistulae),,,33297,,,,
+Sen.,prou.,Prouerbia (Ps.-Seneca),,,32809,,,,
 Sen.,quat. uirt.,De quattuor uirtutibus (Formula uitae honestae),quat. uir.,7972,19290,Formula vitae honestae,515,579,theology
 Sen.,rem. fort.,De remediis fortuitorum (Ps.-Seneca),,791,19289,De remediis fortuitorum,500,699,
 Sen.,suas.,Suasoriae (Seneca rhetor),,835,5810,Suasoriae,-54,39,rhetoric
@@ -231,19 +231,19 @@ Sen.,Phoen.,Phoenissae,,1102,6086,Phoenissae,41,65,poetry tragedy
 Sen.,Thy.,Thyestes,,1102,6087,Thyestes,41,65,poetry tragedy
 Sen.,Tro.,Troades,,1102,6088,Troades,41,65,poetry tragedy
 Ser. Samm.,med.,Liber medicinalis,,4825,19623,Liber medicinalis,175,250,"medicine, history"
-Ser. Samm.,orat.,Oratio auctoris libelli,,,,,,,
-Ser. Samm.,prol.,Prologus,,,,,,,
+Ser. Samm.,orat.,Oratio auctoris libelli,,4825,19623,Liber medicinalis,175,250,"medicine, history"
+Ser. Samm.,prol.,Prologus,,4825,19623,Liber medicinalis,175,250,"medicine, history"
 Sol.,collect.,Collectanea rerum memorabilium,,863,361,Collectanea,250,250,history
-Sol.,prol.,Prologus,,,,,,,
-Sol.,praef.,Praefatio,praeî.,,,,,,
+Sol.,prol.,Prologus,,863,361,Collectanea,250,250,history
+Sol.,praef.,Praefatio,praeî.,863,361,Collectanea,250,250,history
 Sol.,Norweg.,Norwegiana,,,,,,,
-Sol.,Pont.,Pontica,,,,,,,
+Sol.,Pont.,Pontica,,,33234,,,,
 Stat.,Ach.,Achilleis,,4842,5824,Achilleis,94,95,poetry
 Stat.,Silu.,Siluae,,4842,5825,Silvae,89,96,poetry
 Stat.,Theb.,Thebais,,4842,5826,Thebais,80,92,poetry epic
 Suet.,uit. Caes.,De uita Caesarum,,889,373,De vita Caesarum,120,120,"biography, history"
-Suet.,de uentis,Versus de XII uentis,,,,,,,
-Suet.,diff.,Differentiae sermonum,,,,,,,
+Suet.,de uentis,Versus de XII uentis,,,33239,,,,
+Suet.,diff.,Differentiae sermonum,,,33298,,,,
 Suet.,uita Hor.,Vita Horatii,,,,,,,
 Suet.,uita Plin.,Vita Plinii,,,,,,,
 Tac.,Agr.,De uita Iulii Agricolae,,899,4409,Agricola,98,98,biography
@@ -262,7 +262,7 @@ Val. Fl.,Argon.,Argonautica,,4834,6037,Argonautica,1,99,poetry epic
 Val. Max.,facta et dicta,Facta et dicta memorabilia,facta|dicta,951,415,Memorabilia,-25,50,history
 Varro,ling.,De lingua Latina,,953,486,De lingua Latina,-116,-27,grammar
 Varro,rust.,Res rusticae,,953,5336,Res rusticae,-36,-36,agriculture
-Varro,prou.,Prouerbia (Ps.-Varro),,,,,,,
+Varro,prou.,Prouerbia (Ps.-Varro),,5095,10061,Sententiae,-199,1499,
 Verg.,Aen.,Aeneis,,958,1078,Aeneis,-29,-19,"poetry epic, bucolic"
 Verg.,ecl.,Eclogae (Bucolica),eel.,958,1042,Bucolica,-42,-39,"poetry epic, bucolic"
 Verg.,georg.,Georgica,,958,1077,Georgica,-29,-29,"poetry epic, bucolic"
@@ -275,17 +275,17 @@ Verg.,dirae,Dirae,,5098,5966,Dirae,1,99,poetry
 Verg.,Lydia,Lydia,,5098,5967,Lydia,1,99,poetry
 Verg.,moret.,Moretum,,5098,5965,Moretum,1,99,poetry
 Verg.,Priapea,Priapea,,5098,5968,Priapea,1,99,poetry
-Verg.,Priapeum,Priapeum 'Quid hoc noui est',,,,,,,
-Verg.,est et non,De est et non,est|non,,,,,,
-Verg.,ros. nasc.,De rosis nascentibus,ros. nase.,,,,,,
-Verg.,uir bon.,De institutione uiri boni,,,,,,,
+Verg.,Priapeum,Priapeum 'Quid hoc noui est',,,33237,,,,
+Verg.,est et non,De est et non,est|non,,33235,,,,
+Verg.,ros. nasc.,De rosis nascentibus,ros. nase.,,33236,,,,
+Verg.,uir bon.,De institutione uiri boni,,,33238,,,,
 Verg.,Don. uita Verg.,Vita Vergilii Donatiana,,261,5612,Vita Vergilii,325,375,biography
 Verg.,Prisc. part.,Partitiones XII uersuum Aeneidos (Priscian),,715,19559,Partitiones xii. versuum Aeneidos principalium,450,520,grammar
-Verg.,uita Bern.,Vita Vergilii Bernensis,,,,,,,
-Verg.,uita Gud. I,Vita Vergilii Gudiana I,,,,,,,
+Verg.,uita Bern.,Vita Vergilii Bernensis,,,33296,,,,
+Verg.,uita Gud. I,Vita Vergilii Gudiana I,,,33288,,,,
 Verg.,uita Gud. II,Vita Vergilii Gudiana II,,,,,,,
-Verg.,uita Gud. III,Vita Vergilii Gudiana III,,,,,,,
-Verg.,uita Monac.,Vita Vergilii Monacensis,uita Monae.,,,,,,
-Verg.,uita Noric.,Vita Vergilii Noricensis,,,,,,,
+Verg.,uita Gud. III,Vita Vergilii Gudiana III,,,33290,,,,
+Verg.,uita Monac.,Vita Vergilii Monacensis,uita Monae.,,33291,,,,
+Verg.,uita Noric.,Vita Vergilii Noricensis,,,33292,,,,
 Vitr.,arch.,De architectura,,965,420,De architectura,-27,-25,architecture
-Vitr.,Cet. Fav. epit.,Epitome of Vitruvius (Cetius Faventinus),,,,,,,
+Vitr.,Cet. Fav. epit.,Epitome of Vitruvius (Cetius Faventinus),,7423,6341,Artis architectonicae privatis usibus adbreviatus liber,250,325,architecture

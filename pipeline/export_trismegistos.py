@@ -145,7 +145,10 @@ def main():
         cites = [page_cite(n) for n in ns]
         excerpts = "" if not a["exc"] else ("yes" if all(a["exc"]) else "no")
         tm_aw = (w or {}).get("tm_work_id", "")
-        tm_au = (w or {}).get("tm_author_id") or au.get("tm_id") or ""
+        # a linked work keeps TM's own author for it (empty while TM's export lags
+        # behind an authorwork TM has just created); an unlinked one falls back
+        # to the chapter's author
+        tm_au = (w or {}).get("tm_author_id", "") if tm_aw else (au.get("tm_id") or "")
         wit_rows.append({
             "tm_authorwork_id": tm_aw,
             "tm_author_id": tm_au,
@@ -276,11 +279,20 @@ catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 | `serendip_tm_manuscripts.csv` | {n_ms:,} | manuscript |
 | `serendip_tm_works.csv` | {n_works:,} | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | {n_auth:,} | Munk Olsen author chapter (crosswalk to TM author) |
-| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
+| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with columns for TM's verdict (TM's review of 2026-12-08 carried in); written by `make_tm_review.py` |
 
 Coverage of TM identifiers: {n_auth_tm} / {n_auth} authors (the florilegia have
 none), {n_works_tm} / {n_works} works, {n_wit_tm:,} / {n_wit:,} witness rows carry a
 `tm_authorwork_id`, and {n_ms_tm:,} / {n_ms:,} manuscripts carry at least one.
+
+TM reviewed these links on 2026-12-08 (`data/authorities/tm_review.csv`): it
+confirmed our matches, gave author 1933 for the Disticha Catonis, and supplied
+authorwork ids for most works we had left unlinked, many of them created for the
+occasion. Where an authorwork is newer than the TM export Serendip works from
+(October 2026), its `tm_author_id` and `tm_title` are empty until the next
+export. Several Munk Olsen works can share one TM authorwork (a preface or
+prologue filed with its work, e.g. Solinus' praefatio with the Collectanea), so
+count distinct `serendip_ms_id` per `tm_authorwork_id`, not rows.
 
 The two crosswalks also carry Wikidata links: {n_auth_wd} authors (through
 Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND

@@ -13,7 +13,13 @@ the author-level TM page).
 
 TM title / date-range / genre are looked up ONCE from the Hades export and
 baked into the CSV, so the committed crosswalk is self-contained and the build
-pipeline never needs the (uncommitted) Hades export.
+pipeline never needs the (uncommitted) Hades export. The lookup is by
+authorwork id, and the TM author of a work is the one TM files it under.
+
+TM's own review (data/authorities/tm_review.csv, one row per verdict) is
+applied on top of the curation below: an authorwork id TM supplied or corrected
+replaces ours. An id newer than the Hades export keeps an empty TM author and
+title (pending TM's next export) rather than borrowing the chapter's author.
 
 Run from pipeline/:  python3 -I build_works_crosswalk.py
 """
@@ -73,9 +79,13 @@ CUR = {
    ("orig.", "Origines", [], "5566", None),
    ("agr.", "De agricultura", [], "5860", None),
  ],
+ # TM's review (tm_review.csv, 2026-12-08) gives the chapter author 1933,
+ # Pseudo-Marcus Porcius Cato, instead of Dionysius Cato (174). TM's October
+ # export still files 2486 under 174, and 1933 has 21121 'Catonis disticha':
+ # which of the two the Disticha should point to is queried with TM.
  "Cato Min.": [
-   ("dist.", "Disticha Catonis", [], "2486", None),
-   ("prol.", "Prologus (Epistula)", [], "2486", None),
+   ("dist.", "Disticha Catonis", [], "2486", "1933"),
+   ("prol.", "Prologus (Epistula)", [], "2486", "1933"),
    ("breu. sent.", "Breues sententiae", [], "2486", None),
    ("monost.", "Monosticha", [], "", None),
  ],
@@ -443,24 +453,44 @@ CUR = {
 }
 
 
-def main():
-    # Hades lookup: (author_id, authorwork_id) -> row
-    hades = {}
-    for r in csv.DictReader(open(HADES)):
-        hades[(r["author_id"], r["authorwork_id"])] = r
+def tm_review():
+    """(author_abbr, key) -> (tm_work_id, tm_author_id) for every work-level id
+    TM supplied or corrected in its review."""
+    out = {}
+    path = os.path.join(AUTH, "tm_review.csv")
+    if os.path.exists(path):
+        for r in csv.DictReader(open(path, encoding="utf-8")):
+            if (r["kind"] in ("work", "work_unlinked") and r["applied"] == "yes"
+                    and r["decision"] in ("supplied", "corrected") and r["tm_id"]):
+                out[(r["author_abbr"], r["mo_key"])] = (r["tm_id"], r["tm_author_id"])
+    return out
 
-    rows, miss = [], []
+
+def main():
+    # Hades lookup: authorwork_id -> row (the row names TM's author of the work)
+    hades = {r["authorwork_id"]: r for r in csv.DictReader(open(HADES))}
+    review = tm_review()
+
+    rows, miss, pending = [], [], []
     for ab, works in CUR.items():
         aid = TM_AUTHOR.get(ab, "")
         for key, title, aliases, twid, tauth in works:
-            tauth = tauth or aid
+            from_tm = (ab, key) in review
+            if from_tm:
+                twid, tauth = review[(ab, key)][0], review[(ab, key)][1] or tauth
             tm_title = y1 = y2 = genre = ""
             if twid:
-                h = hades.get((tauth, twid))
+                h = hades.get(twid)
                 if h:
+                    tauth = tauth or h["author_id"]
+                    if tauth != h["author_id"]:
+                        miss.append(f"{ab} {key}: TM {twid} is filed under author {h['author_id']} in Hades, we give {tauth}")
                     tm_title, y1, y2, genre = (h["title"], h["work_y1"],
                                                h["work_y2"], h["genre"])
+                elif from_tm:
+                    pending.append(f"{ab} {key}: TM {twid} (newer than the Hades export)")
                 else:
+                    tauth = tauth or aid
                     miss.append(f"{ab} {key}: TM {tauth}/{twid} not found in Hades")
             rows.append({
                 "author_abbr": ab, "key": key, "title": title,
@@ -484,6 +514,10 @@ def main():
     if miss:
         print("MISSING TM lookups:")
         for m in miss:
+            print("  " + m)
+    if pending:
+        print(f"{len(pending)} TM-supplied authorwork ids await TM's next export (author/title empty):")
+        for m in pending:
             print("  " + m)
 
 

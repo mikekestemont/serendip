@@ -1,6 +1,6 @@
 # Serendip → Trismegistos export
 
-Generated 2026-12-07 from the Serendip build (Munk Olsen, *L'étude des auteurs
+Generated 2026-12-08 from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
 classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
@@ -14,11 +14,20 @@ catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 | `serendip_tm_manuscripts.csv` | 3,223 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
-| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with empty columns for TM's verdict; written by `make_tm_review.py` |
+| `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with columns for TM's verdict (TM's review of 2026-12-08 carried in); written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
-none), 225 / 283 works, 6,974 / 8,144 witness rows carry a
-`tm_authorwork_id`, and 2,918 / 3,223 manuscripts carry at least one.
+none), 280 / 283 works, 7,718 / 8,144 witness rows carry a
+`tm_authorwork_id`, and 3,036 / 3,223 manuscripts carry at least one.
+
+TM reviewed these links on 2026-12-08 (`data/authorities/tm_review.csv`): it
+confirmed our matches, gave author 1933 for the Disticha Catonis, and supplied
+authorwork ids for most works we had left unlinked, many of them created for the
+occasion. Where an authorwork is newer than the TM export Serendip works from
+(October 2026), its `tm_author_id` and `tm_title` are empty until the next
+export. Several Munk Olsen works can share one TM authorwork (a preface or
+prologue filed with its work, e.g. Solinus' praefatio with the Collectanea), so
+count distinct `serendip_ms_id` per `tm_authorwork_id`, not rows.
 
 The two crosswalks also carry Wikidata links: 57 authors (through
 Wikidata's TM author property P11252, plus VIAF, PHI, Perseus, DLL, CIRIS, GND
@@ -56,7 +65,7 @@ our matches, not TM's.
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
   (any one notice in `mo_notices` identifies the manuscript) or the Biblissima QID.
-- `tm_ldab_id`: the **TM number of the LDAB book**, for 40 of the 47
+- `tm_ldab_id`: the **TM number of the LDAB book**, for 44 of the 47
   manuscripts with an A-class notice (before the IXth c.). Joined via the CLA
   number Munk Olsen cites (`cla`) and the Earlier Latin Manuscripts database
   (`elmss_id`, CC BY-NC), and confirmed by the holding city. LDAB covers books to
