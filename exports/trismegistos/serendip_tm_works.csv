@@ -97,7 +97,7 @@ curt-hist-alex,Curt.,Curtius Rufus,209,hist. Alex.,Historiae Alexandri Magni,124
 dares-exc-troiae,Dares,Dares Phrygius,216,exc. Troiae,De excidio Troiae historia,2737,De excidio Troiae historia (Latin),https://www.trismegistos.org/authorwork/2737,Q3702518,,,50,0
 dares-epist,Dares,Dares Phrygius,216,epist.,Epistula (Ps.-Cornelius Nepos),2737,De excidio Troiae historia (Latin),https://www.trismegistos.org/authorwork/2737,,,,41,0
 dict-ephem,Dict.,Dictys Cretensis,231,ephem.,Ephemeris belli Troiani,5281,Ephemeris belli Troiani,https://www.trismegistos.org/authorwork/5281,Q3589112,,,10,0
-dict-prol,Dict.,Dictys Cretensis,,prol.,Prologus / Epistula,,,,,,,4,0
+dict-prol,Dict.,Dictys Cretensis,231,prol.,Prologus / Epistula,5281,Ephemeris belli Troiani,https://www.trismegistos.org/authorwork/5281,,,,4,0
 flor-epit,Flor.,Florus,319,epit.,Epitoma de Tito Liuio (Historia Romana),158,Historia Romana,https://www.trismegistos.org/authorwork/158,,,,16,0
 flor-verg,Flor.,Florus,319,Verg.,Vergilius orator an poeta,5997,Vergilius orator an poeta,https://www.trismegistos.org/authorwork/5997,Q42197200,1242/2,,1,0
 frontin-strat,Frontin.,Frontinus,322,strat.,Strategemata,160,Strategemata,https://www.trismegistos.org/authorwork/160,Q7621752,1245/1,,10,0

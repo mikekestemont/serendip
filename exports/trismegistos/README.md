@@ -1,6 +1,6 @@
 # Serendip → Trismegistos export
 
-Generated 2026-12-08 from the Serendip build (Munk Olsen, *L'étude des auteurs
+Generated 2026-12-10 from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
 classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
@@ -17,7 +17,7 @@ catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
 | `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with columns for TM's verdict (TM's review of 2026-12-08 carried in); written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
-none), 280 / 283 works, 7,718 / 8,144 witness rows carry a
+none), 281 / 283 works, 7,722 / 8,144 witness rows carry a
 `tm_authorwork_id`, and 3,036 / 3,223 manuscripts carry at least one.
 
 TM reviewed these links on 2026-12-08 (`data/authorities/tm_review.csv`): it

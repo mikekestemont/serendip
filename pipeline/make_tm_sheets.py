@@ -190,6 +190,8 @@ G1 = "1. named by Munk Olsen: late authors outside his frame"
 G2 = "2. in a group of texts Munk Olsen excludes"
 G3 = "3. further absentees (comparison with the CTC author list)"
 G4 = "4. outside the frame, in Serendip only as a commentary"
+G5 = "5. named as outside the frame in Barker-Benfield's review of Tome III.1"
+BB = "B. C. Barker-Benfield, review of Tome III.1, The Classical Review 38 (1988), 371-375"
 A = [  # group, author, tm ids (first = best match), source, note
     (G1, "Avienus (Rufius Festus Avienus)", ["141"], P12, "Aratea, Ora maritima, Descriptio orbis. Little or no tradition before the Renaissance (unverified). Not Avianus the fabulist (TM 5274), whom Munk Olsen does not name but who is also outside his frame."),
     (G1, "Ausonius", ["140"], P12, "tradition mostly humanist; a handful of pre-1200 witnesses (unverified)"),
@@ -217,7 +219,10 @@ A = [  # group, author, tm ids (first = best match), source, note
     (G3, "Silius Italicus", ["852"], CTC, "humanist tradition, from Poggio's lost codex of 1417"),
     (G3, "Donatus (grammarian)", ["261", "5281"], CTC, "huge and varied tradition of the Artes. In Serendip only as Terence's commentator. Tiberius Claudius Donatus (5281, Interpretationes Vergilianae) is a separate author."),
     (G3, "Sergius (grammarian)", ["832"], CTC, "no census found"),
-    (G4, "Macrobius", ["540"], "Munk Olsen, Tome I (1982), pp. 100, 118", "Not a Munk Olsen author. His Commentarii in Somnium Scipionis are catalogued under Cicero, only where they carry the Somnium (113 mss, TM 506); the Saturnalia are not covered."),
+    (G4, "Macrobius", ["540"], "Munk Olsen, Tome I (1982), pp. 100, 118; " + BB, "Not a Munk Olsen author. His Commentarii in Somnium Scipionis are catalogued under Cicero, only where they carry the Somnium (113 mss, TM 506); the Saturnalia are not covered. Barker-Benfield also names him among Lupus of Ferrieres' books missing from Munk Olsen's list (III.1, pp. 306-8)."),
+    (G5, "Symmachus", ["893"], BB, "Named among Lupus of Ferrieres' surviving books that Munk Olsen's list of them leaves out (III.1, pp. 306-8). Late (s. IV ex.)."),
+    (G5, "Martianus Capella", ["560"], BB, "Named, with Boethius, as falling outside Munk Olsen's definition of the classical (in the discussion of Welsh learning). Widely copied in s. IX-XII; census: C. Leonardi, Aevum 33-34 (1959-60) (unverified)."),
+    (G5, "Boethius", ["164"], BB, "Named, with Martianus Capella, as falling outside Munk Olsen's definition of the classical. Late (s. VI in.). His commentaries on Cicero's Topica appear among the commentaries indexed in Munk Olsen's Cicero chapter (Tome I, p. 100), not tagged in Serendip."),
 ]
 out = []
 for grp, name, ids, src, note in A:
@@ -252,7 +257,8 @@ text_sheet(ws, [
     "  1. late authors Munk Olsen names himself as regrettable absences (p. XII; his list ends with 'etc.');",
     "  2. groups of texts he excludes (pp. XII-XIII): agrimensores, legal, grammatical, some medical texts, short verse of the Anthologia Latina, with the authors he names;",
     "  3. further absentees found by comparing his chapters with the author list of the Catalogus Translationum et Commentariorum (Pieter Beullens);",
-    "  4. Macrobius, who appears in Serendip only as Cicero's commentator.",
+    "  4. Macrobius, who appears in Serendip only as Cicero's commentator;",
+    "  5. late authors named in B. C. Barker-Benfield's review of Tome III.1 (The Classical Review 38, 1988). It gives no list of absentees; it contrasts Munk Olsen's 57 authors with the c. 250 author headings of Manitius (down to Aldhelm and Bede) and names a few authors in passing. Listed here are the late authors of secular works it names; the Christian writers it names (the Eusebius/Jerome Chronicle, Augustine, Isidore, Juvencus) are outside Munk Olsen's frame by design.",
     "",
     "TM author ids, names and dates come from TM's author export of October 2026. Where a name is ambiguous, the most likely author comes first and the others are listed. 'Before AD 300' is read off TM's dates: yes = ends by 300, partly = straddles 300, no = starts after 300.",
     "",

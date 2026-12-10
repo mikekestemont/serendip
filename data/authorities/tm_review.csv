@@ -1,8 +1,8 @@
 kind,serendip_id,author_abbr,mo_key,serendip_title,proposed_tm_id,tm_id,tm_author_id,tm_title,in_tm_export_2026_10,decision,applied,reviewer,date,note
-author,Cato Min.,Cato Min.,,,174,1933,1933,Pseudo-Marcus Porcius Cato,,corrected,yes,Trismegistos,2026-12-08,"TM gives Pseudo-Marcus Porcius Cato (TM author 1933) for the Disticha Catonis, a recent change at TM; was Dionysius Cato (174)"
+author,Cato Min.,Cato Min.,,,174,1933,1933,Pseudo-Marcus Porcius Cato,,corrected,yes,Trismegistos,2026-12-08,"TM gives Pseudo-Marcus Porcius Cato (TM author 1933) for the Disticha Catonis, a recent change at TM; was Dionysius Cato (174); on 2026-12-10 TM explained that 174 was merged into 1933 and 21121 'Catonis disticha' into 2486, so the Disticha stay on 2486"
 author,Floril.,Floril.,,,,,,,,no_tm_entry,no,Trismegistos,2026-12-08,TM keeps no author or work for 'Florilegia': too vague
 work,cic-macr-somn,Cic.,Macr. somn.,Commentarii in Somnium Scipionis (Macrobius),506,506,540,Somnium Scipionis,yes,confirmed,yes,Trismegistos,2026-12-08,"TM asked why Macrobius' commentary sits under Cicero (answered: Munk Olsen lists it among the commentaries on Cicero, 'dans les manuscrits de Cicéron', Tome I p. 118)"
-work,cato-min-breu-sent,Cato Min.,breu. sent.,Breues sententiae,2486,33230,,,no,corrected,yes,Trismegistos,2026-12-08,TM gives a new authorwork for the Breves sententiae (also for Cato's Sententiae / Dicta Catonis)
+work,cato-min-breu-sent,Cato Min.,breu. sent.,Breues sententiae,2486,33230,,,no,corrected,yes,Trismegistos,2026-12-08,"TM gives 33230, Dicta Catonis, a new record for the collection: the Disticha (2486), the Monosticha (32914) and other pieces; also given for Cato's Sententiae"
 work_unlinked,pers-chol,Pers.,chol.,Choliambi,,33226,,,no,supplied,yes,Trismegistos,2026-12-08,
 work_unlinked,sol-prol,Sol.,prol.,Prologus,,361,863,Collectanea,yes,supplied,yes,Trismegistos,2026-12-08,
 work_unlinked,sen-prou,Sen.,prou.,Prouerbia (Ps.-Seneca),,32809,,,no,supplied,yes,Trismegistos,2026-12-08,
@@ -37,7 +37,7 @@ work_unlinked,sol-pont,Sol.,Pont.,Pontica,,33234,,,no,supplied,yes,Trismegistos,
 work_unlinked,verg-priapeum,Verg.,Priapeum,Priapeum 'Quid hoc noui est',,33237,,,no,supplied,yes,Trismegistos,2026-12-08,
 work_unlinked,verg-uir-bon,Verg.,uir bon.,De institutione uiri boni,,33238,,,no,supplied,yes,Trismegistos,2026-12-08,
 work_unlinked,caes-cosmogr,Caes.,cosmogr.,Cosmographia Iulii Caesaris,,217,459,Cosmographia,yes,supplied,yes,Trismegistos,2026-12-08,
-work_unlinked,dict-prol,Dict.,prol.,Prologus / Epistula,,21188,176,De accentibus,yes,queried,no,Trismegistos,2026-12-08,"TM gave 21188, which TM's export of Oct. 2026 files as Censorinus, De accentibus (also given for cens-fragmenta); not applied. Dictys' Ephemeris is 5281"
+work_unlinked,dict-prol,Dict.,prol.,Prologus / Epistula,,5281,231,Ephemeris belli Troiani,yes,supplied,yes,Trismegistos,2026-12-10,"TM's review of 2026-12-08 gave 21188 (Censorinus, De accentibus), a copy-paste slip; TM gave 5281 on 2026-12-10"
 work_unlinked,cato-sentent,Cato,sentent.,Sententiae (Dicta Catonis),,33230,,,no,supplied,yes,Trismegistos,2026-12-08,
 work_unlinked,cels-epist-calist,Cels.,epist. Calist.,Epistula ad C. Iulium Callistum,,,,,,no_tm_entry,no,Trismegistos,2026-12-08,"TM keeps no entry: the letter is Scribonius Largus' (preface to his Compositiones, taken over in Marcellus), not Celsus'"
 work_unlinked,cic-diff,Cic.,diff.,Differentiae (Ps.-Cicero),,33293,,,no,supplied,yes,Trismegistos,2026-12-08,

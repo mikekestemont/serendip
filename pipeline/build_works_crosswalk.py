@@ -81,8 +81,8 @@ CUR = {
  ],
  # TM's review (tm_review.csv, 2026-12-08) gives the chapter author 1933,
  # Pseudo-Marcus Porcius Cato, instead of Dionysius Cato (174). TM's October
- # export still files 2486 under 174, and 1933 has 21121 'Catonis disticha':
- # which of the two the Disticha should point to is queried with TM.
+ # export still files 2486 under 174; on 2026-12-10 TM explained that 174 is
+ # merged into 1933 and 21121 'Catonis disticha' into 2486, so 2486 stays.
  "Cato Min.": [
    ("dist.", "Disticha Catonis", [], "2486", "1933"),
    ("prol.", "Prologus (Epistula)", [], "2486", "1933"),
