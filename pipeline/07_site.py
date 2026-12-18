@@ -68,6 +68,11 @@ if T5:
     SRC["V"] = {"id": "V", "label": T5["label"], "year": T5["year"],
                 "persee": T5["persee"], "title": T5["title"], "anchor": T5["anchor"],
                 "planches": T5.get("planches")}
+# Chronique VII (2024), the supplement to Tome V: not on Persée, cited by its DOI
+C7 = STATS.get("chronique7")
+if C7:
+    SRC[C7["id"]] = {"id": C7["id"], "label": C7["label"], "year": C7["year"], "persee": C7["url"],
+                     "title": C7["title"], "journal": C7["journal"], "host": C7["host"]}
 # Tome III.1 (1987): medieval libraries -- surviving manuscripts traced to them (holdings) and the
 # classical items in their medieval inventories (mentions). Kept apart from the notices.
 _LP = os.path.join(DATA, "libraries.json")
@@ -107,7 +112,12 @@ for _l in LIBS:
                 INV_BY_MS[_m].append((_l, _i, _mt))
 N_MENTIONS = sum(len(v) for v in MENTIONS_BY_AUTHOR.values())
 PERSEE_LINKS = " · ".join(f'<a href="{SRC[v]["persee"]}">{SRC[v]["label"].replace(" ", "&nbsp;")}</a>'
-                          for v in SRC)
+                          for v in SRC if not SRC[v].get("host"))
+
+
+def host(v):
+    """Where the printed page is read: Persée, or the publisher's site (Chronique VII)."""
+    return SRC.get(v, {}).get("host") or "Persée"
 
 
 def persee(v, page=None):
@@ -115,6 +125,8 @@ def persee(v, page=None):
     (Persée anchors each page as <doc>_T1_<page:04d>_0000)."""
     sv = SRC.get(v, VOLS[VOL_IDS[0]])
     url = sv["persee"]
+    if sv.get("host"):
+        return url                  # an article cited by DOI has no page anchors
     if page is not None and str(page).isdigit():
         url += f"#{sv.get('anchor') or url.rsplit('/', 1)[1] + '_T1'}_{int(page):04d}_0000"
     return url
@@ -258,6 +270,25 @@ else:
     T5_HOME = T5_ABOUT = T5_METHOD = ""
 
 
+if C7:
+    C7_HOME = (f'His latest supplement, <a href="{C7["url"]}">Chronique&nbsp;VII</a> ({C7["year"]}), adds '
+               f'{C7["n_new_manuscripts"]} manuscripts and {C7["n_updates"]} updates. ')
+    C7_ABOUT = (f'<b>Chronique&nbsp;VII</b> ({C7["year"]}, <a href="{C7["url"]}"><i>Revue d\'histoire des textes</i> '
+                f'n.s.&nbsp;19, 123–186</a>), Munk&nbsp;Olsen\'s supplement to Tome&nbsp;V, is folded in last: '
+                f'{C7["n_new_notices"]} new notices ({C7["n_new_manuscripts"]} manuscripts new to the catalogue, the '
+                f'rest further texts in books already known) and {C7["n_updates"]} updates to known notices. It is not on '
+                f'Persée, so its notices link to the article by DOI, not to the page. Its lists of incipits, '
+                f'its bibliographies and its notes on medieval libraries (literature and new descriptions of inventories '
+                f'already recorded) are not ingested. (Chronique&nbsp;VI is contained in Tome&nbsp;V.) ')
+    C7_METHOD = (f'<li><b>Chronique&nbsp;VII.</b> Born digital, so read without OCR. A starred siglum is a new notice; '
+                 f'every other entry updates the notice of that siglum, and must refer back to an earlier volume. '
+                 f'One siglum, <span class="sig">Liv. C. 27.5</span>, is printed for a Naples manuscript although '
+                 f'Tome&nbsp;III.2 had given it to one in Nancy; the later one is shown here as '
+                 f'<span class="sig">Liv. C. 27.5 bis</span>.</li>')
+else:
+    C7_HOME = C7_ABOUT = C7_METHOD = ""
+
+
 # years of every printed source in the build (Tomes, III.1, III.2), for the rights note
 SRC_YEARS = "–".join(str(y) for y in (min(v["year"] for k, v in SRC.items() if not k.startswith("Chron.")),
                                       max(v["year"] for k, v in SRC.items() if not k.startswith("Chron."))))
@@ -307,7 +338,10 @@ def addenda_html(n, depth=1):
         out.append(f'<span class="badge ghost">new in {e(SRC[sv]["label"])} ({SRC[sv]["year"]})</span> '
                    f'Not in the {e(SRC[n["volume"]]["label"])} catalogue: Munk&nbsp;Olsen reported this '
                    f'manuscript for chapter {roman_num(n["roman"])} in his <i>Chronique des manuscrits '
-                   f'classiques latins</i> (Revue d\'histoire des textes).')
+                   f'classiques latins</i> (Revue d\'histoire des textes).'
+                   # he gave Liv. C. 27.5 to two books: Nancy (III.2) and Napoli (VII)
+                   + (f' The siglum printed there, <span class="sig">{e(n["siglum"])}</span>, already belongs to '
+                      f'another manuscript; “bis” is Serendip\'s addition.' if n["ref"].endswith(" bis") else ""))
     elif sv == "V" and sv in SRC:
         out.append(f'<span class="badge ghost">new in {e(SRC["V"]["label"])} ({SRC["V"]["year"]})</span> '
                    f'Not in the {e(SRC[n["volume"]]["label"])} catalogue: Munk&nbsp;Olsen added this '
@@ -328,7 +362,7 @@ def addenda_html(n, depth=1):
             t = NOTICES.get(a["relocated_to"])
             lk = (f'<a href="{"../" * depth}manuscript/{e(t["ms_id"])}.html">{e(a["relocated_to"])}</a>'
                   if t else e(a["relocated_to"]))
-            who = "the chronicle" if chron else ("Tome&nbsp;V" if asv == "V" else "III.2")
+            who = e(SRC[asv]["label"]) if asv == "Chron. VII" else "the chronicle" if chron else ("Tome&nbsp;V" if asv == "V" else "III.2")
             if a.get("p3_kind") == "moved":
                 bits.append(f'moved; {who} records it as the book now described under {lk}')
             else:
@@ -612,7 +646,7 @@ def build_index():
 </div>
 
 <h2>What this is</h2>
-<p class="muted">Serendip is a <b>research finding aid</b>, not a replacement for the printed catalogue. Every notice cites Munk&nbsp;Olsen's volume and printed page and links to the Persée digitisation ({PERSEE_LINKS}), where his full text can be read. The structured data was extracted from the OCR text layer by an open, reproducible <a href="methodology.html">pipeline</a>; it carries OCR noise, measured and disclosed on the <a href="about.html">About</a> page. Scope: <b>{SCOPE}</b>, the complete catalogue of manuscripts — {len(CLASSICAL)} classical authors ({e(AUTHOR_SPAN)}){' and the florilegia' if HAS_FLORIL else ''}. {ADD_HOME}{CHRON_HOME}{T5_HOME}{LIB_HOME}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix), the rest of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020).</p>
+<p class="muted">Serendip is a <b>research finding aid</b>, not a replacement for the printed catalogue. Every notice cites Munk&nbsp;Olsen's volume and printed page and links to the Persée digitisation ({PERSEE_LINKS}), where his full text can be read. The structured data was extracted from the OCR text layer by an open, reproducible <a href="methodology.html">pipeline</a>; it carries OCR noise, measured and disclosed on the <a href="about.html">About</a> page. Scope: <b>{SCOPE}</b>, the complete catalogue of manuscripts — {len(CLASSICAL)} classical authors ({e(AUTHOR_SPAN)}){' and the florilegia' if HAS_FLORIL else ''}. {ADD_HOME}{CHRON_HOME}{T5_HOME}{C7_HOME}{LIB_HOME}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix), the rest of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020).</p>
 """
     write("index.html", page("Home", body, 0, "", f"A searchable catalogue of classical Latin manuscripts (IX–XII c.) after Munk Olsen, {SCOPE_TXT}."))
 
@@ -1370,7 +1404,7 @@ def build_manuscripts():
   {tags}
   {structured}
   {addenda_html(n)}
-  <div class="printed small">Munk&nbsp;Olsen's notice: <b>{e(SRC[src(n)]['label'])}, p.&nbsp;{n['printed_page']}</b> — <a href="{persee(src(n), n['printed_page'])}" target="_blank" rel="noopener">read the page on Persée&nbsp;↗</a></div>
+  <div class="printed small">Munk&nbsp;Olsen's notice: <b>{e(SRC[src(n)]['label'])}, p.&nbsp;{n['printed_page']}</b> — <a href="{persee(src(n), n['printed_page'])}" target="_blank" rel="noopener">{"read the article at " + host(src(n)) if host(src(n)) != "Persée" else "read the page on Persée"}&nbsp;↗</a></div>
   {xr}
 </div>"""
         body = f"""<div class="breadcrumb"><a href="../index.html">Home</a> › <a href="../browse/places.html">Places</a> › <a href="../place/{slug(m['city'])}.html">{e(m['city'])}</a></div>
@@ -1469,7 +1503,7 @@ def build_methodology():
 <ol>
 <li><b>Extract</b> the text layer of each volume page-by-page (PyMuPDF), capturing the printed page number from each running head.</li>
 <li><b>Segment</b> into notices on the bracketed siglum <span class="sig">[B/C/Ac… n]</span>, including its OCR-damaged forms (<span class="sig">[Ce. 11]</span> for Cc., <span class="sig">[G. 21]</span> for C., <span class="sig">fC. 118]</span>), which count only at a line start followed by an upper-case city; assign each to its author-chapter by the nearest preceding <i>Chapitre</i> heading (all {QA_CHAPTERS} detected in order across {SCOPE}). Chapter openings (work lists, bibliographies, incipits) are cut off from the preceding notice.</li>
-{ADD_METHOD}{CHRON_METHOD}{T5_METHOD}<li><b>Parse</b> each notice: shelfmark (city / library / cote / element), date, origin, folios, source symbol, state, work references and cross-references.</li>
+{ADD_METHOD}{CHRON_METHOD}{T5_METHOD}{C7_METHOD}<li><b>Parse</b> each notice: shelfmark (city / library / cote / element), date, origin, folios, source symbol, state, work references and cross-references.</li>
 <li><b>Authority control</b> for places and libraries (Kristeller city forms; diacritic-OCR variants merged by edit distance; Vatican fonds repaired). The pipeline <i>emits</i> every raw→canonical mapping it made to <code>data/authorities/places.csv</code> and <code>libraries.csv</code> for review; hand corrections go into <code>place_overrides.csv</code> / <code>library_overrides.csv</code> in the same folder, which the next run reads back and applies before its own heuristics.</li>
 <li><b>Unite OCR variants of one book.</b> Two shelfmark keys are merged when they differ only by letters the OCR confuses (<i>Voss. lat. O. 79</i> / <i>Yoss. lat. 0. 79</i>, <i>Clm</i> / <i>Cim</i>), or when Munk&nbsp;Olsen's own <i>Vid.</i> cross-reference (secondary notice → principal notice of the same book) joins them and the shelfmarks agree up to such noise; city misreadings evidenced the same way (<i>HEUIGENKREUZ</i>, <i>VOUAU</i>) are corrected everywhere. Differences of digit for digit (<i>Chartres 497 / 498</i>, two genuine volumes) are never merged.</li>
 <li><b>Assemble</b> manuscripts by normalised shelfmark, uniting principal and secondary notices — across volumes — into {STATS['n_manuscripts']:,} codices.</li>
@@ -1543,7 +1577,7 @@ def build_about(error_report=None):
 <p>All data derive from:</p>
 <div class="callout">Birger <b>Munk&nbsp;Olsen</b>, <i>L'étude des auteurs classiques latins aux XI<sup>e</sup> et XII<sup>e</sup> siècles</i>. Paris: Éditions du CNRS.<br>
 {"<br>".join(f'<b>{e(v["label"])}</b> ({v["year"]}): <i>{e(v["title"].split(": ", 1)[-1])}</i> — {v["n_notices"]:,} notices, {v["n_authors"]} chapters; <a href="{v["persee"]}">Persée</a>.' for v in STATS["volumes"])}</div>
-<p><b>The whole catalogue of manuscripts</b> ({SCOPE}): {STATS['n_authors']} chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. {ADD_ABOUT}{CHRON_ABOUT}{T5_ABOUT}{LIB_ABOUT}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II), chapters iv–v and the second part of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020: libraries of individuals and of undetermined houses; addenda to Tome&nbsp;IV). The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
+<p><b>The whole catalogue of manuscripts</b> ({SCOPE}): {STATS['n_authors']} chapters, from Apicius to Vitruvius, with the florilegia as a chapter of their own; a manuscript holding authors from both volumes appears once, with its notices from each. {ADD_ABOUT}{CHRON_ABOUT}{T5_ABOUT}{C7_ABOUT}{LIB_ABOUT}Not yet included: the <i>Essais de plume</i> (pen trials, ch. lix of Tome&nbsp;II), chapters iv–v and the second part of Tome&nbsp;III.1, and Part&nbsp;2 ch.&nbsp;III–IV and Part&nbsp;4 of Tome&nbsp;V (2020: libraries of individuals and of undetermined houses; addenda to Tome&nbsp;IV). The catalogue covers manuscripts copied <b>IX<sup>th</sup>–XII<sup>th</sup> c.</b> (the title page's “du IX<sup>e</sup> au XII<sup>e</sup> siècle”; the Persée cover sheet's “XI<sup>e</sup> au XII<sup>e</sup>” is an error).</p>
 
 <h2 id="not-covered">Authors not covered</h2>
 <p>Serendip covers the authors Munk&nbsp;Olsen catalogues, and no others; an author missing here is not evidence that no early manuscripts survive. Munk&nbsp;Olsen stops at the accession of Constantine, early in the IV<sup>th</sup> century, and names some of the late authors this leaves out (Tome&nbsp;I, p.&nbsp;XII): <b>Avienus, Ausonius</b>, the <b><i>Historia Augusta</i>, Festus, Eutropius, Calcidius, Nonius Marcellus, Marius Victorinus, Vegetius</b> and <b>Claudianus</b>. He also sets aside groups of secondary texts that cannot be studied apart from later ones (pp.&nbsp;XII–XIII): the agrimensores (even texts attributed to Censorinus, Caesar, Frontinus or Hyginus), legal texts, grammatical texts other than commentaries on his authors, some medical texts (Gargilius Martialis, Antonius Musa) and short poems such as those of the <i>Anthologia Latina</i> (Pentadius, Reposianus, Vespa), unless they travel in manuscripts of his authors.</p>
@@ -1566,7 +1600,7 @@ def build_about(error_report=None):
 <li><b><a href="https://arca.irht.cnrs.fr/">Arca</a></b> (IRHT, French municipal and other libraries) — {id_n["arca"]}, matched by searching Arca for the manuscripts that had no IIIF manifest yet: {n_arca_full} complete reproductions and {n_arca_part} of selected pages (decoration or a partial campaign), marked as such. Arca's current library names (a <i>médiathèque</i> for the old <i>bibliothèque municipale</i>) were matched to Munk&nbsp;Olsen's, and an old number in brackets was accepted only where both numbers agree.</li>
 <li><b><a href="https://www.kbr.be/">KBR</a></b> (Royal Library of Belgium) — {id_n["kbr"]}, found by searching KBR's catalogue for each Brussels shelfmark that had no manifest yet; the manifest comes from the catalogue record's permalink, and its contents were checked against the authors Munk&nbsp;Olsen records.</li>
 <li><b><a href="https://manuscripta.at/">manuscripta.at</a></b> (Austrian Academy of Sciences) — {id_n["manuscripta"]}, Austrian manuscripts matched on city, library and exact shelfmark in manuscripta.at's library lists; each links to its description there, and those digitised on manuscripta.at also open in its IIIF viewer.</li>
-<li><b>The holding library's own catalogue</b> — {id_n["library"]}: Leiden University Libraries (searched by shelfmark, with shelfmark and author checked in each IIIF manifest; several links suggested by Pieter Beullens), Milan, Biblioteca Ambrosiana (searched by shelfmark in its catalogue; those digitised open from the Veneranda Biblioteca Ambrosiana's digital library, with the shelfmark checked in the IIIF manifest), Antwerp, Stadsbibliotheek, Siena, Biblioteca Comunale degli Intronati, and Deventer, Athenaeumbibliotheek (checked by hand).</li>
+<li><b>The holding library's own catalogue</b> — {id_n["library"]}: Leiden University Libraries (searched by shelfmark, with shelfmark and author checked in each IIIF manifest; several links suggested by Pieter Beullens), Milan, Biblioteca Ambrosiana (searched by shelfmark in its catalogue; those digitised open from the Veneranda Biblioteca Ambrosiana's digital library, with the shelfmark checked in the IIIF manifest), Antwerp, Stadsbibliotheek, Siena, Biblioteca Comunale degli Intronati, Deventer, Athenaeumbibliotheek, and Wolfenbüttel, Herzog August Bibliothek (checked by hand).</li>
 <li>With these, <b>{n_iiif}</b> manuscripts open in a IIIF viewer.</li>
 </ul>
 
@@ -1574,7 +1608,7 @@ def build_about(error_report=None):
 <p>Cite the <b>manuscript and the catalogue</b>, not Serendip: e.g. “Paris, BnF, lat. 18104 (Munk&nbsp;Olsen, <i>Catalogue</i>, I, 1982, Cic. C.&nbsp;453).” You may credit the tool as “consulted via Serendip, {BUILD_DATE}”.</p>
 
 <h2 id="rights">Rights</h2>
-<p><b>The source.</b> Munk&nbsp;Olsen's catalogue ({SRC_YEARS}, Institut de Recherche et d'Histoire des Textes / CNRS){" and his <i>Chroniques des manuscrits classiques latins</i> in the <i>Revue d&#x27;histoire des textes</i> (1991–2002) are" if CHRON else " is"} in copyright. Persée distributes the digitisation under the <a href="https://creativecommons.org/share-your-work/cclicenses/">Creative Commons</a> licence shown on each cover sheet, <b>CC BY-NC-ND</b> (attribution, non-commercial, no derivatives). Serendip does <b>not</b> republish the catalogue's text: it records <b>facts</b> about each manuscript (shelfmark, date, origin, contents, folios, short incipits, sigla), each with Munk&nbsp;Olsen's volume and page and a link to that page on Persée, where the notice itself is to be read.{" From Tome&nbsp;III.1 it also gives the classical entries of medieval book lists in the lists&#x27; own Latin, cut to at most 90 characters, not Munk&nbsp;Olsen&#x27;s commentary." if LIBS else ""} The source PDFs are not part of the repository.</p>
+<p><b>The source.</b> Munk&nbsp;Olsen's catalogue ({SRC_YEARS}, Institut de Recherche et d'Histoire des Textes / CNRS){" and his <i>Chroniques des manuscrits classiques latins</i> in the <i>Revue d&#x27;histoire des textes</i> (1991–2002" + ("; VII, 2024, © Brepols" if C7 else "") + ") are" if CHRON else " is"} in copyright. Persée distributes the digitisation{" of all but Chronique&nbsp;VII" if C7 else ""} under the <a href="https://creativecommons.org/share-your-work/cclicenses/">Creative Commons</a> licence shown on each cover sheet, <b>CC BY-NC-ND</b> (attribution, non-commercial, no derivatives). Serendip does <b>not</b> republish the catalogue's text: it records <b>facts</b> about each manuscript (shelfmark, date, origin, contents, folios, short incipits, sigla), each with Munk&nbsp;Olsen's volume and page and a link to that page on Persée{" (for Chronique&nbsp;VII, to the article at the publisher&#x27;s)" if C7 else ""}, where the notice itself is to be read.{" From Tome&nbsp;III.1 it also gives the classical entries of medieval book lists in the lists&#x27; own Latin, cut to at most 90 characters, not Munk&nbsp;Olsen&#x27;s commentary." if LIBS else ""} The source PDFs are not part of the repository.</p>
 <p><b>Serendip's data</b> — the structured records, the authority tables and the Trismegistos export — are offered under <a href="{DATA_LICENCE_URL}">{DATA_LICENCE}</a>, with credit to Serendip, Munk&nbsp;Olsen and Persée. The licence covers Serendip's own work; it does not relicense Munk&nbsp;Olsen's text, which stays under its own terms. Third-party identifiers keep their own terms: Biblissima (open data), Wikidata and the Handschriftenportal (CC0), Fragmentarium (CC BY), the Earlier Latin Manuscripts database (CC BY-NC). <b>The pipeline code</b> is MIT-licensed.</p>
 <p><b>Status.</b> This is experimental work, extracted automatically and <b>not manually validated by human experts</b>; use it at your own risk. Its identifiers and page addresses are not yet frozen.</p>
 

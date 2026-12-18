@@ -316,18 +316,24 @@ def main():
         for ref, sl in json.load(open(os.path.join(chr_dir, "supplements.json"), encoding="utf-8")).items():
             supplements.setdefault(ref, []).extend(sl)
     # Tome V (2020, stage 3d): the catalogue of "Études et découvertes 1987-2017".
-    # Loaded LAST so its corrected datings/origins win over the earlier sources
+    # Loaded after those so its corrected datings/origins win over the earlier sources
     # (supplements apply in list order; the last valid one is the current fact).
     t5_dir = os.path.join(RAW, "tome5")
     if os.path.exists(os.path.join(t5_dir, "notices.json")):
         notices += json.load(open(os.path.join(t5_dir, "notices.json"), encoding="utf-8"))
         for ref, sl in json.load(open(os.path.join(t5_dir, "supplements.json"), encoding="utf-8")).items():
             supplements.setdefault(ref, []).extend(sl)
+    # Chronique VII (RHT 2024, stage 3e) supplements Tome V: loaded last
+    c7_dir = os.path.join(RAW, "chronique7")
+    if os.path.exists(os.path.join(c7_dir, "notices.json")):
+        notices += json.load(open(os.path.join(c7_dir, "notices.json"), encoding="utf-8"))
+        for ref, sl in json.load(open(os.path.join(c7_dir, "supplements.json"), encoding="utf-8")).items():
+            supplements.setdefault(ref, []).extend(sl)
 
     for n in notices:
         text = n["text"]
         first_line = text.splitlines()[0] if text else ""
-        if n["source_volume"] == "V":
+        if n["source_volume"] in ("V", vols.CHRONIQUE7["id"]):
             # Tome V's back-reference '(I, p. 14, 67)' / '(I, p. 208-209, III2, p. 31)'
             # holds commas, which the shelfmark parser would split on (giving the
             # shelfmark '67)'): cut it from the heading BEFORE parsing
@@ -365,11 +371,15 @@ def main():
             # stop at the next field marker on the same line
             org = re.split(r"\s+(?:LOC|GL|ACC|CLASS|CONT|BIBL|NOT|ILL|F|P|COMP)\.",
                            org)[0]
-            n["origin_raw"] = org.strip().rstrip(".") or None
+            n["origin_raw"] = re.sub(r"\.\s*[–—-]$", "", org.strip()).rstrip(".") or None
         else:
             n["origin_raw"] = None
 
-        mf = re.search(r"\b(\d{1,4})\s*f\.", body)
+        # Chronique VII describes a composite as 'Recueil : 102 f. … ¶II. S. xii1. 50 f.':
+        # the folios are those of the part holding the text
+        part = re.sub(r"\A.*?(?=^¶)", "", body, flags=re.S | re.M) \
+            if n["source_volume"] == vols.CHRONIQUE7["id"] else body
+        mf = re.search(r"\b(\d{1,4})\s*f\.", part)
         n["folios_raw"] = mf.group(1) if mf else None
 
         ms = RE_SOURCE.search(first_line + "\n" + body[:200])

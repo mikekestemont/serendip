@@ -344,15 +344,18 @@ def merge_ocr_variants(notices):
             union(n["shelf_key"], t["shelf_key"])
             n_vid += 1
 
+    # a later source must not re-key (and so re-address) a book already known:
+    # the spellings of Chronique VII, the latest, have no vote beside older ones
     groups = defaultdict(list)
     for n in notices:
         groups[find(n["shelf_key"])].append(n)
     n_merged = 0
     for nn in groups.values():
-        cnt = Counter(n["shelf_key"] for n in nn)
-        if len(cnt) == 1:
+        voters = [n for n in nn if n["source_volume"] != vols.CHRONIQUE7["id"]] or nn
+        cnt = Counter(n["shelf_key"] for n in voters)
+        if len({n["shelf_key"] for n in nn}) == 1:
             continue
-        principal = {n["shelf_key"] for n in nn if not n.get("is_secondary")}
+        principal = {n["shelf_key"] for n in voters if not n.get("is_secondary")}
         # ties: the spelling with fewer OCR tell-tales ('Yoss.', 'qi3', 'ady')
         def noise(k):
             return len(re.findall(r"y|(?<=[a-z])i(?=\d)|(?<=\d)[ilo]", k))

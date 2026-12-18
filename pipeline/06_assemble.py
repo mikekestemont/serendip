@@ -207,8 +207,8 @@ def roman_val(r):
     return tot
 
 
-# sources later than Tomes I-II, in date order (Tome V 2020 is the most recent)
-LATER_ORDER = ["III.2"] + [c["id"] for c in vols.CHRONIQUES] + ["V"]
+# sources later than Tomes I-II, in date order (Chronique VII, 2024, is the most recent)
+LATER_ORDER = ["III.2"] + [c["id"] for c in vols.CHRONIQUES] + ["V", vols.CHRONIQUE7["id"]]
 LATER = set(LATER_ORDER)
 
 
@@ -285,6 +285,20 @@ def tome5_stats(notices, manuscripts):
                                                                    or a.get("relocated_to"))),
         "qa": json.load(open(qa_path, encoding="utf-8")),
     }
+
+
+def chronique7_stats(notices, manuscripts):
+    """Counts for Chronique VII (RHT 2024), the supplement to Tome V (None if not ingested)."""
+    qa_path = os.path.join(RAW, "chronique7", "qa.json")
+    if not os.path.exists(qa_path):
+        return None
+    cfg = vols.CHRONIQUE7
+    sup = [(n, a) for n in notices for a in n.get("addenda", []) if a.get("source_volume") == cfg["id"]]
+    return {**{k: cfg[k] for k in ("id", "label", "year", "title", "url", "host", "journal")},
+            "n_new_notices": sum(1 for n in notices if n["source_volume"] == cfg["id"]),
+            "n_new_manuscripts": sum(1 for m in manuscripts if m.get("new_in") == cfg["id"]),
+            "n_updates": len(sup),
+            "n_redated": sum(1 for _n, a in sup if a.get("applied_date"))}
 
 
 def main():
@@ -572,9 +586,10 @@ def main():
         "addenda": addenda_stats(notices, manuscripts),
         "chroniques": chronicle_stats(notices, manuscripts),
         "tome5": tome5_stats(notices, manuscripts),
+        "chronique7": chronique7_stats(notices, manuscripts),
         # books a chronicle moves to a new shelfmark, each counted once
         "chroniques_moved": sum(1 for n in notices
-                                if any(str(a.get("source_volume", "")).startswith("Chron.")
+                                if any(a.get("source_volume") in {c["id"] for c in vols.CHRONIQUES}
                                        and (a.get("applied_now_at") or (a.get("relocated_to") and n.get("shelf_key_former")))
                                        for a in n.get("addenda", []))),
     }

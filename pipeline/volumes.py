@@ -199,6 +199,25 @@ TOME5 = {
 }
 
 
+# Chronique VII (RHT n.s. XIX, 2024, pp. 123-186): the supplement to Tome V, which
+# had absorbed Chroniques I-VI. It is LATER than Tome V, so it is not in CHRONIQUES
+# above (read before Tome V) but has its own stage (03e_chronique7.py), run and
+# loaded last. A born-digital Brepols PDF without a Persee cover sheet; it is not on
+# Persee, so it is cited by DOI, without a page anchor.
+CHRONIQUE7 = {
+    "id": "Chron. VII",
+    "label": "Chronique VII",
+    "year": 2024,
+    "pdf": os.path.join(RAW, "munk-olsen-chronique-7.pdf"),
+    "url": "https://doi.org/10.1484/J.RHT.5.137112",
+    "host": "Brepols",
+    "journal": "Revue d'histoire des textes n.s. 19 (2024)",
+    "title": "Chronique des manuscrits classiques latins antérieurs au XIIIe siècle, VII",
+    "page_offset": 123,                 # printed page = pdf_index + 123
+    "stop_head": "BIBLIOGRAPHIE B",     # the catalogue ends here
+}
+
+
 # volumes ingested, in catalogue order (SERENDIP_VOLUMES=I limits a test run)
 ORDER = [v for v in os.environ.get("SERENDIP_VOLUMES", "I,II").split(",") if v]
 

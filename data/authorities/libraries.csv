@@ -1,6 +1,6 @@
 city,raw_library,canonical_library,count
 PARIS,Bibliothèque nationale,Bibliothèque nationale,697
-MÜNCHEN,Bayerische Staatsbibliothek,Bayerische Staatsbibliothek,315
+MÜNCHEN,Bayerische Staatsbibliothek,Bayerische Staatsbibliothek,316
 LONDON,British Library,British Library,214
 FIRENZE,Biblioteca Laurenziana,Biblioteca Laurenziana,174
 VATICAN,Vat. lat,Biblioteca Apostolica Vaticana,163
@@ -26,15 +26,15 @@ TROYES,Bibliothèque municipale,Bibliothèque municipale,27
 ZÜRICH,Zentralbibliothek,Zentralbibliothek,27
 VATICAN,Ottob. lat,Biblioteca Apostolica Vaticana,27
 CAMBRIDGE,University Library,University Library,26
+NAPOLI,Biblioteca Nazionale,Biblioteca Nazionale,26
 TRIER,Stadtbibliothek,Stadtbibliothek,26
-NAPOLI,Biblioteca Nazionale,Biblioteca Nazionale,25
 ESCORIAL,Real Biblioteca,Real Biblioteca,25
 BERLIN,Deutsche Staatsbibliothek,Deutsche Staatsbibliothek,24
+WOLFENBÜTTEL,Herzog August Bibliothek,Herzog-August Bibliothek,24
 MONTE CASSINO,Biblioteca dei Monumento Nazionale,Biblioteca del Monumento Nazionale,23
 EINSIEDELN,Stiftsbibliothek,Stiftsbibliothek,23
 KØBENHAVN,Det kongelige Bibliotek,Det kongelige Bibliotek,23
 WIEN,Ôsterreichische Nationalbibliothek,Österreichische Nationalbibliothek,22
-WOLFENBÜTTEL,Herzog August Bibliothek,Herzog-August Bibliothek,22
 VENEZIA,Biblioteca Marciana,Biblioteca Marciana,20
 EDINBURGH,National Library,National Library,19
 KØBENHAVN,Det kgl. Bibliotek,Det kgl. Bibliotek,19
@@ -58,6 +58,7 @@ LEIPZIG,Universitâtsbibliothek,Universitätsbibliothek,12
 ROUEN,Bibliothèque municipale,Bibliothèque municipale,11
 METZ,Bibliothèque municipale,Bibliothèque municipale,11
 BONN,Universitâtsbibliothek,Universitätsbibliothek,11
+PARIS,Bibliothèque nationale de France,Bibliothèque nationale de France,11
 MELK,Stiftsbibliothek,Stiftsbibliothek,10
 MÜNCHEN,Universitâtsbibliothek,Universitätsbibliothek,10
 EINSIEDELN,Stiîtsbibliothek,Stiftsbibliothek,10
@@ -71,7 +72,7 @@ LAON,Bibliothèque municipale,Bibliothèque municipale,9
 LONDON,Lambeth Palace Library,Lambeth Palace Library,9
 SÉLESTAT,Bibliothèque municipale,Bibliothèque municipale,9
 VATICAN,Yat. lat,Biblioteca Apostolica Vaticana,9
-PARIS,Bibliothèque nationale de France,Bibliothèque nationale de France,9
+BERLIN,Staatsbibliothek,Staatsbibliothek,9
 ROMA,Biblioteca Angelica,Biblioteca Angelica,8
 OXFORD,Corpus Christi College,Corpus Christi College,8
 WIEN,ôsterreichische Nationalbibliothek,Österreichische Nationalbibliothek,8
@@ -92,7 +93,6 @@ FIRENZE,Biblioteea Laurenziana,Biblioteca Laurenziana,7
 MÜNCHEN,Bayerisehe Staatsbibliothek,Bayerische Staatsbibliothek,7
 LEIDEN,Bibliotheek der Ryksuniversiteit,Bibliotheek der Rijksuniversiteit,7
 PIACENZA,"Archivio Capitolare, Cassetta C. 48","Archivio Capitolare, Cassetta C. 48",7
-BERLIN,Staatsbibliothek,Staatsbibliothek,7
 ETON,Eton College,Eton College,6
 GENT,Bibliotheek der Rijksuniversiteit,Bibliotheek der Rijksuniversiteit,6
 STRASBOURG,Bibliothèque nationale et universitaire,Bibliothèque nationale et universitaire,6
@@ -144,6 +144,7 @@ STUTTGART,Württembergische Landesbibliothek,Württembergische Landesbibliothek,
 ERLANGEN,Universitatsbibliothek,Universitätsbibliothek,4
 PAVIA,"Archivio di Stato, Archivio notarile di Pavia","Archivio di Stato, Archivio notarile di Pavia",4
 BAMBERG,Staatsbibliothek,Staatsbibliothek,4
+LEIPZIG,Universitätsbibliothek,Universitätsbibliothek,4
 EDINBURGH,University Library,University Library,3
 BERLIN,Preussische Staatsbibliothek,Preussische Staatsbibliothek,3
 KLOSTERNEUBURG,Stiftsbibliothek,Stiftsbibliothek,3
@@ -178,6 +179,7 @@ LINCOLN,Cathedral Chapter Library,Cathedral Chapter Library,3
 LE MANS,Bibliothèque municipale,Bibliothèque municipale,3
 CAMBRIDGE,St. John’s College,St. John’s College,3
 DEVENTER,Stads-of Athenaeumbibliotheek,Stads- of Athenaeumbibliotheek,3
+GÖTTWEIG,Stiftsbibliothek,Stiftsbibliothek,3
 ’s-GRAVENHAGE,Koninklijke Bibliotheek,Koninklijke Bibliotheek,3
 GLASGOW,University Library,University Library,3
 KREMSMÜNSTER,Stiftsbibliothek,Stiftsbibliothek,3
@@ -250,7 +252,6 @@ CAMBRIDGE,Jesus College,Jesus College,2
 DOLE,Bibliothèque municipale,Bibliothèque municipale,2
 DRAGUIGNAN,Bibliothèque municipale,Bibliothèque municipale,2
 ÉVREUX,Bibliothèque municipale,Bibliothèque municipale,2
-GÖTTWEIG,Stiftsbibliothek,Stiftsbibliothek,2
 KØBENHAVN,"Det kongelige Bibliotek, Fragmentsamlingen","Det kongelige Bibliotek, Fragmentsamlingen",2
 VENDÔME,Bibliothèque municipale,Bibliothèque municipale,2
 FRANKFURT AM MAIN,Stadt- und Universitâtsbibliothek,Stadt- und Universitätsbibliothek,2
@@ -277,7 +278,6 @@ PISTOIA,Biblioteca Comunale Forteguerriana,Biblioteca Comunale Forteguerriana,2
 NEW HAVEN,"Yale University Library, Beinecke Library","Yale University Library, Beinecke Library",2
 PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48","Archivio Capitolare di S. Antonino, Cass. 48",2
 WEIMAR,Herzogin Anna Amalia Bibliothek,Herzogin Anna Amalia Bibliothek,2
-LEIPZIG,Universitätsbibliothek,Universitätsbibliothek,2
 PIACENZA,"Archivio Capitolare di S. Antonino, Cass. 48","Archivio Capitolare di S. Antonino, Cass. 48",2
 DARMSTADT,Universitäts- und Landesbibliothek,Universitäts- und Landesbibliothek,2
 BOLOGNA,Collegio di Spagna,Collegio di Spagna,2
@@ -311,7 +311,7 @@ BRUGGE,Stadsbibliotheek,Stadsbibliotheek,1
 BURGO DE OSMA,Archivo de la Catedral,Archivo de la Catedral,1
 CAMBRIDGE,Peterhouse College,Peterhouse College,1
 CARPENTRAS,Bibliothèque municipale,Bibliothèque municipale,1
-CHUR,BischOfliches Archiv,Bischöfliches Archiv,1
+CHUR,Bischöfliches Archiv,Bischöfliches Archiv,1
 COLMAR,Archives départementales du Haut-Rhin,Archives départementales du Haut-Rhin,1
 CREMONA,ArchiYio Storico Comunale,Archivio Storico Comunale,1
 DUBLIN,Trinity College,Trinity College,1
@@ -713,3 +713,9 @@ HOLKHAM HALL,303,Library,1
 MÖNCHENGLADBACH,Münsterarchiv,Münsterarchiv,1
 NEW HAVEN,"Yale University Library, Beinecke Library, Marc Antoine Muret","Yale University Library, Beinecke Library",1
 TOKYO,Takamiya Collection,Takamiya Collection,1
+BERLIN,"Staatsbibliothek, Fragm. 356",Staatsbibliothek,1
+BRNO,"Mährisches Landesarchiv, G2/II Fragmente, Kart. 10",Mährisches Landesarchiv,1
+CHICAGO,Newberry Library,Newberry Library,1
+PRAHA,Bibliothek des Prämonstratenserklosters,Bibliothek des Prämonstratenserklosters Strahov,1
+SAN DANIELE DEL FRIULI,Civica Biblioteca Guarneriana,Civica Biblioteca Guarneriana,1
+LEUVEN,"KU Leuven Bibliotheken, Maurits Sabbe Bibliotheek","KU Leuven Bibliotheken, Maurits Sabbe Bibliotheek",1

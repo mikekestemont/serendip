@@ -80,8 +80,15 @@ def main():
         src["V"] = {"label": STATS["tome5"]["label"], "persee": STATS["tome5"]["persee"],
                     "anchor": STATS["tome5"]["anchor"]}
 
+    # Chronique VII (2024), not on Persée: its DOI, without a page anchor
+    if STATS.get("chronique7"):
+        c = STATS["chronique7"]
+        src[c["id"]] = {"label": f'{c["label"]} (RHT {c["year"]})', "persee": c["url"], "doi": True}
+
     def persee(vol, page):
         url = src[vol]["persee"]
+        if src[vol].get("doi"):
+            return url
         if str(page).isdigit():
             url += f"#{src[vol].get('anchor') or url.rsplit('/', 1)[1] + '_T1'}_{int(page):04d}_0000"
         return url
@@ -268,8 +275,8 @@ README = """# Serendip → Trismegistos export
 Generated {date} from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
-classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
-catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
+classiques latins* in the *Revue d'histoire des textes*, 1991–2002, the
+catalogue of Tome V, 2020, and its supplement *Chronique VII*, 2024). UTF-8, comma-separated, one header row.
 
 ## Files
 
@@ -320,7 +327,10 @@ our matches, not TM's.
 - `mo_class`: A = before the IXth c. (listed for memory, cf. *CLA*),
   B = IXth–Xth c., C = XIth–XIIth c.; a trailing `c` marks commentary.
 - `mo_notice` / `mo_printed_page` / `mo_persee_url`: Munk Olsen's printed
-  siglum (e.g. `Cic. C. 137`), volume and page, and a link to that page on Persée.
+  siglum (e.g. `Cic. C. 137`), volume and page, and a link to that page on Persée
+  (for Chronique VII, which is not on Persée, the article's DOI). One siglum carries a suffix that is Serendip's, not
+  printed: `Liv. C. 27.5 bis` (Napoli, Vindob. lat. 33-II), because Munk Olsen
+  gave `Liv. C. 27.5` to two manuscripts.
 
 ## Identifiers: what is stable
 
@@ -348,7 +358,7 @@ Serendip's data, including this export, are offered under **CC BY 4.0**
 (https://creativecommons.org/licenses/by/4.0/). Credit: *Serendip, derived from
 B. Munk Olsen, L'étude des auteurs classiques latins aux XIe et XIIe siècles
 (IRHT / CNRS, 1982–1989), digitised by Persée*. The source volumes are distributed
-by Persée under CC BY-NC-ND; this export holds facts about manuscripts with page
+by Persée under CC BY-NC-ND (Chronique VII, 2024, is © Brepols and not on Persée); this export holds facts about manuscripts with page
 references and links, not the catalogue's text. Identifiers from other projects
 keep their own terms (ELMSS: CC BY-NC; Fragmentarium: CC BY; Wikidata and the
 Handschriftenportal: CC0).

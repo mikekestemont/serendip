@@ -26,7 +26,9 @@ to known notices (among them books that moved to a new shelfmark); Tome V
 (2020, *Études et découvertes de 1987 à 2017*), Munk Olsen's thirty-year update:
 its catalogue (part 1), which adds 150 further notices and revises some 2,200
 more, its record of books lost, found again or moved (part 3, pp. 503–505), and
-its plates (linked, not copied); and from Tome III.1 (1987, *Les classiques dans
+its plates (linked, not copied); *Chronique VII* (2024), the supplement to Tome V,
+which adds 17 notices (13 on 12 manuscripts new to the catalogue, 4 on known ones)
+and 184 updates; and from Tome III.1 (1987, *Les classiques dans
 les bibliothèques médiévales*) chapter iii, the medieval libraries of churches
 and religious houses, as revisited in Tome V part 2, chapter II. Not yet
 included: the *Essais de plume* (Tome II, ch. lix), chapters iv–v and part 2 of
@@ -44,11 +46,11 @@ never counted as manuscripts, and are not in the Trismegistos export.
 
 | | |
 |---|---|
-| Manuscripts (reconstructed) | **3,223** |
-| Catalogue notices | **4,632** |
-| Composite codices (more than one author) | **531** |
+| Manuscripts (reconstructed) | **3,235** |
+| Catalogue notices | **4,649** |
+| Composite codices (more than one author) | **532** |
 | Chapters (57 authors + florilegia) | **58** |
-| Holding cities | **266** |
+| Holding cities | **270** |
 | Destroyed / lost | **39** |
 
 ## What Serendip publishes
@@ -68,7 +70,7 @@ Handschriftenportal, Oxford's Medieval Manuscripts, e-codices, Gallica,
 Fragmentarium, KBR, manuscripta.at, the IRHT's [Arca](https://arca.irht.cnrs.fr/)
 (some Arca reproductions cover only selected pages, and are marked so) and the
 holding library's own catalogue (Leiden, Milan Ambrosiana, Antwerp, Siena,
-Deventer): 1,481 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
+Deventer, Wolfenbüttel): 1,485 manuscripts have a IIIF manifest. Every match is kept in a reviewable table in `data/authorities/`
 and was accepted only on city, institution and exact shelfmark.
 
 **Hand corrections.** Reviewable tables in `data/authorities/`:
@@ -113,6 +115,9 @@ them in `pipeline/_raw/` under the names listed in `pipeline/volumes.py`
 from the *Revue d'histoire des textes* as `munk-olsen-chronique-1.pdf` …
 `munk-olsen-chronique-5.pdf`, and Tome V (the catalogue volume, not the
 *Planches*) as `munk-olsen-tome5.pdf` (Persée links in `pipeline/volumes.py`).
+Chronique VII is not on Persée; save the publisher's PDF
+(<https://doi.org/10.1484/J.RHT.5.137112>) as `munk-olsen-chronique-7.pdf`, or leave
+it out and the build skips it.
 Then, with Python 3.9+:
 
 ```bash
@@ -126,7 +131,8 @@ the Addenda; sort the chronicles' entries into new notices and updates to
 known ones (`03c_chroniques.py`, with a review file in `pipeline/_raw/chroniques/`);
 do the same for Tome V's catalogue, and apply its lost/found/moved statements from
 the hand-checked table `pipeline/tome5_part3.csv`, which every build verifies
-against the printed page (`03d_tome5.py`, review file in `pipeline/_raw/tome5/`);
+against the printed page (`03d_tome5.py`, review file in `pipeline/_raw/tome5/`); add its supplement,
+Chronique VII (`03e_chronique7.py`, review file in `pipeline/_raw/chronique7/`);
 parse each notice; authority control for places and libraries
 (curated `*_overrides.csv` are read back each run); assemble manuscripts; read
 the medieval libraries of Tome III.1 (`06b_libraries.py`, which writes an audit

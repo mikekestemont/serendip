@@ -1,24 +1,24 @@
 # Serendip → Trismegistos export
 
-Generated 2026-12-10 from the Serendip build (Munk Olsen, *L'étude des auteurs
+Generated 2026-12-18 from the Serendip build (Munk Olsen, *L'étude des auteurs
 classiques latins aux XIe et XIIe siècles*, Tomes I–II, 1982–1985, with the
 Tome III.2 *Addenda et corrigenda*, 1989, the five *Chroniques des manuscrits
-classiques latins* in the *Revue d'histoire des textes*, 1991–2002, and the
-catalogue of Tome V, 2020). UTF-8, comma-separated, one header row.
+classiques latins* in the *Revue d'histoire des textes*, 1991–2002, the
+catalogue of Tome V, 2020, and its supplement *Chronique VII*, 2024). UTF-8, comma-separated, one header row.
 
 ## Files
 
 | File | Rows | One row per |
 |---|---|---|
-| `serendip_tm_witnesses.csv` | 8,144 | manuscript × author × work (× commentary) |
-| `serendip_tm_manuscripts.csv` | 3,223 | manuscript |
+| `serendip_tm_witnesses.csv` | 8,161 | manuscript × author × work (× commentary) |
+| `serendip_tm_manuscripts.csv` | 3,235 | manuscript |
 | `serendip_tm_works.csv` | 283 | Munk Olsen work (crosswalk to TM authorwork) |
 | `serendip_tm_authors.csv` | 58 | Munk Olsen author chapter (crosswalk to TM author) |
 | `serendip_tm_review.csv` | | every TM link Serendip makes (authors, works, works left unlinked, LDAB books), with columns for TM's verdict (TM's review of 2026-12-08 carried in); written by `make_tm_review.py` |
 
 Coverage of TM identifiers: 57 / 58 authors (the florilegia have
-none), 281 / 283 works, 7,722 / 8,144 witness rows carry a
-`tm_authorwork_id`, and 3,036 / 3,223 manuscripts carry at least one.
+none), 281 / 283 works, 7,735 / 8,161 witness rows carry a
+`tm_authorwork_id`, and 3,046 / 3,235 manuscripts carry at least one.
 
 TM reviewed these links on 2026-12-08 (`data/authorities/tm_review.csv`): it
 confirmed our matches, gave author 1933 for the Disticha Catonis, and supplied
@@ -38,13 +38,13 @@ our matches, not TM's.
 
 ## Witness rows
 
-- `relation`: `text` (7,338), `commentary` (555: a manuscript of
+- `relation`: `text` (7,350), `commentary` (556: a manuscript of
   accessus or commentary on the work, Munk Olsen's Ac/Bc/Cc), or
-  `text (work not identified)` (251: the author is certain, the work was
+  `text (work not identified)` (255: the author is certain, the work was
   not resolved; `tm_author_id` is still given).
 - `excerpts`: `yes` when every contents row for the work is marked as excerpts,
   `no` when at least one is not, empty when the notice has no parsed contents
-  row for it (1,093 yes, 4,305 no, 1,940 unknown).
+  row for it (1,095 yes, 4,309 no, 1,946 unknown).
 - A manuscript with both the text and a commentary on it has two rows.
   `serendip_tm_works.csv` counts distinct manuscripts carrying the work in any
   form (`n_manuscripts`) and those carrying only a commentary on it.
@@ -55,12 +55,15 @@ our matches, not TM's.
 - `mo_class`: A = before the IXth c. (listed for memory, cf. *CLA*),
   B = IXth–Xth c., C = XIth–XIIth c.; a trailing `c` marks commentary.
 - `mo_notice` / `mo_printed_page` / `mo_persee_url`: Munk Olsen's printed
-  siglum (e.g. `Cic. C. 137`), volume and page, and a link to that page on Persée.
+  siglum (e.g. `Cic. C. 137`), volume and page, and a link to that page on Persée
+  (for Chronique VII, which is not on Persée, the article's DOI). One siglum carries a suffix that is Serendip's, not
+  printed: `Liv. C. 27.5 bis` (Napoli, Vindob. lat. 33-II), because Munk Olsen
+  gave `Liv. C. 27.5` to two manuscripts.
 
 ## Identifiers: what is stable
 
 - **Stable:** TM ids; Munk Olsen sigla (`mo_notice`: printed, never change);
-  Biblissima QIDs (1,288 manuscripts; 1,481 with a IIIF manifest).
+  Biblissima QIDs (1,291 manuscripts; 1,485 with a IIIF manifest).
 - **Not yet guaranteed stable:** `serendip_ms_id`. It is derived from the
   normalised shelfmark and can change when an OCR correction regroups notices.
   Until Serendip freezes its ids, key manuscripts on the Munk Olsen sigla
@@ -83,7 +86,7 @@ Serendip's data, including this export, are offered under **CC BY 4.0**
 (https://creativecommons.org/licenses/by/4.0/). Credit: *Serendip, derived from
 B. Munk Olsen, L'étude des auteurs classiques latins aux XIe et XIIe siècles
 (IRHT / CNRS, 1982–1989), digitised by Persée*. The source volumes are distributed
-by Persée under CC BY-NC-ND; this export holds facts about manuscripts with page
+by Persée under CC BY-NC-ND (Chronique VII, 2024, is © Brepols and not on Persée); this export holds facts about manuscripts with page
 references and links, not the catalogue's text. Identifiers from other projects
 keep their own terms (ELMSS: CC BY-NC; Fragmentarium: CC BY; Wikidata and the
 Handschriftenportal: CC0).
